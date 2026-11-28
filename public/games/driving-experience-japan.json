@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "ROADTO45KMEMBERS",
+   "reward": "1,500,000 Yen"
+  },
+  {
+   "code": "ROADTO35KFAVORITES",
+   "reward": "2,000,000 Yen"
+  },
+  {
    "code": "ROADTO15MVISITS",
    "reward": "1.5M Cash"
   },
@@ -32,7 +40,7 @@
   },
   {
    "code": "HBDACCOUNT2026",
-   "reward": "10,000,000 Yen"
+   "reward": "6,000,000 Yen"
   },
   {
    "code": "DEJPDEC2025",
@@ -211,6 +219,6 @@
    "reward": "Free Rewards"
   }
  ],
- "updated": "2026-11-27T07:40:18.225Z",
+ "updated": "2026-11-28T20:00:44.738Z",
  "source": "https://robloxden.com/game-codes/driving-experience-japan"
 }

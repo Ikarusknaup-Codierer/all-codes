@@ -7,12 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "HALLOWEEN",
-   "reward": "+1 Halloween Pass Tier"
+   "code": "SEASONPASS",
+   "reward": "+1 Battle Pass Tier"
   },
   {
-   "code": "TOXIC",
-   "reward": "500 Cash"
+   "code": "HALLOWEEN",
+   "reward": "+1 Halloween Pass Tier"
   },
   {
    "code": "PIRATE",
@@ -20,13 +20,13 @@
   },
   {
    "code": "DISCORD",
-   "reward": "500 Cash"
+   "reward": "250 Cash"
   },
   {
    "code": "CASH",
    "reward": "500 Cash"
   }
  ],
- "updated": "2026-11-26T21:18:21.896Z",
+ "updated": "2026-11-28T19:48:59.917Z",
  "source": "https://robloxden.com/game-codes/cowboy-duels"
 }

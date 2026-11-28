@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "COMMUNITY28",
+   "reward": "1 Community Wrap"
+  },
+  {
    "code": "ELBILLUG",
    "reward": "Nothing"
   },
@@ -23,16 +27,16 @@
    "reward": "1 Key"
   },
   {
+   "code": "FREE207",
+   "reward": "3 Keys"
+  },
+  {
    "code": "FREE206",
    "reward": "3 Keys"
   },
   {
    "code": "GARGOYLEWEEN",
    "reward": "1 Spooky Prize Wheel"
-  },
-  {
-   "code": "FREE205",
-   "reward": "3 Keys"
   },
   {
    "code": "SPOOKYSCARYGARGOYLES",
@@ -59,6 +63,6 @@
    "reward": "3 Keys"
   }
  ],
- "updated": "2026-11-26T21:23:03.403Z",
+ "updated": "2026-11-28T19:53:33.256Z",
  "source": "https://robloxden.com/game-codes/rivals"
 }

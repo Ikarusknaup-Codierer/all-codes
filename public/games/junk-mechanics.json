@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "SECRETNIGHTCODE",
+   "reward": "Rewards"
+  },
+  {
+   "code": "RACES",
+   "reward": "$80,670 Cash"
+  },
+  {
    "code": "4CODES",
    "reward": "3 Premium Keys"
   },
@@ -39,6 +47,6 @@
    "reward": "Premium Auction Keys"
   }
  ],
- "updated": "2026-11-26T21:27:52.130Z",
+ "updated": "2026-11-28T19:57:29.174Z",
  "source": "https://robloxden.com/game-codes/junk-mechanics"
 }

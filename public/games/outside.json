@@ -5,8 +5,32 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "RANKEDCUP",
+   "reward": "15K Cash and 3 G$"
+  },
+  {
+   "code": "RAMP1V1",
+   "reward": "10 G$"
+  },
+  {
+   "code": "500M",
+   "reward": "50K Cash"
+  },
+  {
+   "code": "Lucky300",
+   "reward": "150K Cash and 4 G$"
+  },
+  {
+   "code": "400Players",
+   "reward": "5 G$"
+  },
+  {
+   "code": "EarlyThanksGiving",
+   "reward": "6 G$"
   }
  ],
- "updated": "2026-11-27T07:38:41.859Z",
+ "updated": "2026-11-28T19:58:54.158Z",
  "source": "https://robloxden.com/game-codes/outside"
 }

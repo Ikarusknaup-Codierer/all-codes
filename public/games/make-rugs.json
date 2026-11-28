@@ -21,8 +21,16 @@
   {
    "code": "EMPLOYEES",
    "reward": "50 Enchant Tokens"
+  },
+  {
+   "code": "geometric",
+   "reward": "50 Luck"
+  },
+  {
+   "code": "SORRY",
+   "reward": "10x Enchant Tokens and 25x Lucky Rolls"
   }
  ],
- "updated": "2026-11-26T21:26:18.485Z",
+ "updated": "2026-11-28T19:55:56.681Z",
  "source": "https://robloxden.com/game-codes/make-rugs"
 }

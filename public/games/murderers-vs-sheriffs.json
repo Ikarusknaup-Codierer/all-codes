@@ -24,17 +24,17 @@
   },
   {
    "code": "BACK",
-   "reward": "1,000 Coins"
-  },
-  {
-   "code": "FUTURE",
-   "reward": "Future Laser"
+   "reward": "2,000 Coins"
   },
   {
    "code": "EGUN",
    "reward": "Rainbow Gun"
+  },
+  {
+   "code": "SEER",
+   "reward": "Seer Axe"
   }
  ],
- "updated": "2026-11-26T21:27:54.511Z",
+ "updated": "2026-11-28T19:57:31.553Z",
  "source": "https://robloxden.com/game-codes/murderers-vs-sheriffs"
 }

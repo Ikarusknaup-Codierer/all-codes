@@ -1,7 +1,28 @@
 {
  "slug": "transfur-revival",
  "name": "Transfur Revival",
- "codes": [],
- "updated": "2026-11-26T21:26:02.787Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "5KMEMBERS",
+   "reward": "$350 Cash"
+  },
+  {
+   "code": "10MSOON",
+   "reward": "$150 Cash"
+  },
+  {
+   "code": "LIKEGOAL",
+   "reward": "$200 Cash"
+  },
+  {
+   "code": "10MVISITS",
+   "reward": "rewards"
+  }
+ ],
+ "updated": "2026-11-28T19:55:44.036Z",
  "source": "https://robloxden.com/game-codes/transfur-revival"
 }

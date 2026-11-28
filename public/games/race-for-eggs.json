@@ -11,10 +11,6 @@
    "reward": "a Double Cash Potion (10 Minutes)"
   },
   {
-   "code": "TRAIN1",
-   "reward": "a Train Potion"
-  },
-  {
    "code": "LUCK1",
    "reward": "a Luck Potion"
   },
@@ -27,6 +23,6 @@
    "reward": "1 Lizard Pet"
   }
  ],
- "updated": "2026-11-26T21:24:26.142Z",
+ "updated": "2026-11-28T19:54:45.125Z",
  "source": "https://robloxden.com/game-codes/race-for-eggs"
 }

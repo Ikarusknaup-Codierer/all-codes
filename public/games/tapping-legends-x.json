@@ -104,7 +104,7 @@
   },
   {
    "code": "2MGROUPMEMBERS",
-   "reward": "19 Vials"
+   "reward": "25 Vials"
   },
   {
    "code": "FANTASY",
@@ -131,14 +131,14 @@
    "reward": "5 Vials"
   },
   {
-   "code": "25m",
+   "code": "fixes3",
    "reward": ""
   },
   {
-   "code": "mines",
+   "code": "10m",
    "reward": ""
   }
  ],
- "updated": "2026-11-26T21:22:32.996Z",
+ "updated": "2026-11-28T19:53:02.642Z",
  "source": "https://robloxden.com/game-codes/tapping-legends-x"
 }

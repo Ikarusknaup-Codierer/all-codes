@@ -12,21 +12,21 @@
   },
   {
    "code": "15KLIKE",
-   "reward": "3 3x Mana Boosts"
+   "reward": "6 3x Mana Boosts"
   },
   {
    "code": "UPDATE6",
    "reward": "3 3x Mana Boosts"
   },
   {
-   "code": "SHUTDOWNAPOLOGIZE",
-   "reward": "a 3x Energy Boost"
-  },
-  {
    "code": "500LIKE",
    "reward": "3x Train"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "500 Energy"
   }
  ],
- "updated": "2026-11-26T21:26:39.671Z",
+ "updated": "2026-11-28T19:56:17.837Z",
  "source": "https://robloxden.com/game-codes/anime-impact-simulator"
 }

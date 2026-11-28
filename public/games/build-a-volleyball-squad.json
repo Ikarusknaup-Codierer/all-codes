@@ -7,6 +7,30 @@
    "reward": "Description"
   },
   {
+   "code": "AOBAJOHSAI",
+   "reward": "8 Rerolls, 7 Refreshes and 6 Lucky Spins"
+  },
+  {
+   "code": "THEZONE",
+   "reward": "7 Rerolls, 6 Refreshes and 5 Lucky Spins"
+  },
+  {
+   "code": "NEKOMAROUTE",
+   "reward": "8 Rerolls, 7 Refershes, 1 Lucky Spin and 8 Ranks"
+  },
+  {
+   "code": "INARIZAKI",
+   "reward": "7 Rerolls, 6 Refershes, 1 Lucky Spin and 6 Ranks"
+  },
+  {
+   "code": "STORY",
+   "reward": "8 Rerolls, 7 Refreshes, 1 Lucky Spins and 8 Ranks"
+  },
+  {
+   "code": "HALLOWEEN",
+   "reward": "7 Rerolls, 6 Refreshes, 1 Lucky Spins and 6 Ranks"
+  },
+  {
    "code": "Kuroo",
    "reward": "8 Rerolls , 7 Refreshes and a Lucky Spin"
   },
@@ -25,28 +49,8 @@
   {
    "code": "Nekoma",
    "reward": "10x Rerolls and 3x Lucky Spins"
-  },
-  {
-   "code": "AOBAJOHSAI",
-   "reward": "8 Rerolls, 7 Refreshes and 6 Lucky Spins"
-  },
-  {
-   "code": "NEKOMAROUTE",
-   "reward": "8 Rerolls, 7 Refershes, 1 Lucky Spin and 8 Ranks"
-  },
-  {
-   "code": "INARIZAKI",
-   "reward": "7 Rerolls, 6 Refershes, 1 Lucky Spin and 6 Ranks"
-  },
-  {
-   "code": "STORY",
-   "reward": "8 Rerolls, 7 Refreshes, 1 Lucky Spins and 8 Ranks"
-  },
-  {
-   "code": "HALLOWEEN",
-   "reward": "7 Rerolls, 6 Refreshes, 1 Lucky Spins and 6 Ranks"
   }
  ],
- "updated": "2026-11-27T07:40:48.347Z",
+ "updated": "2026-11-28T20:01:17.850Z",
  "source": "https://robloxden.com/game-codes/build-a-volleyball-squad"
 }

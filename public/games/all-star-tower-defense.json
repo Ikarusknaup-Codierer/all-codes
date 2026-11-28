@@ -15,6 +15,10 @@
    "reward": "4,000 Gems , 50 Stardust , and the Alucard"
   },
   {
+   "code": "totallyinconspicuouscode",
+   "reward": "4,000 Gems and 50 Stardust"
+  },
+  {
    "code": "killorbekilled",
    "reward": "4,000 Gems and 100 Stardust"
   },
@@ -33,10 +37,6 @@
   {
    "code": "nobrandgirls",
    "reward": "4,000 Gems and 100 Stardust . Requires 5 minutes of playtime"
-  },
-  {
-   "code": "totallyinconspicuouscode",
-   "reward": "4,000 Gems and 50 Stardust"
   },
   {
    "code": "ReturnOfTheLobbies",
@@ -117,16 +117,8 @@
   {
    "code": "sbrupdate",
    "reward": "240 Stardust and 9,000 Gems"
-  },
-  {
-   "code": "UPDNEXTWEEKEND",
-   "reward": "Free Rewards"
-  },
-  {
-   "code": "incredibledayum",
-   "reward": "50 Gems"
   }
  ],
- "updated": "2026-11-26T21:18:45.652Z",
+ "updated": "2026-11-28T19:49:23.152Z",
  "source": "https://robloxden.com/game-codes/all-star-tower-defense"
 }

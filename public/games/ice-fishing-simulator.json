@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "BIGFISH",
+   "reward": "500 Gems"
+  },
+  {
    "code": "FISH",
    "reward": "500 Gems"
   },
@@ -31,6 +35,6 @@
    "reward": "500 Gems"
   }
  ],
- "updated": "2026-11-26T21:21:06.334Z",
+ "updated": "2026-11-28T19:51:38.227Z",
  "source": "https://robloxden.com/game-codes/ice-fishing-simulator"
 }

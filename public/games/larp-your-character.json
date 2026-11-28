@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "BIGGGUPDATE",
+   "reward": "20 Gems"
+  },
+  {
+   "code": "SORRYFORNOTUPDATING",
+   "reward": "20 Gems"
+  },
+  {
+   "code": "STARDUST",
+   "reward": "25 Gems"
+  },
+  {
    "code": "75KLIKES",
    "reward": "20 Gems"
   },
@@ -67,6 +79,6 @@
    "reward": "10 Gems"
   }
  ],
- "updated": "2026-11-26T21:16:14.509Z",
+ "updated": "2026-11-28T19:46:57.490Z",
  "source": "https://robloxden.com/game-codes/larp-your-character"
 }

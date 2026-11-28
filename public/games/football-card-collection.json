@@ -7,18 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "RADAR",
-   "reward": "2x Coins (5 minutes) , 2x Luck (5 minutes) , and No Pack Cooldown (5 m"
-  },
-  {
-   "code": "TICKET",
-   "reward": "2x Coins (30 minutes)"
-  },
-  {
-   "code": "MUNCHER",
-   "reward": "50% off Fuse Packs activated (2 minutes)"
-  },
-  {
    "code": "COACH",
    "reward": "+5% Luck DC Wayde Phillip"
   },
@@ -37,8 +25,20 @@
   {
    "code": "ROUNDTOWN",
    "reward": "Silver Roundtown Jameer Gib"
+  },
+  {
+   "code": "RADAR",
+   "reward": "2x Coins (5 minutes) , 2x Luck (5 minutes) , and No Pack Cooldown (5 m"
+  },
+  {
+   "code": "TICKET",
+   "reward": "2x Coins (30 minutes)"
+  },
+  {
+   "code": "MUNCHER",
+   "reward": "50% off Fuse Packs activated (2 minutes)"
   }
  ],
- "updated": "2026-11-26T21:27:52.682Z",
+ "updated": "2026-11-28T19:57:29.761Z",
  "source": "https://robloxden.com/game-codes/football-card-collection"
 }

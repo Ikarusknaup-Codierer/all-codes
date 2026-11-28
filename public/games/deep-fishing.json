@@ -47,10 +47,6 @@
    "reward": "5 Meadow Baits"
   },
   {
-   "code": "update10",
-   "reward": "3 Tide Baits and 1 Luck Potion"
-  },
-  {
    "code": "update9",
    "reward": "3x Tide Baits and 1x Luck Potion"
   },
@@ -104,7 +100,7 @@
   },
   {
    "code": "skins",
-   "reward": "3 Meadow Baits"
+   "reward": "4 Meadow Baits"
   },
   {
    "code": "pond",
@@ -116,6 +112,10 @@
   },
   {
    "code": "update11",
+   "reward": "3 Tide Baits and 1 Luck Potion"
+  },
+  {
+   "code": "update10",
    "reward": "3 Tide Baits and 1 Luck Potion"
   },
   {
@@ -135,6 +135,6 @@
    "reward": "3 Tide Baits and 1 Luck Potion"
   }
  ],
- "updated": "2026-11-26T21:19:30.615Z",
+ "updated": "2026-11-28T19:50:06.096Z",
  "source": "https://robloxden.com/game-codes/deep-fishing"
 }

@@ -23,8 +23,20 @@
    "reward": "20 Drachma and 15 Reroll Tokens"
   },
   {
+   "code": "4500LIKES",
+   "reward": "Drachma and Reroll Tokens"
+  },
+  {
+   "code": "SORRYFORBUG",
+   "reward": "Free Rolls and Drachma"
+  },
+  {
+   "code": "THRACEFFA",
+   "reward": "Free Rewards"
+  },
+  {
    "code": "BUGFIX5",
-   "reward": "100 Reroll Tokens"
+   "reward": "70 Reroll Tokens"
   },
   {
    "code": "BUGFIX2",
@@ -39,6 +51,6 @@
    "reward": "60 Reroll Tokens"
   }
  ],
- "updated": "2026-11-26T21:26:27.967Z",
+ "updated": "2026-11-28T19:56:06.336Z",
  "source": "https://robloxden.com/game-codes/life-in-olympus"
 }

@@ -11,18 +11,18 @@
    "reward": "2 Super Training Potions and 1 Super Lucky Potion"
   },
   {
-   "code": "NOVEMBER",
-   "reward": "150 Pet Coins and 10 Tin Cans"
-  },
-  {
    "code": "HALLOWEEN",
    "reward": "a Super Training Potion and 500 Candies"
+  },
+  {
+   "code": "LAPIS",
+   "reward": "a Lapis"
   },
   {
    "code": "CAT",
    "reward": "a Clever Cat"
   }
  ],
- "updated": "2026-11-26T21:25:52.464Z",
+ "updated": "2026-11-28T19:55:37.808Z",
  "source": "https://robloxden.com/game-codes/magic-loot"
 }

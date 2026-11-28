@@ -7,6 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "2KMEMBERS",
+   "reward": "5,000 Gold , 5 Prestige Carats , and 15 Color Rerolls"
+  },
+  {
+   "code": "500LIKES!",
+   "reward": "2,500 Gold , 2 Prestige Carats , and 2 Prestige Spins"
+  },
+  {
+   "code": "750LIKES!",
+   "reward": "3,500 Gold , 3 Prestige Carats , 10 Color Rerolls , and 3 Prestige Spi"
+  },
+  {
+   "code": "750INTERESTED",
+   "reward": "3,000 Gold , 5 Prestige Carats , and 10 Color Rerolls"
+  },
+  {
    "code": "Welcome!",
    "reward": "20 Color Rerolls"
   },
@@ -19,6 +35,6 @@
    "reward": "30,000 Gold , 25 Prestige Carats , and 10 Prestige Spins"
   }
  ],
- "updated": "2026-11-26T21:23:32.854Z",
+ "updated": "2026-11-28T19:54:00.703Z",
  "source": "https://robloxden.com/game-codes/uma-dash"
 }

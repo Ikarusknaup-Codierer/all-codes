@@ -24,7 +24,7 @@
   },
   {
    "code": "BABBLE",
-   "reward": "25 Minutes of All Boosts"
+   "reward": "10 Minutes of All Boosts"
   },
   {
    "code": "BURNINATE",
@@ -47,14 +47,14 @@
    "reward": "a 60 Minute 1.5x Coin Boost"
   },
   {
-   "code": "Update4",
-   "reward": "25 Minutes of Each Boost"
+   "code": "ILLUMINATE",
+   "reward": "the Glow Effect"
   },
   {
-   "code": "Melkavor",
-   "reward": "the Night Time Effect"
+   "code": "OCTOBER",
+   "reward": "15 Slimes"
   }
  ],
- "updated": "2026-11-26T21:18:19.239Z",
+ "updated": "2026-11-28T19:48:57.275Z",
  "source": "https://robloxden.com/game-codes/slime-tower-tycoon"
 }

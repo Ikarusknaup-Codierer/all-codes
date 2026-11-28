@@ -5,8 +5,24 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "STARFALL",
+   "reward": "500 Stardust"
+  },
+  {
+   "code": "SUPERNOVA",
+   "reward": "2 Card Draws"
+  },
+  {
+   "code": "SUNISLE",
+   "reward": "1K Stardust and 3 Card Draws"
+  },
+  {
+   "code": "PETUPDATE",
+   "reward": "1 Epic Harbor Otter Pet"
   }
  ],
- "updated": "2026-11-27T07:38:39.830Z",
+ "updated": "2026-11-28T19:58:51.710Z",
  "source": "https://robloxden.com/game-codes/starfall"
 }

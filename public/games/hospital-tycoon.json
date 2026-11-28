@@ -56,7 +56,7 @@
   },
   {
    "code": "LUCKY",
-   "reward": "a 5 Minute 2x Cash Boost"
+   "reward": "a 20 Minute 2x Cash Boost"
   },
   {
    "code": "LOOTER",
@@ -75,10 +75,10 @@
    "reward": "5 Minutes of Double Jump"
   },
   {
-   "code": "PET",
-   "reward": "a 5 Minute 2x Cash Boost"
+   "code": "RICH",
+   "reward": "2x Cash Boost (10 minutes)"
   }
  ],
- "updated": "2026-11-26T21:18:29.436Z",
+ "updated": "2026-11-28T19:49:07.089Z",
  "source": "https://robloxden.com/game-codes/hospital-tycoon"
 }

@@ -12,7 +12,7 @@
   },
   {
    "code": "COMMUNITY",
-   "reward": "100 Stars"
+   "reward": "300 Stars"
   },
   {
    "code": "STARTER",
@@ -23,14 +23,14 @@
    "reward": "1,000 Stars"
   },
   {
-   "code": "SPOOKYSTART",
-   "reward": "the Ghost Pumpkin Pet"
-  },
-  {
    "code": "1KLIKES",
    "reward": "100 Stars"
+  },
+  {
+   "code": "BLACKCAT",
+   "reward": "the Black Cat Pet"
   }
  ],
- "updated": "2026-11-26T21:17:21.400Z",
+ "updated": "2026-11-28T19:48:01.622Z",
  "source": "https://robloxden.com/game-codes/jump-clicker"
 }

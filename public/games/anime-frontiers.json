@@ -39,14 +39,14 @@
    "reward": "2 Damage Potions , 2 Yen Potions , 2 Luck Potions , 2 EXP Potions , 2 "
   },
   {
-   "code": "SORRYFORDAILYRESET",
-   "reward": "Potions And Gold"
+   "code": "RELEASE",
+   "reward": "2 Damage Potions , 2 Yen Potions , 1 Luck Potion , 2 EXP Potions , 2 P"
   },
   {
-   "code": "SORRYFORDELAY",
-   "reward": "1 Damage Potion , 1 Yen Potion , 1 Luck Potion , 1 EXP Potion , 1 Powe"
+   "code": "SORRYFORDAILYRESET",
+   "reward": "Potions And Gold"
   }
  ],
- "updated": "2026-11-26T21:26:59.671Z",
+ "updated": "2026-11-28T19:56:37.372Z",
  "source": "https://robloxden.com/game-codes/anime-frontiers"
 }

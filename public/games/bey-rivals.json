@@ -7,6 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "WORTHTHEDELAY",
+   "reward": "40,000 Bey Points , 15 Spin Tickets , and 5 Lucky Spins"
+  },
+  {
+   "code": "DELAYISOVER",
+   "reward": "30,000 Bey Points , 10 Tickets , and 20 Trait Tokens"
+  },
+  {
+   "code": "KREISRETURNS",
+   "reward": "25 Tickets and 5 Lucky Spins"
+  },
+  {
+   "code": "RANKEDISBACK",
+   "reward": "60,000 Bey Ppints , 10 Lucky Spins , and 25 Trait Tokens . For level 1"
+  },
+  {
+   "code": "GIFTING",
+   "reward": "30 Tickets , 30 Trait Tokens , and 8 Lucky Spins . For level 10+ only"
+  },
+  {
    "code": "PARRYFIX",
    "reward": "30,000 BP and 10 Tickets"
   },
@@ -56,7 +76,7 @@
   },
   {
    "code": "PRELAUNCH",
-   "reward": "15,000 Bey Points and 5 Lucky Spins"
+   "reward": "15,000 Bey Points and 7 Lucky Spins"
   },
   {
    "code": "SPINSTEALNERF",
@@ -171,6 +191,6 @@
    "reward": "5 Spin Tickets and 4 Lucky Spins"
   }
  ],
- "updated": "2026-11-26T21:22:58.978Z",
+ "updated": "2026-11-28T19:53:28.945Z",
  "source": "https://robloxden.com/game-codes/bey-rivals"
 }

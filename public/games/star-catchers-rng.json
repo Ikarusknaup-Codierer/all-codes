@@ -20,7 +20,7 @@
   },
   {
    "code": "STARFORGE",
-   "reward": "50 Meteor Debris and 5 Star Waw"
+   "reward": "40 Meteor Debris and 5 Star Waw"
   },
   {
    "code": "SPOONFUL",
@@ -31,14 +31,14 @@
    "reward": "100 Stardusts"
   },
   {
-   "code": "LUCKIER",
-   "reward": "a Guaranteed Chance To Catch Shiny"
-  },
-  {
    "code": "LUCKY",
    "reward": "Lucky Star"
+  },
+  {
+   "code": "SUNKISSED",
+   "reward": "Boosted Summer Star Odds On Your Next 10 Rolls"
   }
  ],
- "updated": "2026-11-27T07:39:39.909Z",
+ "updated": "2026-11-28T20:00:00.199Z",
  "source": "https://robloxden.com/game-codes/star-catchers-rng"
 }

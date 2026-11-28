@@ -7,18 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "DELAYED",
+   "reward": "30,000 Cash and 2x Cash (60 minutes)"
+  },
+  {
+   "code": "DELAYED2",
+   "reward": "70,000 Cash"
+  },
+  {
    "code": "5KLIKES",
    "reward": "rewards"
   },
   {
    "code": "500ONDIESEL",
    "reward": "rewards"
-  },
-  {
-   "code": "BAGS",
-   "reward": "rewards"
   }
  ],
- "updated": "2026-11-26T21:22:17.299Z",
+ "updated": "2026-11-28T19:52:46.056Z",
  "source": "https://robloxden.com/game-codes/carolina-leaners-ag2f"
 }

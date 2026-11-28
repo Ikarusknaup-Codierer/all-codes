@@ -11,10 +11,6 @@
    "reward": "500 Spirits"
   },
   {
-   "code": "Sorryforwait",
-   "reward": "1,000 Spirits"
-  },
-  {
    "code": "SpookyMonth",
    "reward": "800 Spirits and 2 Revive Credits"
   },
@@ -23,10 +19,14 @@
    "reward": "800 Spirits and 2 Revive Credits"
   },
   {
+   "code": "ChenooReturns",
+   "reward": "500 Spirits and 2 Revive Credits"
+  },
+  {
    "code": "ThankYouForBeingPatient",
    "reward": "800 Spirits and 2 Revive Credits"
   }
  ],
- "updated": "2026-11-27T07:38:25.428Z",
+ "updated": "2026-11-28T19:58:35.139Z",
  "source": "https://robloxden.com/game-codes/the-mimic"
 }

@@ -7,18 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "RANKED",
+   "reward": "500 Jam Coins and 1 All-Star Ticket"
+  },
+  {
    "code": "ALLSTAR",
    "reward": "1 All-Star Ticket"
   },
   {
    "code": "HALLOWEEN",
-   "reward": "500 Jam Coins"
+   "reward": "900 Jam Coins"
   },
   {
    "code": "WELCOME",
    "reward": "a Ball Bag"
   }
  ],
- "updated": "2026-11-26T21:17:17.274Z",
+ "updated": "2026-11-28T19:47:57.755Z",
  "source": "https://robloxden.com/game-codes/hoop-jam"
 }

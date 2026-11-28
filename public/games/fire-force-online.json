@@ -7,8 +7,8 @@
    "reward": "Description"
   },
   {
-   "code": "HALLOWEEN",
-   "reward": "3 Subclass Resets , 2 Accessory Color Tokens , 3 Skill Tree Resets , 3"
+   "code": "SMALLCODE",
+   "reward": "an Ability Token anbd 50 Reroll Tokens"
   },
   {
    "code": "SUPERDOG",
@@ -21,8 +21,12 @@
   {
    "code": "SEVEREDUNIVERSE",
    "reward": "30 Ability Rerolls and 200 Reroll Tokens"
+  },
+  {
+   "code": "AUGMENTV2",
+   "reward": "80 Reroll Tokens"
   }
  ],
- "updated": "2026-11-26T21:20:17.631Z",
+ "updated": "2026-11-28T19:50:51.301Z",
  "source": "https://robloxden.com/game-codes/fire-force-online"
 }

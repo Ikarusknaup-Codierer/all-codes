@@ -15,18 +15,18 @@
    "reward": "a Regular Spin"
   },
   {
-   "code": "!EXPCode1",
-   "reward": "500,000 XP"
+   "code": "!ResetCode1",
+   "reward": "a Stat Reset"
   },
   {
-   "code": "!ReColor6",
-   "reward": "1 Random Cursed Energy Colour"
+   "code": "!ReBalance",
+   "reward": "100,000 XP"
   },
   {
-   "code": "!PremSpin7",
-   "reward": "1 Premium Spin"
+   "code": "!PrestCode2",
+   "reward": "a 5% chance to keep your stats and gain a prestige level . Please note"
   }
  ],
- "updated": "2026-11-26T21:22:57.551Z",
+ "updated": "2026-11-28T19:53:27.590Z",
  "source": "https://robloxden.com/game-codes/rojutsu-blox"
 }

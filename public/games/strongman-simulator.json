@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "summertime",
-   "reward": "2x Energy (1 Hour)"
-  },
-  {
    "code": "happyvalentinespump",
    "reward": "2x Workout Speed (20 Minutes)"
   },
@@ -32,7 +28,7 @@
   },
   {
    "code": "10000",
-   "reward": "a 5 Minute 2x Energy Boost"
+   "reward": "a 20 Minute 2x Energy Boost"
   },
   {
    "code": "5000LIKES",
@@ -63,6 +59,6 @@
    "reward": "a 10 Minute 2x Workout Boost"
   }
  ],
- "updated": "2026-11-27T07:38:48.261Z",
+ "updated": "2026-11-28T19:59:01.410Z",
  "source": "https://robloxden.com/game-codes/strongman-simulator"
 }

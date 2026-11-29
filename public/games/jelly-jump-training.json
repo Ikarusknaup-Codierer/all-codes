@@ -1,7 +1,20 @@
 {
  "slug": "jelly-jump-training",
  "name": "Jelly Jump Training",
- "codes": [],
- "updated": "2026-11-27T07:50:56.030Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "UPDATE",
+   "reward": "2,500 Gems"
+  },
+  {
+   "code": "NEW",
+   "reward": "the Cherry Pet"
+  }
+ ],
+ "updated": "2026-11-29T06:47:16.998Z",
  "source": "https://robloxden.com/game-codes/jelly-jump-training"
 }

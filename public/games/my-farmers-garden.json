@@ -1,7 +1,44 @@
 {
  "slug": "my-farmers-garden",
  "name": "My Farmers Garden",
- "codes": [],
- "updated": "2026-11-27T07:51:15.191Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "HAPPY500KVISIT",
+   "reward": "10 Hydro Sprinklers"
+  },
+  {
+   "code": "HAPPY400KVISIT",
+   "reward": "3 Eternal Seed Packs"
+  },
+  {
+   "code": "HAPPY300KVISIT",
+   "reward": "3 Legendary Seed Packs"
+  },
+  {
+   "code": "HAPPY200KVISIT",
+   "reward": "5 Reclaimers"
+  },
+  {
+   "code": "HAPPY100KVISIT",
+   "reward": "3 Hydro Sprinklers"
+  },
+  {
+   "code": "MAMAMOBLUE",
+   "reward": "1,000 Cash and 3 Aqua Watering Cans"
+  },
+  {
+   "code": "HAPPYGRINDING",
+   "reward": "10 Watering Cans and 3 Basic Sprinklers"
+  },
+  {
+   "code": "MFGRELEASE",
+   "reward": "2,000 Cash and 3 Common Seed Packs"
+  }
+ ],
+ "updated": "2026-11-29T06:47:35.147Z",
  "source": "https://robloxden.com/game-codes/my-farmers-garden"
 }

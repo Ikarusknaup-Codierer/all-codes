@@ -7,14 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "EARLYACCESSSKIN",
+   "reward": "rewards . You must have a Premium Early Access group role to redeem th"
+  },
+  {
+   "code": "EARLYACCESS",
+   "reward": "rewards . You must have a Premium Early Access group role to redeem th"
+  },
+  {
    "code": "SORRY",
    "reward": "1,600 Origin Crystals , 15 Weather Rerolls , and 50 Trait Crystals"
   },
   {
-   "code": "LONGEVITY",
-   "reward": "50 Weather Rerolls , 15 Boss Potions , 20 Cursed Fingers , 15 Border C"
+   "code": "500ccu",
+   "reward": "40 Border Chance Potions , 40 Boss Potions , 10 Cursed Fingers , 40 Cr"
   }
  ],
- "updated": "2026-11-27T07:41:15.650Z",
+ "updated": "2026-11-29T06:37:16.332Z",
  "source": "https://robloxden.com/game-codes/card-origins"
 }

@@ -1,7 +1,32 @@
 {
  "slug": "no-limit-lifting-simulator-2",
  "name": "No Limit Lifting Simulator 2",
- "codes": [],
- "updated": "2026-11-27T07:51:40.867Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "UPDATE",
+   "reward": "a Pet Fox"
+  },
+  {
+   "code": "100KVISITS",
+   "reward": "10 minutes of x10 Damage , 10 minutes of x10 Health , 5 minutes of x20"
+  },
+  {
+   "code": "50KVISITS",
+   "reward": "rewards"
+  },
+  {
+   "code": "NEWGAME",
+   "reward": "rewards"
+  },
+  {
+   "code": "200KVISITS",
+   "reward": "1 Ice Fox"
+  }
+ ],
+ "updated": "2026-11-29T06:48:00.339Z",
  "source": "https://robloxden.com/game-codes/no-limit-lifting-simulator-2"
 }

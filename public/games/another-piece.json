@@ -1,7 +1,12 @@
 {
  "slug": "another-piece",
  "name": "Another Piece",
- "codes": [],
- "updated": "2026-11-27T07:51:54.911Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  }
+ ],
+ "updated": "2026-11-29T06:48:15.113Z",
  "source": "https://robloxden.com/game-codes/another-piece"
 }

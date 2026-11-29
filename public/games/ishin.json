@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "DELAYSRY",
+   "reward": "Rerolls"
+  },
+  {
+   "code": "COOKING2",
+   "reward": "Rerolls"
+  },
+  {
+   "code": "fixedlol",
+   "reward": "Rewards"
+  },
+  {
    "code": "STICKERS",
    "reward": "65 Rerolls"
   },
@@ -23,6 +35,6 @@
    "reward": "Rerolls"
   }
  ],
- "updated": "2026-11-27T20:58:17.897Z",
+ "updated": "2026-11-29T06:50:42.541Z",
  "source": "https://robloxden.com/game-codes/ishin"
 }

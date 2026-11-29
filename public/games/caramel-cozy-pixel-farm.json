@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "WOLFY",
-   "reward": "25 Crystals"
-  },
-  {
    "code": "MUFFY",
    "reward": "Rewards"
   },
@@ -39,14 +35,14 @@
    "reward": "Rewards"
   },
   {
-   "code": "CATACOMBS",
-   "reward": "1 Skull Candle and 25 Crystals"
+   "code": "TRADE",
+   "reward": "1 Orchard Egg and 25 Crystals"
   },
   {
-   "code": "COLORS",
-   "reward": "an Orchard Egg and 25 Crystals"
+   "code": "GLOWUP",
+   "reward": "25 Crystals and 10 Big Fireworks"
   }
  ],
- "updated": "2026-11-27T07:44:33.902Z",
+ "updated": "2026-11-29T06:40:35.429Z",
  "source": "https://robloxden.com/game-codes/caramel-cozy-pixel-farm"
 }

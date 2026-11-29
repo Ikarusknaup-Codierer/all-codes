@@ -7,18 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "COMMANDERRR",
-   "reward": "a 3x EXP Boost"
+   "code": "WAREHOUSE",
+   "reward": "a 3x EXP Booster"
+  },
+  {
+   "code": "FRENZIES",
+   "reward": "a 3x EXP Booster"
   },
   {
    "code": "SUNDAYFUNDAY",
    "reward": "Rewards"
   },
   {
+   "code": "COMMANDERRR",
+   "reward": "a 3x EXP Boost"
+  },
+  {
    "code": "THEDIVE",
    "reward": "3x EXP Booster"
   }
  ],
- "updated": "2026-11-27T07:48:43.679Z",
+ "updated": "2026-11-29T06:45:01.090Z",
  "source": "https://robloxden.com/game-codes/asylum-life"
 }

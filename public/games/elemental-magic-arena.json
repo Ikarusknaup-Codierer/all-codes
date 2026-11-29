@@ -7,7 +7,7 @@
    "reward": "Description"
   },
   {
-   "code": "160KLIKES",
+   "code": "170KLIKES",
    "reward": "3 Souls"
   },
   {
@@ -16,17 +16,21 @@
   },
   {
    "code": "FREESOULS",
-   "reward": "2 Souls"
+   "reward": "4 Souls"
   },
   {
    "code": "FREECANDIES",
    "reward": "100 Candies"
   },
   {
+   "code": "160KLIKES",
+   "reward": "3 Souls"
+  },
+  {
    "code": "150KLIKES",
    "reward": "3 Souls"
   }
  ],
- "updated": "2026-11-27T07:43:01.303Z",
+ "updated": "2026-11-29T06:38:59.516Z",
  "source": "https://robloxden.com/game-codes/elemental-magic-arena"
 }

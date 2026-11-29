@@ -24,7 +24,7 @@
   },
   {
    "code": "FIRSTCODE",
-   "reward": "50,000 Cash and 5 Spins"
+   "reward": "50,000 Cash and 9 Spins"
   },
   {
    "code": "POLLOS",
@@ -35,14 +35,14 @@
    "reward": "5 Spins"
   },
   {
-   "code": "Fixed",
-   "reward": "Misc. rewards"
+   "code": "CUPCAKE",
+   "reward": "a Rainbow Cupcake"
   },
   {
-   "code": "NIGHTMARE",
-   "reward": "a Nightmare Event Egg"
+   "code": "EVENTSUPDATE",
+   "reward": "1 Fiery Surprise"
   }
  ],
- "updated": "2026-11-27T20:56:45.494Z",
+ "updated": "2026-11-29T06:49:17.419Z",
  "source": "https://robloxden.com/game-codes/my-fishing-fnaf"
 }

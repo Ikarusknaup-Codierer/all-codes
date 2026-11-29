@@ -5,8 +5,44 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "UPDATE1",
+   "reward": "2,500 Gems , 10,000 Gold , 15 Trait Rerolls , and 15 Stat Rerolls"
+  },
+  {
+   "code": "OUTPOST",
+   "reward": "300 Gems"
+  },
+  {
+   "code": "PIXELPOWER",
+   "reward": "200 Gems and 2 Trait Rerolls"
+  },
+  {
+   "code": "HOLLOWHUNT",
+   "reward": "1,000 Gold"
+  },
+  {
+   "code": "FIRSTSTAND",
+   "reward": "700 Gems"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "1,500 Gems"
+  },
+  {
+   "code": "THANKS",
+   "reward": "3,000 Gems"
+  },
+  {
+   "code": "HALLOWEEN",
+   "reward": "3,000 Gems , 25 Trait Rerolls , and 25 Stat Rerolls"
+  },
+  {
+   "code": "HALLOWEENPT2",
+   "reward": "2,500 Gems , 10,000 Candy , 15 Trait Rerolls , and 15 Stat Rerolls"
   }
  ],
- "updated": "2026-11-27T07:50:18.196Z",
+ "updated": "2026-11-29T06:46:39.720Z",
  "source": "https://robloxden.com/game-codes/8-bit-tower-defense"
 }

@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "THANKSGIVING",
+   "reward": "40 Feathers"
+  },
+  {
+   "code": "SEASON4",
+   "reward": "5 Season 4 Chests"
+  },
+  {
+   "code": "GOBBLE",
+   "reward": "3 Spins"
+  },
+  {
    "code": "LUNARNEWYEAR",
    "reward": "3 Season Pass Chests"
   },
@@ -31,6 +43,6 @@
    "reward": "Speed Boost (10 minutes)"
   }
  ],
- "updated": "2026-11-27T07:46:15.440Z",
+ "updated": "2026-11-29T06:42:25.245Z",
  "source": "https://robloxden.com/game-codes/kayak-and-surf"
 }

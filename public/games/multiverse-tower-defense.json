@@ -7,6 +7,30 @@
    "reward": "Description"
   },
   {
+   "code": "JASON_VOORHEES",
+   "reward": "a Jason"
+  },
+  {
+   "code": "QUESTS_BUG_FIX",
+   "reward": "x2 Speed-Up (1 Hour)"
+  },
+  {
+   "code": "CARTOON_CAT",
+   "reward": "a Raid Crate 6"
+  },
+  {
+   "code": "6K_LIKES_RETURN",
+   "reward": "10 Squid Crates"
+  },
+  {
+   "code": "2ND_ANNIVERSARY",
+   "reward": "4 Squid Crates"
+  },
+  {
+   "code": "HE_IS_BACK",
+   "reward": "an OG Spin"
+  },
+  {
    "code": "YOURSELF_UNIT",
    "reward": "1 Cosplay Unit"
   },
@@ -39,6 +63,6 @@
    "reward": "a The Boys Crate"
   }
  ],
- "updated": "2026-11-27T07:46:27.827Z",
+ "updated": "2026-11-29T06:42:38.314Z",
  "source": "https://robloxden.com/game-codes/multiverse-tower-defense"
 }

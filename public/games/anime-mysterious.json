@@ -7,6 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "UPDATE2",
+   "reward": "25 Characteristics , 25 Release Capsules , 20 Bingo Coins , 20 Drop Co"
+  },
+  {
+   "code": "SUMMEREVENT",
+   "reward": "25 Summer Capsules , 50 Characteristics , 1,000 Coins , and 1,000 Jewe"
+  },
+  {
+   "code": "ENJOYUPDATE2",
+   "reward": "25 Characteristics , 1,000 Coins , and 1,000 Jewels"
+  },
+  {
+   "code": "BIGCODE",
+   "reward": "100 Characteristics , 1,000 Coins , and 1,000 Jewels"
+  },
+  {
    "code": "THANKSFOR10MVISITS",
    "reward": "Free Rewards"
   },
@@ -143,6 +159,6 @@
    "reward": "15 Traits , 10 Release Capsules , 2,000 Coins , and 1,000 Gems"
   }
  ],
- "updated": "2026-11-27T07:47:48.709Z",
+ "updated": "2026-11-29T06:44:02.274Z",
  "source": "https://robloxden.com/game-codes/anime-mysterious"
 }

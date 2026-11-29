@@ -7,6 +7,34 @@
    "reward": "Description"
   },
   {
+   "code": "SORRY",
+   "reward": "a Diamond Wish"
+  },
+  {
+   "code": "BLOOD",
+   "reward": "500 Blood Drops"
+  },
+  {
+   "code": "BIZZARECODE",
+   "reward": "5 Golden Wishes , 100 Gems , and 100 Rerolls"
+  },
+  {
+   "code": "500CCU",
+   "reward": "500 Trait Rerolls and 1 Secret Wish"
+  },
+  {
+   "code": "500FOUNDERS",
+   "reward": "150 Gems , 25 Rerolls , a Diamond Wish , and 2 Super Lucky Potions"
+  },
+  {
+   "code": "100LIKES",
+   "reward": "100 Gems , 10 Rerolls , 1 Golden Wish , and 1 Super Lucky Potion"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "150 Gems , 90 Rerolls , a Golden Wish , a Diamond Wish , 2 Super Lucky"
+  },
+  {
    "code": "VAMPIRE",
    "reward": "300 Candy and 1 Golden Wish"
   },
@@ -15,6 +43,6 @@
    "reward": "500 Rerolls"
   }
  ],
- "updated": "2026-11-27T07:50:16.624Z",
+ "updated": "2026-11-29T06:46:38.085Z",
  "source": "https://robloxden.com/game-codes/anime-mini-fighters"
 }

@@ -1,7 +1,28 @@
 {
  "slug": "winx-club-magix",
  "name": "Winx Club: Magix",
- "codes": [],
- "updated": "2026-11-27T07:51:06.906Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "darkbloomaura",
+   "reward": "Free Crystals"
+  },
+  {
+   "code": "halloween25",
+   "reward": "75 Crystals"
+  },
+  {
+   "code": "shortweekgems",
+   "reward": "125 Crystals"
+  },
+  {
+   "code": "100gemsoopsie",
+   "reward": "100 Crystals"
+  }
+ ],
+ "updated": "2026-11-29T06:47:26.917Z",
  "source": "https://robloxden.com/game-codes/winx-club-magix"
 }

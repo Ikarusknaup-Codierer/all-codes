@@ -1,40 +1,7 @@
 {
  "slug": "craft-tower-defense",
  "name": "Craft Tower Defense",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "UPDATE8",
-   "reward": "500 Gold"
-  },
-  {
-   "code": "JUNGLE",
-   "reward": "500 Coins"
-  },
-  {
-   "code": "MODDED",
-   "reward": "500 Coins"
-  },
-  {
-   "code": "SNOW",
-   "reward": "500 Coins"
-  },
-  {
-   "code": "DESERT",
-   "reward": "500 Coins"
-  },
-  {
-   "code": "RELEASE",
-   "reward": "500 Coins"
-  },
-  {
-   "code": "UPDATEONE",
-   "reward": "500 Coins"
-  }
- ],
- "updated": "2026-11-27T20:58:11.017Z",
+ "codes": [],
+ "updated": "2026-11-29T06:50:35.726Z",
  "source": "https://robloxden.com/game-codes/craft-tower-defense"
 }

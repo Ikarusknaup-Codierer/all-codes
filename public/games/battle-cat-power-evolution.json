@@ -1,7 +1,24 @@
 {
  "slug": "battle-cat-power-evolution",
  "name": "Battle Cat Power Evolution",
- "codes": [],
- "updated": "2026-11-27T07:49:37.679Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "777",
+   "reward": "500 Wins"
+  },
+  {
+   "code": "CCU",
+   "reward": "X2 Wins (2 Minutes)"
+  },
+  {
+   "code": "666",
+   "reward": "X2 Power (2 Minutes)"
+  }
+ ],
+ "updated": "2026-11-29T06:45:59.029Z",
  "source": "https://robloxden.com/game-codes/battle-cat-power-evolution"
 }

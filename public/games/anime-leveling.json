@@ -1,7 +1,48 @@
 {
  "slug": "anime-leveling",
  "name": "Anime Leveling",
- "codes": [],
- "updated": "2026-11-27T07:51:25.125Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Monarch",
+   "reward": "100 Gems and 5 Super Damage Potions"
+  },
+  {
+   "code": "Requiem",
+   "reward": "100 Gems and 5 Super Energy Potions"
+  },
+  {
+   "code": "Jojo",
+   "reward": "100 Gems and 1 Super Drop Potion"
+  },
+  {
+   "code": "Stands",
+   "reward": "100 Gems and 1 Super Damage Potion"
+  },
+  {
+   "code": "Ripple",
+   "reward": "100 Gems and 2 Super Energy Potions"
+  },
+  {
+   "code": "Pyrokenetics",
+   "reward": "3 Super XP Potions"
+  },
+  {
+   "code": "Manipulation",
+   "reward": "100 Gems and 2 Super Luck Potions"
+  },
+  {
+   "code": "Exchange",
+   "reward": "75 Gems , 1 Super XP Potion , and 1 Super Coin Potion"
+  },
+  {
+   "code": "Scouts",
+   "reward": "100 Gems and 2 Super Energy Potions"
+  }
+ ],
+ "updated": "2026-11-29T06:47:44.419Z",
  "source": "https://robloxden.com/game-codes/anime-leveling"
 }

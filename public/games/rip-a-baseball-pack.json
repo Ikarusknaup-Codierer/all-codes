@@ -1,7 +1,20 @@
 {
  "slug": "rip-a-baseball-pack",
  "name": "Rip a Baseball Pack",
- "codes": [],
- "updated": "2026-11-27T07:51:43.337Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "mutationsRawesome",
+   "reward": "55K Cash and 1 Toxic Card Pack"
+  },
+  {
+   "code": "HOMERUNS",
+   "reward": "3.5K Cash"
+  }
+ ],
+ "updated": "2026-11-29T06:48:02.910Z",
  "source": "https://robloxden.com/game-codes/rip-a-baseball-pack"
 }

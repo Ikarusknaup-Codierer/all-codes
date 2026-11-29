@@ -1,7 +1,28 @@
 {
  "slug": "touchdown-simulator",
  "name": "Touchdown Simulator",
- "codes": [],
- "updated": "2026-11-27T07:51:45.905Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "1 Double Wins Potion"
+  },
+  {
+   "code": "Bakers",
+   "reward": "In-Game Rewards"
+  },
+  {
+   "code": "Ice",
+   "reward": "In-Game Rewards"
+  },
+  {
+   "code": "Blue",
+   "reward": "In-Game Rewards"
+  }
+ ],
+ "updated": "2026-11-29T06:48:05.665Z",
  "source": "https://robloxden.com/game-codes/touchdown-simulator"
 }

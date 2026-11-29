@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "NEWWINDUPDATE",
+   "reward": "the 30% EXP Boost for (2 Hours), 5 Special Spins and 10 Crystal Mana"
+  },
+  {
    "code": "ThankYouForWaiting",
    "reward": "8 Special Spins and 20 Mana Crystals"
   },
@@ -19,6 +23,6 @@
    "reward": "10 Race Spins and 30% XP Boost (30 Minutes)"
   }
  ],
- "updated": "2026-11-27T07:47:03.955Z",
+ "updated": "2026-11-29T06:43:15.473Z",
  "source": "https://robloxden.com/game-codes/cloverlines"
 }

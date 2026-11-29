@@ -1,7 +1,36 @@
 {
  "slug": "destroy",
  "name": "Destroy",
- "codes": [],
- "updated": "2026-11-27T07:50:50.695Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "1M",
+   "reward": "2x XP And Mastery Boost For 15 Minutes"
+  },
+  {
+   "code": "JACK",
+   "reward": "25,000 Cash"
+  },
+  {
+   "code": "10KLIKES",
+   "reward": "30,000 Cash"
+  },
+  {
+   "code": "Halloween2025",
+   "reward": "2x XP And Mastery Boost For 15 Minutes"
+  },
+  {
+   "code": "YGDS!",
+   "reward": "15,000 Cash"
+  },
+  {
+   "code": "BETA",
+   "reward": "15,000 Cash"
+  }
+ ],
+ "updated": "2026-11-29T06:47:11.674Z",
  "source": "https://robloxden.com/game-codes/destroy"
 }

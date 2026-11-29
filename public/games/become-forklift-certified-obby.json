@@ -1,7 +1,20 @@
 {
  "slug": "become-forklift-certified-obby",
  "name": "Become Forklift Certified Obby",
- "codes": [],
- "updated": "2026-11-27T07:50:32.088Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "TUMBLEWEDE",
+   "reward": "the Cobblestone Forklift"
+  },
+  {
+   "code": "COPYREND",
+   "reward": "the Copyrend Forklift"
+  }
+ ],
+ "updated": "2026-11-29T06:46:53.619Z",
  "source": "https://robloxden.com/game-codes/become-forklift-certified-obby"
 }

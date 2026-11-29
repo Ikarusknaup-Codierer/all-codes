@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "WORLD10",
-   "reward": "10 Tickets and 3 of Each Potion"
-  },
-  {
    "code": "SAMSARA",
    "reward": "10 Tickets and 10 Jade"
   },
@@ -96,7 +92,7 @@
   },
   {
    "code": "SILLY",
-   "reward": "15 Jade"
+   "reward": "8 Jade"
   },
   {
    "code": "IMBACK",
@@ -287,6 +283,6 @@
    "reward": "5 Tickets"
   }
  ],
- "updated": "2026-11-27T20:56:40.510Z",
+ "updated": "2026-11-29T06:49:12.773Z",
  "source": "https://robloxden.com/game-codes/immortality-incremental"
 }

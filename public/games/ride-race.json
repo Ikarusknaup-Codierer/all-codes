@@ -1,7 +1,36 @@
 {
  "slug": "ride-race",
  "name": "Ride Race",
- "codes": [],
- "updated": "2026-11-27T07:51:52.334Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FRIGOCAMELO",
+   "reward": "X100 Wins"
+  },
+  {
+   "code": "13kLike",
+   "reward": "A Limited Event Spin"
+  },
+  {
+   "code": "Rainbow",
+   "reward": "2 Rainbow Potions"
+  },
+  {
+   "code": "SeasonPass",
+   "reward": "2 Win Potions"
+  },
+  {
+   "code": "4MEgg",
+   "reward": "1 Luck Potion and 1 Gold Potion"
+  },
+  {
+   "code": "200k",
+   "reward": "Free Rewards"
+  }
+ ],
+ "updated": "2026-11-29T06:48:12.345Z",
  "source": "https://robloxden.com/game-codes/ride-race"
 }

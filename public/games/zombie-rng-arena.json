@@ -1,7 +1,20 @@
 {
  "slug": "zombie-rng-arena",
  "name": "100 Waves Later",
- "codes": [],
- "updated": "2026-11-27T07:51:46.804Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "XMAS",
+   "reward": "50 Blue Currency"
+  },
+  {
+   "code": "LAUNCH",
+   "reward": "5,000 Cash"
+  }
+ ],
+ "updated": "2026-11-29T06:48:06.537Z",
  "source": "https://robloxden.com/game-codes/zombie-rng-arena"
 }

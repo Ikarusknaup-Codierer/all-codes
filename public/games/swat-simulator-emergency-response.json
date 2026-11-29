@@ -5,8 +5,16 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "BIGUPDATE",
+   "reward": "500 Cash"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "250 Cash"
   }
  ],
- "updated": "2026-11-27T07:41:35.654Z",
+ "updated": "2026-11-29T06:37:35.769Z",
  "source": "https://robloxden.com/game-codes/swat-simulator-emergency-response"
 }

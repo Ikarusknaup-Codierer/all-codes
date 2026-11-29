@@ -12,7 +12,7 @@
   },
   {
    "code": "UPDATETWO",
-   "reward": "500 Cash"
+   "reward": "700 Cash"
   },
   {
    "code": "UPDATE2SOON",
@@ -21,8 +21,12 @@
   {
    "code": "HappyNewYears!",
    "reward": "500 Cash"
+  },
+  {
+   "code": "HappyHolidays",
+   "reward": "500 Cash"
   }
  ],
- "updated": "2026-11-27T07:45:28.964Z",
+ "updated": "2026-11-29T06:41:35.591Z",
  "source": "https://robloxden.com/game-codes/invincible-showdown"
 }

@@ -7,12 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "SUMMER",
-   "reward": "5 Shards"
-  },
-  {
    "code": "SUMMER_SPINS",
    "reward": "2 Basic Spins"
+  },
+  {
+   "code": "SUMMER",
+   "reward": "5 Shards"
   },
   {
    "code": "LARGE",
@@ -20,9 +20,9 @@
   },
   {
    "code": "8800",
-   "reward": "2 Shards"
+   "reward": "3 Shards"
   }
  ],
- "updated": "2026-11-27T07:45:05.684Z",
+ "updated": "2026-11-29T06:41:10.132Z",
  "source": "https://robloxden.com/game-codes/ultimate-toilet-battle"
 }

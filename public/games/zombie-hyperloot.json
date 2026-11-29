@@ -1,76 +1,7 @@
 {
  "slug": "zombie-hyperloot",
  "name": "Zombie: HyperLoot",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "NEXUPD124",
-   "reward": "5,000 Gems and 5,000 Coins"
-  },
-  {
-   "code": "DAY7",
-   "reward": "5,000 Gems"
-  },
-  {
-   "code": "DAY5",
-   "reward": "5,000 Gems"
-  },
-  {
-   "code": "DAY6",
-   "reward": "5,000 Gems"
-  },
-  {
-   "code": "DAY3",
-   "reward": "5,000 Gems"
-  },
-  {
-   "code": "DAY4",
-   "reward": "5,000 Gems"
-  },
-  {
-   "code": "DAY2",
-   "reward": "5,000 Gems"
-  },
-  {
-   "code": "DAY1",
-   "reward": "5,000 Gems"
-  },
-  {
-   "code": "NEXTUPD124",
-   "reward": "5,000 Gems and 5,000 Coins"
-  },
-  {
-   "code": "NEWYEAR",
-   "reward": "Santa Claus Gift ×10 And Christmas Gift Box ×30"
-  },
-  {
-   "code": "UPD1212",
-   "reward": "1k Gems"
-  },
-  {
-   "code": "CHRISTMAS",
-   "reward": "10k Gold"
-  },
-  {
-   "code": "RAID1212",
-   "reward": "1k Gems"
-  },
-  {
-   "code": "UAV",
-   "reward": "1,000 Gems"
-  },
-  {
-   "code": "ALPHA",
-   "reward": "10,000 Coins"
-  },
-  {
-   "code": "HALLOWEEN",
-   "reward": "1,000 Gems, 1,000 Candy and 3 Protocol Chips"
-  }
- ],
- "updated": "2026-11-27T20:57:43.769Z",
+ "codes": [],
+ "updated": "2026-11-29T06:50:11.054Z",
  "source": "https://robloxden.com/game-codes/zombie-hyperloot"
 }

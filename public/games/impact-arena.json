@@ -7,22 +7,22 @@
    "reward": "Description"
   },
   {
-   "code": "WOW100KLIKES",
-   "reward": "5K Lumens and 100 Clan Rolls"
-  },
-  {
    "code": "200Kmembers",
-   "reward": "5.5K Lumens and 55 Clan Rolls"
+   "reward": "5.5K Lumens and 90 Clan Rolls"
   },
   {
    "code": "INFINITE",
    "reward": "4.5K Lumens and 35 Clan Rolls"
   },
   {
+   "code": "90KLIKES",
+   "reward": "3K Lumens and 35 Clan Rolls"
+  },
+  {
    "code": "Sorry!",
    "reward": "750 Coins"
   }
  ],
- "updated": "2026-11-27T07:50:00.180Z",
+ "updated": "2026-11-29T06:46:21.415Z",
  "source": "https://robloxden.com/game-codes/impact-arena"
 }

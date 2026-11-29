@@ -1,7 +1,12 @@
 {
  "slug": "highway-racing",
  "name": "Highway Racing",
- "codes": [],
- "updated": "2026-11-27T07:50:12.401Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  }
+ ],
+ "updated": "2026-11-29T06:46:33.865Z",
  "source": "https://robloxden.com/game-codes/highway-racing"
 }

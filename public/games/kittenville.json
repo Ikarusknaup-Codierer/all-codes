@@ -7,18 +7,18 @@
    "reward": "Description"
   },
   {
-   "code": "STARFALL",
-   "reward": "200 Meteor"
-  },
-  {
    "code": "ellivnettiK",
    "reward": "800 Paws and 2 Diamond Fish"
   },
   {
    "code": "QUESTUPDATE1",
-   "reward": "800 Paws and 5 Diamond Fish"
+   "reward": "700 Paws and 5 Diamond Fish"
+  },
+  {
+   "code": "STARFALL",
+   "reward": "200 Meteor"
   }
  ],
- "updated": "2026-11-27T07:49:47.810Z",
+ "updated": "2026-11-29T06:46:08.879Z",
  "source": "https://robloxden.com/game-codes/kittenville"
 }

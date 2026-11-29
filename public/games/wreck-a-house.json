@@ -1,7 +1,32 @@
 {
  "slug": "wreck-a-house",
  "name": "Wreck a House",
- "codes": [],
- "updated": "2026-11-27T07:51:44.860Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "HAPPY2026",
+   "reward": "3 of Each Potion"
+  },
+  {
+   "code": "WRECKBRAINROT",
+   "reward": "2,500 Coins"
+  },
+  {
+   "code": "1MVISITS",
+   "reward": "1M Visits Trophy"
+  },
+  {
+   "code": "1000LIKES",
+   "reward": "1,000 Likes Item"
+  },
+  {
+   "code": "HALLOWEEN",
+   "reward": "1,031 Coins"
+  }
+ ],
+ "updated": "2026-11-29T06:48:04.555Z",
  "source": "https://robloxden.com/game-codes/wreck-a-house"
 }

@@ -1,7 +1,32 @@
 {
  "slug": "make-a-military-army",
  "name": "Make a Military Army",
- "codes": [],
- "updated": "2026-11-27T07:51:41.859Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "1MVISITS",
+   "reward": "1,000 Gems"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "500 Gems"
+  },
+  {
+   "code": "FIXED7",
+   "reward": "Free rewards"
+  },
+  {
+   "code": "UPDATE",
+   "reward": "a Trooper"
+  },
+  {
+   "code": "U1TRAS3CR3T",
+   "reward": "800 Gems"
+  }
+ ],
+ "updated": "2026-11-29T06:48:01.422Z",
  "source": "https://robloxden.com/game-codes/make-a-military-army"
 }

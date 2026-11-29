@@ -1,7 +1,20 @@
 {
  "slug": "brainrot",
  "name": "Brainrot",
- "codes": [],
- "updated": "2026-11-27T07:51:11.838Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Discord",
+   "reward": "5 Cash"
+  },
+  {
+   "code": "release",
+   "reward": "6 Cash"
+  }
+ ],
+ "updated": "2026-11-29T06:47:31.862Z",
  "source": "https://robloxden.com/game-codes/brainrot"
 }

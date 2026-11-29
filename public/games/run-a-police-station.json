@@ -7,14 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "BUGSFIXED",
-   "reward": "Boosts for all (15 Minutes)"
-  },
-  {
-   "code": "900COMMUNITY",
-   "reward": "a 2x XP Boost (15 Minutes)"
-  },
-  {
    "code": "40KGROUP",
    "reward": "a 2x Training Boost ( 30 Minutes)"
   },
@@ -31,6 +23,6 @@
    "reward": "a 2x Cash Boost (15 Minutes)"
   }
  ],
- "updated": "2026-11-27T07:50:22.501Z",
+ "updated": "2026-11-29T06:46:44.123Z",
  "source": "https://robloxden.com/game-codes/run-a-police-station"
 }

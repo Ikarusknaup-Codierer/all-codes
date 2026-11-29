@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "GIFTING",
-   "reward": "10 Weapon Capsules and 10 Soul Capsules"
-  },
-  {
    "code": "WEAPONREVAMPS",
    "reward": "5,000 Gold"
   },
@@ -35,6 +31,10 @@
    "reward": "1 Item Roller and 15 Lucky Spins"
   },
   {
+   "code": "GIFTING",
+   "reward": "10 Weapon Capsules and 10 Soul Capsules"
+  },
+  {
    "code": "OTHERSIDE!",
    "reward": "5 Weapon Loaders and 5 Soul Loaders"
   },
@@ -51,14 +51,6 @@
    "reward": "1 Lucky Weapon Capsule , 1 Lucky Soul Capsule , 20 Minutes of 2x EXP ,"
   },
   {
-   "code": "ARMORS!",
-   "reward": "1,000 Gold and 10 Minutes of 2x Gold"
-  },
-  {
-   "code": "HOMETOWNPEAK",
-   "reward": "5 Weapon Loaders , 5 Soul Loaders , and 10 Minutes of 2x EXP"
-  },
-  {
    "code": "DARKFOUNTAIN",
    "reward": "10 Dungeon Keys"
   },
@@ -67,6 +59,6 @@
    "reward": "1 Lucky Soul Capsule , 5 Bad Memory , 5 Spray Can , 20 Minutes of 2x E"
   }
  ],
- "updated": "2026-11-27T07:42:21.239Z",
+ "updated": "2026-11-29T06:38:19.506Z",
  "source": "https://robloxden.com/game-codes/undertale-fractured-time"
 }

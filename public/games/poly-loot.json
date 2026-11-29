@@ -19,14 +19,14 @@
    "reward": "1,000 Coins , 500 EXP , and 5 Weapon Tier Scrolls"
   },
   {
-   "code": "LAVADRAGON",
-   "reward": "10 Uranium Ores"
-  },
-  {
    "code": "EXCAVATION",
    "reward": "1 Excavation I Enchant"
+  },
+  {
+   "code": "ENCHANTMENTS",
+   "reward": "1 Health I Enchant"
   }
  ],
- "updated": "2026-11-27T07:47:58.117Z",
+ "updated": "2026-11-29T06:44:11.926Z",
  "source": "https://robloxden.com/game-codes/poly-loot"
 }

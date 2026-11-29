@@ -1,7 +1,20 @@
 {
  "slug": "seishun-school-life-roleplay",
  "name": "Seishun: School Life Roleplay",
- "codes": [],
- "updated": "2026-11-27T07:51:12.898Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "1YEAR",
+   "reward": "200 Sakura"
+  },
+  {
+   "code": "15KLIKES",
+   "reward": "150 Sakura"
+  }
+ ],
+ "updated": "2026-11-29T06:47:33.007Z",
  "source": "https://robloxden.com/game-codes/seishun-school-life-roleplay"
 }

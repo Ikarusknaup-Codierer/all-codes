@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "CAREER",
+   "reward": "1,000 Career XP"
+  },
+  {
    "code": "SEASON2",
    "reward": "20 Sparks"
   },
@@ -27,6 +31,6 @@
    "reward": "50,000 Cash"
   }
  ],
- "updated": "2026-11-27T07:44:30.403Z",
+ "updated": "2026-11-29T06:40:31.955Z",
  "source": "https://robloxden.com/game-codes/create-a-car"
 }

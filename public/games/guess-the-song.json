@@ -1,7 +1,16 @@
 {
  "slug": "guess-the-song",
  "name": "Guess The Song",
- "codes": [],
- "updated": "2026-11-27T07:51:55.931Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "DISCODE",
+   "reward": "500 Notes and 2x Note Booster (10 Minutes)"
+  }
+ ],
+ "updated": "2026-11-29T06:48:16.121Z",
  "source": "https://robloxden.com/game-codes/guess-the-song"
 }

@@ -7,6 +7,34 @@
    "reward": "Description"
   },
   {
+   "code": "CRATES",
+   "reward": "2 Web Crates and 2 Web Keys"
+  },
+  {
+   "code": "RAINBOW",
+   "reward": "1 Rainbow Crate and 1 Rainbow Key"
+  },
+  {
+   "code": "WEBSWING",
+   "reward": "30 Wins and 2x XP (15 minutes)"
+  },
+  {
+   "code": "GRIPTIGHT",
+   "reward": "2 Grip Refills and Super Grip (15 minutes)"
+  },
+  {
+   "code": "FREESPINS",
+   "reward": "4 Spins"
+  },
+  {
+   "code": "NOFALL",
+   "reward": "2 Revives"
+  },
+  {
+   "code": "WEBCREW",
+   "reward": "1 Spider Box and 1 Key"
+  },
+  {
    "code": "LUCKYSPIN",
    "reward": "2 Spins"
   },
@@ -15,6 +43,6 @@
    "reward": "25 Wins and 2x XP (15 mins) . This is a secret code. Enjoy!"
   }
  ],
- "updated": "2026-11-27T07:45:51.524Z",
+ "updated": "2026-11-29T06:41:59.990Z",
  "source": "https://robloxden.com/game-codes/1-spider-arm"
 }

@@ -1,7 +1,28 @@
 {
  "slug": "dont-steal-my-eggs",
  "name": "Don't Steal My Eggs!",
- "codes": [],
- "updated": "2026-11-27T07:51:42.847Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Pass",
+   "reward": "a Cash Potion"
+  },
+  {
+   "code": "halloween",
+   "reward": "1 Cash Potion"
+  },
+  {
+   "code": "Magia",
+   "reward": "a Trex Pet"
+  },
+  {
+   "code": "Release",
+   "reward": "a Lizard Pet"
+  }
+ ],
+ "updated": "2026-11-29T06:48:02.414Z",
  "source": "https://robloxden.com/game-codes/dont-steal-my-eggs"
 }

@@ -7,8 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "SORRYFORDELAY",
-   "reward": "30 Rerolls"
+   "code": "5MINCRASHCODE",
+   "reward": "50 Rerolls"
+  },
+  {
+   "code": "LOVEKIZUNA",
+   "reward": "150 Rerolls"
   },
   {
    "code": "RELEASE",
@@ -20,9 +24,9 @@
   },
   {
    "code": "EARLYBIRD",
-   "reward": "50 Rerolls"
+   "reward": "40 Rerolls"
   }
  ],
- "updated": "2026-11-27T07:41:03.292Z",
+ "updated": "2026-11-29T06:37:04.439Z",
  "source": "https://robloxden.com/game-codes/kizuna"
 }

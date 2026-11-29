@@ -1,7 +1,32 @@
 {
  "slug": "arena-royale",
  "name": "Arena Royale",
- "codes": [],
- "updated": "2026-11-27T07:51:45.409Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Princess",
+   "reward": "Rewards"
+  },
+  {
+   "code": "GizzSucksInClashRoyale",
+   "reward": "100 Trophies"
+  },
+  {
+   "code": "SorryForShutdowns",
+   "reward": "200 Gems"
+  },
+  {
+   "code": "NerfEvoKnight",
+   "reward": "300 Gems"
+  },
+  {
+   "code": "1MVisits",
+   "reward": "330 Gems"
+  }
+ ],
+ "updated": "2026-11-29T06:48:05.173Z",
  "source": "https://robloxden.com/game-codes/arena-royale"
 }

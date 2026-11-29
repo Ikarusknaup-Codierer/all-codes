@@ -1,7 +1,16 @@
 {
  "slug": "brainrot-vs-chicken",
  "name": "Brainrot vs Chicken",
- "codes": [],
- "updated": "2026-11-27T07:50:35.270Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "POTIONS",
+   "reward": "1 Damage Potion (30 Minutes), 1 Egg Potion (30 Minutes) , and 1 Spawn "
+  }
+ ],
+ "updated": "2026-11-29T06:46:56.671Z",
  "source": "https://robloxden.com/game-codes/brainrot-vs-chicken"
 }

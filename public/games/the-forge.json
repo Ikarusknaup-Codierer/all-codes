@@ -7,14 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "FIRSTADMINEVENT",
-   "reward": "25 Rerolls"
-  },
-  {
-   "code": "SORRYFORBUGS!!!",
-   "reward": "10 Race Rerolls"
-  },
-  {
    "code": "AIDASAYSSORRY",
    "reward": "10 Rerolls"
   },
@@ -29,8 +21,12 @@
   {
    "code": "FORGECOMEBACK",
    "reward": "10 Rerolls"
+  },
+  {
+   "code": "CRIMSONSAKURA",
+   "reward": "15 Rerolls"
   }
  ],
- "updated": "2026-11-27T07:43:45.441Z",
+ "updated": "2026-11-29T06:39:44.282Z",
  "source": "https://robloxden.com/game-codes/the-forge"
 }

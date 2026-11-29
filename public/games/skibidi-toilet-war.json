@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "KLANWAR",
-   "reward": "100K Cash and 5K Metal"
-  },
-  {
    "code": "UTTVM",
    "reward": "25K Gold and 1K Metal"
   },
@@ -21,10 +17,6 @@
   {
    "code": "WELCOME",
    "reward": "1K Gold and 150 Metal"
-  },
-  {
-   "code": "TITANFORGE",
-   "reward": "15K Metal"
   },
   {
    "code": "LENSPUP",
@@ -52,13 +44,17 @@
   },
   {
    "code": "MOTHERSHIP",
-   "reward": "1,500,000 Gold and 3,000 Metal"
+   "reward": "1,500,000 Gold and 1,000 Metal"
   },
   {
    "code": "ALIENTOILET",
    "reward": "8K Metal and 3 Pet Eggs"
+  },
+  {
+   "code": "KLANWAR",
+   "reward": "100K Cash and 5K Metal"
   }
  ],
- "updated": "2026-11-27T07:50:29.994Z",
+ "updated": "2026-11-29T06:46:51.621Z",
  "source": "https://robloxden.com/game-codes/skibidi-toilet-war"
 }

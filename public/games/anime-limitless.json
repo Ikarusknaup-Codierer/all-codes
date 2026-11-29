@@ -48,7 +48,7 @@
   },
   {
    "code": "SHUTDOWNFORFIXES",
-   "reward": "500 Gems , 3 Race Spins , and 3 Trait Spins"
+   "reward": "750 Gems , 3 Race Spins , and 3 Trait Spins"
   },
   {
    "code": "BIGBOOST1K",
@@ -59,14 +59,14 @@
    "reward": "3 Boss Essences , 5 Race Spins , and 5 Trait Spins . Talk to the NPC a"
   },
   {
-   "code": "500CCU",
-   "reward": "x2 Player Level EXP (30 Minutes)"
+   "code": "JJKUPDATE",
+   "reward": "Double XP (30 Minutes)"
   },
   {
-   "code": "RELEASE",
-   "reward": "x2 All Stat EXP (20 Minutes)"
+   "code": "POWERED5KLIKES",
+   "reward": "2 Player Level EXP (30 Minutes)"
   }
  ],
- "updated": "2026-11-27T07:51:18.630Z",
+ "updated": "2026-11-29T06:47:38.561Z",
  "source": "https://robloxden.com/game-codes/anime-limitless"
 }

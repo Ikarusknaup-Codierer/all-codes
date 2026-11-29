@@ -7,10 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "500KMEMBERS",
+   "reward": "75 DNA"
+  },
+  {
+   "code": "DRAGONFLY",
+   "reward": "80 DNA"
+  },
+  {
+   "code": "2MVISITS",
+   "reward": "100 DNA"
+  },
+  {
    "code": "WELCOME",
    "reward": "100 DNA"
   }
  ],
- "updated": "2026-11-27T07:50:14.423Z",
+ "updated": "2026-11-29T06:46:35.937Z",
  "source": "https://robloxden.com/game-codes/raise-an-ant-colony"
 }

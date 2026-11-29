@@ -1,7 +1,16 @@
 {
  "slug": "bear-evolution",
  "name": "Bear Evolution",
- "codes": [],
- "updated": "2026-11-27T07:51:22.953Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RAWR",
+   "reward": "a Coins Potion II"
+  }
+ ],
+ "updated": "2026-11-29T06:47:42.233Z",
  "source": "https://robloxden.com/game-codes/bear-evolution"
 }

@@ -40,7 +40,7 @@
   },
   {
    "code": "God",
-   "reward": "5 Gems"
+   "reward": "7 Gems"
   },
   {
    "code": "Fire",
@@ -81,10 +81,6 @@
   {
    "code": "Epoch",
    "reward": "2x Power Boost (15 minutes) , 1 2x Luck Potion and 10 Gems"
-  },
-  {
-   "code": "Chaos",
-   "reward": "2x Power Boost (30 minutes) , 1 2x Luck Potion and 20 Gems"
   },
   {
    "code": "Publish",
@@ -139,6 +135,6 @@
    "reward": "10 Gems"
   }
  ],
- "updated": "2026-11-27T21:10:52.439Z",
+ "updated": "2026-11-29T20:23:08.590Z",
  "source": "https://robloxden.com/game-codes/sisyphus-simulator"
 }

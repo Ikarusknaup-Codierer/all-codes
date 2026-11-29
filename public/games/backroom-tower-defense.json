@@ -11,10 +11,6 @@
    "reward": "100 Coins"
   },
   {
-   "code": "legendarise",
-   "reward": "50 Coins"
-  },
-  {
    "code": "1m",
    "reward": "100 Coins"
   },
@@ -28,10 +24,6 @@
   },
   {
    "code": "NewEra",
-   "reward": "In-Game Rewards"
-  },
-  {
-   "code": "Christmas",
    "reward": "In-Game Rewards"
   },
   {
@@ -72,13 +64,13 @@
   },
   {
    "code": "SoftShutdown",
-   "reward": "50 Coins"
+   "reward": "60 Coins"
   },
   {
    "code": "upd3p1",
    "reward": "3 Gems"
   }
  ],
- "updated": "2026-11-27T20:58:58.352Z",
+ "updated": "2026-11-29T20:13:01.085Z",
  "source": "https://robloxden.com/game-codes/backroom-tower-defense"
 }

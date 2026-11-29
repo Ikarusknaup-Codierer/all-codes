@@ -7,8 +7,8 @@
    "reward": "Description"
   },
   {
-   "code": "COOPUPDATE",
-   "reward": "3 Pipeline Rerolls , 3 Height Rerolls and 3 Archetype Rerolls"
+   "code": "CareerUpdate",
+   "reward": "3 Pipeline Spins , 3 Height Spins , 3 Archetype Spins , and 1 Slot"
   },
   {
    "code": "Weekend",
@@ -19,14 +19,14 @@
    "reward": "1,000 Coins , 5 Pipeline Rerolls , 5 Height Rerolls , and Slot 1"
   },
   {
-   "code": "WERESORRY",
-   "reward": "5,000 Coins , 5 Pipeline Rerolls , 5 Height Rerolls , and a Slot"
+   "code": "NOTDONE",
+   "reward": "5,000 Coins , 8 Heights Rerolls , and a Slot"
   },
   {
    "code": "900CCU",
    "reward": "rewards"
   }
  ],
- "updated": "2026-11-27T21:07:59.339Z",
+ "updated": "2026-11-29T20:20:21.546Z",
  "source": "https://robloxden.com/game-codes/road-to-glory-football"
 }

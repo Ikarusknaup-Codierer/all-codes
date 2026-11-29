@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "ECLIPSE",
+   "reward": "3 Halloween Keys , 1,000 Soul Candies , 1 Gems Pack 3 , 1 Cash Pack 3 "
+  },
+  {
+   "code": "TOTALECLIPSE",
+   "reward": "800 Soul Candies , 3 Double Dungeon Runes , 2 Gems Pack 2 , 2 Cash pac"
+  },
+  {
    "code": "BLOODMOON",
    "reward": "3 Gem Packs 2 , 3 Cash Packs 2 , 200 Tickets , 5 Spins , 3 Potion Bund"
   },
@@ -72,7 +80,7 @@
   },
   {
    "code": "ALWAYSTRYING",
-   "reward": "99 Tickets"
+   "reward": "60 Tickets"
   },
   {
    "code": "TRIALS",
@@ -111,6 +119,6 @@
    "reward": "99 Tickets"
   }
  ],
- "updated": "2026-11-27T21:01:20.614Z",
+ "updated": "2026-11-29T20:14:38.491Z",
  "source": "https://robloxden.com/game-codes/arise-crossover"
 }

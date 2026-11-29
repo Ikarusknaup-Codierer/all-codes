@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "4point2",
+   "reward": "125 Coins , 5 Painite , and 5 Cubits"
+  },
+  {
    "code": "4point1",
    "reward": "125 Coins , 5 Painite , and 5 Cubits"
   },
@@ -32,7 +36,7 @@
   },
   {
    "code": "FLOOR5",
-   "reward": "250 Coins , 10 Painite , and 10 Cubits"
+   "reward": "250 Coins , 10 Painite , and 7 Cubits"
   },
   {
    "code": "PointZero",
@@ -55,6 +59,6 @@
    "reward": "exclusive rewards"
   }
  ],
- "updated": "2026-11-27T21:04:56.432Z",
+ "updated": "2026-11-29T20:17:23.646Z",
  "source": "https://robloxden.com/game-codes/tycoon-inc"
 }

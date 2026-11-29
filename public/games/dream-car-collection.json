@@ -28,11 +28,15 @@
   },
   {
    "code": "DISCORDWELCOME",
-   "reward": "100 Gems"
+   "reward": "250 Gems"
   },
   {
    "code": "LARP",
    "reward": "1 x3 Luck Potion"
+  },
+  {
+   "code": "LUCIABADDIE",
+   "reward": "3,000 Gems"
   },
   {
    "code": "LARPLARPSAHUR",
@@ -67,6 +71,6 @@
    "reward": "3,000 Gems"
   }
  ],
- "updated": "2026-11-27T21:03:28.541Z",
+ "updated": "2026-11-29T20:16:00.009Z",
  "source": "https://robloxden.com/game-codes/dream-car-collection"
 }

@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "PAROL",
+   "reward": "100,000 Cash"
+  },
+  {
    "code": "KIGLAT",
    "reward": "50,000 Cash and 1 Cash Potion"
   },
@@ -103,6 +107,6 @@
    "reward": "3,000 Cash , 1 Cash Potion , and 1 Luck Potion"
   }
  ],
- "updated": "2026-11-27T21:11:23.997Z",
+ "updated": "2026-11-29T20:23:39.766Z",
  "source": "https://robloxden.com/game-codes/karinderya"
 }

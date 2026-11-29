@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "PASKO",
+   "reward": "100 Parol Tokens"
+  },
+  {
+   "code": "UPDATE6",
+   "reward": "5,000 Cash"
+  },
+  {
    "code": "UPDATE5",
    "reward": "5,000 Cash"
   },
@@ -72,13 +80,13 @@
   },
   {
    "code": "RENOVATE",
-   "reward": "1,500 Cash"
+   "reward": "4,000 Cash"
   },
   {
    "code": "SPOOKY",
    "reward": "200 Pumpin Tokens"
   }
  ],
- "updated": "2026-11-27T21:07:28.677Z",
+ "updated": "2026-11-29T20:19:52.576Z",
  "source": "https://robloxden.com/game-codes/my-sari-sari-store"
 }

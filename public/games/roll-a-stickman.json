@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "GRANDARENA",
+   "reward": "19,000 Instant rolls , 6 Crates , 25 Card Tomes , 20 Trait Rerolls , 4"
+  },
+  {
    "code": "ADVENTURE",
    "reward": "25 Gems"
   },
@@ -95,6 +99,6 @@
    "reward": "Instant rolls , 21 Potions , 6 Crates , 25 Card Tomes , 20 Trait Rerol"
   }
  ],
- "updated": "2026-11-28T07:06:34.000Z",
+ "updated": "2026-11-29T20:24:45.206Z",
  "source": "https://robloxden.com/game-codes/roll-a-stickman"
 }

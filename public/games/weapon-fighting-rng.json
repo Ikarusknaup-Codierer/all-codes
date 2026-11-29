@@ -1,32 +1,7 @@
 {
  "slug": "weapon-fighting-rng",
  "name": "Weapon Fighting RNG",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "wfr",
-   "reward": "3 Luck Boosts II , 3 Stone Boosts II , 3 Roll Speed Boosts II , and 3 "
-  },
-  {
-   "code": "snow",
-   "reward": "Boosts"
-  },
-  {
-   "code": "friend",
-   "reward": "Free Rewards"
-  },
-  {
-   "code": "mount",
-   "reward": "Boosts"
-  },
-  {
-   "code": "boss",
-   "reward": "5 Boss Skip Scrolls"
-  }
- ],
- "updated": "2026-11-28T07:07:42.775Z",
+ "codes": [],
+ "updated": "2026-11-29T20:25:52.923Z",
  "source": "https://robloxden.com/game-codes/weapon-fighting-rng"
 }

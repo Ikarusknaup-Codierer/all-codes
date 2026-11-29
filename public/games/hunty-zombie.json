@@ -7,6 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "Shadow!",
+   "reward": "50 Lucky Spins of Each and 50 Traits"
+  },
+  {
+   "code": "Kurumi!",
+   "reward": "50 Lucky Spins of Each and 50 Traits"
+  },
+  {
+   "code": "NewShop!",
+   "reward": "50 Lucky Spins of Each and 50 Traits"
+  },
+  {
+   "code": "LastMinuteClutch!",
+   "reward": "50 Lucky Spins of Each and 50 Traits"
+  },
+  {
    "code": "IronMan!",
    "reward": "30 Lucky Weapon Spins , 20 Lucky Perk Spins , and 20 Traits"
   },
@@ -128,7 +144,7 @@
   },
   {
    "code": "WowNiceUI!",
-   "reward": "50 Lucky Spins and 50 Traits"
+   "reward": "50 Lucky Spins and 70 Traits"
   },
   {
    "code": "Deal!",
@@ -395,6 +411,6 @@
    "reward": "30 Lucky Weapon Spins and 30 Lucky Perk Spins"
   }
  ],
- "updated": "2026-11-27T21:11:28.149Z",
+ "updated": "2026-11-29T20:23:43.974Z",
  "source": "https://robloxden.com/game-codes/hunty-zombie"
 }

@@ -24,11 +24,11 @@
   },
   {
    "code": "STARTER",
-   "reward": "5,000 Cash and 300 Speed"
+   "reward": "8,000 Cash and 300 Speed"
   },
   {
-   "code": "ZERODAY",
-   "reward": "300 Chips and a Hacker Spin"
+   "code": "CARNIVALUPDATE",
+   "reward": "900 Speed and 15,000 Cash"
   },
   {
    "code": "HACKERUPDATE",
@@ -39,6 +39,6 @@
    "reward": "500 Chips and a Hacker Spin"
   }
  ],
- "updated": "2026-11-27T21:08:58.649Z",
+ "updated": "2026-11-29T20:21:18.406Z",
  "source": "https://robloxden.com/game-codes/ride-an-egg"
 }

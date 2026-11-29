@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "BOSSNERF",
-   "reward": "100 Gems and 5 Trait Rerolls . You must reach Level 10 to use this cod"
-  },
-  {
    "code": "GOHD",
    "reward": "25 Trait Rerolls . You need to have 1 Reset to use this code"
   },
@@ -44,10 +40,18 @@
   },
   {
    "code": "SORRY4SHUTDOWN",
-   "reward": "50 Gems and 5 Trait Rerolls"
+   "reward": "50 Gems and 4 Trait Rerolls"
+  },
+  {
+   "code": "1MVISITS",
+   "reward": "300 Gems and 15 Trait Rerolls . You need to reach level 15 to use this"
   },
   {
    "code": "BOSSNERF2",
+   "reward": "100 Gems and 5 Trait Rerolls . You must reach Level 10 to use this cod"
+  },
+  {
+   "code": "BOSSNERF",
    "reward": "100 Gems and 5 Trait Rerolls . You must reach Level 10 to use this cod"
   },
   {
@@ -55,6 +59,6 @@
    "reward": "250 Gems and 10 Trait Rerolls . You must reach Level 10 to use this co"
   }
  ],
- "updated": "2026-11-27T21:09:36.321Z",
+ "updated": "2026-11-29T20:21:54.829Z",
  "source": "https://robloxden.com/game-codes/project-souls"
 }

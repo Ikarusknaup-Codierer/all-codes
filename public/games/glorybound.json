@@ -7,12 +7,20 @@
    "reward": "Description"
   },
   {
-   "code": "SORRY",
+   "code": "ASCENSION",
    "reward": "5 Lucky Spins"
   },
   {
-   "code": "PVP",
+   "code": "UPDATE5",
    "reward": "5 Lucky Spins"
+  },
+  {
+   "code": "IGNIS",
+   "reward": "a Legendary Chest"
+  },
+  {
+   "code": "PVP",
+   "reward": "6 Lucky Spins"
   },
   {
    "code": "UPDATE_4",
@@ -35,6 +43,6 @@
    "reward": "1 Legendary Chest"
   }
  ],
- "updated": "2026-11-27T21:09:21.059Z",
+ "updated": "2026-11-29T20:21:39.155Z",
  "source": "https://robloxden.com/game-codes/glorybound"
 }

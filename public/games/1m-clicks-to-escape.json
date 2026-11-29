@@ -7,12 +7,16 @@
    "reward": "Description"
   },
   {
+   "code": "ENDLESS",
+   "reward": "2x Clicks (4 hours) and 2x Gems (4 hours)"
+  },
+  {
    "code": "CHAPTER3",
    "reward": "250 Gems"
   },
   {
    "code": "CLASSES",
-   "reward": "250 Gems"
+   "reward": "500 Gems"
   },
   {
    "code": "secretcodehaha",
@@ -23,6 +27,6 @@
    "reward": "250 Gems"
   }
  ],
- "updated": "2026-11-27T20:58:44.476Z",
+ "updated": "2026-11-29T20:12:47.924Z",
  "source": "https://robloxden.com/game-codes/1m-clicks-to-escape"
 }

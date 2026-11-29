@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "SHOOTSTRAIGHT",
+   "reward": "10 Rerolls"
+  },
+  {
    "code": "BIKES",
    "reward": "50 Rerolls"
   },
@@ -39,6 +43,6 @@
    "reward": "Free Rewards"
   }
  ],
- "updated": "2026-11-27T21:05:08.836Z",
+ "updated": "2026-11-29T20:17:34.968Z",
  "source": "https://robloxden.com/game-codes/kabuki"
 }

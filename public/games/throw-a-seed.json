@@ -5,8 +5,32 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "CANDY",
+   "reward": "1 Training Boost and 1 Lucky Throw"
+  },
+  {
+   "code": "1KFAVORITES",
+   "reward": "1 Money Boost and 1 Lucky Throw"
+  },
+  {
+   "code": "UPDATE",
+   "reward": "1 Mega Luck Potion and 1 Lucky Throw"
+  },
+  {
+   "code": "HYPE",
+   "reward": "1 Money Boost and 1 Lucky Throw"
+  },
+  {
+   "code": "TIKTOK",
+   "reward": "1 Mega Luck Potion and 1 Lucky Throw"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "5,000 Cash and 1 Luck Potion"
   }
  ],
- "updated": "2026-11-28T07:07:48.565Z",
+ "updated": "2026-11-29T20:25:58.456Z",
  "source": "https://robloxden.com/game-codes/throw-a-seed"
 }

@@ -11,22 +11,22 @@
    "reward": "50 Wins"
   },
   {
+   "code": "Climb",
+   "reward": "Double Power Boost (10 Minutes)"
+  },
+  {
    "code": "Strongest",
    "reward": "Double Coins Boost (10 Minutes)"
   },
   {
-   "code": "Oatsz",
+   "code": "Kolapo",
    "reward": "Double Coins Boost (5 Minutes)"
   },
   {
-   "code": "Secret",
-   "reward": "Super Luck Boost (10 Minutes)"
-  },
-  {
-   "code": "FeelingLucky",
-   "reward": "Super Luck Boost (5 Minutes)"
+   "code": "Oatsz",
+   "reward": "Double Coins Boost (5 Minutes)"
   }
  ],
- "updated": "2026-11-27T21:03:39.605Z",
+ "updated": "2026-11-29T20:16:10.053Z",
  "source": "https://robloxden.com/game-codes/missile-simulator"
 }

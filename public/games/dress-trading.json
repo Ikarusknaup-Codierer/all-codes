@@ -11,10 +11,6 @@
    "reward": "9,999 Coins and Birthday Headband"
   },
   {
-   "code": "like1k",
-   "reward": "Reward"
-  },
-  {
    "code": "like2k",
    "reward": "30,000 Coins"
   },
@@ -24,9 +20,13 @@
   },
   {
    "code": "like4k",
+   "reward": "20,000 Coins"
+  },
+  {
+   "code": "like6k",
    "reward": "30,000 Coins"
   }
  ],
- "updated": "2026-11-27T21:10:09.857Z",
+ "updated": "2026-11-29T20:22:27.291Z",
  "source": "https://robloxden.com/game-codes/dress-trading"
 }

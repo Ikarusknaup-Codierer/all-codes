@@ -12,6 +12,10 @@
   },
   {
    "code": "GUNS",
+   "reward": "40 Guns"
+  },
+  {
+   "code": "GUN",
    "reward": "75 Guns"
   },
   {
@@ -19,14 +23,10 @@
    "reward": "Reward"
   },
   {
-   "code": "BASEMENT",
-   "reward": "Reward"
-  },
-  {
    "code": "OPTIMIZATION",
    "reward": "Reward"
   }
  ],
- "updated": "2026-11-27T21:10:12.387Z",
+ "updated": "2026-11-29T20:22:29.650Z",
  "source": "https://robloxden.com/game-codes/sell-guns-and-prove-da-hood-wrong"
 }

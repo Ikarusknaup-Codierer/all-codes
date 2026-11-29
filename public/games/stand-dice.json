@@ -35,14 +35,14 @@
    "reward": "2 Roll Luck III, 5 Trait Rerolls and 1 Jackpot Rolls"
   },
   {
-   "code": "SOAPEFFECT",
-   "reward": "2 Roll Luck III Potions, 10 Trait Rerolls and 2 Jackpot Rolls"
-  },
-  {
    "code": "10KVISITS",
    "reward": "2 Roll Luck III, 1 Jackpot Roll and 3 Cash III Potions"
+  },
+  {
+   "code": "SOAPEFFECT",
+   "reward": "2 Roll Luck III Potions, 10 Trait Rerolls and 2 Jackpot Rolls"
   }
  ],
- "updated": "2026-11-27T21:09:26.509Z",
+ "updated": "2026-11-29T20:21:44.795Z",
  "source": "https://robloxden.com/game-codes/stand-dice"
 }

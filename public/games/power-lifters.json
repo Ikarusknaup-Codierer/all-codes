@@ -11,42 +11,14 @@
    "reward": "1 Gene Roll"
   },
   {
-   "code": "RESTART",
-   "reward": "20,000 Cash , 3 Gene Rolls , and 2x Gains (15 minutes)"
-  },
-  {
-   "code": "NEWEVENT!",
-   "reward": "5 Gene Rolls , $10,000 , and a 1.5x Stamina Regen Boost (15 Minutes)"
-  },
-  {
-   "code": "NEWGENE!",
-   "reward": "5 Gene Rolls , $10,000 , and a 2x Gains Boost (15 Minutes)"
-  },
-  {
-   "code": "SORRYFORDELAY",
-   "reward": "5 Gene Rolls , $25,000 , a 2x Gains Boost (15 Minutes) , and a 2x Stam"
-  },
-  {
    "code": "SORRYFORBUGS",
    "reward": "$10,000 and 5 Gene Rolls"
   },
   {
    "code": "SPECIALBARS",
    "reward": "$10,000 and 2x Gains (10 minutes)"
-  },
-  {
-   "code": "SorryForRestart",
-   "reward": "5 Gene Rolls"
-  },
-  {
-   "code": "UpdateNextWeek",
-   "reward": "$20,000 and 2x Gains (10 minutes)"
-  },
-  {
-   "code": "GENESPART2",
-   "reward": "$10,000 and 5 Gene Rolls"
   }
  ],
- "updated": "2026-11-27T21:09:35.664Z",
+ "updated": "2026-11-29T20:21:54.211Z",
  "source": "https://robloxden.com/game-codes/power-lifters"
 }

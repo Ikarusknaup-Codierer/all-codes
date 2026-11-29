@@ -11,7 +11,11 @@
    "reward": "25 of each Tier VI Potions"
   },
   {
-   "code": "petlover",
+   "code": "update24",
+   "reward": "10 Coins VI Potions, 10 Damage VI Potions, 10 Luck VI Potions, 10 Gems"
+  },
+  {
+   "code": "summerfun",
    "reward": "Misc. Rewards"
   },
   {
@@ -19,14 +23,10 @@
    "reward": "Level VI Boost Potions"
   },
   {
-   "code": "Christmas",
-   "reward": "Level VI Boost Potions"
-  },
-  {
-   "code": "Update3",
-   "reward": "2 Coins VI, 2 Damage VI, 2 Luck VI, 2 Gems VI, 2 Fast Hatch VI, and 2 "
+   "code": "Update4",
+   "reward": "Freebies"
   }
  ],
- "updated": "2026-11-27T20:58:41.710Z",
+ "updated": "2026-11-29T20:12:45.261Z",
  "source": "https://robloxden.com/game-codes/pet-quest"
 }

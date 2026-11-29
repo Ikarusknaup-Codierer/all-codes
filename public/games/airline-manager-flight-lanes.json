@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "Stonks",
+   "reward": "an Exclusive Snowfall Livery Paint Design"
+  },
+  {
    "code": "PLAME",
    "reward": "380K Cash"
   },
@@ -24,7 +28,7 @@
   },
   {
    "code": "FALL",
-   "reward": "1,250 Miles"
+   "reward": "800 Miles"
   },
   {
    "code": "MOBILEFIX",
@@ -47,6 +51,6 @@
    "reward": "the Canadaair CL-415"
   }
  ],
- "updated": "2026-11-27T21:08:09.244Z",
+ "updated": "2026-11-29T20:20:30.781Z",
  "source": "https://robloxden.com/game-codes/airline-manager-flight-lanes"
 }

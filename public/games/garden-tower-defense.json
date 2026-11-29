@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "TURKEY",
+   "reward": "500 Seeds"
+  },
+  {
+   "code": "THANKSGIVING",
+   "reward": "750 Seeds"
+  },
+  {
    "code": "ZEN",
    "reward": "500 Candy"
   },
@@ -159,6 +167,6 @@
    "reward": "750 Seeds"
   }
  ],
- "updated": "2026-11-27T21:11:11.796Z",
+ "updated": "2026-11-29T20:23:27.561Z",
  "source": "https://robloxden.com/game-codes/garden-tower-defense"
 }

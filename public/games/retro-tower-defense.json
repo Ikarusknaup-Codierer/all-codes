@@ -44,17 +44,17 @@
   },
   {
    "code": "JOHNDOE",
-   "reward": "50 Tix"
+   "reward": "70 Tix"
+  },
+  {
+   "code": "NEVERMOOR",
+   "reward": "500 Tix and +15% Tix Boost (1 Hour)"
   },
   {
    "code": "verycoolcode",
    "reward": "125 Coins"
-  },
-  {
-   "code": "50KVISITS",
-   "reward": "Free Rewards"
   }
  ],
- "updated": "2026-11-27T21:03:04.577Z",
+ "updated": "2026-11-29T20:15:37.521Z",
  "source": "https://robloxden.com/game-codes/retro-tower-defense"
 }

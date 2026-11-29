@@ -11,22 +11,22 @@
    "reward": "30 Minute XP Boost"
   },
   {
-   "code": "THANKSSUSANNANDACID",
-   "reward": "2,000 Coins"
-  },
-  {
    "code": "GettingBusy",
    "reward": "4 Max Customers (30 Minutes)"
   },
   {
-   "code": "INSTOCK",
-   "reward": "the restocker (1 Hour)"
+   "code": "NEWYEAR2024",
+   "reward": "1,000 Coins"
   },
   {
    "code": "EXTRAXP",
    "reward": "30 Minute Double EXP Boost"
+  },
+  {
+   "code": "MINTYBONUS",
+   "reward": "1,000 Coins"
   }
  ],
- "updated": "2026-11-27T20:59:24.089Z",
+ "updated": "2026-11-29T20:13:25.815Z",
  "source": "https://robloxden.com/game-codes/japanese-supermarket-simulator"
 }

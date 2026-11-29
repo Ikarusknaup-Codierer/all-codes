@@ -1,7 +1,12 @@
 {
  "slug": "mining-incremental",
- "name": "Mining Incremental",
- "codes": [],
- "updated": "2026-11-27T21:07:08.855Z",
+ "name": "Eternal Mining Incremental",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  }
+ ],
+ "updated": "2026-11-29T20:19:33.747Z",
  "source": "https://robloxden.com/game-codes/mining-incremental"
 }

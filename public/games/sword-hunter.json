@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "WORLDBOSS",
+   "reward": "2 +200% Base Cash Potions , 2 +200% Base Loot Potions , 5 Infinite Tow"
+  },
+  {
    "code": "RESTART3",
    "reward": "3 Endless Tower Tickets and 3 Raid Tickets"
   },
@@ -84,7 +88,7 @@
   },
   {
    "code": "LIKES100",
-   "reward": "50,000 Cash and 50 kg of Loot"
+   "reward": "90,000 Cash and 50 kg of Loot"
   },
   {
    "code": "NEWPET",
@@ -127,6 +131,6 @@
    "reward": "a Valor Sword"
   }
  ],
- "updated": "2026-11-27T21:06:32.960Z",
+ "updated": "2026-11-29T20:18:57.580Z",
  "source": "https://robloxden.com/game-codes/sword-hunter"
 }

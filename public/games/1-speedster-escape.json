@@ -1,7 +1,36 @@
 {
  "slug": "1-speedster-escape",
  "name": "+1 Speedster Escape",
- "codes": [],
- "updated": "2026-11-28T07:18:46.062Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "UPDATE3",
+   "reward": "Rewards"
+  },
+  {
+   "code": "BOOST",
+   "reward": "2x Speed and 2x Win for 15 Minutes"
+  },
+  {
+   "code": "5MVISITS",
+   "reward": "150K Speed, 15K Wins and 2x Speed (10 Minutes)"
+  },
+  {
+   "code": "Sorry4DelayedUpdate2day",
+   "reward": "500K Speed, 10K Wins and 2x Speed (15 Minutes)"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "2x Speed (10 Minutes)"
+  },
+  {
+   "code": "7KCCU",
+   "reward": "250K Speed, 7K Wins and 2x Speed (10 Minutes)"
+  }
+ ],
+ "updated": "2026-11-30T07:28:52.939Z",
  "source": "https://robloxden.com/game-codes/1-speedster-escape"
 }

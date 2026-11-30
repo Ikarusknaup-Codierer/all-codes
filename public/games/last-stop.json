@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "ILOVELASTSTOP",
+   "reward": "700 Tickets"
+  },
+  {
    "code": "TERMINAL",
    "reward": "3 Passive Rerolls"
   },
@@ -27,28 +31,16 @@
    "reward": "150 Tickets"
   },
   {
-   "code": "HALLOWEEN",
-   "reward": "300 Tickets"
-  },
-  {
    "code": "ENDLESS",
    "reward": "400 Tickets"
   },
   {
-   "code": "wsaveupdate",
-   "reward": "Tickets"
-  },
-  {
-   "code": "SPOOKY",
-   "reward": "100 Pumpkin Tokens , 500 Tickets , and 2 Class Rerolls"
-  },
-  {
-   "code": "COMPENSATION",
-   "reward": "750 Tickets and 3 Class Rerolls"
-  },
-  {
    "code": "PUMPKIN",
    "reward": "500 Tickets"
+  },
+  {
+   "code": "HALLOWEEN",
+   "reward": "300 Tickets"
   },
   {
    "code": "HEADLESS",
@@ -67,10 +59,14 @@
    "reward": "Tickets"
   },
   {
+   "code": "wsaveupdate",
+   "reward": "Tickets"
+  },
+  {
    "code": "welovef2p",
    "reward": "Tickets"
   }
  ],
- "updated": "2026-11-28T07:14:23.143Z",
+ "updated": "2026-11-30T07:24:21.124Z",
  "source": "https://robloxden.com/game-codes/last-stop"
 }

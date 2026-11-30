@@ -7,8 +7,8 @@
    "reward": "Description"
   },
   {
-   "code": "20Feathers",
-   "reward": "20 Doro Feathers"
+   "code": "5Storage",
+   "reward": "5 Loomian Care Groups"
   },
   {
    "code": "RainbowEgg",
@@ -19,10 +19,14 @@
    "reward": "10 Boost Tokens , the Valentine Card Profile Background , 20 Heart Dis"
   },
   {
+   "code": "JollyTokens",
+   "reward": "Reward"
+  },
+  {
    "code": "JollySendoff",
    "reward": "10 Boost Tokens"
   }
  ],
- "updated": "2026-11-28T07:16:13.721Z",
+ "updated": "2026-11-30T07:26:16.141Z",
  "source": "https://robloxden.com/game-codes/loomian-legacy"
 }

@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "MYTHICALS",
+   "reward": "a Golden Tooth , 25 Angler Fish , and 500 Coins"
+  },
+  {
+   "code": "1MOREDAY",
+   "reward": "1 The Golden COD , 25 Angler Fish , 5 Class Dice , 300 Coins , and 67 "
+  },
+  {
    "code": "NEWPATCH",
    "reward": "a Super Ring , 3 Revives and 500 Coins"
   },
@@ -55,6 +63,6 @@
    "reward": "a Wish"
   }
  ],
- "updated": "2026-11-28T07:08:50.805Z",
+ "updated": "2026-11-30T07:18:34.973Z",
  "source": "https://robloxden.com/game-codes/pixel-blade"
 }

@@ -1,7 +1,16 @@
 {
  "slug": "dunk-battles",
  "name": "Dunk Battles",
- "codes": [],
- "updated": "2026-11-28T07:19:30.574Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Underworld50",
+   "reward": "15,000 Diamonds"
+  }
+ ],
+ "updated": "2026-11-30T07:29:38.993Z",
  "source": "https://robloxden.com/game-codes/dunk-battles"
 }

@@ -1,7 +1,16 @@
 {
  "slug": "dont-press-poo",
  "name": "Don't Press Poo",
- "codes": [],
- "updated": "2026-11-28T07:19:38.173Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "500 Cash"
+  }
+ ],
+ "updated": "2026-11-30T07:29:46.436Z",
  "source": "https://robloxden.com/game-codes/dont-press-poo"
 }

@@ -1,7 +1,40 @@
 {
  "slug": "smashy-hands",
  "name": "Smashy Hands",
- "codes": [],
- "updated": "2026-11-28T07:19:10.023Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "squid",
+   "reward": "1,000 Cash"
+  },
+  {
+   "code": "update10",
+   "reward": "1,000 Cash"
+  },
+  {
+   "code": "5klikes",
+   "reward": "5,000 Cash"
+  },
+  {
+   "code": "update11",
+   "reward": "5,000 Cash"
+  },
+  {
+   "code": "easter",
+   "reward": "2,000 Cash"
+  },
+  {
+   "code": "10klikes",
+   "reward": "5,000 Cash"
+  },
+  {
+   "code": "1klikes",
+   "reward": "5,000 Cash"
+  }
+ ],
+ "updated": "2026-11-30T07:29:17.618Z",
  "source": "https://robloxden.com/game-codes/smashy-hands"
 }

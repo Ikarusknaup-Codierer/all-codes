@@ -5,8 +5,28 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "IREADTHEDESCRIPTION",
+   "reward": "a Starlight Potion and a Lesser Timeskip"
+  },
+  {
+   "code": "TAKEFLIGHT",
+   "reward": "a Mutation Crystal , 3 Lesser Timeskips , 4 Starlight Potions , and a "
+  },
+  {
+   "code": "30K",
+   "reward": "3 Wooden Crates and 3 Starlight Potions"
+  },
+  {
+   "code": "50K",
+   "reward": "a Speed Potion , a Shadow Potion , a Wealth Potion , a Starlight Potio"
+  },
+  {
+   "code": "100K",
+   "reward": "3 Copper Crates and a Crate Rain"
   }
  ],
- "updated": "2026-11-28T07:10:01.750Z",
+ "updated": "2026-11-30T07:19:48.527Z",
  "source": "https://robloxden.com/game-codes/steal-from-the-sea"
 }

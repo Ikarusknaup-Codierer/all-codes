@@ -7,6 +7,30 @@
    "reward": "Description"
   },
   {
+   "code": "JASON",
+   "reward": "45 Rerolls"
+  },
+  {
+   "code": "SOCCER",
+   "reward": "35 Rerolls"
+  },
+  {
+   "code": "ONEMORE",
+   "reward": "15 Rerolls"
+  },
+  {
+   "code": "whatsuplol",
+   "reward": "25 Rerolls"
+  },
+  {
+   "code": "ENJOY",
+   "reward": "50 Rerolls"
+  },
+  {
+   "code": "12345",
+   "reward": "25 Rolls"
+  },
+  {
    "code": "SECRETLOL",
    "reward": "20 Rerolls"
   },
@@ -199,6 +223,6 @@
    "reward": "25 Rolls"
   }
  ],
- "updated": "2026-11-28T19:47:24.260Z",
+ "updated": "2026-11-30T07:31:23.204Z",
  "source": "https://robloxden.com/game-codes/komorebi-prison"
 }

@@ -1,7 +1,40 @@
 {
  "slug": "sled-simulator-2",
  "name": "Sled Simulator 2",
- "codes": [],
- "updated": "2026-11-28T07:18:49.876Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "twothousandfivehundredlikes",
+   "reward": "30 Tickets"
+  },
+  {
+   "code": "OneMillionVisits",
+   "reward": "2x Coins Boost (10 minutes) , 2x Health Boost (10 minutes) and 2x OG C"
+  },
+  {
+   "code": "OneHundredLikes",
+   "reward": "10 Tickets"
+  },
+  {
+   "code": "FiveHundredLikes",
+   "reward": "10 Tickets"
+  },
+  {
+   "code": "OGSledSim",
+   "reward": "2x Coins Boost (25 minutes) , 2x Health Boost (25 minutes) and 2x OG C"
+  },
+  {
+   "code": "ThousandLikes",
+   "reward": "20 Tickets"
+  },
+  {
+   "code": "VendingMachineSnack",
+   "reward": "12 Tickets"
+  }
+ ],
+ "updated": "2026-11-30T07:28:57.034Z",
  "source": "https://robloxden.com/game-codes/sled-simulator-2"
 }

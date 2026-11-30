@@ -1,7 +1,40 @@
 {
  "slug": "backrooms-race-clicker",
  "name": "Backrooms Race Clicker",
- "codes": [],
- "updated": "2026-11-28T07:19:13.876Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "7MILLIONSVISITS",
+   "reward": "25 Wins"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "5 Wins"
+  },
+  {
+   "code": "HALLOWEEN",
+   "reward": "30 Wins"
+  },
+  {
+   "code": "GLASSBRIDGE",
+   "reward": "50 Wins"
+  },
+  {
+   "code": "REDLIGHTGREENLIGHT",
+   "reward": "40 Wins"
+  },
+  {
+   "code": "THANKZ",
+   "reward": "10 Wins"
+  },
+  {
+   "code": "7MILLIONVISITS",
+   "reward": "25 Wins"
+  }
+ ],
+ "updated": "2026-11-30T07:29:21.864Z",
  "source": "https://robloxden.com/game-codes/backrooms-race-clicker"
 }

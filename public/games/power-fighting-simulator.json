@@ -1,7 +1,36 @@
 {
  "slug": "power-fighting-simulator",
  "name": "Power Fighting Simulator",
- "codes": [],
- "updated": "2026-11-28T07:19:17.854Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Likes3k",
+   "reward": "500 Gems"
+  },
+  {
+   "code": "ReleaseX",
+   "reward": "1,000 Coins"
+  },
+  {
+   "code": "Bleach",
+   "reward": "300 Gems"
+  },
+  {
+   "code": "OPM",
+   "reward": "500 Gems"
+  },
+  {
+   "code": "1KLikes",
+   "reward": "Power Boost"
+  },
+  {
+   "code": "gamingdan",
+   "reward": "Coin Boost"
+  }
+ ],
+ "updated": "2026-11-30T07:29:26.244Z",
  "source": "https://robloxden.com/game-codes/power-fighting-simulator"
 }

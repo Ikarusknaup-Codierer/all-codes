@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "DELETEGRASS",
+   "reward": "3,000 Cash"
+  },
+  {
    "code": "LOWRIDING",
    "reward": "2,400 Cash"
   },
@@ -23,6 +27,6 @@
    "reward": "2,400 Cash"
   }
  ],
- "updated": "2026-11-28T07:11:03.839Z",
+ "updated": "2026-11-30T07:20:53.289Z",
  "source": "https://robloxden.com/game-codes/car-crushers-2"
 }

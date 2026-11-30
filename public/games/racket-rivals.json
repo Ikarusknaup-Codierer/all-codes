@@ -47,10 +47,6 @@
    "reward": "750 Yen"
   },
   {
-   "code": "FLICK",
-   "reward": "750 Yen"
-  },
-  {
    "code": "ORTREAT",
    "reward": "750 Yen"
   },
@@ -60,7 +56,7 @@
   },
   {
    "code": "DIVINE",
-   "reward": "750 Yen"
+   "reward": "300 Yen"
   },
   {
    "code": "APOLOGY",
@@ -83,6 +79,6 @@
    "reward": "1,500 Season Pass XP"
   }
  ],
- "updated": "2026-11-28T07:12:25.466Z",
+ "updated": "2026-11-30T07:22:18.119Z",
  "source": "https://robloxden.com/game-codes/racket-rivals"
 }

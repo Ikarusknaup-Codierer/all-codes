@@ -67,14 +67,14 @@
    "reward": "2 Jackpot Dice"
   },
   {
-   "code": "TREE",
-   "reward": "2 Ultra Dice"
-  },
-  {
    "code": "PASS",
    "reward": "5 Enhance Gold Potions"
+  },
+  {
+   "code": "TREE",
+   "reward": "2 Ultra Dice"
   }
  ],
- "updated": "2026-11-28T19:46:59.745Z",
+ "updated": "2026-11-30T07:31:00.587Z",
  "source": "https://robloxden.com/game-codes/sword-rng-x"
 }

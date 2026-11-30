@@ -7,7 +7,11 @@
    "reward": "Description"
   },
   {
-   "code": "Magician",
+   "code": "Fireball",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "Wicked",
    "reward": "Free Rewards"
   },
   {
@@ -19,14 +23,10 @@
    "reward": "300 Crowns"
   },
   {
-   "code": "PROMETHEUS400",
-   "reward": "400 Crowns"
-  },
-  {
-   "code": "VASTIRA500",
-   "reward": "500 Crowns"
+   "code": "DEEPSEA300",
+   "reward": "250 Crowns"
   }
  ],
- "updated": "2026-11-28T19:47:54.909Z",
+ "updated": "2026-11-30T07:31:52.547Z",
  "source": "https://robloxden.com/game-codes/world-of-magic"
 }

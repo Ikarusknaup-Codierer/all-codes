@@ -271,10 +271,14 @@
    "reward": "1 +3 Speed Boost"
   },
   {
-   "code": "Fixed",
-   "reward": "Speed Boost"
+   "code": "MORECHANCE",
+   "reward": "1 +1 Speed Boost"
+  },
+  {
+   "code": "LOVEMAYRUSHART",
+   "reward": "1 +1 Speed Boost"
   }
  ],
- "updated": "2026-11-28T07:18:59.889Z",
+ "updated": "2026-11-30T07:29:07.212Z",
  "source": "https://robloxden.com/game-codes/speedman-simulator"
 }

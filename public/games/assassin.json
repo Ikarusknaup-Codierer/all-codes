@@ -1,7 +1,32 @@
 {
  "slug": "assassin",
  "name": "Assassin!",
- "codes": [],
- "updated": "2026-11-28T07:18:35.469Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "WALRUSPLS",
+   "reward": "the Walrus Pet"
+  },
+  {
+   "code": "NO_DATA",
+   "reward": "the Purple Nation Knife"
+  },
+  {
+   "code": "XmasDay2017",
+   "reward": "an Ornate Knife"
+  },
+  {
+   "code": "PRISMANGAMES2",
+   "reward": "Walrus Pet"
+  },
+  {
+   "code": "SNOWMAN",
+   "reward": "the Snowman Knife"
+  }
+ ],
+ "updated": "2026-11-30T07:28:42.226Z",
  "source": "https://robloxden.com/game-codes/assassin"
 }

@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "SFSUpdate4",
-   "reward": "2x Boost (60 Minutes)"
-  },
-  {
    "code": "SFSUPDATE2",
    "reward": "2x Boost (60 Minutes)"
   },
@@ -25,8 +21,12 @@
   {
    "code": "SFSALPHA",
    "reward": "1,000 Power"
+  },
+  {
+   "code": "SFSRELEASE",
+   "reward": "2x Boost (60 Minutes)"
   }
  ],
- "updated": "2026-11-28T07:16:33.124Z",
+ "updated": "2026-11-30T07:26:36.106Z",
  "source": "https://robloxden.com/game-codes/super-saiyan-simulator-2"
 }

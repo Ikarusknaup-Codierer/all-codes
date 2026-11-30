@@ -7,6 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "LUCKYTURKEY",
+   "reward": "5 Lucky Spins"
+  },
+  {
+   "code": "UPDATE_97",
+   "reward": "5 Lucky Style Spins"
+  },
+  {
+   "code": "YOGAN_RETURNS",
+   "reward": "5 Lucky Style Spins"
+  },
+  {
+   "code": "TURKEY_STAMPEDE",
+   "reward": "5 Lucky Ability Spins"
+  },
+  {
    "code": "UPDATE_96",
    "reward": "5 Lucky Style Spins"
   },
@@ -215,6 +231,6 @@
    "reward": "5 Lucky Ability Spins"
   }
  ],
- "updated": "2026-11-28T07:18:02.445Z",
+ "updated": "2026-11-30T07:28:07.842Z",
  "source": "https://robloxden.com/game-codes/volleyball-legends"
 }

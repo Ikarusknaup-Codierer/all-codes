@@ -1,7 +1,32 @@
 {
  "slug": "sell-plushies-and-prove-mom-wrong",
  "name": "Sell Plushies and PROVE MOM WRONG",
- "codes": [],
- "updated": "2026-11-28T07:19:32.828Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "JOINED",
+   "reward": "150 Cash . To redeem this code you must join the Neko Games Inc Roblox"
+  },
+  {
+   "code": "BASEMENT",
+   "reward": "Reward"
+  },
+  {
+   "code": "FOLLOWED",
+   "reward": "Reward"
+  },
+  {
+   "code": "OPTIMIZATION",
+   "reward": "+50 Plushies Sold"
+  },
+  {
+   "code": "thirdfloor",
+   "reward": "80 Cash"
+  }
+ ],
+ "updated": "2026-11-30T07:29:41.388Z",
  "source": "https://robloxden.com/game-codes/sell-plushies-and-prove-mom-wrong"
 }

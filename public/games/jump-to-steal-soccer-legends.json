@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "DRAW",
+   "reward": "80 Gems"
+  },
+  {
    "code": "SPRAY",
    "reward": "75 Gems"
   },
@@ -31,6 +35,6 @@
    "reward": "2x Cash (1 Hour)"
   }
  ],
- "updated": "2026-11-28T07:09:47.192Z",
+ "updated": "2026-11-30T07:19:33.847Z",
  "source": "https://robloxden.com/game-codes/jump-to-steal-soccer-legends"
 }

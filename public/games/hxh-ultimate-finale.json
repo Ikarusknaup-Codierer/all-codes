@@ -7,26 +7,22 @@
    "reward": "Description"
   },
   {
-   "code": "SLY",
-   "reward": "2x Exp (1 Hour and 30 Minutes)"
-  },
-  {
-   "code": "REGIS",
-   "reward": "1 Common Spin"
-  },
-  {
-   "code": "STAN",
-   "reward": "1 Common Spin"
-  },
-  {
    "code": "INFERNATION",
    "reward": "5,000 Jenny and 1 Uncommon Spin"
+  },
+  {
+   "code": "WYDVEDDEN",
+   "reward": "1 Lucky Nen Affinity"
+  },
+  {
+   "code": "SCAMXSCAM",
+   "reward": "1 Clan Reroll"
   },
   {
    "code": "REFUNDURMOM",
    "reward": "1 Rare Hatsu Reroll"
   }
  ],
- "updated": "2026-11-28T07:17:09.760Z",
+ "updated": "2026-11-30T07:27:13.560Z",
  "source": "https://robloxden.com/game-codes/hxh-ultimate-finale"
 }

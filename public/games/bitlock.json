@@ -7,6 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "DUO",
+   "reward": "300 BLP"
+  },
+  {
+   "code": "COOP",
+   "reward": "2 Weapon Rerolls and 5 Training Skips"
+  },
+  {
+   "code": "BESTDUO",
+   "reward": "150 BLP and 1 Weapon Reroll"
+  },
+  {
+   "code": "2KLIKES",
+   "reward": "700 BLP, 4 Weapon Rerolls and 15 Training Skips"
+  },
+  {
+   "code": "3KLIKES",
+   "reward": "1,000 BLP, 5 Weapon Rerolls and 20 Training Skips"
+  },
+  {
    "code": "STRONGEST",
    "reward": "300 BLP , 5 Training Skips , and 2 Weapon Rerolls"
   },
@@ -35,6 +55,6 @@
    "reward": "250 BLP and 10 Training Skips"
   }
  ],
- "updated": "2026-11-28T19:47:30.217Z",
+ "updated": "2026-11-30T07:31:29.152Z",
  "source": "https://robloxden.com/game-codes/bitlock"
 }

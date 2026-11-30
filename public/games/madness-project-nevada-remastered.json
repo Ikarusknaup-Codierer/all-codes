@@ -1,7 +1,36 @@
 {
  "slug": "madness-project-nevada-remastered",
  "name": "Madness: Project Nevada Remastered",
- "codes": [],
- "updated": "2026-11-28T07:19:12.275Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "HalloweenRelease!",
+   "reward": "100,000 Cash"
+  },
+  {
+   "code": "MiniUpdateRelease!",
+   "reward": "75K Cash"
+  },
+  {
+   "code": "3MIL!",
+   "reward": "100K Cash and 1K Bounty"
+  },
+  {
+   "code": "SRRYFORDELAY!",
+   "reward": "50K Cash and 1,5K Bounty"
+  },
+  {
+   "code": "StyleExpansionRelease!",
+   "reward": "50,000 Cash"
+  },
+  {
+   "code": "1KLIKES!",
+   "reward": "150,000 Cash and 1,500 Bounty"
+  }
+ ],
+ "updated": "2026-11-30T07:29:20.150Z",
  "source": "https://robloxden.com/game-codes/madness-project-nevada-remastered"
 }

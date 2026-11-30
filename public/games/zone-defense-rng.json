@@ -1,7 +1,28 @@
 {
  "slug": "zone-defense-rng",
  "name": "Zone Defense RNG",
- "codes": [],
- "updated": "2026-11-28T07:19:13.320Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "WEATHER",
+   "reward": "50,000 Cash"
+  },
+  {
+   "code": "CHARMING",
+   "reward": "5 Reroll Tokens"
+  },
+  {
+   "code": "10KCASH",
+   "reward": "30,000 Cash"
+  },
+  {
+   "code": "5REROLLTOKENS",
+   "reward": "5 Reroll Tokens"
+  }
+ ],
+ "updated": "2026-11-30T07:29:21.229Z",
  "source": "https://robloxden.com/game-codes/zone-defense-rng"
 }

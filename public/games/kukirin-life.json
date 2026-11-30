@@ -1,7 +1,36 @@
 {
  "slug": "kukirin-life",
  "name": "Kukirin Life",
- "codes": [],
- "updated": "2026-11-28T07:19:06.833Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "THR33CR4TE",
+   "reward": "Rewards"
+  },
+  {
+   "code": "DEVBUGFIX",
+   "reward": "$1,000"
+  },
+  {
+   "code": "CR4TE",
+   "reward": "1 Basic Crate"
+  },
+  {
+   "code": "TEST1NG",
+   "reward": "$750"
+  },
+  {
+   "code": "KUK1L1F3",
+   "reward": "$500"
+  },
+  {
+   "code": "MORECR4TE",
+   "reward": "1 Basic Crate"
+  }
+ ],
+ "updated": "2026-11-30T07:29:14.281Z",
  "source": "https://robloxden.com/game-codes/kukirin-life"
 }

@@ -215,14 +215,10 @@
    "reward": "the Mythic Lava Elemental Pet"
   },
   {
-   "code": "UPDATE24",
-   "reward": "30 Minutes Of 2x Clicks And 2x Luck"
-  },
-  {
-   "code": "VOID",
-   "reward": "the Mythic Void Star Shine Pet"
+   "code": "AUTOMATION",
+   "reward": "the Mythic Robot Pet"
   }
  ],
- "updated": "2026-11-28T19:48:02.340Z",
+ "updated": "2026-11-30T07:31:59.685Z",
  "source": "https://robloxden.com/game-codes/clicking-havoc"
 }

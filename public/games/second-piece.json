@@ -1,7 +1,20 @@
 {
  "slug": "second-piece",
  "name": "Second Piece",
- "codes": [],
- "updated": "2026-11-28T07:19:14.414Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "!AizenEnchantStone",
+   "reward": "150 Enchant Stones"
+  },
+  {
+   "code": "FrierenNoko",
+   "reward": "Free Rewards"
+  }
+ ],
+ "updated": "2026-11-30T07:29:22.555Z",
  "source": "https://robloxden.com/game-codes/second-piece"
 }

@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "CREWSUP",
-   "reward": "900 Cash"
-  },
-  {
    "code": "FRESHCUT",
    "reward": "the Royal Purple Cape"
   },
@@ -19,14 +15,14 @@
    "reward": "200 Cash and Blurple Clippers"
   },
   {
-   "code": "1MVISITS",
-   "reward": "the 2.5K Platinum Clippers"
+   "code": "CREWSUP",
+   "reward": "900 Cash"
   },
   {
-   "code": "100KVISITS",
-   "reward": "1,000 Cash and the Sapphire Clippers"
+   "code": "1MVISITS",
+   "reward": "the 2.5K Platinum Clippers"
   }
  ],
- "updated": "2026-11-28T07:08:33.533Z",
+ "updated": "2026-11-30T07:18:15.555Z",
  "source": "https://robloxden.com/game-codes/barber-showdown"
 }

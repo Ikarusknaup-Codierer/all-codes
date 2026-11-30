@@ -1,7 +1,32 @@
 {
  "slug": "slayer-battlegrounds",
  "name": "Slayer Battlegrounds",
- "codes": [],
- "updated": "2026-11-28T07:18:45.516Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "likegame",
+   "reward": "Free Gold"
+  },
+  {
+   "code": "eomgroup",
+   "reward": "Free Gold"
+  },
+  {
+   "code": "35o066c4",
+   "reward": "Free Gold"
+  },
+  {
+   "code": "demonfall",
+   "reward": "Reward Unknown"
+  },
+  {
+   "code": "likes500",
+   "reward": "a reward"
+  }
+ ],
+ "updated": "2026-11-30T07:28:52.302Z",
  "source": "https://robloxden.com/game-codes/slayer-battlegrounds"
 }

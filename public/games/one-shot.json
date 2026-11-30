@@ -1,7 +1,32 @@
 {
  "slug": "one-shot",
  "name": "One Shot",
- "codes": [],
- "updated": "2026-11-28T07:18:50.434Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FREE29",
+   "reward": "an Autumn Crate"
+  },
+  {
+   "code": "FREE28",
+   "reward": "1 Autumn Crate"
+  },
+  {
+   "code": "FREE13",
+   "reward": "1 Crate"
+  },
+  {
+   "code": "FREE12",
+   "reward": "1 Premium Crate"
+  },
+  {
+   "code": "SUMMER",
+   "reward": "1 Release Crate"
+  }
+ ],
+ "updated": "2026-11-30T07:28:57.669Z",
  "source": "https://robloxden.com/game-codes/one-shot"
 }

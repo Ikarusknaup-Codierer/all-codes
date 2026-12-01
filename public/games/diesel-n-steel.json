@@ -7,8 +7,8 @@
    "reward": "Description"
   },
   {
-   "code": "Jameh",
-   "reward": "Reward"
+   "code": "Muffler",
+   "reward": "6,700 Cash and 250 EXP"
   },
   {
    "code": "VOTEKICK",
@@ -37,6 +37,10 @@
   {
    "code": "fk",
    "reward": "1 Cash Booster, 1 EXP Booster, 350 EXP, And 2,500 Cash"
+  },
+  {
+   "code": "Jameh",
+   "reward": "Reward"
   },
   {
    "code": "Milwaukee",
@@ -91,6 +95,6 @@
    "reward": "500 Cash"
   }
  ],
- "updated": "2026-11-28T19:57:49.389Z",
+ "updated": "2026-12-01T01:41:21.590Z",
  "source": "https://robloxden.com/game-codes/diesel-n-steel"
 }

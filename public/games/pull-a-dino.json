@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "SUPERTHROW",
+   "reward": "Super Throw (Your next throw is Legendary or better)"
+  },
+  {
+   "code": "SEKRETDINO",
+   "reward": "the Secret Spear . This is a Skeleton code . Go to the Skeleton on the"
+  },
+  {
+   "code": "SOBOTAUPDATE",
+   "reward": "1 Spear . This is a Secret Egg code . Go to the Egg on the left side o"
+  },
+  {
    "code": "NEWUPDATE",
    "reward": "50x LUCK on Your Next Throw"
   },
@@ -31,6 +43,6 @@
    "reward": "100x Luck On Your Next Throw and 144,000 Cash"
   }
  ],
- "updated": "2026-11-29T06:37:35.277Z",
+ "updated": "2026-12-01T01:45:41.853Z",
  "source": "https://robloxden.com/game-codes/pull-a-dino"
 }

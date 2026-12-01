@@ -7,10 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "MILITARY",
+   "reward": "$500 Cash"
+  },
+  {
+   "code": "TANKS",
+   "reward": "$250 Cash"
+  },
+  {
+   "code": "JETS",
+   "reward": "$250 Cash"
+  },
+  {
    "code": "SANDBOX",
    "reward": "$1,000 Cash"
   }
  ],
- "updated": "2026-11-28T19:53:40.944Z",
+ "updated": "2026-12-01T01:37:06.519Z",
  "source": "https://robloxden.com/game-codes/ragdoll-sandbox"
 }

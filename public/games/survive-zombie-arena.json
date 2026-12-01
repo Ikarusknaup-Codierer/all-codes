@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "CYBER",
+   "reward": "a 2x Credits Boost for (24 Hours)"
+  },
+  {
    "code": "SPOOKY",
    "reward": "2x Candy Corn XP for (12 Hours)"
   },
@@ -95,6 +99,6 @@
    "reward": "3 Bloodmoon Spins and 2x Bloodmoon Shards (4 Hours)"
   }
  ],
- "updated": "2026-11-28T19:58:21.278Z",
+ "updated": "2026-12-01T01:41:53.432Z",
  "source": "https://robloxden.com/game-codes/survive-zombie-arena"
 }

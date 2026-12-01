@@ -7,6 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "ATOMIC",
+   "reward": "250 F2P Tickets , 1 Damage II Potion , 1 Power II Potion , 1 XP II Pot"
+  },
+  {
+   "code": "EMINENCE",
+   "reward": "250 F2P Tickets , 1 Damage II Potion , 1 Power II Potion , 1 XP II Pot"
+  },
+  {
+   "code": "SHADOWGARDEN",
+   "reward": "250 F2P Tickets , 1 Damage II Potion , 1 Power II Potion , 1 XP II Pot"
+  },
+  {
+   "code": "UPDATE23",
+   "reward": "250 F2P Tickets , 1 Damage II Potion , 1 Power II Potion , 1 XP II Pot"
+  },
+  {
    "code": "VICTORYTRIBUTE",
    "reward": "a Celestial Clock Ticket , 250 F2P Tickets , a Damage II Potion , a Lu"
   },
@@ -703,14 +719,10 @@
    "reward": "250 F2P Tickets and 12 Potions"
   },
   {
-   "code": "15MVISTS",
-   "reward": "150 F2P Tickets and 1 Of Each Tier II Potion"
-  },
-  {
-   "code": "4KFAVS",
-   "reward": "200 F2P Tickets , a Damage II Potion , a Luck II Potion , a Power II P"
+   "code": "18MVISITS",
+   "reward": "250 F2P Tickets , 1 Damage II Potion , 1 Luck II Potion , 1 Power II P"
   }
  ],
- "updated": "2026-11-28T19:55:42.933Z",
+ "updated": "2026-12-01T01:39:05.701Z",
  "source": "https://robloxden.com/game-codes/anime-astral-simulator"
 }

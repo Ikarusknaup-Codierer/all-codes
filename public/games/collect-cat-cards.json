@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "SCARECROW",
+   "reward": "2,500 Kibbles , 3 Packs , 1 Luck , 1 Cash , and 1 AFK"
+  },
+  {
+   "code": "CROP",
+   "reward": "30 Acorns"
+  },
+  {
    "code": "HARVEST",
    "reward": "a 100 Acorns"
   },
@@ -23,18 +31,14 @@
    "reward": "750 Kibbles"
   },
   {
-   "code": "UPDATE7",
-   "reward": "3,000 Kibble and 5 Boosts"
+   "code": "UPDATE1",
+   "reward": "1,000 Kibbles , a Luck Boost (15 Minutes) , a Cash Boost (15 Minutes) "
   },
   {
-   "code": "RIPIT500",
-   "reward": "1,000 Kibbles and a Super Luck Boost (15 Minutes)"
-  },
-  {
-   "code": "RIPIT100",
-   "reward": "500 Kibbles and a Luck Boost (15 Minutes)"
+   "code": "MAPLESYRUP",
+   "reward": "10,000 Kibbles"
   }
  ],
- "updated": "2026-11-28T19:58:00.837Z",
+ "updated": "2026-12-01T01:41:33.323Z",
  "source": "https://robloxden.com/game-codes/collect-cat-cards"
 }

@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "EXPANSION",
+   "reward": "150 Coins , 3 Spins , 3 Lucky Spins , 3 Ayam Goreng Boxes"
+  },
+  {
+   "code": "SORRYFORDELAY",
+   "reward": "500 Coins , 5 Spins , and 3 Lucky Spins"
+  },
+  {
    "code": "AyamGoreng",
    "reward": "100 Coins and 1 Lucky Spins"
   },
@@ -15,6 +23,6 @@
    "reward": "500 Coins and 5 Spins"
   }
  ],
- "updated": "2026-11-29T06:37:45.320Z",
+ "updated": "2026-12-01T01:45:52.927Z",
  "source": "https://robloxden.com/game-codes/malam-sama-kembar"
 }

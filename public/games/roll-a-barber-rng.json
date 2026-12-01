@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "3MVISITS",
+   "reward": "3x Luck for (20 Minutes) and 3x Money for (20 Minutes)"
+  },
+  {
    "code": "UPDATE2",
    "reward": "3x Luck (20 Minutes) and 3x Money (20 Minutes)"
   },
@@ -63,6 +67,6 @@
    "reward": "5x Luck for (15 Minutes)"
   }
  ],
- "updated": "2026-11-28T19:58:26.861Z",
+ "updated": "2026-12-01T01:41:58.896Z",
  "source": "https://robloxden.com/game-codes/roll-a-barber-rng"
 }

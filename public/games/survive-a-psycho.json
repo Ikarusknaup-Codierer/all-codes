@@ -7,6 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "SORRY4BUGS",
+   "reward": "3 Spins"
+  },
+  {
+   "code": "SPINS4ALL",
+   "reward": "9 Spins"
+  },
+  {
+   "code": "EMOTES4ALL",
+   "reward": "3 Emote Rolls"
+  },
+  {
+   "code": "SKINS4ALL",
+   "reward": "3 Skin Rolls"
+  },
+  {
+   "code": "WHEEL4ALL",
+   "reward": "3 Daily Spins"
+  },
+  {
    "code": "PREPARE4FRIDAY",
    "reward": "3 Class Spins , 1 Emote Roll , and 1 Skin Roll"
   },
@@ -43,6 +63,6 @@
    "reward": "6 Spins"
   }
  ],
- "updated": "2026-11-28T19:58:58.926Z",
+ "updated": "2026-12-01T01:42:31.674Z",
  "source": "https://robloxden.com/game-codes/survive-a-psycho"
 }

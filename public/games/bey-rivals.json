@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "DIVINESWAP",
+   "reward": "50,000 BP , 25 Spin Tickets , and 8 Lucky Spins"
+  },
+  {
+   "code": "BOSSEVENT",
+   "reward": "40 Trait Tokens and 40,000 BP"
+  },
+  {
    "code": "WORTHTHEDELAY",
    "reward": "40,000 Bey Points , 15 Spin Tickets , and 5 Lucky Spins"
   },
@@ -191,6 +199,6 @@
    "reward": "5 Spin Tickets and 4 Lucky Spins"
   }
  ],
- "updated": "2026-11-28T19:53:28.945Z",
+ "updated": "2026-12-01T01:36:54.570Z",
  "source": "https://robloxden.com/game-codes/bey-rivals"
 }

@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "ARENALOOT",
+   "reward": "40 Rerolls , 1 Reforge Stone , 1 Honing Stone , and 1 Luck Potion"
+  },
+  {
    "code": "ABYSS",
    "reward": "60 Rerolls and All 4 Potions"
   },
@@ -25,10 +29,6 @@
   {
    "code": "2000LIKES",
    "reward": "35 Rerolls and a Luck Potion"
-  },
-  {
-   "code": "5000Likes",
-   "reward": "70 Rerolls , 1 Reforge Stone , 1 Honing Stone , and 2 Luck Potions"
   },
   {
    "code": "3500LIKES",
@@ -51,6 +51,6 @@
    "reward": "45 Rerolls and 4 Potions"
   }
  ],
- "updated": "2026-11-28T19:54:29.383Z",
+ "updated": "2026-12-01T01:37:54.512Z",
  "source": "https://robloxden.com/game-codes/delve"
 }

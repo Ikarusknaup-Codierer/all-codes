@@ -1,7 +1,64 @@
 {
  "slug": "rintama-high",
  "name": "Rintama High",
- "codes": [],
- "updated": "2026-11-28T19:59:33.159Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SERVERBUGS",
+   "reward": "20 Reroll Tokens"
+  },
+  {
+   "code": "SORRYFORCHAT",
+   "reward": "15 Reroll Tokens"
+  },
+  {
+   "code": "BLUELOCK",
+   "reward": "15 Reroll Tokens"
+  },
+  {
+   "code": "DOWNTAMA",
+   "reward": "2,500 Yen and 10 Reroll Tokens"
+  },
+  {
+   "code": "THISCODEGIVESEXACTLYONEREROLL",
+   "reward": "1 Reroll Token"
+  },
+  {
+   "code": "WHYISTHEGAMESOLAGGY",
+   "reward": "3 Reroll Tokens"
+  },
+  {
+   "code": "WEARENOTPAYTOWIN",
+   "reward": "3 Reroll Tokens"
+  },
+  {
+   "code": "MANYFAVORITES",
+   "reward": "15 Reroll Tokens"
+  },
+  {
+   "code": "EATINGCHEESE",
+   "reward": "8 Reroll Tokens"
+  },
+  {
+   "code": "DESTRUCTION",
+   "reward": "25 Reroll Tokens"
+  },
+  {
+   "code": "TENMILLION",
+   "reward": "25 Reroll Tokens"
+  },
+  {
+   "code": "MUSICCLUB",
+   "reward": "10 Reroll Tokens"
+  },
+  {
+   "code": "AGERATING",
+   "reward": "500 Yen and 5 Reroll Tokens"
+  }
+ ],
+ "updated": "2026-12-01T01:43:05.548Z",
  "source": "https://robloxden.com/game-codes/rintama-high"
 }

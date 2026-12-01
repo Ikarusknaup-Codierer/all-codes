@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "OMGANEWUPDATE",
+   "reward": "90 Wins and 3x Wins Boost"
+  },
+  {
+   "code": "GIVEMESOMELUCKNOW",
+   "reward": "250 Wins and 3x Title Luck Boost"
+  },
+  {
    "code": "TITLELUCKYO",
    "reward": "250 Wins and 3x Title Luck Boost"
   },
@@ -91,6 +99,6 @@
    "reward": "150 Wins"
   }
  ],
- "updated": "2026-11-28T19:58:52.408Z",
+ "updated": "2026-12-01T01:42:24.504Z",
  "source": "https://robloxden.com/game-codes/1-ki-evolution"
 }

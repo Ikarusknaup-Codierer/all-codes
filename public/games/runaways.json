@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "DIG",
+   "reward": "3,000 Credz"
+  },
+  {
    "code": "PIZZA",
    "reward": "4,000 Credz"
   },
@@ -39,6 +43,6 @@
    "reward": "2,500 Credz"
   }
  ],
- "updated": "2026-11-28T19:51:53.685Z",
+ "updated": "2026-12-01T01:35:22.673Z",
  "source": "https://robloxden.com/game-codes/runaways"
 }

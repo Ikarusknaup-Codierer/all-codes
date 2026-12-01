@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "Halloween26Part2",
+   "reward": "500 Pumpkins, 75 Perk Rerolls, 50 Trait Rerolls, 10 Legendary Grimoire"
+  },
+  {
    "code": "Halloween26",
    "reward": "the 500 Pumpkins , 10 Legendary Grimoire , 2 Forbidden Grimoire , and "
   },
@@ -105,8 +109,12 @@
   {
    "code": "StoryReworked",
    "reward": "Rewards"
+  },
+  {
+   "code": "brokenGamepassCode",
+   "reward": "Free Rewards . This code is only for gamepass users"
   }
  ],
- "updated": "2026-11-28T19:56:42.064Z",
+ "updated": "2026-12-01T01:40:02.009Z",
  "source": "https://robloxden.com/game-codes/ultimate-tower-defense"
 }

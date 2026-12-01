@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "UPDATE2",
+   "reward": "All 5 Potions (15 Minutes Each)"
+  },
+  {
+   "code": "MAAM",
+   "reward": "All 5 Potions (15 Minutes Each)"
+  },
+  {
+   "code": "ELNINO",
+   "reward": "All 5 Potions (15 Minutes Each)"
+  },
+  {
    "code": "ENGKANTO",
    "reward": "3 Gold Potions"
   },
@@ -43,6 +55,6 @@
    "reward": "1,000 Speed and $100,000 Cash"
   }
  ],
- "updated": "2026-11-28T19:52:46.573Z",
+ "updated": "2026-12-01T01:36:15.218Z",
  "source": "https://robloxden.com/game-codes/steal-a-balut"
 }

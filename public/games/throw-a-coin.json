@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "WORLD11",
+   "reward": "a x11 Luck Boost (11 Minutes)"
+  },
+  {
    "code": "WORLD10",
    "reward": "a Mega Luck Boost (10 Minutes)"
   },
@@ -79,6 +83,6 @@
    "reward": "1 Rainbow Treasure Chest"
   }
  ],
- "updated": "2026-11-28T19:54:55.520Z",
+ "updated": "2026-12-01T01:38:20.255Z",
  "source": "https://robloxden.com/game-codes/throw-a-coin"
 }

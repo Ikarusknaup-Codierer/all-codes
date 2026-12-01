@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "SPECIALTIES",
+   "reward": "500 Spins"
+  },
+  {
+   "code": "SOLANDAGOAT",
+   "reward": "350 Spins"
+  },
+  {
+   "code": "SOLAN150SPINS",
+   "reward": "150 Spins"
+  },
+  {
    "code": "210KMEMBERS",
    "reward": "200 Spins"
   },
@@ -87,6 +99,6 @@
    "reward": "Spins"
   }
  ],
- "updated": "2026-11-28T19:55:16.947Z",
+ "updated": "2026-12-01T01:38:41.418Z",
  "source": "https://robloxden.com/game-codes/shinobi-reborn"
 }

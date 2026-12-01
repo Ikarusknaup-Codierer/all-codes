@@ -1,7 +1,20 @@
 {
  "slug": "fish-to-dish",
  "name": "Fish to Dish",
- "codes": [],
- "updated": "2026-11-28T19:59:13.043Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "moresushi",
+   "reward": "a Luck I Potion and an Enchanted Stone"
+  },
+  {
+   "code": "welcometofishdish",
+   "reward": "1 Luck Potion and 1 Enchant Stone"
+  }
+ ],
+ "updated": "2026-12-01T01:42:45.555Z",
  "source": "https://robloxden.com/game-codes/fish-to-dish"
 }

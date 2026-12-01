@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "WRAPS",
+   "reward": "5 OP Player Packs"
+  },
+  {
    "code": "Wemby",
    "reward": "3 OP Packs"
   },
@@ -29,12 +33,8 @@
   {
    "code": "EDWARDS",
    "reward": "2 OP Player Packs"
-  },
-  {
-   "code": "NEWARENA",
-   "reward": "2 OP Player Packs and 1 Player Pack"
   }
  ],
- "updated": "2026-11-28T19:56:50.933Z",
+ "updated": "2026-12-01T01:40:10.932Z",
  "source": "https://robloxden.com/game-codes/nba-heroes"
 }

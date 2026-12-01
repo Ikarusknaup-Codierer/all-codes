@@ -7,10 +7,38 @@
    "reward": "Description"
   },
   {
+   "code": "CATGIRLS",
+   "reward": "5,000 Cash and 1 Rare Egg"
+  },
+  {
+   "code": "BOSSARENA",
+   "reward": "10,000 Cash and 2 Instant Hatches"
+  },
+  {
+   "code": "BONK",
+   "reward": "2x Speed (30 minutes)"
+  },
+  {
+   "code": "SUMMER",
+   "reward": "10,000 Cash and 2 Instant Hatches"
+  },
+  {
+   "code": "PAINT",
+   "reward": "7,500 Cash and 3 Treats"
+  },
+  {
+   "code": "BEACHCLUB",
+   "reward": "2x Speed (30 minutes)"
+  },
+  {
+   "code": "SORRY",
+   "reward": "$25,000 , 2 Instant Hatches , and 2x Speed (10 Minutes)"
+  },
+  {
    "code": "Thankyou",
    "reward": "9,000 Cash"
   }
  ],
- "updated": "2026-11-29T06:37:14.085Z",
+ "updated": "2026-12-01T01:45:17.808Z",
  "source": "https://robloxden.com/game-codes/raise-a-catboy"
 }

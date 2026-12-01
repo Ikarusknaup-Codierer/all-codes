@@ -15,22 +15,6 @@
    "reward": "3 Cash Potions , 3 Luck Potions , and 3 Grade Speed Potions"
   },
   {
-   "code": "PROFILES",
-   "reward": "a Flow State Variant Token , 25 Trait Tokens , and 15 Grade Tokens"
-  },
-  {
-   "code": "BYEHALLOWEEN",
-   "reward": "2 Halloween Variant Tokens"
-  },
-  {
-   "code": "TRICKSTERTREATER",
-   "reward": "3 Halloween Tokens"
-  },
-  {
-   "code": "HALLOWEENDAY",
-   "reward": "125 Candy Corn"
-  },
-  {
    "code": "TRICKYTREATER",
    "reward": "1 Variant Token"
   },
@@ -57,12 +41,8 @@
   {
    "code": "ADMINABUSE2",
    "reward": "the Monster Ball"
-  },
-  {
-   "code": "ADMINABUSE",
-   "reward": "20 Trait Tokens , 20 Grade Tokens , and 1 Variant Token"
   }
  ],
- "updated": "2026-11-28T19:56:07.564Z",
+ "updated": "2026-12-01T01:39:29.635Z",
  "source": "https://robloxden.com/game-codes/blue-lock-farm"
 }

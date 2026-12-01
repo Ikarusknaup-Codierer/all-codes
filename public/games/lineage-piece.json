@@ -7,6 +7,30 @@
    "reward": "Description"
   },
   {
+   "code": "FIRSTLINEAGETIER",
+   "reward": "Rewards . To use this code, you must first reach Level 100"
+  },
+  {
+   "code": "KUROSAKICHIGOAT",
+   "reward": "Rewards . To use this code, you must first reach Level 500"
+  },
+  {
+   "code": "LASTDANCEOMG",
+   "reward": "Rewards . To use this code, you must first reach Level 1,000"
+  },
+  {
+   "code": "280KLIKESWOW",
+   "reward": "Rewards . To use this code, you must first reach Level 2,500"
+  },
+  {
+   "code": "PRLZUPDATEFASTERPLS",
+   "reward": "Rewards . To use this code, you must first reach Level 3,500"
+  },
+  {
+   "code": "LINEAGETIERSPECNOWAY",
+   "reward": "Rewards . To use this code, you must first reach Level 6,000"
+  },
+  {
    "code": "260KLIKES",
    "reward": "a Mythical Chest , a Legendary Chest , an Epic Chest , a Trait Reroll "
   },
@@ -175,6 +199,6 @@
    "reward": "Rerolls , Coins , and Gems . You must be at least level 125 to use thi"
   }
  ],
- "updated": "2026-11-29T06:37:31.512Z",
+ "updated": "2026-12-01T01:45:37.612Z",
  "source": "https://robloxden.com/game-codes/lineage-piece"
 }

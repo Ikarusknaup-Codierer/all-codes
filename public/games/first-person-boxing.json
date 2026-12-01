@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "CAMPAIGN",
+   "reward": "1 Lucky Spin"
+  },
+  {
    "code": "FIRSTPERSON",
    "reward": "1 Lucky Spin"
   },
@@ -39,6 +43,6 @@
    "reward": ""
   }
  ],
- "updated": "2026-11-28T19:57:41.514Z",
+ "updated": "2026-12-01T01:41:14.128Z",
  "source": "https://robloxden.com/game-codes/first-person-boxing"
 }

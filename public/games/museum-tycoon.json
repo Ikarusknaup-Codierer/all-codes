@@ -15,14 +15,18 @@
    "reward": "1,000 Cash"
   },
   {
-   "code": "UPDATE3",
+   "code": "8000YES",
    "reward": "1,000 Cash"
   },
   {
-   "code": "WOLFY",
+   "code": "MUSEUM",
+   "reward": "700 Cash"
+  },
+  {
+   "code": "2000NICE",
    "reward": "1,000 Cash"
   }
  ],
- "updated": "2026-11-28T19:51:19.914Z",
+ "updated": "2026-12-01T01:34:48.842Z",
  "source": "https://robloxden.com/game-codes/museum-tycoon"
 }

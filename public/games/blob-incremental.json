@@ -7,6 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "lol",
+   "reward": "5 Orbs Potions , 5 Stats Potions , 10 Tickets , and 0.1x Orbs"
+  },
+  {
+   "code": "Update5",
+   "reward": "20 Tickets , 25 Diamonds , 3 Orbs Potions , and 3 Stats Potions"
+  },
+  {
+   "code": "500k",
+   "reward": "25 Tickets"
+  },
+  {
+   "code": "HalloweenPart2",
+   "reward": "10 Tickets and 25 Diamonds"
+  },
+  {
    "code": "IAmAHiddenCode",
    "reward": "25 Diamonds, 5 Tickets and 0.1x Orbs"
   },
@@ -87,6 +103,6 @@
    "reward": "2 Orbs Potions and 1 Stats Potion"
   }
  ],
- "updated": "2026-11-28T19:50:20.574Z",
+ "updated": "2026-12-01T01:33:51.202Z",
  "source": "https://robloxden.com/game-codes/blob-incremental"
 }

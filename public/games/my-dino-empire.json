@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "HOLLOW",
+   "reward": "the 3x Luck Boosts (10 Minutes)"
+  },
+  {
    "code": "Lucky",
    "reward": "4x Luck Boost"
   },
@@ -47,6 +51,6 @@
    "reward": "10,000 Cash"
   }
  ],
- "updated": "2026-11-29T06:38:06.058Z",
+ "updated": "2026-12-01T01:46:15.625Z",
  "source": "https://robloxden.com/game-codes/my-dino-empire"
 }

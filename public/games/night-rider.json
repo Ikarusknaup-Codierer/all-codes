@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "BOOST",
+   "reward": "2x Cash (30 Minutes) and 2x XP (30 Minutes)"
+  },
+  {
    "code": "LETSRACE",
    "reward": "10,000 Cash"
   },
@@ -27,6 +31,6 @@
    "reward": "$5,000 Cash"
   }
  ],
- "updated": "2026-11-28T20:00:37.123Z",
+ "updated": "2026-12-01T01:44:09.662Z",
  "source": "https://robloxden.com/game-codes/night-rider"
 }

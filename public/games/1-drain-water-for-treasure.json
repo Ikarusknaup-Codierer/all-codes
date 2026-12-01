@@ -7,18 +7,18 @@
    "reward": "Description"
   },
   {
-   "code": "bossevent",
-   "reward": "50 Lucky Rolls"
-  },
-  {
    "code": "1mvisits",
    "reward": "100 Lucky Rolls , 2x Money for 30 Minutes , and 2x Water for 30 Minute"
   },
   {
    "code": "tyforplaying",
    "reward": "50 Lucky Rolls"
+  },
+  {
+   "code": "freerolls",
+   "reward": "50 Lucky Rolls"
   }
  ],
- "updated": "2026-11-28T19:54:03.731Z",
+ "updated": "2026-12-01T01:37:29.431Z",
  "source": "https://robloxden.com/game-codes/1-drain-water-for-treasure"
 }

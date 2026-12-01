@@ -7,6 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "DRAW",
+   "reward": "200 Gems , 20 Enchant Tokens , and 50 Lucky Yarn"
+  },
+  {
+   "code": "ROLLS2",
+   "reward": "50 Lucky Yarns"
+  },
+  {
+   "code": "ROLLS",
+   "reward": "50 Lucky Yarns"
+  },
+  {
+   "code": "ENCHANT",
+   "reward": "25 Enchant Tokens"
+  },
+  {
    "code": "GREEN",
    "reward": "100 Gems, 15 Enchant Tokens and 50 Treats"
   },
@@ -31,6 +47,6 @@
    "reward": "10x Enchant Tokens and 25x Lucky Rolls"
   }
  ],
- "updated": "2026-11-28T19:55:56.681Z",
+ "updated": "2026-12-01T01:39:19.040Z",
  "source": "https://robloxden.com/game-codes/make-rugs"
 }

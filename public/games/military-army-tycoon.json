@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "EvilCrates",
-   "reward": "2 Demon Crates"
-  },
-  {
    "code": "mortar",
    "reward": "3,000 Plutonium"
   },
@@ -27,10 +23,14 @@
    "reward": "50,000 Cash"
   },
   {
+   "code": "EvilCrates",
+   "reward": "2 Demon Crates"
+  },
+  {
    "code": "BTRHelp",
    "reward": "50% of the BTR-80A mission"
   }
  ],
- "updated": "2026-11-28T19:50:01.451Z",
+ "updated": "2026-12-01T01:33:31.714Z",
  "source": "https://robloxden.com/game-codes/military-army-tycoon"
 }

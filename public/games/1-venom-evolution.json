@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "REDPLANET",
+   "reward": "2x Venom (30 minutes) , 2x Wins (30 minutes) , and 1 Revive"
+  },
+  {
+   "code": "GOOSTRONAUT",
+   "reward": "2x Venom (30 minutes) and 1 Mega Chest"
+  },
+  {
+   "code": "STARDUST",
+   "reward": "2x Mutagen (15 minutes)"
+  },
+  {
    "code": "VOIDKING",
    "reward": "2x Venom (30 mins) , 2x Wins (30 mins) , and 1 Revive"
   },
@@ -37,12 +49,8 @@
   {
    "code": "HALLOWEEN",
    "reward": "1 Halloween Chest and 1 Tower Ticket"
-  },
-  {
-   "code": "UPDATE2",
-   "reward": "1 Halloween Chest"
   }
  ],
- "updated": "2026-11-28T19:55:52.506Z",
+ "updated": "2026-12-01T01:39:14.972Z",
  "source": "https://robloxden.com/game-codes/1-venom-evolution"
 }

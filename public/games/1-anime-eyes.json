@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "ADMINEGG",
+   "reward": "1 Egg"
+  },
+  {
+   "code": "INFINITECASTLE",
+   "reward": "100 Wins"
+  },
+  {
    "code": "10MVISITS",
    "reward": "25 Menoz Coins"
   },
@@ -43,6 +51,6 @@
    "reward": "x2 Trophies (10 mins)"
   }
  ],
- "updated": "2026-11-28T19:50:22.976Z",
+ "updated": "2026-12-01T01:33:53.585Z",
  "source": "https://robloxden.com/game-codes/1-anime-eyes"
 }

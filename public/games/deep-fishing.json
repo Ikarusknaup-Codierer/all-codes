@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "update15",
+   "reward": "3 Tide Baits and a Luck Potion"
+  },
+  {
+   "code": "riptide",
+   "reward": "5 Meadow Baits"
+  },
+  {
+   "code": "power",
+   "reward": "5 Meadow Baits"
+  },
+  {
    "code": "yinyang",
    "reward": "5 Meadow Bait"
   },
@@ -135,6 +147,6 @@
    "reward": "3 Tide Baits and 1 Luck Potion"
   }
  ],
- "updated": "2026-11-28T19:50:06.096Z",
+ "updated": "2026-12-01T01:33:36.451Z",
  "source": "https://robloxden.com/game-codes/deep-fishing"
 }

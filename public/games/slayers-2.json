@@ -7,6 +7,46 @@
    "reward": "Description"
   },
   {
+   "code": "Update1RaceReset",
+   "reward": "a Free Race Reset"
+  },
+  {
+   "code": "Update1Statpointreset",
+   "reward": "a Free Stat Point Reset"
+  },
+  {
+   "code": "Update1Breathingreset",
+   "reward": "a Free Breathing Reset"
+  },
+  {
+   "code": "Update1Evilartreset",
+   "reward": "a Free Evil Art Reset"
+  },
+  {
+   "code": "Update1DoubleExp",
+   "reward": "30 Minutes of 2x EXP"
+  },
+  {
+   "code": "Update1DoubleWen",
+   "reward": "30 Minutes of 2x Wen"
+  },
+  {
+   "code": "Update1DoubleMastery",
+   "reward": "30 Minutes of 2x Mastery"
+  },
+  {
+   "code": "Update1Reforge",
+   "reward": "1 Weapon Transfer Ticket"
+  },
+  {
+   "code": "Update1Reforge2",
+   "reward": "1 Weapon Transfer Ticket"
+  },
+  {
+   "code": "Update1Reforge3",
+   "reward": "1 Weapon Transfer Ticket"
+  },
+  {
    "code": "PreUpdateRaceReset",
    "reward": "1 Race Reset"
   },
@@ -71,6 +111,6 @@
    "reward": "35 Spins"
   }
  ],
- "updated": "2026-11-28T19:55:49.484Z",
+ "updated": "2026-12-01T01:39:12.022Z",
  "source": "https://robloxden.com/game-codes/slayers-2"
 }

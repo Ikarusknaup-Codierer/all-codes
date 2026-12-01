@@ -7,6 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "Sheriff",
+   "reward": "1 Shiny Potion , 1 Golden Potion , 1 Level Potion , and 3 Luck Potion "
+  },
+  {
+   "code": "HIGHNOON",
+   "reward": "4 Luck Potion II , 3 Coins Potion II , 3 Gems Potion II , 1 Level Poti"
+  },
+  {
+   "code": "DELAYREBORN",
+   "reward": "8 Luck Potion II , 5 Coins Potion II , 4 Gems Potion II , 2 Level Poti"
+  },
+  {
+   "code": "Sorry4Shutdown",
+   "reward": "4 Luck Potions II , 4 Coins Potions II , 3 Gems Potions II , 2 Level P"
+  },
+  {
+   "code": "CASTLE",
+   "reward": "1 Acid Dial , 1 Totem of Coins , and 1 Totem of Hatch Speed"
+  },
+  {
    "code": "World2",
    "reward": "1 Level Potion , 1 Totem of Coins , and 1 Totem of Hatch Speed"
   },
@@ -15,6 +35,6 @@
    "reward": "2 Luck Potion II , 2 Gems Potion II , 2 Coins Potion II , 1 Totem of L"
   }
  ],
- "updated": "2026-11-28T19:55:56.004Z",
+ "updated": "2026-12-01T01:39:18.361Z",
  "source": "https://robloxden.com/game-codes/tap-simulator-reborn"
 }

@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "DAIGUREN",
+   "reward": "50 Tokens"
+  },
+  {
    "code": "PickRace",
    "reward": "Any Base Race"
   },
@@ -271,6 +275,6 @@
    "reward": "1 Legendary Spin"
   }
  ],
- "updated": "2026-11-28T19:55:15.717Z",
+ "updated": "2026-12-01T01:38:40.161Z",
  "source": "https://robloxden.com/game-codes/reaper-2"
 }

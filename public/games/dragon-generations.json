@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "Sorry4CodeDelay",
+   "reward": "a Stat Reset"
+  },
+  {
+   "code": "EarlyThanksGivingDROP",
+   "reward": "a 2x Drop (2 Hours)"
+  },
+  {
+   "code": "EarlyThanksGivingEXP",
+   "reward": "a 2x XP (2 Hours)"
+  },
+  {
    "code": "SpookySzn2026",
    "reward": "2x Drops (1 hour)"
   },
@@ -39,6 +51,6 @@
    "reward": "250,000 Zeni"
   }
  ],
- "updated": "2026-11-28T20:01:11.962Z",
+ "updated": "2026-12-01T01:44:43.921Z",
  "source": "https://robloxden.com/game-codes/dragon-generations"
 }

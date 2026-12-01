@@ -7,12 +7,36 @@
    "reward": "Description"
   },
   {
+   "code": "HEART",
+   "reward": "10 Grimoire Spins , 10 Clan Spins , 10 Bloodline Spins , and 10 Gems"
+  },
+  {
+   "code": "SPIRIT",
+   "reward": "20 Grimoire Spins"
+  },
+  {
+   "code": "THANKYOU3",
+   "reward": "20 Grimoire Spins , 20 Clan Spins , and 20 Bloodline Spins"
+  },
+  {
+   "code": "THANKYOU4",
+   "reward": "12 Grimoire Spins , 25 Clan Spins , 25 Bloodline Spins , and 10 Gems"
+  },
+  {
    "code": "SPINS1",
    "reward": "15 Clan Spins , 15 Grimoire Spins , and 15 Bloodline Spins"
   },
   {
    "code": "GRIMOIRE1",
    "reward": "20 Grimoire Spins"
+  },
+  {
+   "code": "RIDDLE",
+   "reward": "25 Grimoire Spins and 15 Gems"
+  },
+  {
+   "code": "PAINT",
+   "reward": "10 Clan Spins , 25 Grimoire Spins , 10 Bloodline Spins , and 10 Gems"
   },
   {
    "code": "DEVILUNION",
@@ -27,6 +51,6 @@
    "reward": "20 Grimoire Spins , 20 Clan Spins , 20 Bloodline Spins , and 20 Gems"
   }
  ],
- "updated": "2026-11-29T06:37:36.878Z",
+ "updated": "2026-12-01T01:45:43.648Z",
  "source": "https://robloxden.com/game-codes/clover-adventure"
 }

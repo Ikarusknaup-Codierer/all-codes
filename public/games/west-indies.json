@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "BIGTRUCK!",
+   "reward": "30 Spins"
+  },
+  {
+   "code": "100KMEMBERS!",
+   "reward": "50M Cash"
+  },
+  {
    "code": "WEBACK!",
    "reward": "50 Wheelspins"
   },
@@ -59,6 +67,6 @@
    "reward": "10 Spins"
   }
  ],
- "updated": "2026-11-29T06:38:36.169Z",
+ "updated": "2026-12-01T01:46:49.171Z",
  "source": "https://robloxden.com/game-codes/west-indies"
 }

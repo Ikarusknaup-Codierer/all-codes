@@ -15,18 +15,18 @@
    "reward": "a Regular Spin"
   },
   {
-   "code": "!ResetCode1",
-   "reward": "a Stat Reset"
+   "code": "!Spin4",
+   "reward": "90 Spins"
   },
   {
-   "code": "!ReBalance",
-   "reward": "100,000 XP"
+   "code": "!NewShop",
+   "reward": "5 Premium Spins , 30 Spins , and 10,000 Yen"
   },
   {
-   "code": "!PrestCode2",
-   "reward": "a 5% chance to keep your stats and gain a prestige level . Please note"
+   "code": "!SpinCode1",
+   "reward": "30 Spins And 5 Premium Spins"
   }
  ],
- "updated": "2026-11-28T19:53:27.590Z",
+ "updated": "2026-12-01T01:36:53.225Z",
  "source": "https://robloxden.com/game-codes/rojutsu-blox"
 }

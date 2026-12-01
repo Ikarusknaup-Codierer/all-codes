@@ -1,7 +1,20 @@
 {
  "slug": "autoshow",
  "name": "Autoshow",
- "codes": [],
- "updated": "2026-11-28T19:59:44.995Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "1WEEKDELAY",
+   "reward": "5,000 Tokens"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "2,500 Tokens"
+  }
+ ],
+ "updated": "2026-12-01T01:43:16.951Z",
  "source": "https://robloxden.com/game-codes/autoshow"
 }

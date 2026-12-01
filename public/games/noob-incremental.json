@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "SHUTDOWNCODEYES",
+   "reward": "100 Nectar , 500 Chi , 50 Rune Speed Potions , 50 Rune Luck Potions , "
+  },
+  {
    "code": "SHUTDOWNSORRY",
    "reward": "100 Nectar , 100 Ancient Fragments , 100 2x Expedition Luck , and 100 "
   },
@@ -103,6 +107,6 @@
    "reward": "100 Enchant Tokens and 20 Tickets"
   }
  ],
- "updated": "2026-11-28T19:59:54.400Z",
+ "updated": "2026-12-01T01:43:26.732Z",
  "source": "https://robloxden.com/game-codes/noob-incremental"
 }

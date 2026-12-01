@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "IRONSOULWEEKEND31",
+   "reward": "3 Race Rerolls"
+  },
+  {
+   "code": "ASSASSINVSNINJA",
+   "reward": "600 Battle Tickets and 150 Season EXP"
+  },
+  {
+   "code": "SEASON5COMING",
+   "reward": "200 Origin Shards"
+  },
+  {
    "code": "WEEKENDX2DROP",
    "reward": "200 Origin Shards"
   },
@@ -219,6 +231,6 @@
    "reward": "3 S1 Lucky Tickets"
   }
  ],
- "updated": "2026-11-28T19:57:44.839Z",
+ "updated": "2026-12-01T01:41:17.332Z",
  "source": "https://robloxden.com/game-codes/iron-soul-dungeon"
 }

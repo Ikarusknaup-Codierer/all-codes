@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "Update1Release",
+   "reward": "5 Lucky Spins"
+  },
+  {
+   "code": "JJBAUpdate2",
+   "reward": "3 Lucky Spins and 10 Regular Spins"
+  },
+  {
+   "code": "ChickenBickenCOOKS",
+   "reward": "10,000 Coins"
+  },
+  {
    "code": "ChickenBicken",
    "reward": "2 Lucky Spins"
   },
@@ -23,6 +35,6 @@
    "reward": "1,500 Cash and 1 Lucky Skill Spin"
   }
  ],
- "updated": "2026-11-28T19:49:49.233Z",
+ "updated": "2026-12-01T01:33:19.670Z",
  "source": "https://robloxden.com/game-codes/8-ball-x"
 }

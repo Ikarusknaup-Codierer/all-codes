@@ -263,14 +263,14 @@
    "reward": "1 Level"
   },
   {
-   "code": "13kLike",
-   "reward": "1,300 Beli"
+   "code": "COLDRESETSTATS",
+   "reward": "Stats Reset"
   },
   {
-   "code": "25KFAVORITES",
-   "reward": "2x XP (25 Minutes) , 2x Money (25 Minutes) and 2x Drop (25 Minutes)"
+   "code": "MAOKUMA",
+   "reward": "a 15 Minute 2x XP Boost"
   }
  ],
- "updated": "2026-11-28T19:51:45.005Z",
+ "updated": "2026-12-01T01:35:14.129Z",
  "source": "https://robloxden.com/game-codes/master-pirate"
 }

@@ -1,7 +1,36 @@
 {
  "slug": "hells-garden",
  "name": "Hell's Garden",
- "codes": [],
- "updated": "2026-11-29T06:50:28.971Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "5000likes",
+   "reward": "3 Spins and 1 Revive"
+  },
+  {
+   "code": "Freetix",
+   "reward": "25 Tix"
+  },
+  {
+   "code": "Alpha",
+   "reward": "5 Spins and 2 Revives"
+  },
+  {
+   "code": "ezspins",
+   "reward": "5 Spins"
+  },
+  {
+   "code": "Release",
+   "reward": "6 Spins and 1 Revive"
+  },
+  {
+   "code": "4500likes",
+   "reward": "3 Spins and 1 Revives"
+  }
+ ],
+ "updated": "2026-12-02T01:58:04.398Z",
  "source": "https://robloxden.com/game-codes/hells-garden"
 }

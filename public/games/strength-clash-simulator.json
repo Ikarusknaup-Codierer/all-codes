@@ -1,7 +1,28 @@
 {
  "slug": "strength-clash-simulator",
  "name": "Strength Clash Simulator",
- "codes": [],
- "updated": "2026-11-29T06:50:40.762Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "LIKE1000",
+   "reward": "1 Orange"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "1 2x Wins Potion"
+  },
+  {
+   "code": "NEW",
+   "reward": "3 Gems"
+  },
+  {
+   "code": "WELCOME",
+   "reward": "5 Cherries"
+  }
+ ],
+ "updated": "2026-12-02T01:58:16.829Z",
  "source": "https://robloxden.com/game-codes/strength-clash-simulator"
 }

@@ -1,7 +1,20 @@
 {
  "slug": "hot-potato",
  "name": "Hot Potato",
- "codes": [],
- "updated": "2026-11-29T06:50:37.829Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SPOOKY200",
+   "reward": "200 Cash"
+  },
+  {
+   "code": "BOOM100",
+   "reward": "150 Cash"
+  }
+ ],
+ "updated": "2026-12-02T01:58:13.932Z",
  "source": "https://robloxden.com/game-codes/hot-potato"
 }

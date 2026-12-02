@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "HUGEUPDATE",
+   "reward": "50,000 Currency"
+  },
+  {
    "code": "ANTICHEAT",
    "reward": "5,000 Cash"
   },
@@ -27,6 +31,6 @@
    "reward": "10,000 Cash"
   }
  ],
- "updated": "2026-11-29T06:42:05.798Z",
+ "updated": "2026-12-02T01:49:08.816Z",
  "source": "https://robloxden.com/game-codes/wideopen"
 }

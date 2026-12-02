@@ -1,7 +1,24 @@
 {
  "slug": "adrenalane",
  "name": "AdrenaLane",
- "codes": [],
- "updated": "2026-11-29T06:50:05.977Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "junkyard10",
+   "reward": "20,000 Drift Points"
+  },
+  {
+   "code": "BETA",
+   "reward": "5,000 Drift Points"
+  },
+  {
+   "code": "Revamp",
+   "reward": "40,000 Drift Points"
+  }
+ ],
+ "updated": "2026-12-02T01:57:38.886Z",
  "source": "https://robloxden.com/game-codes/adrenalane"
 }

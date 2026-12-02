@@ -11,6 +11,30 @@
    "reward": "250 Gems , 5 Trait Rolls , 500 Candy Corn , and 3 Boss Tickets"
   },
   {
+   "code": "CLANRESET",
+   "reward": "20,000 Coins , 1,500 Gems , 75 Crystals , 2,000 Raid Tokens , 6 Boss T"
+  },
+  {
+   "code": "BALANCECHANGES",
+   "reward": "4 Wheel Spins , 1,000 Raid Tokens , and 3 Boss Tickets"
+  },
+  {
+   "code": "SEASON3",
+   "reward": "25,000 Coins , 2,000 Gems , 75 Trait Crystals , 2,000 Raid Tokens , 6 "
+  },
+  {
+   "code": "SKILLSHUTDOWN",
+   "reward": "5,000 Coins , 400 Gems , 25 Trait Crystals , 1,000 Raid Tokens , 3 Bos"
+  },
+  {
+   "code": "SKILLMODE",
+   "reward": "6 Wheel Spins, 1.2K Raid Tokens and 4 Boss Tickets"
+  },
+  {
+   "code": "AKATSUKI",
+   "reward": "6 Wheel Spins, 1.5K Raid Tokens and 5 Boss Tickets"
+  },
+  {
    "code": "INTROSHUTDOWN",
    "reward": "750 Raid Tokens , 2 Boss Tickets , and 3 Wheel Spins"
   },
@@ -64,7 +88,7 @@
   },
   {
    "code": "HALLOWEENFINALE",
-   "reward": "2,500 Candy Corn , 5 Boss Tickets , 5 Halloween Capsules , Candy Rush "
+   "reward": "2,500 Candy Corn , 8 Boss Tickets , 5 Halloween Capsules , Candy Rush "
   },
   {
    "code": "RANKEDSOON",
@@ -76,7 +100,7 @@
   },
   {
    "code": "TRADINGSHUTDOWN",
-   "reward": "1,500 Coins , 150 Gems , 10 Trait Crystals , 500 Candy Corns , and 8 B"
+   "reward": "1,500 Coins , 150 Gems , 10 Trait Crystals , 500 Candy Corns , and 2 B"
   },
   {
    "code": "15KLIKES",
@@ -127,6 +151,6 @@
    "reward": "500 Candy Corns and 3 Boss Tickets"
   }
  ],
- "updated": "2026-11-29T06:43:00.227Z",
+ "updated": "2026-12-02T01:50:04.678Z",
  "source": "https://robloxden.com/game-codes/anime-ball-duels"
 }

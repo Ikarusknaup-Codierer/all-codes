@@ -1,7 +1,52 @@
 {
  "slug": "2-player-wizard-tycoon",
  "name": "2 Player Wizard Tycoon",
- "codes": [],
- "updated": "2026-11-29T06:49:26.714Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "CAVEUPDATE",
+   "reward": "5,000 Coins"
+  },
+  {
+   "code": "6000LIKES",
+   "reward": "6,000 Coins"
+  },
+  {
+   "code": "5000LIKES",
+   "reward": "4,000 Coins"
+  },
+  {
+   "code": "4000LIKES",
+   "reward": "2k Coins"
+  },
+  {
+   "code": "3500LIKES",
+   "reward": "1.5k Coins"
+  },
+  {
+   "code": "4500LIKES",
+   "reward": "2.5k Coins"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "1,500 Coins"
+  },
+  {
+   "code": "ASMODEUS",
+   "reward": "999 Coins"
+  },
+  {
+   "code": "1000LIKES",
+   "reward": "3,000 Coins"
+  },
+  {
+   "code": "750LIKES",
+   "reward": "1,500 Coins"
+  }
+ ],
+ "updated": "2026-12-02T01:56:55.857Z",
  "source": "https://robloxden.com/game-codes/2-player-wizard-tycoon"
 }

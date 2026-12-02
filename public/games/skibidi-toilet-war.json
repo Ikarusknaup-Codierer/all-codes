@@ -7,32 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "UTTVM",
-   "reward": "25K Gold and 1K Metal"
-  },
-  {
-   "code": "SKIBIDI",
-   "reward": "1.5K Gold"
-  },
-  {
-   "code": "WELCOME",
-   "reward": "1K Gold and 150 Metal"
-  },
-  {
-   "code": "LENSPUP",
-   "reward": "the Lens Pup Pet and 100 Pet Shards"
+   "code": "megavault",
+   "reward": "15M Gold and 40K Metal"
   },
   {
    "code": "EGGHUNT",
    "reward": "150 Pet Shards , 1 Titan Pet Egg , and 3 Elite Pet Eggs"
-  },
-  {
-   "code": "GEMSTORM",
-   "reward": "2 Immortal Embers , 4 Cut Stones , and 8 Rough Stones"
-  },
-  {
-   "code": "METALSTORM",
-   "reward": "25K Metal"
   },
   {
    "code": "GOLDRUSH",
@@ -53,8 +33,20 @@
   {
    "code": "KLANWAR",
    "reward": "100K Cash and 5K Metal"
+  },
+  {
+   "code": "UTTVM",
+   "reward": "25K Gold and 1K Metal"
+  },
+  {
+   "code": "SKIBIDI",
+   "reward": "1.5K Gold"
+  },
+  {
+   "code": "WELCOME",
+   "reward": "1K Gold and 150 Metal"
   }
  ],
- "updated": "2026-11-29T06:46:51.621Z",
+ "updated": "2026-12-02T01:54:06.169Z",
  "source": "https://robloxden.com/game-codes/skibidi-toilet-war"
 }

@@ -1,7 +1,32 @@
 {
  "slug": "creatures-of-sonaria",
  "name": "Creatures of Sonaria",
- "codes": [],
- "updated": "2026-11-29T06:49:53.766Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "PineNuts",
+   "reward": "100 Pine Nuts"
+  },
+  {
+   "code": "ANGELICSHELPER",
+   "reward": "Angelic's Follower Signature Look"
+  },
+  {
+   "code": "ARBYYOUTUBER",
+   "reward": "200 Shooms"
+  },
+  {
+   "code": "ISHATTEREDHIM",
+   "reward": "Partial Growth Token"
+  },
+  {
+   "code": "COSBILLION",
+   "reward": "Star Rain Material"
+  }
+ ],
+ "updated": "2026-12-02T01:57:25.496Z",
  "source": "https://robloxden.com/game-codes/creatures-of-sonaria"
 }

@@ -7,6 +7,30 @@
    "reward": "Description"
   },
   {
+   "code": "CRYSTALMINE",
+   "reward": "500 Gold , 3 100-Roll Packs , and 3 Medium Luck Potions"
+  },
+  {
+   "code": "REBIRTH",
+   "reward": "1,000 Gold , 5 1,000-Roll Packs , 5 Medium Rarity Potions , 2 Boss Pot"
+  },
+  {
+   "code": "CASINO",
+   "reward": "2,000 Gold , 3 5,000-Roll Packs , 5 Boss Potions , 3 Trait Rerolls , a"
+  },
+  {
+   "code": "FOUNDRY",
+   "reward": "4,000 Gold , 1 25,000-Roll Pack , 2 Huge Luck Potions , 1 Huge Rarity "
+  },
+  {
+   "code": "TALPINO",
+   "reward": "6,000 Gold , 2 25,000-Roll Packs , 2 Huge Luck Potions , 2 Huge Rarity"
+  },
+  {
+   "code": "OROLOGIONE",
+   "reward": "100,000 Gold , 1 100,000-Roll Pack , 2 Huge Luck Potions , 2 Huge Rari"
+  },
+  {
    "code": "Treasure",
    "reward": "Freebies . You must have 50,000 Rolls to use this code"
   },
@@ -415,6 +439,6 @@
    "reward": "100 Gold , 2 500-Roll Packs , and 2 Medium Luck Potions"
   }
  ],
- "updated": "2026-11-29T06:47:17.630Z",
+ "updated": "2026-12-02T01:54:35.255Z",
  "source": "https://robloxden.com/game-codes/brainrot-card-battles"
 }

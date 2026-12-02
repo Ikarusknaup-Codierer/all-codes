@@ -7,6 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "28MVISITS",
+   "reward": "200 Emeralds"
+  },
+  {
+   "code": "DEVILCITY",
+   "reward": "200 Emeralds"
+  },
+  {
+   "code": "CONTRACTS",
+   "reward": "200 Emeralds and Two of Every T3 Potion"
+  },
+  {
+   "code": "RELICS",
+   "reward": "200 Emeralds"
+  },
+  {
+   "code": "BROKEN",
+   "reward": "200 Emeralds"
+  },
+  {
    "code": "30KLIKES",
    "reward": "200 Emeralds"
   },
@@ -371,6 +391,6 @@
    "reward": "250 Emeralds , 2 Gold Potions , 2 Drop Potions , 2 Damage Potions , 2 "
   }
  ],
- "updated": "2026-11-29T06:40:38.737Z",
+ "updated": "2026-12-02T01:47:41.055Z",
  "source": "https://robloxden.com/game-codes/anime-breaker"
 }

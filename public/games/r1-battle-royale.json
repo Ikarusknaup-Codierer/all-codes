@@ -1,7 +1,24 @@
 {
  "slug": "r1-battle-royale",
  "name": "R1 Battle Royale",
- "codes": [],
- "updated": "2026-11-29T06:50:43.048Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "PRESEASON2",
+   "reward": "25 Crowns , 3 PS1 Invitational Crates , 2 Badlands Crates , a 1M Crate"
+  },
+  {
+   "code": "WELCOME",
+   "reward": "250 Skulls"
+  },
+  {
+   "code": "R1LAUNCH",
+   "reward": "50 Skulls, 25 Crowns and 5 Alpha Crates"
+  }
+ ],
+ "updated": "2026-12-02T01:58:19.278Z",
  "source": "https://robloxden.com/game-codes/r1-battle-royale"
 }

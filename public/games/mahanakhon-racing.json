@@ -1,7 +1,28 @@
 {
  "slug": "mahanakhon-racing",
  "name": "MAHANAKHON RACING",
- "codes": [],
- "updated": "2026-11-29T06:50:41.967Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "PLAYER10K",
+   "reward": "10K Cash"
+  },
+  {
+   "code": "LEAKFIX",
+   "reward": "2.5K Cash"
+  },
+  {
+   "code": "UPDATE",
+   "reward": "2.5K Cash"
+  },
+  {
+   "code": "BUGFIX",
+   "reward": "2.5K Cash"
+  }
+ ],
+ "updated": "2026-12-02T01:58:18.037Z",
  "source": "https://robloxden.com/game-codes/mahanakhon-racing"
 }

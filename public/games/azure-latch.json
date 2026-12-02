@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "REALLY_SMALL_UPDATE_SORRY",
+   "reward": "2,500 Candy"
+  },
+  {
    "code": "AARIN2",
    "reward": "200 Candies"
   },
@@ -227,6 +231,6 @@
    "reward": "X Emote"
   }
  ],
- "updated": "2026-11-29T06:41:04.208Z",
+ "updated": "2026-12-02T01:48:06.412Z",
  "source": "https://robloxden.com/game-codes/azure-latch"
 }

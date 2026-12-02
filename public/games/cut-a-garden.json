@@ -1,7 +1,32 @@
 {
  "slug": "cut-a-garden",
  "name": "Cut a Garden",
- "codes": [],
- "updated": "2026-11-29T06:50:06.967Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Snowflake",
+   "reward": "Luck Boost"
+  },
+  {
+   "code": "Apple",
+   "reward": "Fertilizer Boost"
+  },
+  {
+   "code": "OneMillionVisits",
+   "reward": "Freebies"
+  },
+  {
+   "code": "Berry",
+   "reward": "a 2 Fertilizer Boosts"
+  },
+  {
+   "code": "Release",
+   "reward": "a 1 Attack Speed Fertilizer Boost"
+  }
+ ],
+ "updated": "2026-12-02T01:57:39.961Z",
  "source": "https://robloxden.com/game-codes/cut-a-garden"
 }

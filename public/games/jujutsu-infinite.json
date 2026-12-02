@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "UNDEAD_MONARCH",
-   "reward": "50 Spins"
-  },
-  {
    "code": "CALAMITY_TESTER",
    "reward": "50 Spins"
   },
@@ -25,8 +21,12 @@
   {
    "code": "SANTA_SHUTDOWN",
    "reward": "50 Spins And 5 Candy Canes"
+  },
+  {
+   "code": "WINTER_SHUTDOWN",
+   "reward": "50 Spins"
   }
  ],
- "updated": "2026-11-29T06:44:17.258Z",
+ "updated": "2026-12-02T01:51:26.433Z",
  "source": "https://robloxden.com/game-codes/jujutsu-infinite"
 }

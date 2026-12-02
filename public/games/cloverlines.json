@@ -11,6 +11,30 @@
    "reward": "the 30% EXP Boost for (2 Hours), 5 Special Spins and 10 Crystal Mana"
   },
   {
+   "code": "RISEOFTHENEWERA",
+   "reward": "a Crystal Notifier (1 Hour)"
+  },
+  {
+   "code": "SECONDUPDATE",
+   "reward": "the 30% EXP Boost for (2 Hours) and 5 Stat Resets"
+  },
+  {
+   "code": "WeSorryForDelay",
+   "reward": "50 Crystal Spins"
+  },
+  {
+   "code": "THEWINDHEIR",
+   "reward": "15 Special Spins and 50 Spins"
+  },
+  {
+   "code": "YUNOGRIMOIRE",
+   "reward": "35 Crystal Mana"
+  },
+  {
+   "code": "WHEREISGUIZERA",
+   "reward": "10 Crystal Mana, 50% XP Boost (10 Minutes) and 10 Special Spins"
+  },
+  {
    "code": "ThankYouForWaiting",
    "reward": "8 Special Spins and 20 Mana Crystals"
   },
@@ -23,6 +47,6 @@
    "reward": "10 Race Spins and 30% XP Boost (30 Minutes)"
   }
  ],
- "updated": "2026-11-29T06:43:15.473Z",
+ "updated": "2026-12-02T01:50:20.238Z",
  "source": "https://robloxden.com/game-codes/cloverlines"
 }

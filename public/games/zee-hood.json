@@ -1,7 +1,32 @@
 {
  "slug": "zee-hood",
  "name": "Zee Hood",
- "codes": [],
- "updated": "2026-11-29T06:50:00.641Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BUBU",
+   "reward": "1,000,000 Cash"
+  },
+  {
+   "code": "MUSIC",
+   "reward": "1,500,000 Cash"
+  },
+  {
+   "code": "KINGPIN",
+   "reward": "1,000,000 Cash"
+  },
+  {
+   "code": "Katana!",
+   "reward": "the Katana Weapon"
+  },
+  {
+   "code": "NEW!",
+   "reward": "1,000,000 Cash"
+  }
+ ],
+ "updated": "2026-12-02T01:57:33.180Z",
  "source": "https://robloxden.com/game-codes/zee-hood"
 }

@@ -1,7 +1,68 @@
 {
  "slug": "anime-jackpot",
  "name": "My Anime Arcade",
- "codes": [],
- "updated": "2026-11-29T06:49:25.224Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "EXPEDITION",
+   "reward": "10,000 Stars"
+  },
+  {
+   "code": "ETHERAL",
+   "reward": "5 Weather Potions"
+  },
+  {
+   "code": "SPECTAR",
+   "reward": "50 Trait Crystals"
+  },
+  {
+   "code": "GOBLIN",
+   "reward": "25 RR"
+  },
+  {
+   "code": "DEVIL",
+   "reward": "6,666 Stars"
+  },
+  {
+   "code": "HALLOWEEN",
+   "reward": "the Mutation Potion I"
+  },
+  {
+   "code": "GUILD",
+   "reward": "3 Weather Potions"
+  },
+  {
+   "code": "JACKPOTCHAN",
+   "reward": "the Mut Pot I"
+  },
+  {
+   "code": "WITCH",
+   "reward": "6,666 Stars"
+  },
+  {
+   "code": "HUNTER",
+   "reward": "12,000 Stars"
+  },
+  {
+   "code": "1MVISITS",
+   "reward": "Luck Potion III"
+  },
+  {
+   "code": "WEDDDING",
+   "reward": "3 Weather Potions"
+  },
+  {
+   "code": "TRADING",
+   "reward": "1 Itsuwari Dice"
+  },
+  {
+   "code": "UNLEASHED",
+   "reward": "3 Sealed Dice"
+  }
+ ],
+ "updated": "2026-12-02T01:56:54.148Z",
  "source": "https://robloxden.com/game-codes/anime-jackpot"
 }

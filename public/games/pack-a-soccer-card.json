@@ -1,7 +1,28 @@
 {
  "slug": "pack-a-soccer-card",
  "name": "Pack a Soccer Card",
- "codes": [],
- "updated": "2026-11-29T06:49:33.319Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "NEWNEWPACKS",
+   "reward": "3 Aether Packs"
+  },
+  {
+   "code": "NEWEXCLUSIVES",
+   "reward": "3 Solar Packs"
+  },
+  {
+   "code": "LUCKY",
+   "reward": "2x Luck"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "5,000 Cash and 3x Bronze Packs"
+  }
+ ],
+ "updated": "2026-12-02T01:57:03.006Z",
  "source": "https://robloxden.com/game-codes/pack-a-soccer-card"
 }

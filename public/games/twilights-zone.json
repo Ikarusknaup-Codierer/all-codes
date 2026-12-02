@@ -1,7 +1,44 @@
 {
  "slug": "twilights-zone",
  "name": "Twilight's Zone",
- "codes": [],
- "updated": "2026-11-29T06:49:50.054Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "MAGICIAN",
+   "reward": "222 Volts"
+  },
+  {
+   "code": "HALLOW26",
+   "reward": "125 Candy Corns"
+  },
+  {
+   "code": "Cyberhaptic",
+   "reward": "250 Volts"
+  },
+  {
+   "code": "GAMEWITHJOSH",
+   "reward": "250 Volts"
+  },
+  {
+   "code": "BELLBOY",
+   "reward": "250 Volts"
+  },
+  {
+   "code": "VOLTS",
+   "reward": "100 Volts"
+  },
+  {
+   "code": "HOLIDAY25",
+   "reward": "250 Volts and 150 Snowflakes"
+  },
+  {
+   "code": "HALLOWEEN",
+   "reward": "200 Volts and 100 Candy Corns"
+  }
+ ],
+ "updated": "2026-12-02T01:57:21.314Z",
  "source": "https://robloxden.com/game-codes/twilights-zone"
 }

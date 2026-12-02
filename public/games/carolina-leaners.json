@@ -7,22 +7,22 @@
    "reward": "Description"
   },
   {
-   "code": "DELAYED",
-   "reward": "30,000 Cash and 2x Cash (60 minutes)"
-  },
-  {
-   "code": "DELAYED2",
-   "reward": "70,000 Cash"
-  },
-  {
    "code": "5KLIKES",
    "reward": "rewards"
   },
   {
    "code": "500ONDIESEL",
    "reward": "rewards"
+  },
+  {
+   "code": "BAGS",
+   "reward": "rewards"
+  },
+  {
+   "code": "COMEBACK",
+   "reward": "50,000 Cash and Double Job EXP (2 hours)"
   }
  ],
- "updated": "2026-11-29T20:13:44.339Z",
+ "updated": "2026-12-02T01:59:43.757Z",
  "source": "https://robloxden.com/game-codes/carolina-leaners"
 }

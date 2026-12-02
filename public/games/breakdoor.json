@@ -1,7 +1,36 @@
 {
  "slug": "breakdoor",
  "name": "BreakDoor",
- "codes": [],
- "updated": "2026-11-29T06:49:55.330Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "JoinBug",
+   "reward": "a Chest"
+  },
+  {
+   "code": "ApologizeGift5",
+   "reward": "5 Spins"
+  },
+  {
+   "code": "Freespin555",
+   "reward": "5 Spins"
+  },
+  {
+   "code": "Nice10000ccu",
+   "reward": "1,500 Crystals"
+  },
+  {
+   "code": "HappyGame",
+   "reward": "3 Auto Repair Trial Cards"
+  },
+  {
+   "code": "WELCOMEDOOR",
+   "reward": "1,000 Crystals"
+  }
+ ],
+ "updated": "2026-12-02T01:57:27.241Z",
  "source": "https://robloxden.com/game-codes/breakdoor"
 }

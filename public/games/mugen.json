@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "QOLMUGENNN",
+   "reward": "5 Lucky Spins and 15,000 Yen"
+  },
+  {
+   "code": "INFINITYRETURN",
+   "reward": "5 Lucky Spins and 10,000 Yen"
+  },
+  {
    "code": "DRUMSOON",
    "reward": "15,000 Yen"
   },
@@ -87,6 +95,6 @@
    "reward": "100K Yen"
   }
  ],
- "updated": "2026-11-29T20:12:44.726Z",
+ "updated": "2026-12-02T01:58:41.600Z",
  "source": "https://robloxden.com/game-codes/mugen"
 }

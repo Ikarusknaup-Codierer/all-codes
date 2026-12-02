@@ -11,6 +11,10 @@
    "reward": "100 Credits"
   },
   {
+   "code": "Zipit",
+   "reward": "the Developer Exclusive Zipit"
+  },
+  {
    "code": "Stabby",
    "reward": "100"
   },
@@ -19,14 +23,10 @@
    "reward": "200 Credits"
   },
   {
-   "code": "Boss",
-   "reward": "100 Credits"
-  },
-  {
    "code": "GreedyCompany",
    "reward": "100 Credits"
   }
  ],
- "updated": "2026-11-29T20:13:16.368Z",
+ "updated": "2026-12-02T01:59:14.169Z",
  "source": "https://robloxden.com/game-codes/spider-mines"
 }

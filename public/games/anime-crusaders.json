@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "ACCOMEBACK",
+   "reward": "200 Trait Remnants . You must be at least level 20 to claim this code"
+  },
+  {
+   "code": "ANNIVERSARY",
+   "reward": "100 Trait Remnants . You must be at least level 10 to claim this code"
+  },
+  {
    "code": "AnimeLegends2026",
    "reward": "100 Divine Reroll Tokens , 25 Tokens of Resonance , 50 Perfect Stat Cu"
   },
@@ -85,6 +93,10 @@
   {
    "code": "SubToHWxFade",
    "reward": "A New Style"
+  },
+  {
+   "code": "THANKSFORTHESUPPORT",
+   "reward": "100 Trait Remnants"
   },
   {
    "code": "Follow32_A1",
@@ -295,6 +307,6 @@
    "reward": "85 Rerolls , New Currency , Gems , Stat Cubes , and Other Goodies . Yo"
   }
  ],
- "updated": "2026-11-29T06:46:15.167Z",
+ "updated": "2026-12-02T01:53:27.667Z",
  "source": "https://robloxden.com/game-codes/anime-crusaders"
 }

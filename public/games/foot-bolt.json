@@ -11,10 +11,6 @@
    "reward": "20,000 Cash"
   },
   {
-   "code": "SORRYFORSKILLTREE",
-   "reward": "20,000 XP and $500"
-  },
-  {
    "code": "LAZYGENIUS",
    "reward": "5K Cash"
   },
@@ -23,10 +19,14 @@
    "reward": "500 XP and 3K Cash"
   },
   {
+   "code": "THINGBUGGEDAGAIN",
+   "reward": "4,000 Cash"
+  },
+  {
    "code": "SORRYFORBUGS",
    "reward": "6,000 Cash"
   }
  ],
- "updated": "2026-11-29T06:42:58.404Z",
+ "updated": "2026-12-02T01:50:02.776Z",
  "source": "https://robloxden.com/game-codes/foot-bolt"
 }

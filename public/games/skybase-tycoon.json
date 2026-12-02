@@ -7,11 +7,15 @@
    "reward": "Description"
   },
   {
-   "code": "19220Likes",
-   "reward": "500 Cash"
+   "code": "Christmas",
+   "reward": "rewards"
   },
   {
    "code": "SEASIDE",
+   "reward": "Reward"
+  },
+  {
+   "code": "CODECASH",
    "reward": "Reward"
   },
   {
@@ -23,14 +27,10 @@
    "reward": "900 Cash"
   },
   {
-   "code": "1090Likes",
-   "reward": "1,000 Cash"
-  },
-  {
    "code": "NEW",
    "reward": "rewards"
   }
  ],
- "updated": "2026-11-29T06:46:19.966Z",
+ "updated": "2026-12-02T01:53:32.761Z",
  "source": "https://robloxden.com/game-codes/skybase-tycoon"
 }

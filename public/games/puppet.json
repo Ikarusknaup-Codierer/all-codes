@@ -1,7 +1,24 @@
 {
  "slug": "puppet",
  "name": "Puppet",
- "codes": [],
- "updated": "2026-11-29T06:49:48.070Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "INFECTED",
+   "reward": "200 Coins"
+  },
+  {
+   "code": "puppet",
+   "reward": "100 Coins"
+  },
+  {
+   "code": "Erick",
+   "reward": "90 Coins"
+  }
+ ],
+ "updated": "2026-12-02T01:57:18.955Z",
  "source": "https://robloxden.com/game-codes/puppet"
 }

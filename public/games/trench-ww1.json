@@ -7,6 +7,38 @@
    "reward": "Description"
   },
   {
+   "code": "ITSALLOURBIRTHDAYS",
+   "reward": "the Birthday Hat , Birthday Uniform , Birthday Cape , Birthday Box wit"
+  },
+  {
+   "code": "SOMEHOWSTANDOUT",
+   "reward": "1,500 Medals"
+  },
+  {
+   "code": "FIXESAREDONE",
+   "reward": "a Regalia Crate"
+  },
+  {
+   "code": "LIVEANDLETLIVE",
+   "reward": "2,000 Medals"
+  },
+  {
+   "code": "10MVISITS",
+   "reward": "1,000 Medals"
+  },
+  {
+   "code": "QOLFINALLYUPDATE",
+   "reward": "1 Tarot Card Draw"
+  },
+  {
+   "code": "20KENLISTEES",
+   "reward": "1 Tarot Card Draw"
+  },
+  {
+   "code": "BOSSTOKENHEADSTART",
+   "reward": "12 Boss Tokens"
+  },
+  {
    "code": "OKAYONEMORECODE",
    "reward": "1 Regalia Crate"
   },
@@ -183,6 +215,6 @@
    "reward": "100 Medals and 1 Enlisted Firearms Crate"
   }
  ],
- "updated": "2026-11-29T06:42:53.730Z",
+ "updated": "2026-12-02T01:49:58.009Z",
  "source": "https://robloxden.com/game-codes/trench-ww1"
 }

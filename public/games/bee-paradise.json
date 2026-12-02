@@ -1,7 +1,20 @@
 {
  "slug": "bee-paradise",
  "name": "Bee Paradise",
- "codes": [],
- "updated": "2026-11-29T06:50:25.807Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "bugsfixed",
+   "reward": "50 Tickets"
+  },
+  {
+   "code": "release",
+   "reward": "2,500 Honey"
+  }
+ ],
+ "updated": "2026-12-02T01:58:00.925Z",
  "source": "https://robloxden.com/game-codes/bee-paradise"
 }

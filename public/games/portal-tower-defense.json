@@ -5,8 +5,36 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "THANKSGIVING2",
+   "reward": "1 Pilgrim Crate"
+  },
+  {
+   "code": "THANKSGIVING",
+   "reward": "1 Turkey Crate"
+  },
+  {
+   "code": "900CCU",
+   "reward": "1 Coin Boost"
+  },
+  {
+   "code": "Endless",
+   "reward": "500 Coins"
+  },
+  {
+   "code": "SORRY",
+   "reward": "1 Turkey Boost"
+  },
+  {
+   "code": "200KVISITS",
+   "reward": "1 Luck Boost"
+  },
+  {
+   "code": "100KVISITS",
+   "reward": "1 Coin Boost"
   }
  ],
- "updated": "2026-11-29T06:48:17.305Z",
+ "updated": "2026-12-02T01:55:40.580Z",
  "source": "https://robloxden.com/game-codes/portal-tower-defense"
 }

@@ -1,7 +1,64 @@
 {
  "slug": "artificial-warfare",
  "name": "Artificial Warfare",
- "codes": [],
- "updated": "2026-11-29T06:49:03.341Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "ItsBeenTooLong",
+   "reward": "rewards"
+  },
+  {
+   "code": "sorryimlatehaha",
+   "reward": "Freebies"
+  },
+  {
+   "code": "powersTWOWOOHOO",
+   "reward": "3 Spins"
+  },
+  {
+   "code": "sorryforshutdowns",
+   "reward": "5 Spins"
+  },
+  {
+   "code": "sorryaboutreinforcements",
+   "reward": "1 Max NPCs and 2 Spins"
+  },
+  {
+   "code": "inthemoment",
+   "reward": "1 NPC slot and 2 Spins"
+  },
+  {
+   "code": "timestwoevent",
+   "reward": "5 Spins"
+  },
+  {
+   "code": "ripsplitandreflective",
+   "reward": "20 Spins"
+  },
+  {
+   "code": "qualityoflife2",
+   "reward": "2 Max NPCs And Spins"
+  },
+  {
+   "code": "tenaccessoriesupdate",
+   "reward": "3 Spins"
+  },
+  {
+   "code": "deadgamehaha",
+   "reward": "8 Spins"
+  },
+  {
+   "code": "sorryaboutreinforcemens",
+   "reward": "1 Max NPCs And 2 Spins"
+  },
+  {
+   "code": "yourlongawaitedwonderfulcode",
+   "reward": "100 Spins"
+  }
+ ],
+ "updated": "2026-12-02T01:56:30.458Z",
  "source": "https://robloxden.com/game-codes/artificial-warfare"
 }

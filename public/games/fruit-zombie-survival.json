@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "LastNight",
+   "reward": "150 Paws"
+  },
+  {
+   "code": "EniesLobby",
+   "reward": "80 Paws"
+  },
+  {
    "code": "CP9Down",
    "reward": "80 Paws"
   },
@@ -83,6 +91,6 @@
    "reward": "1 Artifact Crate Roll with x2 Luck"
   }
  ],
- "updated": "2026-11-29T20:14:01.121Z",
+ "updated": "2026-12-02T02:00:01.057Z",
  "source": "https://robloxden.com/game-codes/fruit-zombie-survival"
 }

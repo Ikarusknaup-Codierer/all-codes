@@ -1,7 +1,24 @@
 {
  "slug": "break-brainrot-bones",
  "name": "Break Brainrot Bones",
- "codes": [],
- "updated": "2026-11-29T06:50:46.358Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "UPD1",
+   "reward": "500 Coins"
+  },
+  {
+   "code": "BRAINROT",
+   "reward": "700 Coins"
+  },
+  {
+   "code": "LIKES",
+   "reward": "1,000 Coins"
+  }
+ ],
+ "updated": "2026-12-02T01:58:22.625Z",
  "source": "https://robloxden.com/game-codes/break-brainrot-bones"
 }

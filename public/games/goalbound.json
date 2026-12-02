@@ -91,10 +91,6 @@
    "reward": "5 Ego Lucky Spins"
   },
   {
-   "code": "SRYFORBUGS",
-   "reward": "10 Style Spins and 2 Ego Lucky Spins"
-  },
-  {
    "code": "RELEASE",
    "reward": "5 Style Spins and 3 Ego Lucky Spins"
   },
@@ -103,14 +99,14 @@
    "reward": "5 Style Spins and 3 Ego Lucky Spins"
   },
   {
-   "code": "YUKIMIYA",
-   "reward": "Lucky Spins"
+   "code": "PLAYTEST",
+   "reward": "1000 Yen"
   },
   {
-   "code": "IFOLLOWATLAS",
+   "code": "IFOLLOWSTALKA",
    "reward": "1 Lucky Spin"
   }
  ],
- "updated": "2026-11-29T06:48:56.203Z",
+ "updated": "2026-12-02T01:56:22.673Z",
  "source": "https://robloxden.com/game-codes/goalbound"
 }

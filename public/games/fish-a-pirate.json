@@ -5,8 +5,36 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "LAUNCH",
+   "reward": "2 Luck Potions III , a Cash Potion III , 5 Trait Tokens , and a Legend"
+  },
+  {
+   "code": "LIKES100",
+   "reward": "a Luck Potion II , 3 Luck Potions III , 2 Cash Potions III , 5 Grade T"
+  },
+  {
+   "code": "GRANDTREASURE",
+   "reward": "a Luck Potion V , a Cash Potion V , and a Legendary Spin"
+  },
+  {
+   "code": "LIKES250",
+   "reward": "2 Luck Potions II , 3 Luck Potions III , 3 Cash Potions III , 2 Chest "
+  },
+  {
+   "code": "CHESTSPEED",
+   "reward": "2 Chest Speed Potions II and 2 Chest Speed Potions III"
+  },
+  {
+   "code": "500MEMBERS",
+   "reward": "a x999 Luck Spin"
+  },
+  {
+   "code": "WELCOME",
+   "reward": "2 Luck Potions II and 4 Grade Tokens"
   }
  ],
- "updated": "2026-11-29T06:46:42.503Z",
+ "updated": "2026-12-02T01:53:56.733Z",
  "source": "https://robloxden.com/game-codes/fish-a-pirate"
 }

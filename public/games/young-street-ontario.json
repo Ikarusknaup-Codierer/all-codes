@@ -7,7 +7,7 @@
    "reward": "Description"
   },
   {
-   "code": "130klikes",
+   "code": "140klikes",
    "reward": "30,000 Cash"
   },
   {
@@ -17,8 +17,12 @@
   {
    "code": "TRAIN",
    "reward": "15,000 Cash"
+  },
+  {
+   "code": "wheels",
+   "reward": "40,000 Cash"
   }
  ],
- "updated": "2026-11-29T06:46:50.463Z",
+ "updated": "2026-12-02T01:54:04.946Z",
  "source": "https://robloxden.com/game-codes/young-street-ontario"
 }

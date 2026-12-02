@@ -5,8 +5,24 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "800CCU",
+   "reward": "2x Cash Potion and 2x All Stats"
+  },
+  {
+   "code": "POTIONLOVER",
+   "reward": "1 of Every Potion"
+  },
+  {
+   "code": "CHESTKEYS",
+   "reward": "5 Chest Keys"
+  },
+  {
+   "code": "DIGDEEP",
+   "reward": "Permanent x1.2 Rune Luck and Permanent x1.2 Roll Luck"
   }
  ],
- "updated": "2026-11-29T06:46:41.942Z",
+ "updated": "2026-12-02T01:53:56.116Z",
  "source": "https://robloxden.com/game-codes/dungeon-incremental"
 }

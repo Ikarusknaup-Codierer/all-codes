@@ -11,10 +11,6 @@
    "reward": "the Posha Diamond Car"
   },
   {
-   "code": "THANKYOU",
-   "reward": "Reward"
-  },
-  {
    "code": "GROWFAST",
    "reward": "An Exclusive Car Skin"
   },
@@ -25,8 +21,12 @@
   {
    "code": "STARTYOURENGINE",
    "reward": "1,000 Coins And A Nitro Boost"
+  },
+  {
+   "code": "SPEEDYUPGRADE",
+   "reward": "A Free Engine Upgrade"
   }
  ],
- "updated": "2026-11-29T20:15:03.698Z",
+ "updated": "2026-12-02T02:01:04.765Z",
  "source": "https://robloxden.com/game-codes/grow-a-car"
 }

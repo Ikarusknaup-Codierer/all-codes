@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "BOUNTYUPDATE",
+   "reward": "15,000 Barrier Tokens , 100 Admin Coins , 2 Spins , a 41 luck Block , "
+  },
+  {
+   "code": "1POINT5MILLFAVS",
+   "reward": "50,000 Barrier Tokens , 300 Admin Coins , 3 Spins , 3 41 luck Block , "
+  },
+  {
+   "code": "GIVEMEBUFFSUPDATE",
+   "reward": "50,000 Barrier Tokens , 300 Admin Coins , 3 Spins , 3 41 luck Block , "
+  },
+  {
    "code": "3NEWZONES",
    "reward": "50 Admin Coins and a Galaxy Cappuccino Assassino"
   },
@@ -91,6 +103,6 @@
    "reward": "1M Money , 1M Fall Speed , 30k Barrier Tokens , 100 Admin Coins , 5 Sp"
   }
  ],
- "updated": "2026-11-29T20:12:59.529Z",
+ "updated": "2026-12-02T01:58:56.741Z",
  "source": "https://robloxden.com/game-codes/fall-for-brainrots"
 }

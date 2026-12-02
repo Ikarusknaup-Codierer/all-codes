@@ -1,7 +1,32 @@
 {
  "slug": "supermarket-simulator",
  "name": "Supermarket Simulator",
- "codes": [],
- "updated": "2026-11-29T06:50:16.434Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Excellence",
+   "reward": "1,500 Cash"
+  },
+  {
+   "code": "Outstanding",
+   "reward": "1,400 Cash"
+  },
+  {
+   "code": "Favorites200k",
+   "reward": "2,000 Cash"
+  },
+  {
+   "code": "Awesome25k",
+   "reward": "5 Minutes Of Customer Speed Boost"
+  },
+  {
+   "code": "Amazing",
+   "reward": "Free Rewards"
+  }
+ ],
+ "updated": "2026-12-02T01:57:50.098Z",
  "source": "https://robloxden.com/game-codes/supermarket-simulator"
 }

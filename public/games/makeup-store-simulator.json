@@ -1,7 +1,32 @@
 {
  "slug": "makeup-store-simulator",
  "name": "Makeup Store Simulator",
- "codes": [],
- "updated": "2026-11-29T06:50:07.444Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BRUSH2025",
+   "reward": "$1,400 Cash"
+  },
+  {
+   "code": "MASCARA25",
+   "reward": "1,200 Cash"
+  },
+  {
+   "code": "STYLEIT",
+   "reward": "1,100 Cash"
+  },
+  {
+   "code": "BEAUTY2025",
+   "reward": "1,000 Cash"
+  },
+  {
+   "code": "LIPSTICK2025",
+   "reward": "Rewards"
+  }
+ ],
+ "updated": "2026-12-02T01:57:40.588Z",
  "source": "https://robloxden.com/game-codes/makeup-store-simulator"
 }

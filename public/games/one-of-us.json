@@ -1,7 +1,32 @@
 {
  "slug": "one-of-us",
  "name": "One of Us",
- "codes": [],
- "updated": "2026-11-29T06:50:01.716Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "22KLIKES",
+   "reward": "650 Coins"
+  },
+  {
+   "code": "8KLIKES",
+   "reward": ""
+  },
+  {
+   "code": "6KLIKES",
+   "reward": ""
+  },
+  {
+   "code": "40KLIKES",
+   "reward": "400 Coins"
+  },
+  {
+   "code": "15KLIKES",
+   "reward": "575 Coins"
+  }
+ ],
+ "updated": "2026-12-02T01:57:34.320Z",
  "source": "https://robloxden.com/game-codes/one-of-us"
 }

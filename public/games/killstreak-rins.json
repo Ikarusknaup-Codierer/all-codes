@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "40MVISITS",
+   "reward": "a Random Case"
+  },
+  {
+   "code": "50KLIKES",
+   "reward": "2,500 Kill Coins"
+  },
+  {
+   "code": "Season2",
+   "reward": "3 Random Cases"
+  },
+  {
    "code": "35MVISITS",
    "reward": "a 1x Blacksite Crate"
   },
@@ -67,6 +79,6 @@
    "reward": "200 Shards and 2 Cases . You must have the Content Creator Role to use"
   }
  ],
- "updated": "2026-11-29T06:46:26.018Z",
+ "updated": "2026-12-02T01:53:38.733Z",
  "source": "https://robloxden.com/game-codes/killstreak-rins"
 }

@@ -1,7 +1,36 @@
 {
  "slug": "risky-haul",
  "name": "Risky Haul",
- "codes": [],
- "updated": "2026-11-29T06:50:32.675Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "15MIL",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "READYFORUPDATE",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "RISKYHAUL2025",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "10TOKENS",
+   "reward": "10 Stud Tokens"
+  },
+  {
+   "code": "RISKYHAUL",
+   "reward": "500 Stud Bucks"
+  },
+  {
+   "code": "10MILVISITS",
+   "reward": "800 Stud Bucks"
+  }
+ ],
+ "updated": "2026-12-02T01:58:08.103Z",
  "source": "https://robloxden.com/game-codes/risky-haul"
 }

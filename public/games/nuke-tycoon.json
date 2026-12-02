@@ -1,7 +1,32 @@
 {
  "slug": "nuke-tycoon",
  "name": "Nuke Tycoon",
- "codes": [],
- "updated": "2026-11-29T06:50:33.162Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "A10",
+   "reward": "Gems"
+  },
+  {
+   "code": "30kLikes",
+   "reward": "Gems"
+  },
+  {
+   "code": "David_NCO",
+   "reward": "30 Gems"
+  },
+  {
+   "code": "BGS",
+   "reward": "65 Gems"
+  },
+  {
+   "code": "MrCartoony",
+   "reward": "50 Gems"
+  }
+ ],
+ "updated": "2026-12-02T01:58:08.718Z",
  "source": "https://robloxden.com/game-codes/nuke-tycoon"
 }

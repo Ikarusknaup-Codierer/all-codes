@@ -11,10 +11,6 @@
    "reward": "30,000 Cash"
   },
   {
-   "code": "turtle",
-   "reward": "a Rare Egg"
-  },
-  {
    "code": "weather",
    "reward": "1,000 Starlight"
   },
@@ -25,8 +21,12 @@
   {
    "code": "10kccu",
    "reward": "1 Lucky Totem"
+  },
+  {
+   "code": "scalescalescale",
+   "reward": "2 Luck II Potions"
   }
  ],
- "updated": "2026-11-29T06:45:12.966Z",
+ "updated": "2026-12-02T01:52:21.843Z",
  "source": "https://robloxden.com/game-codes/scale-slimy-fish"
 }

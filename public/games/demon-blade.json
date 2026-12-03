@@ -1,7 +1,32 @@
 {
  "slug": "demon-blade",
  "name": "Demon Blade",
- "codes": [],
- "updated": "2026-11-29T20:25:44.451Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "DEMONBLADE500",
+   "reward": "10 Race Spins And 100k Cash"
+  },
+  {
+   "code": "DEMONBLADE300",
+   "reward": "5 Clan Spins And 100k Cash"
+  },
+  {
+   "code": "DEMONBLADE",
+   "reward": "5 Race Spins and 3 Stat Refunds"
+  },
+  {
+   "code": "FLOWERREWORK",
+   "reward": "10 Race Spins , 5 Epic Eggs , 1 Mythical Egg , 100,000 Money , and Dou"
+  },
+  {
+   "code": "FLOWER",
+   "reward": "1 Stat Refund and 2x Exp (30 minutes)"
+  }
+ ],
+ "updated": "2026-12-03T06:53:19.975Z",
  "source": "https://robloxden.com/game-codes/demon-blade"
 }

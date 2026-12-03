@@ -1,7 +1,32 @@
 {
  "slug": "bank-tycoon",
  "name": "Bank Tycoon",
- "codes": [],
- "updated": "2026-11-29T20:26:22.428Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BANK",
+   "reward": "Free Cash"
+  },
+  {
+   "code": "VERSION3",
+   "reward": "Free Cash"
+  },
+  {
+   "code": "MONEY30",
+   "reward": "900 Cash"
+  },
+  {
+   "code": "PRINT70",
+   "reward": "2,000 Cash"
+  },
+  {
+   "code": "BANKING10",
+   "reward": "1,700 Cash"
+  }
+ ],
+ "updated": "2026-12-03T06:54:01.028Z",
  "source": "https://robloxden.com/game-codes/bank-tycoon"
 }

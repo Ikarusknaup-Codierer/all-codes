@@ -1,7 +1,16 @@
 {
  "slug": "battlegrounds-fps",
  "name": "Battlegrounds FPS",
- "codes": [],
- "updated": "2026-11-29T20:26:22.949Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "DEVFORUM",
+   "reward": "Forum Pin Weapon Charm"
+  }
+ ],
+ "updated": "2026-12-03T06:54:01.561Z",
  "source": "https://robloxden.com/game-codes/battlegrounds-fps"
 }

@@ -1,7 +1,36 @@
 {
  "slug": "shoot-for-eggs",
  "name": "Shoot For Eggs",
- "codes": [],
- "updated": "2026-11-29T20:26:09.153Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BOOM28",
+   "reward": "500 Cash"
+  },
+  {
+   "code": "LUCKY45",
+   "reward": "1 Wheel Spin"
+  },
+  {
+   "code": "RAINBOW86",
+   "reward": "900 Cash"
+  },
+  {
+   "code": "BLAST19",
+   "reward": "a Wheel Spin"
+  },
+  {
+   "code": "BLAST36",
+   "reward": "Double Luck (5 Minutes)"
+  },
+  {
+   "code": "CRACK57",
+   "reward": "2x Luck (5 Mins)"
+  }
+ ],
+ "updated": "2026-12-03T06:53:44.848Z",
  "source": "https://robloxden.com/game-codes/shoot-for-eggs"
 }

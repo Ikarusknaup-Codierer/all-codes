@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "turkeyfeast",
+   "reward": "a 3x Stat Boosts (3 Days)"
+  },
+  {
    "code": "iloveturkeys",
    "reward": "All Stat Boost (3 days)"
   },
@@ -515,6 +519,6 @@
    "reward": "Free Spin"
   }
  ],
- "updated": "2026-11-29T20:20:24.638Z",
+ "updated": "2026-12-03T06:48:03.880Z",
  "source": "https://robloxden.com/game-codes/arm-wrestle-simulator"
 }

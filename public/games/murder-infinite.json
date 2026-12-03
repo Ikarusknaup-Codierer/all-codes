@@ -1,7 +1,20 @@
 {
  "slug": "murder-infinite",
  "name": "Murder Infinite",
- "codes": [],
- "updated": "2026-11-29T20:26:23.479Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SPLASH",
+   "reward": "Water Gun Skin"
+  },
+  {
+   "code": "UPD2",
+   "reward": "Tesla Gun"
+  }
+ ],
+ "updated": "2026-12-03T06:54:02.163Z",
  "source": "https://robloxden.com/game-codes/murder-infinite"
 }

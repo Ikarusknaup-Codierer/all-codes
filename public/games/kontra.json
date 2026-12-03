@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "VISITS5MIL",
+   "reward": "1,000 Copies and 85 Kredits"
+  },
+  {
    "code": "7KLIKES",
    "reward": "50 Kredits"
   },
@@ -24,7 +28,7 @@
   },
   {
    "code": "3MILVISITS",
-   "reward": "150 Kredits"
+   "reward": "75 Kredits"
   },
   {
    "code": "VISITS2POINT5MIL",
@@ -52,6 +56,14 @@
   },
   {
    "code": "800KVISITS",
+   "reward": "150 Kredits"
+  },
+  {
+   "code": "VISITS6M",
+   "reward": "75 Kredits"
+  },
+  {
+   "code": "FAVORITES60K",
    "reward": "75 Kredits"
   },
   {
@@ -61,6 +73,10 @@
   {
    "code": "8KLIKES",
    "reward": "300 Copies and 50 Kredits"
+  },
+  {
+   "code": "TANTO",
+   "reward": "the T Knife | Tanto (Limited) . Requires 1 hour and 30 minutes of play"
   },
   {
    "code": "DEATHMATCH",
@@ -75,14 +91,10 @@
    "reward": "70 Kredits"
   },
   {
-   "code": "30KFAVORITES",
-   "reward": "75 Kredits"
-  },
-  {
    "code": "2MILVISITS",
    "reward": "75 Kredits"
   }
  ],
- "updated": "2026-11-29T20:16:16.410Z",
+ "updated": "2026-12-03T06:43:55.998Z",
  "source": "https://robloxden.com/game-codes/kontra"
 }

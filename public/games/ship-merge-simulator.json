@@ -1,7 +1,24 @@
 {
  "slug": "ship-merge-simulator",
  "name": "Ship Merge Simulator",
- "codes": [],
- "updated": "2026-11-29T20:25:49.588Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Release",
+   "reward": "1,000 Coins"
+  },
+  {
+   "code": "100K",
+   "reward": "7,000 Coins"
+  },
+  {
+   "code": "500likes",
+   "reward": "Free Pet"
+  }
+ ],
+ "updated": "2026-12-03T06:53:24.842Z",
  "source": "https://robloxden.com/game-codes/ship-merge-simulator"
 }

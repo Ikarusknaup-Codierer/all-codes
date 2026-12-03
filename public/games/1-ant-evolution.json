@@ -5,8 +5,20 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "EVOLVE",
+   "reward": "1 Free Roll"
+  },
+  {
+   "code": "QUEEN",
+   "reward": "2 Free Rolls"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "500 DNA and x2 Power (15 minutes)"
   }
  ],
- "updated": "2026-11-29T20:18:55.128Z",
+ "updated": "2026-12-03T06:46:33.549Z",
  "source": "https://robloxden.com/game-codes/1-ant-evolution"
 }

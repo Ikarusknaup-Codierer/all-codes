@@ -7,6 +7,50 @@
    "reward": "Description"
   },
   {
+   "code": "WORLD3",
+   "reward": "2 Jackpot Rolls , 2 Roll Luck V , and 1 Void Jackpot II"
+  },
+  {
+   "code": "GRADEHUNTER",
+   "reward": "10 Grade Gems and 2 Roll Luck IV"
+  },
+  {
+   "code": "LEGACYLUCK",
+   "reward": "1 Jackpot Roll , 2 Roll Luck V , and 2 Roll Speed IV"
+  },
+  {
+   "code": "SUNSETMETRO",
+   "reward": "1 Void Jackpot II , 2 Gear Keys , 1 Locacaca Fruit , and 3 Grade Gems"
+  },
+  {
+   "code": "INDEX",
+   "reward": "1 Jackpot Roll , 10 Trait Rerolls , and 2 Cash V"
+  },
+  {
+   "code": "UPDATE5",
+   "reward": "1 Jackpot Roll , 3 Roll Luck IV , 3 Grade Gems , and 3 Spins"
+  },
+  {
+   "code": "BIZARRE",
+   "reward": "2 Jackpot Rolls , 2 Roll Luck V Potions , and 1 Void Jackpot Roll I"
+  },
+  {
+   "code": "OVERHEAVEN",
+   "reward": "1 Jackpot Roll , 3 Roll Luck IV Potions , 5 Trait Rerolls , and 5 Grad"
+  },
+  {
+   "code": "WORLD2",
+   "reward": "1 Locacaca Fruit , 1 Void Jackpot Roll I , and 2 Gear Keys"
+  },
+  {
+   "code": "TALENTS",
+   "reward": "2 Cash IV Potions , 1 Jackpot Roll , 2 Roll Speed IV Potions , and 1 T"
+  },
+  {
+   "code": "GUILDS",
+   "reward": "2 Roll Luck IV Potions , 1 Reset Token , and 2 Cash IV Potions"
+  },
+  {
    "code": "GEARS",
    "reward": "2 Roll Luck III Potions, 2 Gear Keys and 3 Grade Gems"
   },
@@ -23,6 +67,10 @@
    "reward": "2 Jackpot Rolls, 2 Cash IV Potions and 2 Roll Luck IV Potions"
   },
   {
+   "code": "10KVISITS",
+   "reward": "2 Roll Luck III, 1 Jackpot Roll and 3 Cash III Potions"
+  },
+  {
    "code": "EQUIPMENT",
    "reward": "2 Roll Luck III, 1 Jackpot Roll and 3 Cash III Potions"
   },
@@ -35,14 +83,10 @@
    "reward": "2 Roll Luck III, 5 Trait Rerolls and 1 Jackpot Rolls"
   },
   {
-   "code": "10KVISITS",
-   "reward": "2 Roll Luck III, 1 Jackpot Roll and 3 Cash III Potions"
-  },
-  {
    "code": "SOAPEFFECT",
    "reward": "2 Roll Luck III Potions, 10 Trait Rerolls and 2 Jackpot Rolls"
   }
  ],
- "updated": "2026-11-29T20:21:44.795Z",
+ "updated": "2026-12-03T06:49:24.356Z",
  "source": "https://robloxden.com/game-codes/stand-dice"
 }

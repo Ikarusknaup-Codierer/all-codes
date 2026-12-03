@@ -1,7 +1,36 @@
 {
  "slug": "boys-vs-girls",
  "name": "BOYS VS GIRLS",
- "codes": [],
- "updated": "2026-11-29T20:26:19.673Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Boys",
+   "reward": "1,200 Coins"
+  },
+  {
+   "code": "Girls",
+   "reward": "1,200 Coins"
+  },
+  {
+   "code": "WEARESORRY",
+   "reward": "2,000 Coins"
+  },
+  {
+   "code": "33K",
+   "reward": "9,000 Coins"
+  },
+  {
+   "code": "Liam",
+   "reward": "15,000 Coins"
+  },
+  {
+   "code": "15K",
+   "reward": "1,200 Coins"
+  }
+ ],
+ "updated": "2026-12-03T06:53:57.958Z",
  "source": "https://robloxden.com/game-codes/boys-vs-girls"
 }

@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "frozenminerals",
+   "reward": "x2 Minerals (15 minutes)"
+  },
+  {
+   "code": "ProtonTree",
+   "reward": "a x2 Protons Boost (5 Minutes)"
+  },
+  {
+   "code": "YetiLuck",
+   "reward": "a x3 Luck Boost (5 Minutes)"
+  },
+  {
    "code": "UpdateMatter",
    "reward": "x2 Matter (10 mins)"
   },
@@ -47,6 +59,6 @@
    "reward": "x2 Protons (10 mins)"
   }
  ],
- "updated": "2026-11-29T20:18:02.767Z",
+ "updated": "2026-12-03T06:45:42.400Z",
  "source": "https://robloxden.com/game-codes/atomic-incremental"
 }

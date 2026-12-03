@@ -1,7 +1,24 @@
 {
  "slug": "urban-reload",
  "name": "Urban Reload",
- "codes": [],
- "updated": "2026-11-29T20:26:00.526Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SEASON1",
+   "reward": "300K Cash"
+  },
+  {
+   "code": "DATA",
+   "reward": "100K Cash"
+  },
+  {
+   "code": "SORRYFORLATE",
+   "reward": "100K Cash"
+  }
+ ],
+ "updated": "2026-12-03T06:53:36.238Z",
  "source": "https://robloxden.com/game-codes/urban-reload"
 }

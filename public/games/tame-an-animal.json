@@ -7,6 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "SMALLDELAY",
+   "reward": "50 Spirit Shards and 2 of Each Potion"
+  },
+  {
+   "code": "DESERTMAP",
+   "reward": "25 Spirit Shards"
+  },
+  {
+   "code": "WEAPONCHANGE",
+   "reward": "25 Spirit Shards and 5 Weapon Potions"
+  },
+  {
+   "code": "GUILDS",
+   "reward": "5K Gems, 25 Spirit Shards and 2 of Each Potion"
+  },
+  {
    "code": "LEVEL500",
    "reward": "3 XP Potions"
   },
@@ -27,6 +43,6 @@
    "reward": "3 of Each Potion"
   }
  ],
- "updated": "2026-11-29T20:21:51.325Z",
+ "updated": "2026-12-03T06:49:30.613Z",
  "source": "https://robloxden.com/game-codes/tame-an-animal"
 }

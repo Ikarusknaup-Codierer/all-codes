@@ -1,7 +1,32 @@
 {
  "slug": "drive-it",
  "name": "Drive It!",
- "codes": [],
- "updated": "2026-11-29T20:25:35.484Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SAFEDRIVING",
+   "reward": "Freebies"
+  },
+  {
+   "code": "Welcome",
+   "reward": "100 Coins"
+  },
+  {
+   "code": "CHRISTMASDRIVE2025",
+   "reward": "100 Stars , 2 Revives , 2 Mines , and 2 Free Spins"
+  },
+  {
+   "code": "Easter",
+   "reward": "Seasonal Bonus Rewards"
+  },
+  {
+   "code": "PATRICK",
+   "reward": "Freebies"
+  }
+ ],
+ "updated": "2026-12-03T06:53:10.983Z",
  "source": "https://robloxden.com/game-codes/drive-it"
 }

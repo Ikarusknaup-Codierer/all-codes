@@ -1,7 +1,32 @@
 {
  "slug": "project-smash",
  "name": "Project Smash",
- "codes": [],
- "updated": "2026-11-29T20:26:07.969Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "HappyHalloween",
+   "reward": "1,000 Cash"
+  },
+  {
+   "code": "200KLikes",
+   "reward": "1,500 Cash"
+  },
+  {
+   "code": "anniversary",
+   "reward": "1,500 Cash"
+  },
+  {
+   "code": "SKETCH",
+   "reward": "600 Cash"
+  },
+  {
+   "code": "WELLWORKS",
+   "reward": "1,500 Cash"
+  }
+ ],
+ "updated": "2026-12-03T06:53:43.597Z",
  "source": "https://robloxden.com/game-codes/project-smash"
 }

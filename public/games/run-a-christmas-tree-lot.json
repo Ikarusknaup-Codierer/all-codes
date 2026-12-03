@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "YETI",
+   "reward": "2,000 Reputation"
+  },
+  {
+   "code": "BLITZ",
+   "reward": "$30,000"
+  },
+  {
    "code": "NICELIST",
    "reward": "2x Reputation for 10 Minutes"
   },
@@ -35,6 +43,6 @@
    "reward": "2x Cash for 30 Minutes"
   }
  ],
- "updated": "2026-11-29T20:25:56.339Z",
+ "updated": "2026-12-03T06:53:31.757Z",
  "source": "https://robloxden.com/game-codes/run-a-christmas-tree-lot"
 }

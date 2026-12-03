@@ -1,7 +1,56 @@
 {
  "slug": "hooked",
  "name": "Hooked!",
- "codes": [],
- "updated": "2026-11-29T20:26:17.055Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "TRAITFORGING",
+   "reward": "5 Forge Stones"
+  },
+  {
+   "code": "HOOKED7KLIKES",
+   "reward": "500 Gold and 10 Skill Shards"
+  },
+  {
+   "code": "HOOKED4KLIKES",
+   "reward": "400 Gold"
+  },
+  {
+   "code": "HOOKED3KLIKES",
+   "reward": "300 Gold"
+  },
+  {
+   "code": "MASTEROFSKILLS",
+   "reward": "50 Skill Shards"
+  },
+  {
+   "code": "HOOKED2KLIKES",
+   "reward": "300 Gold"
+  },
+  {
+   "code": "HOOKED",
+   "reward": "500 Gold"
+  },
+  {
+   "code": "HOOKED1KLIKES",
+   "reward": "300 Gold"
+  },
+  {
+   "code": "JOINHOOKEDDC",
+   "reward": "500 Gold"
+  },
+  {
+   "code": "HOOKRUSH",
+   "reward": "500 Event Currency"
+  },
+  {
+   "code": "PROSKILLS",
+   "reward": "50 Skill Shards"
+  }
+ ],
+ "updated": "2026-12-03T06:53:54.927Z",
  "source": "https://robloxden.com/game-codes/hooked"
 }

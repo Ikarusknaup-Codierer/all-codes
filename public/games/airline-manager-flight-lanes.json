@@ -43,6 +43,10 @@
    "reward": "10 Butter Bars"
   },
   {
+   "code": "CASE",
+   "reward": "a Large Suitcase"
+  },
+  {
    "code": "BELUGA",
    "reward": "the Airbus Beluga and 500,000 Cash"
   },
@@ -51,6 +55,6 @@
    "reward": "the Canadaair CL-415"
   }
  ],
- "updated": "2026-11-29T20:20:30.781Z",
+ "updated": "2026-12-03T06:48:10.004Z",
  "source": "https://robloxden.com/game-codes/airline-manager-flight-lanes"
 }

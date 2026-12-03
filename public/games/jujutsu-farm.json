@@ -7,10 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "CURSED",
+   "reward": "5 Weapon Rolls , 2 Luck Potions , 30 Trait Fingers , and 1 Honored One"
+  },
+  {
+   "code": "WELCOME",
+   "reward": "500 Cash"
+  },
+  {
+   "code": "LUCKY",
+   "reward": "75,000 Cash , 5 Spin Tokens , and 30 Ranking Fingers"
+  },
+  {
    "code": "DOMAIN",
    "reward": "25M Cash, 1 Cash Potion and 1 Luck Potion"
   }
  ],
- "updated": "2026-11-29T20:21:45.422Z",
+ "updated": "2026-12-03T06:49:24.932Z",
  "source": "https://robloxden.com/game-codes/jujutsu-farm"
 }

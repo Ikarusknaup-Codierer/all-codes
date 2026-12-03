@@ -7,10 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "HEADLINE",
+   "reward": "35 Gems and 25,000 Cash"
+  },
+  {
+   "code": "SURVIVALSHOW",
+   "reward": "35 Gems and 25,000 Cash"
+  },
+  {
+   "code": "SORRY",
+   "reward": "60 Gems"
+  },
+  {
    "code": "BESTGAME",
    "reward": "40K Coins and 50 Gems"
   }
  ],
- "updated": "2026-11-29T20:21:48.968Z",
+ "updated": "2026-12-03T06:49:28.316Z",
  "source": "https://robloxden.com/game-codes/build-your-own-idol-group"
 }

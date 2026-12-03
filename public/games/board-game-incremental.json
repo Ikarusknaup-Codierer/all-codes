@@ -9,8 +9,16 @@
   {
    "code": "RELEASE",
    "reward": "100 Gems , 100 Vouchers , and an Inferno Capsule"
+  },
+  {
+   "code": "DOOMKEY",
+   "reward": "20 Crowns and a Doom Key"
+  },
+  {
+   "code": "SORRYFORDELAY",
+   "reward": "25 Crowns and a Time Skip (15 Minutes)"
   }
  ],
- "updated": "2026-11-29T20:22:02.500Z",
+ "updated": "2026-12-03T06:49:41.569Z",
  "source": "https://robloxden.com/game-codes/board-game-incremental"
 }

@@ -1,7 +1,24 @@
 {
  "slug": "shred-the-cash",
  "name": "Shred The Cash",
- "codes": [],
- "updated": "2026-11-29T20:25:57.343Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "25 Gems"
+  },
+  {
+   "code": "VAULT",
+   "reward": "30 Gems"
+  },
+  {
+   "code": "Shred",
+   "reward": "50 Gems"
+  }
+ ],
+ "updated": "2026-12-03T06:53:32.847Z",
  "source": "https://robloxden.com/game-codes/shred-the-cash"
 }

@@ -1,7 +1,32 @@
 {
  "slug": "vacuum-eating-simulator",
  "name": "Vacuum Eating Simulator",
- "codes": [],
- "updated": "2026-11-29T20:26:15.506Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BOOST",
+   "reward": "10,000 Size"
+  },
+  {
+   "code": "POPCORN",
+   "reward": "8,000 Size"
+  },
+  {
+   "code": "SAFE",
+   "reward": "10,000 Size"
+  },
+  {
+   "code": "LOLLIPOP",
+   "reward": "10,000 Size"
+  },
+  {
+   "code": "CEREAL",
+   "reward": "10,000 Size"
+  }
+ ],
+ "updated": "2026-12-03T06:53:52.936Z",
  "source": "https://robloxden.com/game-codes/vacuum-eating-simulator"
 }

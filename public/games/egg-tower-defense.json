@@ -11,22 +11,22 @@
    "reward": "100 Coins and a 2 Coin Boost"
   },
   {
-   "code": "Candy",
-   "reward": "2 Luck Boost and 25 Candy Corn"
+   "code": "MoreCandy",
+   "reward": "30 Candy and 2 Coin Boost"
   },
   {
    "code": "Beach",
    "reward": "2 Luck Boost and 3 Coin Boost"
   },
   {
-   "code": "2kLikes",
-   "reward": "2 Trait Rerolls"
+   "code": "Release",
+   "reward": "Rewards"
   },
   {
-   "code": "Release",
+   "code": "100Likes",
    "reward": "Rewards"
   }
  ],
- "updated": "2026-11-29T20:21:58.848Z",
+ "updated": "2026-12-03T06:49:38.017Z",
  "source": "https://robloxden.com/game-codes/egg-tower-defense"
 }

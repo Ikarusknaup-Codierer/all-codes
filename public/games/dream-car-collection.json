@@ -7,18 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "KingComing",
-   "reward": "a reward"
-  },
-  {
-   "code": "IMDEAD",
-   "reward": "1,000 Skulls"
-  },
-  {
-   "code": "TRICKORTREAT",
-   "reward": "10 Trick or Treats"
-  },
-  {
    "code": "100XHATCH",
    "reward": "100x Hatch Speed for 1 hour"
   },
@@ -39,8 +27,12 @@
    "reward": "3,000 Gems"
   },
   {
-   "code": "LARPLARPSAHUR",
-   "reward": "100,000 Gems and 10 Hypercar Packs"
+   "code": "LASTSPIN",
+   "reward": "1 Automatic Spin"
+  },
+  {
+   "code": "FINALHALLOWEEN",
+   "reward": "1 Halloween Pack"
   },
   {
    "code": "VICECITY",
@@ -55,8 +47,36 @@
    "reward": "Instant Max Crate Growth (1 Hour)"
   },
   {
+   "code": "SKULLGRIND",
+   "reward": "a Skull King Potion"
+  },
+  {
+   "code": "GRAVESHIFT",
+   "reward": "a Spin"
+  },
+  {
+   "code": "CROWNDOWN",
+   "reward": "rewards"
+  },
+  {
+   "code": "CRATERUSH",
+   "reward": "rewards"
+  },
+  {
    "code": "DreamRaceCar",
    "reward": "1 Automatic Spin"
+  },
+  {
+   "code": "KingComing",
+   "reward": "a reward"
+  },
+  {
+   "code": "IMDEAD",
+   "reward": "1,000 Skulls"
+  },
+  {
+   "code": "TRICKORTREAT",
+   "reward": "10 Trick or Treats"
   },
   {
    "code": "INSTAGROW01",
@@ -71,6 +91,6 @@
    "reward": "3,000 Gems"
   }
  ],
- "updated": "2026-11-29T20:16:00.009Z",
+ "updated": "2026-12-03T06:43:38.723Z",
  "source": "https://robloxden.com/game-codes/dream-car-collection"
 }

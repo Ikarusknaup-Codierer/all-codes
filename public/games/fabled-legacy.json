@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "FORMLESS",
+   "reward": "100 Gems"
+  },
+  {
    "code": "NIGHTMARES",
    "reward": "15 Minutes of Each Boost"
   },
@@ -79,6 +83,6 @@
    "reward": "100 Gems"
   }
  ],
- "updated": "2026-11-29T20:25:05.057Z",
+ "updated": "2026-12-03T06:52:40.099Z",
  "source": "https://robloxden.com/game-codes/fabled-legacy"
 }

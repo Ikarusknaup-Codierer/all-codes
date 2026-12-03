@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "WEEKEND",
+   "reward": "500 Cash"
+  },
+  {
    "code": "GAMEMODES",
    "reward": "rewards"
   },
@@ -19,6 +23,6 @@
    "reward": "400 Cash"
   }
  ],
- "updated": "2026-11-29T20:19:16.857Z",
+ "updated": "2026-12-03T06:46:55.175Z",
  "source": "https://robloxden.com/game-codes/hit-home-runs-into-space"
 }

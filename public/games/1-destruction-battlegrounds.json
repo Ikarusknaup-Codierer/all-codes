@@ -1,7 +1,16 @@
 {
  "slug": "1-destruction-battlegrounds",
  "name": "+1 Destruction Battlegrounds",
- "codes": [],
- "updated": "2026-11-29T20:26:11.147Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "1 Free Pack"
+  }
+ ],
+ "updated": "2026-12-03T06:53:47.849Z",
  "source": "https://robloxden.com/game-codes/1-destruction-battlegrounds"
 }

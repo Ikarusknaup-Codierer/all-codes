@@ -7,10 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "RELEASE",
+   "reward": "This code credits your account wtih 150 Credits"
+  },
+  {
+   "code": "BUGS",
+   "reward": "This code credits your account wtih 250 Credits and 3 Rolls"
+  },
+  {
    "code": "UPDATE1",
    "reward": "This code credits your account wtih 250 Credits"
   }
  ],
- "updated": "2026-11-30T07:20:15.720Z",
+ "updated": "2026-12-03T06:56:15.730Z",
  "source": "https://robloxden.com/game-codes/unfound"
 }

@@ -31,10 +31,6 @@
    "reward": "10 Gold Leaf"
   },
   {
-   "code": "989",
-   "reward": "20 Gold Leaf and 50 Leaf"
-  },
-  {
    "code": "ilikefood",
    "reward": "1,000 Food"
   },
@@ -59,10 +55,10 @@
    "reward": "10 Sugar"
   },
   {
-   "code": "BlackFriday2025",
-   "reward": "Gold Worker Egg And 50 Gold Leaves"
+   "code": "BOOST",
+   "reward": "Reward"
   }
  ],
- "updated": "2026-11-29T20:18:58.820Z",
+ "updated": "2026-12-03T06:46:37.182Z",
  "source": "https://robloxden.com/game-codes/ants-empire"
 }

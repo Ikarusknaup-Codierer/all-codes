@@ -7,6 +7,38 @@
    "reward": "Description"
   },
   {
+   "code": "ZZZ!",
+   "reward": "30 Lucky Weapon Spins , 20 Lucky Perk Spins , and 20 Traits"
+  },
+  {
+   "code": "IronManNext!",
+   "reward": "30 Lucky Weapon Spins , 20 Lucky Perk Spins , and 20 Traits"
+  },
+  {
+   "code": "Trigger!",
+   "reward": "30 Lucky Weapon Spins , 20 Lucky Perk Spins , and 20 Traits"
+  },
+  {
+   "code": "RUPTURESHOTFIX",
+   "reward": "5M Coins , 100 Lucky Weapon Spins , 1 Tier 1 Rupture , 3 Tier 1 Cataly"
+  },
+  {
+   "code": "DevSkins!",
+   "reward": "50 Lucky Spins and 25 Traits and 50 Lucky Perk Spins"
+  },
+  {
+   "code": "SorryForBadCode",
+   "reward": "25 Lucky Weapon Spins , 25 Lucky Perk Spins , 50 Raid Tickets , 100 Tr"
+  },
+  {
+   "code": "GRANDMASTER",
+   "reward": "50 Lucky Spins of Each and 50 Traits"
+  },
+  {
+   "code": "NOGUILDNEEDED",
+   "reward": "100 Lucky Weapon Spins"
+  },
+  {
    "code": "Shadow!",
    "reward": "50 Lucky Spins of Each and 50 Traits"
   },
@@ -39,23 +71,15 @@
    "reward": "30 Lucky Weapon Spins , 20 Lucky Perk Spins , and 20 Traits"
   },
   {
-   "code": "ZZZ!",
-   "reward": "30 Lucky Weapon Spins , 20 Lucky Perk Spins , and 20 Traits"
-  },
-  {
-   "code": "IronManNext!",
-   "reward": "30 Lucky Weapon Spins , 20 Lucky Perk Spins , and 20 Traits"
-  },
-  {
-   "code": "Trigger!",
-   "reward": "30 Lucky Weapon Spins , 20 Lucky Perk Spins , and 20 Traits"
-  },
-  {
    "code": "BelowZero!",
    "reward": "50 Lucky Spins of Each and 50 Traits"
   },
   {
    "code": "MKWoW!",
+   "reward": "50 Lucky Spins of Each and 50 Traits"
+  },
+  {
+   "code": "ZZZNext!",
    "reward": "50 Lucky Spins of Each and 50 Traits"
   },
   {
@@ -69,6 +93,18 @@
   {
    "code": "MKNext!",
    "reward": "30 Lucky Weapon Spins , 20 Lucky Perk Spins , and 20 Traits"
+  },
+  {
+   "code": "HappyHalloween!",
+   "reward": "50 Lucky Spins of Each and 50 Traits"
+  },
+  {
+   "code": "HWSEvo!",
+   "reward": "50 Lucky Spins of Each and 50 Traits"
+  },
+  {
+   "code": "GhostBuffed!",
+   "reward": "50 Lucky Spins of Each and 50 Traits"
   },
   {
    "code": "MidWeekUpdate!",
@@ -95,6 +131,18 @@
    "reward": "30 Lucky Weapon Spins , 20 Lucky Perk Spins , and 20 Traits"
   },
   {
+   "code": "Oni!",
+   "reward": "50 Lucky Spins and 50 Traits"
+  },
+  {
+   "code": "WowNiceUI!",
+   "reward": "50 Lucky Spins and 50 Traits"
+  },
+  {
+   "code": "Deal!",
+   "reward": "50 Lucky Spins and 50 Traits"
+  },
+  {
    "code": "Spookye!",
    "reward": "30 Lucky Weapon Spins , 20 Lucky Perk Spins , and 20 Traits"
   },
@@ -109,46 +157,6 @@
   {
    "code": "Parasol!",
    "reward": "30 Lucky Weapon Spins , 20 Lucky Perk Spins , and 20 Traits"
-  },
-  {
-   "code": "RUPTURESHOTFIX",
-   "reward": "5M Coins , 100 Lucky Weapon Spins , 1 Tier 1 Rupture , 3 Tier 1 Cataly"
-  },
-  {
-   "code": "DevSkins!",
-   "reward": "50 Lucky Spins and 25 Traits and 50 Lucky Perk Spins"
-  },
-  {
-   "code": "SorryForBadCode",
-   "reward": "25 Lucky Weapon Spins , 25 Lucky Perk Spins , 50 Raid Tickets , 100 Tr"
-  },
-  {
-   "code": "ZZZNext!",
-   "reward": "50 Lucky Spins of Each and 50 Traits"
-  },
-  {
-   "code": "HappyHalloween!",
-   "reward": "50 Lucky Spins of Each and 50 Traits"
-  },
-  {
-   "code": "HWSEvo!",
-   "reward": "50 Lucky Spins of Each and 50 Traits"
-  },
-  {
-   "code": "GhostBuffed!",
-   "reward": "50 Lucky Spins of Each and 50 Traits"
-  },
-  {
-   "code": "Oni!",
-   "reward": "50 Lucky Spins and 50 Traits"
-  },
-  {
-   "code": "WowNiceUI!",
-   "reward": "50 Lucky Spins and 70 Traits"
-  },
-  {
-   "code": "Deal!",
-   "reward": "50 Lucky Spins and 50 Traits"
   },
   {
    "code": "CoinSurgeFixLOL!",
@@ -411,6 +419,6 @@
    "reward": "30 Lucky Weapon Spins and 30 Lucky Perk Spins"
   }
  ],
- "updated": "2026-11-29T20:23:43.974Z",
+ "updated": "2026-12-03T06:51:21.054Z",
  "source": "https://robloxden.com/game-codes/hunty-zombie"
 }

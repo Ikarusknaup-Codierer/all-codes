@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "1000",
+   "reward": "250 Rubies"
+  },
+  {
    "code": "BREAD",
    "reward": "a 1 Random Chicken"
   },
@@ -19,6 +23,6 @@
    "reward": "470K Bread"
   }
  ],
- "updated": "2026-11-29T20:21:42.986Z",
+ "updated": "2026-12-03T06:49:22.460Z",
  "source": "https://robloxden.com/game-codes/bake-a-billion-bread"
 }

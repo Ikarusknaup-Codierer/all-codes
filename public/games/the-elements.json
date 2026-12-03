@@ -7,6 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "METAL",
+   "reward": "20 Spins"
+  },
+  {
+   "code": "FINALLYDONEWITHSUBSYAY",
+   "reward": "12 Spins"
+  },
+  {
+   "code": "RANKED",
+   "reward": "1 Slot"
+  },
+  {
+   "code": "SORRYFORSHUTDOWN2",
+   "reward": "10 Spins"
+  },
+  {
+   "code": "SORRYFORSHUTDOWN3",
+   "reward": "10 Spins"
+  },
+  {
    "code": "1KLIKES",
    "reward": "1 Slot"
   },
@@ -19,6 +39,6 @@
    "reward": "20 Spins"
   }
  ],
- "updated": "2026-11-29T20:19:07.019Z",
+ "updated": "2026-12-03T06:46:45.340Z",
  "source": "https://robloxden.com/game-codes/the-elements"
 }

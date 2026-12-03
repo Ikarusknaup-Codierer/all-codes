@@ -1,7 +1,40 @@
 {
  "slug": "super-hero-race-clicker",
  "name": "Super Hero Race Clicker",
- "codes": [],
- "updated": "2026-11-29T20:26:29.366Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "release",
+   "reward": "100 Diamonds"
+  },
+  {
+   "code": "20kboost",
+   "reward": "2x Gems Boost (15 minutes)"
+  },
+  {
+   "code": "5000happy",
+   "reward": "150 Gems"
+  },
+  {
+   "code": "100likes",
+   "reward": "200 Gems"
+  },
+  {
+   "code": "big10k",
+   "reward": "3x Gems Boost (15 minutes)"
+  },
+  {
+   "code": "LUCKY",
+   "reward": "2x Luck Boost (15 minutes)"
+  },
+  {
+   "code": "freepet",
+   "reward": "Super Hero Pet"
+  }
+ ],
+ "updated": "2026-12-03T06:54:08.542Z",
  "source": "https://robloxden.com/game-codes/super-hero-race-clicker"
 }

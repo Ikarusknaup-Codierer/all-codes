@@ -11,10 +11,6 @@
    "reward": "1x Fairy Elixir IV, and 1x Butterfly Pink Rose"
   },
   {
-   "code": "HappyHoliday",
-   "reward": "1 Fire Blossom Seed and 1 Bluebell Seed"
-  },
-  {
    "code": "SweetHourEvent",
    "reward": "1 Fairy Elixir II and 1 Morning Glory Seed"
   },
@@ -23,10 +19,14 @@
    "reward": "500 Cash"
   },
   {
+   "code": "SummerEvent",
+   "reward": "4,000 Coins and Fire Blossom"
+  },
+  {
    "code": "100KLIKES",
    "reward": "the Mythic Bee"
   }
  ],
- "updated": "2026-11-29T20:24:56.048Z",
+ "updated": "2026-12-03T06:52:31.308Z",
  "source": "https://robloxden.com/game-codes/build-a-beehive"
 }

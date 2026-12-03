@@ -1,7 +1,28 @@
 {
  "slug": "undertale-multiplayer",
  "name": "UNDERTALE: Multiplayer",
- "codes": [],
- "updated": "2026-11-29T20:25:50.642Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "3MVISITS",
+   "reward": "300 Coins"
+  },
+  {
+   "code": "2MVISITS",
+   "reward": "200 Coins"
+  },
+  {
+   "code": "THANKYOU",
+   "reward": "a level"
+  },
+  {
+   "code": "1MVISITS",
+   "reward": "250 Coins"
+  }
+ ],
+ "updated": "2026-12-03T06:53:25.988Z",
  "source": "https://robloxden.com/game-codes/undertale-multiplayer"
 }

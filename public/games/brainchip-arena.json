@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "UPDATE",
+   "reward": "Free Rewards"
+  },
+  {
    "code": "koto",
    "reward": "Koto Bundle"
   },
@@ -15,6 +19,6 @@
    "reward": "10K Credits"
   }
  ],
- "updated": "2026-11-29T20:22:07.596Z",
+ "updated": "2026-12-03T06:49:46.520Z",
  "source": "https://robloxden.com/game-codes/brainchip-arena"
 }

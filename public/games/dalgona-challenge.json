@@ -1,7 +1,32 @@
 {
  "slug": "dalgona-challenge",
  "name": "DALGONA CHALLENGE",
- "codes": [],
- "updated": "2026-11-29T20:26:13.293Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "boost",
+   "reward": "500 Coins"
+  },
+  {
+   "code": "Dalgona",
+   "reward": "300 Coins"
+  },
+  {
+   "code": "hidden1",
+   "reward": "250 Coins"
+  },
+  {
+   "code": "yummy",
+   "reward": "100 Dalgona"
+  },
+  {
+   "code": "release",
+   "reward": "the Giraffe Pet"
+  }
+ ],
+ "updated": "2026-12-03T06:53:50.695Z",
  "source": "https://robloxden.com/game-codes/dalgona-challenge"
 }

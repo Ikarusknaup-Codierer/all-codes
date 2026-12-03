@@ -11,10 +11,6 @@
    "reward": "an 1,000 Silver"
   },
   {
-   "code": "MIRACLE2024",
-   "reward": ""
-  },
-  {
    "code": "SNOWBALL22",
    "reward": "100"
   },
@@ -23,10 +19,14 @@
    "reward": "300"
   },
   {
+   "code": "NORTHPOLE32",
+   "reward": "100"
+  },
+  {
    "code": "GINGERBREAD2020",
    "reward": "220 Silver"
   }
  ],
- "updated": "2026-11-29T20:15:19.921Z",
+ "updated": "2026-12-03T06:42:57.813Z",
  "source": "https://robloxden.com/game-codes/snowman-simulator"
 }

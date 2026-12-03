@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "RAIDS",
+   "reward": "an Admin Crate"
+  },
+  {
+   "code": "RAIDLUCKY",
+   "reward": "a Lucky Roll"
+  },
+  {
+   "code": "RAIDGEMS",
+   "reward": "10,000 Gems"
+  },
+  {
    "code": "COMMANDER",
    "reward": "the Frontline Crate"
   },
@@ -63,6 +75,6 @@
    "reward": "25,000 Gems"
   }
  ],
- "updated": "2026-11-29T20:18:23.452Z",
+ "updated": "2026-12-03T06:46:02.373Z",
  "source": "https://robloxden.com/game-codes/destroy-a-vault"
 }

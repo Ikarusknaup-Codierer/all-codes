@@ -11,18 +11,18 @@
    "reward": "an Elixir II Potion"
   },
   {
-   "code": "BURMALDA",
-   "reward": "Lucky Roll 300x"
-  },
-  {
    "code": "UPDATE3",
    "reward": "Luck Potion II (15 Minutes)"
   },
   {
-   "code": "RELEASE",
-   "reward": "a Wheel Spin"
+   "code": "UPDATE1",
+   "reward": "a Wheel Spin and a 1.5x Speed Boost (10 Minutes)"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "a Wheel Spin and an Epic Plate Coupon"
   }
  ],
- "updated": "2026-11-29T20:17:58.466Z",
+ "updated": "2026-12-03T06:45:38.653Z",
  "source": "https://robloxden.com/game-codes/license-plate-generator"
 }

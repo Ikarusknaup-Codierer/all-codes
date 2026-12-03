@@ -5,8 +5,20 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "SORRYSHUTDOWN",
+   "reward": "2 Skin Cases"
+  },
+  {
+   "code": "HELLO",
+   "reward": "a Rune Luck Potion , a Rune Speed Potion , and a Rune Bulk Potion"
+  },
+  {
+   "code": "MINIUPDATE",
+   "reward": "a Pickaxe Crate and 5 Wooden Chests"
   }
  ],
- "updated": "2026-11-29T20:23:57.534Z",
+ "updated": "2026-12-03T06:51:34.262Z",
  "source": "https://robloxden.com/game-codes/eternal-mining-incremental"
 }

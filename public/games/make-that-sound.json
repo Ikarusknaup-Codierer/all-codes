@@ -1,7 +1,16 @@
 {
  "slug": "make-that-sound",
  "name": "Make That Sound!",
- "codes": [],
- "updated": "2026-11-29T20:25:49.078Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "THANKYOU",
+   "reward": "150 Coins"
+  }
+ ],
+ "updated": "2026-12-03T06:53:24.322Z",
  "source": "https://robloxden.com/game-codes/make-that-sound"
 }

@@ -1,7 +1,32 @@
 {
  "slug": "bonebox-engine",
  "name": "BoneBox Engine",
- "codes": [],
- "updated": "2026-11-29T20:25:55.098Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FREE1",
+   "reward": "50 Kills"
+  },
+  {
+   "code": "FREE2",
+   "reward": "50 Kills"
+  },
+  {
+   "code": "FREE3",
+   "reward": "50 Kills"
+  },
+  {
+   "code": "FREE4",
+   "reward": "50 Kills"
+  },
+  {
+   "code": "FREE5",
+   "reward": "50 Kills"
+  }
+ ],
+ "updated": "2026-12-03T06:53:30.583Z",
  "source": "https://robloxden.com/game-codes/bonebox-engine"
 }

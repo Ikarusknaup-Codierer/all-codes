@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "WINTER",
+   "reward": "1 Cosmic Chest"
+  },
+  {
+   "code": "BATTLEPASS",
+   "reward": "1 Free Wheel Spin"
+  },
+  {
+   "code": "SEASON2",
+   "reward": "4,500 Coins and 250 Gems"
+  },
+  {
    "code": "HOTPATCH",
    "reward": "1 Cosmic Chest"
   },
@@ -63,7 +75,7 @@
    "reward": "1,750 Coins and 25 Gems"
   },
   {
-   "code": "TYFORSUPPORTING",
+   "code": "MACHINE2",
    "reward": "Rewards"
   },
   {
@@ -71,6 +83,6 @@
    "reward": "Rewards"
   }
  ],
- "updated": "2026-11-29T20:19:08.342Z",
+ "updated": "2026-12-03T06:46:46.541Z",
  "source": "https://robloxden.com/game-codes/anime-ball-battles"
 }

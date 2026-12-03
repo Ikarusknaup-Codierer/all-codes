@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "GOLDEN",
+   "reward": "500 Cash"
+  },
+  {
    "code": "HARDCORE",
    "reward": "600 Cash"
   },
@@ -63,6 +67,6 @@
    "reward": "700 Cash"
   }
  ],
- "updated": "2026-11-29T20:23:18.681Z",
+ "updated": "2026-12-03T06:50:56.022Z",
  "source": "https://robloxden.com/game-codes/anime-rails"
 }

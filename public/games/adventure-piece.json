@@ -15,10 +15,6 @@
    "reward": "$25,000 Cash"
   },
   {
-   "code": "!RACE1AP",
-   "reward": "a Race Spin"
-  },
-  {
    "code": "!XP1AP",
    "reward": "2x XP Boost (30 Minutes)"
   },
@@ -27,14 +23,14 @@
    "reward": "25,000 Cash"
   },
   {
-   "code": "!RACESWITCH",
-   "reward": "Race Spin"
+   "code": "!RESETSTAT2",
+   "reward": "Stat Reset"
   },
   {
-   "code": "XP1AP",
-   "reward": "2x XP Boost (30 minutes)"
+   "code": "!race",
+   "reward": "Race Spin"
   }
  ],
- "updated": "2026-11-29T20:24:30.458Z",
+ "updated": "2026-12-03T06:52:06.174Z",
  "source": "https://robloxden.com/game-codes/adventure-piece"
 }

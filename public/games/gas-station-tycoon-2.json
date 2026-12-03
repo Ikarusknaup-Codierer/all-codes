@@ -1,7 +1,32 @@
 {
  "slug": "gas-station-tycoon-2",
  "name": "Gas Station Tycoon 2",
- "codes": [],
- "updated": "2026-11-29T20:26:17.579Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FREE",
+   "reward": "10,000 Cash"
+  },
+  {
+   "code": "2MV",
+   "reward": "7,000 Cash, 150 Fuel, 150 Storage"
+  },
+  {
+   "code": "11KLIKES",
+   "reward": "2,000 Cash And 500 Fuel"
+  },
+  {
+   "code": "UPDATE",
+   "reward": "1,000 Cash"
+  },
+  {
+   "code": "HELICOPTER",
+   "reward": "1,500 Cash"
+  }
+ ],
+ "updated": "2026-12-03T06:53:55.532Z",
  "source": "https://robloxden.com/game-codes/gas-station-tycoon-2"
 }

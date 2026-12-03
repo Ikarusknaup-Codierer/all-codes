@@ -1,7 +1,20 @@
 {
  "slug": "mini-restaurant",
  "name": "Mini Restaurant",
- "codes": [],
- "updated": "2026-11-29T20:25:53.432Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "like2000",
+   "reward": "2,000 Cash"
+  },
+  {
+   "code": "like5000",
+   "reward": "2,500 Cash"
+  }
+ ],
+ "updated": "2026-12-03T06:53:28.836Z",
  "source": "https://robloxden.com/game-codes/mini-restaurant"
 }

@@ -1,7 +1,32 @@
 {
  "slug": "penguin-partners",
  "name": "Penguin Partners",
- "codes": [],
- "updated": "2026-11-29T20:26:11.670Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "UPDATE",
+   "reward": "200 Coins and 3 Spins"
+  },
+  {
+   "code": "Sorry!",
+   "reward": "200 Coins and 3 Spins"
+  },
+  {
+   "code": "YouAreCool!",
+   "reward": "300 Coins and 3 Spins"
+  },
+  {
+   "code": "Easter200",
+   "reward": "200 Coins And 3 Spins"
+  },
+  {
+   "code": "Easter!",
+   "reward": "200 Coins and 3 Spins"
+  }
+ ],
+ "updated": "2026-12-03T06:53:48.848Z",
  "source": "https://robloxden.com/game-codes/penguin-partners"
 }

@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "WORLD6",
+   "reward": "3,000 Gold , 2,000 Power , 1 Cotton Seed , 1 Onion Seed , 1 Melon Seed"
+  },
+  {
+   "code": "WORLD4",
+   "reward": "3,000 Gold , 2,000 Power , 2 Acorn Seeds , 1 Nut Seed , and 1 Wheat Se"
+  },
+  {
    "code": "WORLD5",
    "reward": "the 1,500 Gold , 1 Melon Seed , 1 Leaf Seed , 1 Sprout Seed , 2 Bean S"
   },
@@ -47,6 +55,6 @@
    "reward": "7,500 Power"
   }
  ],
- "updated": "2026-11-29T20:21:39.763Z",
+ "updated": "2026-12-03T06:49:19.251Z",
  "source": "https://robloxden.com/game-codes/1-power-fruit-evolution"
 }

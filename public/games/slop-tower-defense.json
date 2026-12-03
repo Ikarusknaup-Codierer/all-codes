@@ -7,6 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "TowerUpdate",
+   "reward": "Rewards"
+  },
+  {
+   "code": "SorryAboutWins",
+   "reward": "Rewards"
+  },
+  {
+   "code": "WipeTowerDefense",
+   "reward": "Rewards"
+  },
+  {
+   "code": "SorryForThisMess",
+   "reward": "Rewards"
+  },
+  {
    "code": "OPSEC",
    "reward": "the 100 Gems and 2,500 Cash"
   },
@@ -91,6 +107,6 @@
    "reward": "1 Baby Rick"
   }
  ],
- "updated": "2026-11-29T20:17:55.740Z",
+ "updated": "2026-12-03T06:45:35.456Z",
  "source": "https://robloxden.com/game-codes/slop-tower-defense"
 }

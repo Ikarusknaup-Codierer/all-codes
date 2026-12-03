@@ -1,7 +1,60 @@
 {
  "slug": "steal-a-pc",
  "name": "Steal a PC",
- "codes": [],
- "updated": "2026-11-29T20:25:56.834Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "COMEBACK",
+   "reward": "a Shiny Campfire PC"
+  },
+  {
+   "code": "ROLLBACK",
+   "reward": "2x Speed Gain (60 minutes) , 2x Money (60 minutes) , and a Secret Box"
+  },
+  {
+   "code": "SORRY",
+   "reward": "1,980,000 Cash and 2,000 Speed"
+  },
+  {
+   "code": "MEGABOOST",
+   "reward": "248,000 Cash , 2,000 Speed , 2x Speed Gain (15 minutes) , and 2x Money"
+  },
+  {
+   "code": "FREESADDLE",
+   "reward": "a Saddle"
+  },
+  {
+   "code": "HACKERTOKENS",
+   "reward": "50 Hacker Tokens"
+  },
+  {
+   "code": "SECRETBOX",
+   "reward": "a Secret Box"
+  },
+  {
+   "code": "SHINYPC",
+   "reward": "a Shiny Cabin PC"
+  },
+  {
+   "code": "3MVISITS",
+   "reward": "200,000 Cash , 2x Speed Gain (20 minutes) , and 2x Money (20 minutes)"
+  },
+  {
+   "code": "300KGROUP",
+   "reward": "165,000"
+  },
+  {
+   "code": "1MVISITS",
+   "reward": "100,000 Cash"
+  },
+  {
+   "code": "DISCORDGIFT",
+   "reward": "496,000 Cash , 2,000 Speed , and 1 Community PC"
+  }
+ ],
+ "updated": "2026-12-03T06:53:32.328Z",
  "source": "https://robloxden.com/game-codes/steal-a-pc"
 }

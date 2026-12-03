@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "SELECTION",
+   "reward": "12 Team Rerolls and 20 Player Rerolls"
+  },
+  {
+   "code": "DEVIL",
+   "reward": "20 Team Rerolls and 20 Player Rerolls"
+  },
+  {
+   "code": "SKILLS",
+   "reward": "2 Free Skill Tree Resets"
+  },
+  {
    "code": "RANKED",
    "reward": "20 Team Rerolls and 20 Player Rerolls"
   },
@@ -17,14 +29,6 @@
   {
    "code": "CONVERSION",
    "reward": "15 Team Rerolls and 15 Player Rerolls"
-  },
-  {
-   "code": "SPIN",
-   "reward": "1 Wheel Spin"
-  },
-  {
-   "code": "PANTHER",
-   "reward": "15 Team Rerolls"
   },
   {
    "code": "CHAMELEON",
@@ -79,6 +83,6 @@
    "reward": "25,000 Yen"
   }
  ],
- "updated": "2026-11-29T20:21:16.484Z",
+ "updated": "2026-12-03T06:48:56.326Z",
  "source": "https://robloxden.com/game-codes/build-a-striker"
 }

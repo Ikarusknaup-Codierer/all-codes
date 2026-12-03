@@ -1,7 +1,32 @@
 {
  "slug": "motorcycle-mayhem",
  "name": "Motorcycle Mayhem",
- "codes": [],
- "updated": "2026-11-29T20:26:01.048Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "INSANE320K",
+   "reward": "1,000 Gears"
+  },
+  {
+   "code": "CRAZY310K",
+   "reward": "1,000 Gears"
+  },
+  {
+   "code": "VICTORY290K",
+   "reward": "1,000 Gears"
+  },
+  {
+   "code": "omgwehit90k",
+   "reward": "700 Gears"
+  },
+  {
+   "code": "YES170K",
+   "reward": "1,000 Gears"
+  }
+ ],
+ "updated": "2026-12-03T06:53:36.852Z",
  "source": "https://robloxden.com/game-codes/motorcycle-mayhem"
 }

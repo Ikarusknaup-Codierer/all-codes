@@ -1,7 +1,24 @@
 {
  "slug": "zombie-uprising",
  "name": "Zombie Uprising",
- "codes": [],
- "updated": "2026-11-30T07:31:21.261Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "summer2020",
+   "reward": "$5,000"
+  },
+  {
+   "code": "SHOTGUNS",
+   "reward": "5,000 Cash"
+  },
+  {
+   "code": "UPDATE_V1",
+   "reward": "5,000 Cash"
+  }
+ ],
+ "updated": "2026-12-04T07:51:37.894Z",
  "source": "https://robloxden.com/game-codes/zombie-uprising"
 }

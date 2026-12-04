@@ -7,6 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "OKAYLASTONE",
+   "reward": "1 Basic Crate"
+  },
+  {
+   "code": "UPDATEV1",
+   "reward": "3 Basic Crates"
+  },
+  {
+   "code": "GOODLUCK",
+   "reward": "1 Basic Crate"
+  },
+  {
+   "code": "CR4TE1",
+   "reward": "1 Basic Crate"
+  },
+  {
+   "code": "CR4TEAGAIN",
+   "reward": "1 Basic Crate"
+  },
+  {
    "code": "THR33CR4TE",
    "reward": "Rewards"
   },
@@ -31,6 +51,6 @@
    "reward": "1 Basic Crate"
   }
  ],
- "updated": "2026-11-30T07:29:14.281Z",
+ "updated": "2026-12-04T07:49:16.453Z",
  "source": "https://robloxden.com/game-codes/kukirin-life"
 }

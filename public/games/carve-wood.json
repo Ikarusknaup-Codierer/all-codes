@@ -11,10 +11,6 @@
    "reward": "5 Paint Buckets"
   },
   {
-   "code": "WATER256",
-   "reward": "256 Watering Cans"
-  },
-  {
    "code": "GROWGOLD",
    "reward": "3 Golden Fertilizer"
   },
@@ -31,6 +27,6 @@
    "reward": "2,500 Wood Chips"
   }
  ],
- "updated": "2026-11-30T07:25:55.430Z",
+ "updated": "2026-12-04T07:45:31.432Z",
  "source": "https://robloxden.com/game-codes/carve-wood"
 }

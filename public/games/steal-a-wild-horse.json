@@ -1,7 +1,28 @@
 {
  "slug": "steal-a-wild-horse",
  "name": "Steal a Wild Horse",
- "codes": [],
- "updated": "2026-11-30T07:32:00.803Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "GOLDEN",
+   "reward": "a Golden Carrot Skin"
+  },
+  {
+   "code": "HARVEST",
+   "reward": "a Sunflower Mare . You must catch your first horse to claim this code"
+  },
+  {
+   "code": "NEONRUN",
+   "reward": "an Arcade Skin"
+  },
+  {
+   "code": "HALLOWEEN",
+   "reward": "rewards"
+  }
+ ],
+ "updated": "2026-12-04T07:52:21.778Z",
  "source": "https://robloxden.com/game-codes/steal-a-wild-horse"
 }

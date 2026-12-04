@@ -7,10 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "VOICES",
+   "reward": "500 RP"
+  },
+  {
+   "code": "100KVISITS",
+   "reward": "1,500 RP"
+  },
+  {
    "code": "PESTILENCE",
    "reward": "rewards"
   }
  ],
- "updated": "2026-11-30T07:23:22.006Z",
+ "updated": "2026-12-04T07:42:38.546Z",
  "source": "https://robloxden.com/game-codes/survive-the-scps"
 }

@@ -11,22 +11,22 @@
    "reward": "5,000 Cash"
   },
   {
-   "code": "500LIKES",
-   "reward": "1000x Luck Potion"
-  },
-  {
-   "code": "LAVA",
-   "reward": "Freebies"
-  },
-  {
    "code": "2KLIKES",
    "reward": "Freebies"
   },
   {
-   "code": "100LIKES",
-   "reward": "Freebies"
+   "code": "CRAFT3R",
+   "reward": "250,000 Gems"
+  },
+  {
+   "code": "30KLIKES",
+   "reward": "30,000 Gems"
+  },
+  {
+   "code": "10KLIKES",
+   "reward": "All Tier 4 Boosts (30 minutes)"
   }
  ],
- "updated": "2026-11-30T07:22:32.975Z",
+ "updated": "2026-12-04T07:41:43.704Z",
  "source": "https://robloxden.com/game-codes/crafting-rng"
 }

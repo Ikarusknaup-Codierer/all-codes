@@ -7,10 +7,34 @@
    "reward": "Description"
   },
   {
-   "code": "5KMEMBERS",
-   "reward": "Cash, 5 Perk Points and 10 Born Trait Rerolls . To redeem the cash for"
+   "code": "GROUPONLY",
+   "reward": "5 Born Trait Rerolls and the Free Cash . To use this code, you must fi"
+  },
+  {
+   "code": "FORWHATHAPPENED",
+   "reward": "Free Cash . To use this code, you must first join the Keo Productions "
+  },
+  {
+   "code": "BOSSRUSH",
+   "reward": "1 Mystery Box: Emote: Lean Back and 10 Born Trait Rerolls"
+  },
+  {
+   "code": "BUGFIXSORRY3",
+   "reward": "1 Mystery Box"
+  },
+  {
+   "code": "4KLIKES",
+   "reward": "a Mystery Box: Revive Firmware and 8 Born Trait Reroll"
+  },
+  {
+   "code": "1MVISITS",
+   "reward": "1 Mystery Box: Revive Firmware (Dupe) , 10 Born Trait Rerolls , and Fr"
+  },
+  {
+   "code": "10KMEMBERS",
+   "reward": "1 Mystery Box: Emote: Mosh , 8 Born Trait Rerolls , and Free Cash"
   }
  ],
- "updated": "2026-11-30T07:23:06.481Z",
+ "updated": "2026-12-04T07:42:21.321Z",
  "source": "https://robloxden.com/game-codes/cyberpsychosis"
 }

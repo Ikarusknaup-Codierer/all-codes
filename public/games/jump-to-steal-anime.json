@@ -1,7 +1,24 @@
 {
  "slug": "jump-to-steal-anime",
  "name": "Jump To Steal Anime!",
- "codes": [],
- "updated": "2026-11-30T07:32:00.255Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "TRANSCENDENT",
+   "reward": "the Cosmic Lucky Block and 3 Spins"
+  },
+  {
+   "code": "SUNBREATHING",
+   "reward": "x2 Secret Lucky Blocks and 15,000 Cash"
+  },
+  {
+   "code": "FirstCode",
+   "reward": "a Secret Lucky Block and 200,000 Cash"
+  }
+ ],
+ "updated": "2026-12-04T07:52:21.018Z",
  "source": "https://robloxden.com/game-codes/jump-to-steal-anime"
 }

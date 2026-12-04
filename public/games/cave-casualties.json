@@ -7,14 +7,30 @@
    "reward": "Description"
   },
   {
-   "code": "HAHAHA",
-   "reward": "a Free Trait Roll , Flag , and Feral Dose"
+   "code": "TRAITSTIME",
+   "reward": "a Trait Roll"
   },
   {
-   "code": "BIOMESBIOMES",
-   "reward": "1 Free Trait Roll , Makeshift Drill , Warm Fur Armor , and 500 Coins"
+   "code": "OVERHAUL",
+   "reward": "1,000 Coins , the Golden Katana , and the Psychotic Dose"
+  },
+  {
+   "code": "FERALMODE",
+   "reward": "the Feral Dose"
+  },
+  {
+   "code": "LAIRLAIR",
+   "reward": "the Lair’s Special"
+  },
+  {
+   "code": "BUGREPORT",
+   "reward": "1 Trait Roll and 200 Coins"
+  },
+  {
+   "code": "STILLWAITINGBRUH",
+   "reward": "Free Rewards"
   }
  ],
- "updated": "2026-11-30T07:23:26.725Z",
+ "updated": "2026-12-04T07:42:43.955Z",
  "source": "https://robloxden.com/game-codes/cave-casualties"
 }

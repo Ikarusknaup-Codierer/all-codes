@@ -1,7 +1,32 @@
 {
  "slug": "project-hero",
  "name": "Project Hero",
- "codes": [],
- "updated": "2026-11-30T07:30:14.304Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "WISEHI",
+   "reward": "Stat Point Reset"
+  },
+  {
+   "code": "PLSREP",
+   "reward": "10 Spins"
+  },
+  {
+   "code": "PLSCODE",
+   "reward": "10 Spins"
+  },
+  {
+   "code": "SPOOKY",
+   "reward": "5 Spins"
+  },
+  {
+   "code": "PHSPINS",
+   "reward": "10 Spins"
+  }
+ ],
+ "updated": "2026-12-04T07:50:23.239Z",
  "source": "https://robloxden.com/game-codes/project-hero"
 }

@@ -5,8 +5,32 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "LIKE100",
+   "reward": "a Rune , 5 Essence , and 8 Shards"
+  },
+  {
+   "code": "LIKE50",
+   "reward": "3 Essence and 5 Shards"
+  },
+  {
+   "code": "WEEKEND",
+   "reward": "a Rune , 3 Essence , and 6 Shards"
+  },
+  {
+   "code": "LIKE25",
+   "reward": "2 Essence and 3 Shards"
+  },
+  {
+   "code": "SKILLS",
+   "reward": "2 Runes , 4 Essence , and 8 Shards"
+  },
+  {
+   "code": "500VISITS",
+   "reward": "a Rune , 8 Essence , and 5 Shards"
   }
  ],
- "updated": "2026-11-30T07:23:20.276Z",
+ "updated": "2026-12-04T07:42:36.591Z",
  "source": "https://robloxden.com/game-codes/1-solo-tower-leveling"
 }

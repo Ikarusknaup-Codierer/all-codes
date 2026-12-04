@@ -1,7 +1,32 @@
 {
  "slug": "fruit-ninja-simulator",
  "name": "Fruit Ninja Simulator",
- "codes": [],
- "updated": "2026-11-30T07:32:11.326Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "25kLikes",
+   "reward": "250 Gems"
+  },
+  {
+   "code": "5KLikes",
+   "reward": "1 2x Wins Boost"
+  },
+  {
+   "code": "1KLikes",
+   "reward": "100 Wins"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "15 Wins"
+  },
+  {
+   "code": "4mVisits",
+   "reward": "250 Gems"
+  }
+ ],
+ "updated": "2026-12-04T07:52:33.530Z",
  "source": "https://robloxden.com/game-codes/fruit-ninja-simulator"
 }

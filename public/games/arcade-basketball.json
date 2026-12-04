@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "VILLAIN",
+   "reward": "1 Premium Meters Crate 2"
+  },
+  {
    "code": "HERO",
    "reward": "Free Rewards"
   },
@@ -21,10 +25,6 @@
   {
    "code": "LUCKYSPIN",
    "reward": "1 Lucky Badge Reroll"
-  },
-  {
-   "code": "Group",
-   "reward": "300 Coins . This code requires you to join the Arcade Basketball Roblo"
   },
   {
    "code": "HALLOWEEN",
@@ -135,6 +135,10 @@
    "reward": "300 Coins"
   },
   {
+   "code": "Group",
+   "reward": "300 Coins . This code requires you to join the Arcade Basketball Roblo"
+  },
+  {
    "code": "SkeletorAngel",
    "reward": "500 XP"
   },
@@ -159,6 +163,6 @@
    "reward": "1 Green Crate . This code requires you to join the Arcade Basketball R"
   }
  ],
- "updated": "2026-11-30T07:25:46.110Z",
+ "updated": "2026-12-04T07:45:21.282Z",
  "source": "https://robloxden.com/game-codes/arcade-basketball"
 }

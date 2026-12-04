@@ -1,7 +1,20 @@
 {
  "slug": "solo-showdown",
  "name": "Solo Showdown",
- "codes": [],
- "updated": "2026-11-30T07:31:19.658Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "thanksfor7k",
+   "reward": "7,500 Won"
+  },
+  {
+   "code": "destruction",
+   "reward": "2,500 Won"
+  }
+ ],
+ "updated": "2026-12-04T07:51:35.687Z",
  "source": "https://robloxden.com/game-codes/solo-showdown"
 }

@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "Big300KGroup",
-   "reward": "20 Product Essence"
-  },
-  {
    "code": "PeroxideHalloween2026",
    "reward": "40 Product Essence and 2,000 Yen"
   },
@@ -21,6 +17,10 @@
   {
    "code": "SetroApologyCodeReal",
    "reward": "50 Product Essence"
+  },
+  {
+   "code": "Big300KGroup",
+   "reward": "20 Product Essence"
   },
   {
    "code": "445kLikesDupersGoAway",
@@ -35,6 +35,6 @@
    "reward": "40 Product Essence and 1 Slot"
   }
  ],
- "updated": "2026-11-30T07:32:36.291Z",
+ "updated": "2026-12-04T07:53:00.732Z",
  "source": "https://robloxden.com/game-codes/peroxide"
 }

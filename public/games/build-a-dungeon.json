@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "DIVINE",
+   "reward": "1 Coin Booster Potion and 2,500 Coins"
+  },
+  {
    "code": "100KVISITS!",
    "reward": "1 Soul Booster Potion and 100 Souls"
   },
   {
-   "code": "GUILDS",
-   "reward": "7,500 Coins and 3,000 Dark Souls"
-  },
-  {
-   "code": "2KCCU!",
-   "reward": "25,000 Coins and 3,000 Dark Souls"
-  },
-  {
-   "code": "DRAGONALTAR",
-   "reward": "3 Coin Booster Potions , 1,000 Coins , and 3,000 Dark Souls"
+   "code": "FINALLYUPDATED",
+   "reward": "30,000 Gold , 30,000 Souls , 5 Coin Booster , 5 Soul Booster , 5 Moral"
   },
   {
    "code": "LABYRINTH",
    "reward": "3 Soul Booster Potions , Coins , and Dark Souls"
+  },
+  {
+   "code": "2KCCU!",
+   "reward": "25,000 Coins and 3,000 Dark Souls"
   }
  ],
- "updated": "2026-11-30T07:22:06.808Z",
+ "updated": "2026-12-04T07:41:14.512Z",
  "source": "https://robloxden.com/game-codes/build-a-dungeon"
 }

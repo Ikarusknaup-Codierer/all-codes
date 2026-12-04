@@ -7,22 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "KingOfPirates",
-   "reward": "Free Boosts"
-  },
-  {
-   "code": "Fierce!",
-   "reward": "Fierce Wings Quirk"
-  },
-  {
    "code": "WallGlitch",
    "reward": "Yen Boost (30 minutes)"
   },
   {
-   "code": "Part2Update",
+   "code": "OverhaulUpdate",
+   "reward": "4 Spins"
+  },
+  {
+   "code": "Part1Update",
    "reward": "5 Spins"
+  },
+  {
+   "code": "DessiXEmber",
+   "reward": "a 10 Minute XP Boost"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "a 10 Minute Yen Boost"
   }
  ],
- "updated": "2026-12-01T01:32:57.065Z",
+ "updated": "2026-12-04T07:53:51.751Z",
  "source": "https://robloxden.com/game-codes/hero-academia-final-ember"
 }

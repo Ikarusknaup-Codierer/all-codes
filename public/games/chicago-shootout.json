@@ -1,7 +1,24 @@
 {
  "slug": "chicago-shootout",
  "name": "Chicago Shootout",
- "codes": [],
- "updated": "2026-11-30T07:31:48.877Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BEAMER",
+   "reward": "7K Cash"
+  },
+  {
+   "code": "NOLAG",
+   "reward": "7.5K Cash"
+  },
+  {
+   "code": "YN",
+   "reward": "5k Cash"
+  }
+ ],
+ "updated": "2026-12-04T07:52:08.947Z",
  "source": "https://robloxden.com/game-codes/chicago-shootout"
 }

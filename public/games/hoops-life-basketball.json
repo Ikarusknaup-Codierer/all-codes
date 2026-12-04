@@ -11,12 +11,8 @@
    "reward": "100 Halloween Coins"
   },
   {
-   "code": "SpookySeason",
-   "reward": "50 Coins"
-  },
-  {
-   "code": "HLFutureSoon",
-   "reward": "500 Coins"
+   "code": "CoinsStage",
+   "reward": "100 Coins"
   },
   {
    "code": "NewPlaza",
@@ -25,8 +21,12 @@
   {
    "code": "GymUpdate",
    "reward": "100 Coins"
+  },
+  {
+   "code": "30k",
+   "reward": "150 EXP"
   }
  ],
- "updated": "2026-11-30T07:31:15.480Z",
+ "updated": "2026-12-04T07:51:30.894Z",
  "source": "https://robloxden.com/game-codes/hoops-life-basketball"
 }

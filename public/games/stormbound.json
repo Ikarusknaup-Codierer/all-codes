@@ -21,8 +21,32 @@
   {
    "code": "CUSTOM",
    "reward": "25,000 Cash , 7,500 XP and 50 Data"
+  },
+  {
+   "code": "HURRICANE",
+   "reward": "30,000 Cash , 7,500 XP , and 75 Data"
+  },
+  {
+   "code": "OSSUARY",
+   "reward": "20,000 Cash , 7,500 XP , and 75 Data"
+  },
+  {
+   "code": "HOLLOWKING",
+   "reward": "60,000 Cash and 10,000 XP"
+  },
+  {
+   "code": "STORMSV2",
+   "reward": "50,000 Cash , 10,000 XP , and 100 Data"
+  },
+  {
+   "code": "REDMESA",
+   "reward": "75,000 Cash , 15,000 XP , and 150 Data"
+  },
+  {
+   "code": "STORMGATE",
+   "reward": "50,000 Cash , 10,000 XP , and 100 Data"
   }
  ],
- "updated": "2026-12-01T01:33:02.509Z",
+ "updated": "2026-12-04T07:53:57.471Z",
  "source": "https://robloxden.com/game-codes/stormbound"
 }

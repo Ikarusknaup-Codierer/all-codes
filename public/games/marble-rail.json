@@ -1,7 +1,100 @@
 {
  "slug": "marble-rail",
  "name": "Marble Rail",
- "codes": [],
- "updated": "2026-11-30T07:32:07.634Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "GALAXY",
+   "reward": "100 Gems"
+  },
+  {
+   "code": "VISITS90M",
+   "reward": "250 Gems"
+  },
+  {
+   "code": "LIKES40K",
+   "reward": "300 Gems"
+  },
+  {
+   "code": "5MVISITS",
+   "reward": "500 Gems"
+  },
+  {
+   "code": "AQUA",
+   "reward": "250 Gems"
+  },
+  {
+   "code": "LIKES38K",
+   "reward": "Gems"
+  },
+  {
+   "code": "LIKES37K",
+   "reward": "Gems"
+  },
+  {
+   "code": "LIKES35K",
+   "reward": "Gems"
+  },
+  {
+   "code": "LIKES34K",
+   "reward": "Gems"
+  },
+  {
+   "code": "LIKES33K",
+   "reward": "Gems"
+  },
+  {
+   "code": "VISITS70M",
+   "reward": "250 Gems"
+  },
+  {
+   "code": "GEMS",
+   "reward": "200 Gems"
+  },
+  {
+   "code": "RAIL",
+   "reward": "100 Gems"
+  },
+  {
+   "code": "MARBLE",
+   "reward": "100 Gems"
+  },
+  {
+   "code": "LIKES31K",
+   "reward": "Rewards"
+  },
+  {
+   "code": "LIKES30K",
+   "reward": "Rewards"
+  },
+  {
+   "code": "LIKES27K",
+   "reward": "Rewards"
+  },
+  {
+   "code": "SANTA2023",
+   "reward": "Rewards"
+  },
+  {
+   "code": "LIKES23K",
+   "reward": "Rewards"
+  },
+  {
+   "code": "LIKES25K",
+   "reward": "Rewards"
+  },
+  {
+   "code": "20KLIKES",
+   "reward": "Rewards"
+  },
+  {
+   "code": "7KLIKES",
+   "reward": "250 Gems"
+  }
+ ],
+ "updated": "2026-12-04T07:52:29.513Z",
  "source": "https://robloxden.com/game-codes/marble-rail"
 }

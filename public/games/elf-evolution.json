@@ -1,7 +1,20 @@
 {
  "slug": "elf-evolution",
  "name": "Elf Evolution",
- "codes": [],
- "updated": "2026-11-30T07:31:20.189Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "happy",
+   "reward": "a Sunnysnugg , a Starlight , and a Sproutveil"
+  },
+  {
+   "code": "cool",
+   "reward": "2 Gold Potions and 2 Exp Potions"
+  }
+ ],
+ "updated": "2026-12-04T07:51:36.411Z",
  "source": "https://robloxden.com/game-codes/elf-evolution"
 }

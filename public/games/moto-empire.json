@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "SUPERMOTO",
-   "reward": "$100,000 and a 2x Money Boost (30 Minutes)"
-  },
-  {
    "code": "STICKERS",
    "reward": "100,000 Cash and a Boost"
   },
@@ -19,22 +15,18 @@
    "reward": "90,000 Cash"
   },
   {
-   "code": "AuctionTime",
-   "reward": "2x Money Boost (20 Minutes)"
-  },
-  {
-   "code": "GIGAUPDATE1",
-   "reward": "2x Money Boost (30 Minutes)"
-  },
-  {
-   "code": "HALLOWEEN2026",
+   "code": "BigFixes",
    "reward": "200,000 Cash"
   },
   {
    "code": "REVAMP",
    "reward": "200,000 cash"
+  },
+  {
+   "code": "BigImprovement",
+   "reward": "100,000 Cash"
   }
  ],
- "updated": "2026-11-30T07:29:50.238Z",
+ "updated": "2026-12-04T07:49:55.931Z",
  "source": "https://robloxden.com/game-codes/moto-empire"
 }

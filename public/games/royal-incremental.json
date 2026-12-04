@@ -5,8 +5,32 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "100KVisits",
+   "reward": "50 Tickets and 1 of Each Potion"
+  },
+  {
+   "code": "50KVisits",
+   "reward": "25 Tickets"
+  },
+  {
+   "code": "10KVisits",
+   "reward": "40 Tickets"
+  },
+  {
+   "code": "ROYALFAMILY",
+   "reward": "1.1x Stats and 1.25x Rune Bulk"
+  },
+  {
+   "code": "ROYAL50",
+   "reward": "50 Tickets"
+  },
+  {
+   "code": "GLASSRUSH",
+   "reward": "x2 Dragonglass for 30 Minutes"
   }
  ],
- "updated": "2026-11-30T07:23:13.578Z",
+ "updated": "2026-12-04T07:42:29.085Z",
  "source": "https://robloxden.com/game-codes/royal-incremental"
 }

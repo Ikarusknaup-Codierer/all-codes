@@ -5,8 +5,20 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "1K",
+   "reward": "1 Lucky Spin"
+  },
+  {
+   "code": "100KVISITS",
+   "reward": "1K Cash and 5 Spins"
+  },
+  {
+   "code": "100LIKES",
+   "reward": "1K Coins and 3 Spins"
   }
  ],
- "updated": "2026-11-30T07:23:05.149Z",
+ "updated": "2026-12-04T07:42:19.894Z",
  "source": "https://robloxden.com/game-codes/ragfighting"
 }

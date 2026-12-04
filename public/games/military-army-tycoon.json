@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "mortar",
-   "reward": "3,000 Plutonium"
-  },
-  {
    "code": "CentreWaves",
    "reward": "Plutonium"
   },
@@ -27,10 +23,14 @@
    "reward": "2 Demon Crates"
   },
   {
+   "code": "mortar",
+   "reward": "3,000 Plutonium"
+  },
+  {
    "code": "BTRHelp",
    "reward": "50% of the BTR-80A mission"
   }
  ],
- "updated": "2026-12-01T01:33:31.714Z",
+ "updated": "2026-12-04T07:54:29.991Z",
  "source": "https://robloxden.com/game-codes/military-army-tycoon"
 }

@@ -5,8 +5,28 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "GOBBLE",
+   "reward": "2 Spins and 1 Monies Potion"
+  },
+  {
+   "code": "TRAITS",
+   "reward": "10 Trait Shards"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "10 Grade Shards"
+  },
+  {
+   "code": "UMAFARM",
+   "reward": "1 Luck Potion and 1 Monies Potion"
+  },
+  {
+   "code": "GATE",
+   "reward": "1 Golden Debut Track Gate"
   }
  ],
- "updated": "2026-11-30T07:29:51.429Z",
+ "updated": "2026-12-04T07:49:57.096Z",
  "source": "https://robloxden.com/game-codes/uma-farm"
 }

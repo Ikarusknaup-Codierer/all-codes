@@ -5,8 +5,32 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "10LIKES",
+   "reward": "30% Power (10 minutes)"
+  },
+  {
+   "code": "100LIKES",
+   "reward": "30% Money (10 minutes)"
+  },
+  {
+   "code": "250LIKES",
+   "reward": "30% Power (10 minutes)"
+  },
+  {
+   "code": "750LIKES",
+   "reward": "30% Money (10 minutes)"
+  },
+  {
+   "code": "500LIKES",
+   "reward": "30% Power (10 minutes)"
+  },
+  {
+   "code": "1000LIKES",
+   "reward": "30% Power (10 minutes)"
   }
  ],
- "updated": "2026-12-01T01:34:11.926Z",
+ "updated": "2026-12-04T07:55:13.737Z",
  "source": "https://robloxden.com/game-codes/1-jump-to-reach-the-sky"
 }

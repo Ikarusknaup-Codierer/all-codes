@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "5000LIKES",
-   "reward": "10 Tokens"
-  },
-  {
    "code": "SOYSLOPGAMES",
-   "reward": "4 Tokens"
+   "reward": "3 Tokens"
   },
   {
    "code": "CORDCODE",
-   "reward": "3 Tokens"
+   "reward": "4 Tokens"
+  },
+  {
+   "code": "5000LIKES",
+   "reward": "10 Tokens"
   },
   {
    "code": "2500LIKES",
@@ -27,6 +27,6 @@
    "reward": "10 Tokens"
   }
  ],
- "updated": "2026-11-30T07:30:41.876Z",
+ "updated": "2026-12-04T07:50:52.959Z",
  "source": "https://robloxden.com/game-codes/rochess"
 }

@@ -7,10 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "GROUPGIFT",
+   "reward": "1 Shiny Comic Gem . To use this code, you must first join the Collect "
+  },
+  {
+   "code": "WELCOME",
+   "reward": "50K Cash and 10 Grade Tokens"
+  },
+  {
    "code": "HUNTBEGINS",
    "reward": "1 Shiny Cosmic Gem and 50 Grade Tokens"
+  },
+  {
+   "code": "BLOODMOON",
+   "reward": "1 Foil Holo Gem and 12 Grade Tokens"
   }
  ],
- "updated": "2026-11-30T07:23:02.784Z",
+ "updated": "2026-12-04T07:42:17.185Z",
  "source": "https://robloxden.com/game-codes/steal-an-anime-girl-card"
 }

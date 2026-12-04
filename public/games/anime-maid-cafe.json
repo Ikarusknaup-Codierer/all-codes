@@ -5,8 +5,20 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "NEW",
+   "reward": "25 Minutes of Earnings, 1 Luck Potion, 3 Trait Rerolls and 1 Cash Poti"
+  },
+  {
+   "code": "UPDATE",
+   "reward": "20 Minutes of Earnings, 1 Luck Potion and 1 Cash Potion"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "20 Minutes of Earnings and 5 Trait Rerolls"
   }
  ],
- "updated": "2026-11-30T07:23:05.794Z",
+ "updated": "2026-12-04T07:42:20.653Z",
  "source": "https://robloxden.com/game-codes/anime-maid-cafe"
 }

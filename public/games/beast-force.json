@@ -1,7 +1,32 @@
 {
  "slug": "beast-force",
  "name": "Beast Force",
- "codes": [],
- "updated": "2026-11-30T07:31:56.489Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BEASTWALKER",
+   "reward": "3 Beast Cells"
+  },
+  {
+   "code": "2K",
+   "reward": "12 Beast Cells"
+  },
+  {
+   "code": "FIXINGIT",
+   "reward": "12 Beast Cells"
+  },
+  {
+   "code": "BEASTFORCE2025",
+   "reward": "6 Beast Cells and 3,000 Yen"
+  },
+  {
+   "code": "06D",
+   "reward": "6 Beast Cells"
+  }
+ ],
+ "updated": "2026-12-04T07:52:16.976Z",
  "source": "https://robloxden.com/game-codes/beast-force"
 }

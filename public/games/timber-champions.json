@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "MOON",
+   "code": "SATURN",
    "reward": "2 Ultra Lucky Boosts"
+  },
+  {
+   "code": "GALAXY",
+   "reward": "2 Ultra Lucky Boosts"
+  },
+  {
+   "code": "CHRISTMAS",
+   "reward": "3 2x Coin Boosts"
   },
   {
    "code": "HEAVEN",
    "reward": "2 2x Coin Boosts"
   },
   {
-   "code": "SAMURAI",
-   "reward": "2 Lucky Boosts"
-  },
-  {
-   "code": "RELEASE",
-   "reward": "1 2x Coins Boost"
-  },
-  {
-   "code": "5KTHANKS",
-   "reward": "2 2x Damage Boosts"
+   "code": "15M",
+   "reward": "2 Ultra Lucky Boosts"
   }
  ],
- "updated": "2026-11-30T07:27:41.948Z",
+ "updated": "2026-12-04T07:47:31.366Z",
  "source": "https://robloxden.com/game-codes/timber-champions"
 }

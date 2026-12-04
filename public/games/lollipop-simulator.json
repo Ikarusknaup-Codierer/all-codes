@@ -1,7 +1,20 @@
 {
  "slug": "lollipop-simulator",
  "name": "Lollipop Simulator",
- "codes": [],
- "updated": "2026-11-30T07:31:49.400Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "PETS",
+   "reward": "1 Polar Bear Pet"
+  },
+  {
+   "code": "TWITTER",
+   "reward": "1 Blue Skies Flavour"
+  }
+ ],
+ "updated": "2026-12-04T07:52:09.526Z",
  "source": "https://robloxden.com/game-codes/lollipop-simulator"
 }

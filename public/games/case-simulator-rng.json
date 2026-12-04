@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "NewLeaderboards",
-   "reward": "10 Trait Rerolls"
-  },
-  {
    "code": "MoreBugFixes",
    "reward": "10 Trait Rerolls"
   },
@@ -29,6 +25,10 @@
   {
    "code": "120kLikes",
    "reward": "15 Rerolls"
+  },
+  {
+   "code": "NewLeaderboards",
+   "reward": "10 Trait Rerolls"
   },
   {
    "code": "Autumn26",
@@ -59,6 +59,6 @@
    "reward": "Free Rewards . You must reach Level 10 to use this code"
   }
  ],
- "updated": "2026-12-01T01:47:23.428Z",
+ "updated": "2026-12-04T20:44:05.169Z",
  "source": "https://robloxden.com/game-codes/case-simulator-rng"
 }

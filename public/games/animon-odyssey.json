@@ -5,8 +5,28 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "DEEPSEA",
+   "reward": "Star Luck (30 Minutes) and Star Flare (15 Minutes)"
+  },
+  {
+   "code": "100LIKES",
+   "reward": "Star Luck (30 Minutes) and 20K Koins"
+  },
+  {
+   "code": "BIGUPDATE",
+   "reward": "Star Luck (15 Minutes) and 10K Koins"
+  },
+  {
+   "code": "SORRYFORUPDATE",
+   "reward": "20K Koins"
+  },
+  {
+   "code": "SOULVEIL",
+   "reward": "Star Luck (30 Minutes) and 15K Koins"
   }
  ],
- "updated": "2026-12-01T01:44:54.141Z",
+ "updated": "2026-12-04T20:41:48.500Z",
  "source": "https://robloxden.com/game-codes/animon-odyssey"
 }

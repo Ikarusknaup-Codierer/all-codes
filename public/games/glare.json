@@ -11,6 +11,10 @@
    "reward": "1,200 Cash"
   },
   {
+   "code": "Daniel",
+   "reward": "$100"
+  },
+  {
    "code": "JollySpitFire",
    "reward": "$100"
   },
@@ -19,14 +23,10 @@
    "reward": "$300"
   },
   {
-   "code": "2KLIKES",
-   "reward": "$200"
-  },
-  {
    "code": "6KLIKES",
    "reward": "$600"
   }
  ],
- "updated": "2026-12-02T01:47:21.315Z",
+ "updated": "2026-12-04T20:45:13.142Z",
  "source": "https://robloxden.com/game-codes/glare"
 }

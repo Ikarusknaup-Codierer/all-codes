@@ -7,6 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "BREW",
+   "reward": "2 Fire Shards, 2 Ice Shards, and 2 Earth Shards"
+  },
+  {
+   "code": "20kMembers",
+   "reward": "5 Race Rerolls"
+  },
+  {
+   "code": "SPELL",
+   "reward": "2 Light Shards and 2 Dark Shards"
+  },
+  {
+   "code": "17kCCU",
+   "reward": "5 Race Rerolls"
+  },
+  {
    "code": "POISON",
    "reward": "5 Race Rerolls"
   },
@@ -25,32 +41,8 @@
   {
    "code": "AGGROAAR",
    "reward": "5 Race Rerolls"
-  },
-  {
-   "code": "BREW",
-   "reward": "2 Fire Shards, 2 Ice Shards, and 2 Earth Shards"
-  },
-  {
-   "code": "20kMembers",
-   "reward": "5 Race Rerolls"
-  },
-  {
-   "code": "SPELL",
-   "reward": "2 Light Shards and 2 Dark Shards"
-  },
-  {
-   "code": "17kCCU",
-   "reward": "5 Race Rerolls"
-  },
-  {
-   "code": "80KMEMEBRS",
-   "reward": "Rewards"
-  },
-  {
-   "code": "60KMEMBERS!",
-   "reward": "10 Race Rerolls"
   }
  ],
- "updated": "2026-12-01T01:43:15.822Z",
+ "updated": "2026-12-04T20:40:16.422Z",
  "source": "https://robloxden.com/game-codes/wizard-alchemy"
 }

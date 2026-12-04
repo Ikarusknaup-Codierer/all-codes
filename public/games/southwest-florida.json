@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "LASTUPDATE",
-   "reward": "100,000 Cash"
-  },
-  {
    "code": "CONN",
    "reward": "50,000 Cash"
   },
@@ -23,10 +19,14 @@
    "reward": "150,000 Cash"
   },
   {
+   "code": "CHRISTMAS22",
+   "reward": "400,000 Cash"
+  },
+  {
    "code": "4JULY",
    "reward": "50,000 Cash"
   }
  ],
- "updated": "2026-12-02T01:46:31.838Z",
+ "updated": "2026-12-04T20:44:27.110Z",
  "source": "https://robloxden.com/game-codes/southwest-florida"
 }

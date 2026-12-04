@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "BLACKSMITH",
+   "reward": "5 Weapon Spins , 5 Trait Spins , and 1 Luck Potion"
+  },
+  {
    "code": "BOSSFIGHT",
    "reward": "5 Weapon Spins and 4 Trait Spins"
   },
@@ -23,6 +27,6 @@
    "reward": "Rewards"
   }
  ],
- "updated": "2026-12-01T01:43:38.408Z",
+ "updated": "2026-12-04T20:40:38.367Z",
  "source": "https://robloxden.com/game-codes/fishing-slayer"
 }

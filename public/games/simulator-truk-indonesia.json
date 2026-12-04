@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "UPDATETRAILER",
+   "reward": "rewards"
+  },
+  {
    "code": "TSID2026",
    "reward": "Rp 10,000,000"
   },
@@ -35,6 +39,6 @@
    "reward": "Rewards"
   }
  ],
- "updated": "2026-12-01T01:39:10.735Z",
+ "updated": "2026-12-04T20:36:46.776Z",
  "source": "https://robloxden.com/game-codes/simulator-truk-indonesia"
 }

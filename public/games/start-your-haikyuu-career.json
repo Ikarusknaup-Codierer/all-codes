@@ -7,14 +7,34 @@
    "reward": "Description"
   },
   {
-   "code": "INFINITEBUG",
-   "reward": "5 Lucky Style Rolls and 5 Lucky Zone Rolls"
+   "code": "TONKA",
+   "reward": "2 Lucky Zone Rolls"
   },
   {
-   "code": "FIRSTRALLY",
-   "reward": "500 Gold, 2 Lucky Zone Rolls and 10 Skill Points . You must have at le"
+   "code": "HOLOGRAM",
+   "reward": "3 Lucky Style Rolls"
+  },
+  {
+   "code": "SMOOTHPRACTICE",
+   "reward": "3 Lucky Zone Rolls"
+  },
+  {
+   "code": "SLOWMO",
+   "reward": "500 Gold , 10 SP , and 2 Lucky Style Rolls . You must create a career "
+  },
+  {
+   "code": "LASTDELAY",
+   "reward": "1,000 Gold , 5 Lucky Style Rolls , and 5 Lucky Zone Rolls"
+  },
+  {
+   "code": "SORRYFORDELAY",
+   "reward": "5 Lucky Zone Rolls , 750 Gold , and 15 SP . You must create a career f"
+  },
+  {
+   "code": "STORYUPD2",
+   "reward": "5 Lucky Style Rolls , 750 Gold , and 20 SP . You must create a career "
   }
  ],
- "updated": "2026-12-01T01:45:50.253Z",
+ "updated": "2026-12-04T20:42:38.681Z",
  "source": "https://robloxden.com/game-codes/start-your-haikyuu-career"
 }

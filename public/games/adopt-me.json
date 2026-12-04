@@ -1,7 +1,32 @@
 {
  "slug": "adopt-me",
  "name": "Adopt Me",
- "codes": [],
- "updated": "2026-12-01T01:46:33.390Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "PETDAY2025",
+   "reward": "Rare Pet"
+  },
+  {
+   "code": "SPRINGSTYLE",
+   "reward": "Avatar Pastel Outfit"
+  },
+  {
+   "code": "WINTERWOLF2024",
+   "reward": "Winter Pet"
+  },
+  {
+   "code": "SUMMERBREAK",
+   "reward": "70 Bucks"
+  },
+  {
+   "code": "subbethink",
+   "reward": "100 Bucks"
+  }
+ ],
+ "updated": "2026-12-04T20:43:19.506Z",
  "source": "https://robloxden.com/game-codes/adopt-me"
 }

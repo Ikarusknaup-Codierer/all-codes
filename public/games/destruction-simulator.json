@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "gottagrind",
-   "reward": "1,000 Coins"
+   "code": "Subby",
+   "reward": "50,000 Coins"
+  },
+  {
+   "code": "1000LIKES",
+   "reward": "120 Diamonds"
   },
   {
    "code": "UPDATE3",
    "reward": "Free Diamonds"
   },
   {
-   "code": "WHITECLOUDS",
-   "reward": "25,000 Cash"
+   "code": "ranks",
+   "reward": "A Game Boost"
   },
   {
-   "code": "RELEASE",
-   "reward": "a Double Coins Boost for 60 Minutes"
-  },
-  {
-   "code": "LEVELUP",
-   "reward": "a 5 Level Boost and Double XP for 48 Hours"
+   "code": "5K",
+   "reward": "5,000 Cash"
   }
  ],
- "updated": "2026-12-01T01:39:36.988Z",
+ "updated": "2026-12-04T20:37:11.148Z",
  "source": "https://robloxden.com/game-codes/destruction-simulator"
 }

@@ -1,7 +1,32 @@
 {
  "slug": "portal-sandbox",
  "name": "Portal Sandbox",
- "codes": [],
- "updated": "2026-12-01T01:45:51.859Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "100KMEMBERS",
+   "reward": "10,000 IQ XP"
+  },
+  {
+   "code": "Dimensions1",
+   "reward": "7,500 IQ XP"
+  },
+  {
+   "code": "50KMEMBERS",
+   "reward": "2x IQ for 360 minutes"
+  },
+  {
+   "code": "5MILVISITS",
+   "reward": "100,000 IQ XP"
+  },
+  {
+   "code": "6KMEMBERS",
+   "reward": "2x IQ for 120 minutes"
+  }
+ ],
+ "updated": "2026-12-04T20:42:40.210Z",
  "source": "https://robloxden.com/game-codes/portal-sandbox"
 }

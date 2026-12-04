@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "SOULVSMASK",
+   "reward": "10 Trait Rerolls"
+  },
+  {
+   "code": "FREELUCKYTICKETS",
+   "reward": "2 Lucky Tickets"
+  },
+  {
    "code": "SUMMONANIME",
    "reward": "500 Gems"
   },
@@ -83,6 +91,6 @@
    "reward": "10 Trait Rerolls"
   }
  ],
- "updated": "2026-12-01T01:46:45.344Z",
+ "updated": "2026-12-04T20:43:30.758Z",
  "source": "https://robloxden.com/game-codes/summon-heroes"
 }

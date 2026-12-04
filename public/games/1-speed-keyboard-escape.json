@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "STEAKISANEGG",
+   "reward": "67 Wins"
+  },
+  {
    "code": "SAMMYLOOSER",
    "reward": "1x Strawberry Milkshake"
   },
@@ -21,12 +25,8 @@
   {
    "code": "2026",
    "reward": "rewards"
-  },
-  {
-   "code": "CHOCO2026",
-   "reward": "rewards"
   }
  ],
- "updated": "2026-12-01T01:35:26.421Z",
+ "updated": "2026-12-04T20:33:20.598Z",
  "source": "https://robloxden.com/game-codes/1-speed-keyboard-escape"
 }

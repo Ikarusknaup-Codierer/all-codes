@@ -1,7 +1,28 @@
 {
  "slug": "san-diego-border-roleplay",
  "name": "San Diego Border Roleplay",
- "codes": [],
- "updated": "2026-12-01T01:46:00.443Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FOPLRY",
+   "reward": "20K Cash"
+  },
+  {
+   "code": "POLICEDISPATCH",
+   "reward": "25,000 Cash"
+  },
+  {
+   "code": "SPOOKYSEASON",
+   "reward": "25,000 Cash"
+  },
+  {
+   "code": "GANGUP",
+   "reward": "50,000 Cash"
+  }
+ ],
+ "updated": "2026-12-04T20:42:48.598Z",
  "source": "https://robloxden.com/game-codes/san-diego-border-roleplay"
 }

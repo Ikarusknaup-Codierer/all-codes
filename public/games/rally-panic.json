@@ -7,11 +7,11 @@
    "reward": "Description"
   },
   {
-   "code": "CONTINENTAL",
-   "reward": "500 Coins"
+   "code": "10k",
+   "reward": "1,000 Coins"
   },
   {
-   "code": "HARVEST",
+   "code": "CONTINENTAL",
    "reward": "500 Coins"
   },
   {
@@ -21,8 +21,12 @@
   {
    "code": "250k",
    "reward": "1,000 Coins"
+  },
+  {
+   "code": "100k",
+   "reward": "Free Rewards"
   }
  ],
- "updated": "2026-12-01T01:47:00.570Z",
+ "updated": "2026-12-04T20:43:44.519Z",
  "source": "https://robloxden.com/game-codes/rally-panic"
 }

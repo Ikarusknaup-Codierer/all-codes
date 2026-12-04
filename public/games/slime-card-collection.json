@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "Abyss",
+   "reward": "2 Insta Hatch Tokens"
+  },
+  {
+   "code": "Christmas",
+   "reward": "5 Super Plerts Potions"
+  },
+  {
    "code": "SPECIAL",
    "reward": "5x Superplets Potion"
   },
@@ -95,6 +103,6 @@
    "reward": "2 Insta Hatch Tokens"
   }
  ],
- "updated": "2026-12-01T01:39:58.851Z",
+ "updated": "2026-12-04T20:37:32.026Z",
  "source": "https://robloxden.com/game-codes/slime-card-collection"
 }

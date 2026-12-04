@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "NEWBIKES",
+   "reward": "2,500 Yen and 7 Reroll Tokens"
+  },
+  {
+   "code": "SOMEFIXES",
+   "reward": "5 Reroll Tokens"
+  },
+  {
    "code": "SERVERBUGS",
    "reward": "20 Reroll Tokens"
   },
@@ -59,6 +67,6 @@
    "reward": "500 Yen and 5 Reroll Tokens"
   }
  ],
- "updated": "2026-12-01T01:43:05.548Z",
+ "updated": "2026-12-04T20:40:06.941Z",
  "source": "https://robloxden.com/game-codes/rintama-high"
 }

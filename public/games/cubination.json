@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "Halloween",
+   "reward": "Candies"
+  },
+  {
+   "code": "SorryForMidNovemberHalloweenEvent",
+   "reward": "a Yuzi Cube"
+  },
+  {
    "code": "Respawn",
    "reward": "80 Gems and a Sacrificial Cube"
   },
@@ -99,6 +107,6 @@
    "reward": "a Certificate of Excellence"
   }
  ],
- "updated": "2026-12-01T01:36:17.103Z",
+ "updated": "2026-12-04T20:34:07.428Z",
  "source": "https://robloxden.com/game-codes/cubination"
 }

@@ -1,7 +1,40 @@
 {
  "slug": "1-sukuna-evolution",
  "name": "+1 Sukuna Evolution",
- "codes": [],
- "updated": "2026-12-01T01:45:52.400Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "NARUTOWORLD",
+   "reward": "1 Cursed Egg"
+  },
+  {
+   "code": "THESTRONGEST",
+   "reward": "3 Grade 4 Eggs and x2 Cursed Energy (30 mins)"
+  },
+  {
+   "code": "GOJO",
+   "reward": "1 Cursed Egg , 6 Wins , and x2 Wins (30 mins)"
+  },
+  {
+   "code": "DEMONSLAYER",
+   "reward": "3 Grade 4 Eggs"
+  },
+  {
+   "code": "SLAYER",
+   "reward": "1 Cursed Egg , 6 Wins , and x2 Wins (10 mins)"
+  },
+  {
+   "code": "SUKUNA",
+   "reward": "3 Grade 4 Eggs"
+  },
+  {
+   "code": "KINGOFCURSES",
+   "reward": "1 Cursed Egg"
+  }
+ ],
+ "updated": "2026-12-04T20:42:40.794Z",
  "source": "https://robloxden.com/game-codes/1-sukuna-evolution"
 }

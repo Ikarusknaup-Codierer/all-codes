@@ -7,34 +7,22 @@
    "reward": "Description"
   },
   {
-   "code": "Sheriff",
-   "reward": "1 Shiny Potion , 1 Golden Potion , 1 Level Potion , and 3 Luck Potion "
+   "code": "30MVISITS",
+   "reward": "a Totem of Luck and 500 Candy Corn"
   },
   {
-   "code": "HIGHNOON",
-   "reward": "4 Luck Potion II , 3 Coins Potion II , 3 Gems Potion II , 1 Level Poti"
+   "code": "HEAVEN",
+   "reward": "a Level Potion and 500 Candy Corn"
   },
   {
-   "code": "DELAYREBORN",
-   "reward": "8 Luck Potion II , 5 Coins Potion II , 4 Gems Potion II , 2 Level Poti"
+   "code": "BOO!",
+   "reward": "1 Luck Potion I and 100 Candy Corn"
   },
   {
-   "code": "Sorry4Shutdown",
-   "reward": "4 Luck Potions II , 4 Coins Potions II , 3 Gems Potions II , 2 Level P"
-  },
-  {
-   "code": "CASTLE",
-   "reward": "1 Acid Dial , 1 Totem of Coins , and 1 Totem of Hatch Speed"
-  },
-  {
-   "code": "World2",
-   "reward": "1 Level Potion , 1 Totem of Coins , and 1 Totem of Hatch Speed"
-  },
-  {
-   "code": "CLANS",
-   "reward": "2 Luck Potion II , 2 Gems Potion II , 2 Coins Potion II , 1 Totem of L"
+   "code": "spooky",
+   "reward": "1 Luck Potion II , 1 Coins Potion II , 1 Gems Potion I , and 250 Candy"
   }
  ],
- "updated": "2026-12-01T01:39:18.361Z",
+ "updated": "2026-12-04T20:36:53.751Z",
  "source": "https://robloxden.com/game-codes/tap-simulator-reborn"
 }

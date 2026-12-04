@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "VERSION15",
+   "reward": "2 Divine Cases"
+  },
+  {
+   "code": "New50000likes",
+   "reward": "2 Knife Cases"
+  },
+  {
    "code": "PATCHKNIFE",
    "reward": "1 Knife Case"
   },
@@ -83,6 +91,6 @@
    "reward": "3 Fracture Cases"
   }
  ],
- "updated": "2026-12-01T01:42:44.415Z",
+ "updated": "2026-12-04T20:39:47.708Z",
  "source": "https://robloxden.com/game-codes/scoped"
 }

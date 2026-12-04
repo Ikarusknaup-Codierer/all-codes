@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "thanksgiving",
+   "reward": "a 15-minute Cash Boost"
+  },
+  {
    "code": "multideletion",
    "reward": "a 15-minute Cash Boost"
   },
@@ -35,6 +39,6 @@
    "reward": "a Cash Boost (15 Minute)"
   }
  ],
- "updated": "2026-12-01T01:35:28.335Z",
+ "updated": "2026-12-04T20:33:22.311Z",
  "source": "https://robloxden.com/game-codes/build-an-ant-empire"
 }

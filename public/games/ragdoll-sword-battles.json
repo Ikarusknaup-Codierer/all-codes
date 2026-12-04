@@ -7,30 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "TYLOTUS",
-   "reward": "20,000 Coins"
-  },
-  {
-   "code": "100LIKES",
-   "reward": "1,000 Coins"
-  },
-  {
-   "code": "200LIKES",
-   "reward": "2,000 Coins"
-  },
-  {
-   "code": "300LIKES",
-   "reward": "5,000 Coins"
-  },
-  {
-   "code": "400LIKES",
-   "reward": "6,000 Coins"
-  },
-  {
-   "code": "700LIKES",
-   "reward": "10,000 Coins"
-  },
-  {
    "code": "1200LIKES",
    "reward": "5,000 Coins"
   },
@@ -95,10 +71,6 @@
    "reward": "10,000 Coins"
   },
   {
-   "code": "7000LIKES",
-   "reward": "10,000 Coins"
-  },
-  {
    "code": "6500LIKES",
    "reward": "20,000 Coins"
   },
@@ -107,18 +79,10 @@
    "reward": "15,000 Coins"
   },
   {
-   "code": "BOSSRAID",
-   "reward": "20,000 Coins"
-  },
-  {
    "code": "SORRY4BUGS",
-   "reward": "10,000 Coins"
-  },
-  {
-   "code": "5600LIKES",
    "reward": "10,000 Coins"
   }
  ],
- "updated": "2026-12-01T01:40:10.416Z",
+ "updated": "2026-12-04T20:37:42.534Z",
  "source": "https://robloxden.com/game-codes/ragdoll-sword-battles"
 }

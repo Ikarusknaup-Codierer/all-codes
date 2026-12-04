@@ -7,14 +7,54 @@
    "reward": "Description"
   },
   {
+   "code": "UPDATE3SOON",
+   "reward": "10 Rerolls"
+  },
+  {
+   "code": "MARTINEZ",
+   "reward": "10 Rerolls"
+  },
+  {
+   "code": "X2FIX",
+   "reward": "2 Hours of 2x XP"
+  },
+  {
+   "code": "HOTFIX",
+   "reward": "10 Rerolls"
+  },
+  {
+   "code": "TOURNAMENTS!",
+   "reward": "10 Reroll Tokens"
+  },
+  {
+   "code": "MINIPATCH",
+   "reward": "2 Hours of 2x XP and 20,000 Yen"
+  },
+  {
+   "code": "3KLIKES",
+   "reward": "10 Reroll Tokens"
+  },
+  {
+   "code": "BIGUPDATESOON",
+   "reward": "10 Reroll Tokens"
+  },
+  {
+   "code": "WEBACK",
+   "reward": "10 Reroll Tokens"
+  },
+  {
    "code": "UPDATE1",
    "reward": "10 Reroll Tokens"
   },
   {
-   "code": "PERFORMANCE",
-   "reward": "Free Rewards"
+   "code": "ROBES",
+   "reward": "10 Reroll Tokens"
+  },
+  {
+   "code": "BIGUPDATE",
+   "reward": "10 Reroll Tokens"
   }
  ],
- "updated": "2026-12-01T01:45:09.357Z",
+ "updated": "2026-12-04T20:42:01.864Z",
  "source": "https://robloxden.com/game-codes/hajime-rising"
 }

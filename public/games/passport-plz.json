@@ -5,8 +5,16 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "debt",
+   "reward": "150 Rublex"
+  },
+  {
+   "code": "8000LIKES",
+   "reward": "200 Rublex and 150 Candies"
   }
  ],
- "updated": "2026-12-01T01:45:05.148Z",
+ "updated": "2026-12-04T20:41:58.099Z",
  "source": "https://robloxden.com/game-codes/passport-plz"
 }

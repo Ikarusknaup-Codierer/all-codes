@@ -7,10 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "FROZENSUN",
+   "reward": "400 Gems and 2 Spins"
+  },
+  {
+   "code": "TRUEFORM",
+   "reward": "300 Free Gems"
+  },
+  {
+   "code": "OVERGROW",
+   "reward": "300 Gems and 2 Spins"
+  },
+  {
+   "code": "BOSSUPD",
+   "reward": "250 Gems and 1 Spin"
+  },
+  {
    "code": "HALLOWEEN",
    "reward": "Free Rewards"
   }
  ],
- "updated": "2026-12-01T01:45:02.386Z",
+ "updated": "2026-12-04T20:41:55.620Z",
  "source": "https://robloxden.com/game-codes/destroy-the-sun"
 }

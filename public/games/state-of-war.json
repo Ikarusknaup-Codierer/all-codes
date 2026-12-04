@@ -5,8 +5,32 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "SORRY",
+   "reward": "a 2x Money Boost (1 Hour) and 50 Warbounds"
+  },
+  {
+   "code": "100LIKES",
+   "reward": "a 2x Money Boost (1 Hour)"
+  },
+  {
+   "code": "200LIKES",
+   "reward": "a 2x Money Boost (1 Hour)"
+  },
+  {
+   "code": "300LIKES",
+   "reward": "a 3x Money Boost (30 Minutes)"
+  },
+  {
+   "code": "500LIKES",
+   "reward": "a 3x Money Boost (1 Hour) and 60 Warbounds"
+  },
+  {
+   "code": "600LIKES",
+   "reward": "a 3x Money Boost (1 Hour) and 75 Warbounds"
   }
  ],
- "updated": "2026-12-01T01:44:56.754Z",
+ "updated": "2026-12-04T20:41:50.721Z",
  "source": "https://robloxden.com/game-codes/state-of-war"
 }

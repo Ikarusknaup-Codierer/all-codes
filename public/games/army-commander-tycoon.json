@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "BRITANNIA",
+   "reward": "25 Gold"
+  },
+  {
    "code": "REDTIDE",
    "reward": "25 Gold"
   },
@@ -27,6 +31,6 @@
    "reward": "50 Gold"
   }
  ],
- "updated": "2026-12-01T01:40:06.838Z",
+ "updated": "2026-12-04T20:37:39.363Z",
  "source": "https://robloxden.com/game-codes/army-commander-tycoon"
 }

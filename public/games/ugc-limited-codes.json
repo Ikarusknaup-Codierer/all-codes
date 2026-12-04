@@ -23,10 +23,6 @@
    "reward": "Blue Hood"
   },
   {
-   "code": "R3DD",
-   "reward": "Red Scythe"
-  },
-  {
    "code": "NYAW",
    "reward": "Blue Hat With Horns"
   },
@@ -159,6 +155,10 @@
    "reward": "Hot Pink Pixel Crown"
   },
   {
+   "code": "R3DD",
+   "reward": "Red Scythe"
+  },
+  {
    "code": "rainglowb",
    "reward": "Sapphire War Axe"
   },
@@ -179,6 +179,6 @@
    "reward": "the Green Sword"
   }
  ],
- "updated": "2026-12-01T01:47:29.514Z",
+ "updated": "2026-12-04T20:44:10.776Z",
  "source": "https://robloxden.com/game-codes/ugc-limited-codes"
 }

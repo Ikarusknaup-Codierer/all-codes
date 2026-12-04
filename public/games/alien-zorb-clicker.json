@@ -5,8 +5,28 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "ZORBLING",
+   "reward": "100 Gems"
+  },
+  {
+   "code": "CRASHLANDED",
+   "reward": "a 2x Zorb Potion"
+  },
+  {
+   "code": "STARDUST",
+   "reward": "50 Gems and a Lucky Potion"
+  },
+  {
+   "code": "SPARKPLUG",
+   "reward": "70 Gems and a 2x Turbo Potion"
+  },
+  {
+   "code": "HOLLOW",
+   "reward": "a Mega Potion"
   }
  ],
- "updated": "2026-12-01T01:43:34.238Z",
+ "updated": "2026-12-04T20:40:33.708Z",
  "source": "https://robloxden.com/game-codes/alien-zorb-clicker"
 }

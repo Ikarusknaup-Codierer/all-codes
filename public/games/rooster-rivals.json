@@ -7,14 +7,30 @@
    "reward": "Description"
   },
   {
+   "code": "TRADINGCHANGE",
+   "reward": "10,000 Coins"
+  },
+  {
+   "code": "BLUEFACE",
+   "reward": "1,500 Coins , Blueface Egg , 2x Growth , and Blue Blood Title"
+  },
+  {
+   "code": "3MILLIONVISITS",
+   "reward": "5,000 Coins , 3 Million Visits Trophy , 2x XP , and 3M Legend Title"
+  },
+  {
    "code": "1MILLIONVISITS",
    "reward": "2,500 Coins , Million Visits Trophy , and Million Club Title"
+  },
+  {
+   "code": "4KVISITS",
+   "reward": "1,500 Coins , 2x Growth , 30 lb of Prime Feed , and 4K Flock Title"
   },
   {
    "code": "250ACTIVEUSERS",
    "reward": "2,500 Coins , 6 of Each Medicine , and Full House Title"
   }
  ],
- "updated": "2026-12-01T01:38:43.136Z",
+ "updated": "2026-12-04T20:36:21.304Z",
  "source": "https://robloxden.com/game-codes/rooster-rivals"
 }

@@ -1,7 +1,40 @@
 {
  "slug": "raptor-hunt",
  "name": "RAPTOR HUNT",
- "codes": [],
- "updated": "2026-12-01T01:45:49.620Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "GIGANOTO",
+   "reward": "25 Haunted Keys , 5 Crates , and 5 Keys"
+  },
+  {
+   "code": "VERITYBOX",
+   "reward": "5 Crates and 5 Keys"
+  },
+  {
+   "code": "SORRYFORSHUTDOWN",
+   "reward": "6 Crates and 6 Keys"
+  },
+  {
+   "code": "300YIPPIE",
+   "reward": "600 Ambers, 300 Candy Corn, 6 Crates and 6 Keys"
+  },
+  {
+   "code": "ASYMSLOP",
+   "reward": "500 Ambers, 5 Crates and 5 Keys"
+  },
+  {
+   "code": "MONKE",
+   "reward": "5 Crates, 5 Haunted Crates and 2 Keys"
+  },
+  {
+   "code": "DIPLO",
+   "reward": "5 Crates, 5 Arsenal Crates and 5 Keys"
+  }
+ ],
+ "updated": "2026-12-04T20:42:38.077Z",
  "source": "https://robloxden.com/game-codes/raptor-hunt"
 }

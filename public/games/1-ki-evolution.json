@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "ITEMINDEXUPDATE",
+   "reward": "250 Wins and 3x Wins Boost (1 hour)"
+  },
+  {
+   "code": "NEWWORLDYAY",
+   "reward": "250 Wins and 3x Title Luck Boost (1 hour)"
+  },
+  {
+   "code": "WORLD7UPDATE",
+   "reward": "250 Wins and 3x Ki Boost (1 hour)"
+  },
+  {
    "code": "OMGANEWUPDATE",
    "reward": "90 Wins and 3x Wins Boost"
   },
@@ -99,6 +111,6 @@
    "reward": "150 Wins"
   }
  ],
- "updated": "2026-12-01T01:42:24.504Z",
+ "updated": "2026-12-04T20:39:29.720Z",
  "source": "https://robloxden.com/game-codes/1-ki-evolution"
 }

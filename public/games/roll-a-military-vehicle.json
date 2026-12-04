@@ -5,8 +5,20 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "50 Gems"
+  },
+  {
+   "code": "TANKS",
+   "reward": "$2,500 and the Cash boost (10 Minutes)"
+  },
+  {
+   "code": "COMMANDER",
+   "reward": "40 Gems and the Luck boost (10 Minutes)"
   }
  ],
- "updated": "2026-12-01T01:45:06.365Z",
+ "updated": "2026-12-04T20:41:59.194Z",
  "source": "https://robloxden.com/game-codes/roll-a-military-vehicle"
 }

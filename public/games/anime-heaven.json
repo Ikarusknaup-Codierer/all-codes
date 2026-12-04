@@ -7,6 +7,38 @@
    "reward": "Description"
   },
   {
+   "code": "sorryforshutdown3",
+   "reward": "25 Tickets and Various Potions"
+  },
+  {
+   "code": "SORRYFORSHUTDOWN2",
+   "reward": "25 Tickets and a Tier II Potion of each stat"
+  },
+  {
+   "code": "SORRYFORSHUTDOWN",
+   "reward": "25 Tickets and a Tier II Potion of each stat"
+  },
+  {
+   "code": "800LIKES",
+   "reward": "50 Tickets , a Luck Potion III , and a Power Potion III"
+  },
+  {
+   "code": "thankyou650ccu",
+   "reward": "50 Tickets , a Luck Potion III , and a Power Potion III"
+  },
+  {
+   "code": "RESETSTATS",
+   "reward": "150 Tickets"
+  },
+  {
+   "code": "700ccu",
+   "reward": "50 Tickets , a Luck Potion III , and a Power Potion III"
+  },
+  {
+   "code": "1500favs",
+   "reward": "50 Tickets , a Luck Potion III , and a Power Potion III"
+  },
+  {
    "code": "SORRYSHUTDOWN3",
    "reward": "200 Tickets , 1 Luck Potion III , and 1 Heaven Elixir"
   },
@@ -47,6 +79,6 @@
    "reward": "50 Tickets and a Tier II Potion of each stat"
   }
  ],
- "updated": "2026-12-01T01:45:19.774Z",
+ "updated": "2026-12-04T20:42:10.944Z",
  "source": "https://robloxden.com/game-codes/anime-heaven"
 }

@@ -5,8 +5,20 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "RESPECT",
+   "reward": "250 Coins and 1 Standard Crate"
+  },
+  {
+   "code": "VALOR",
+   "reward": "2.5K Coins"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "400 Coins"
   }
  ],
- "updated": "2026-12-01T01:44:59.086Z",
+ "updated": "2026-12-04T20:41:52.766Z",
  "source": "https://robloxden.com/game-codes/respect-pvp"
 }

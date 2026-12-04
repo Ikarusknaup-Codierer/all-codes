@@ -5,8 +5,64 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "5000LIKES",
+   "reward": "5,000 Coins , 7 Revives , 7 Crates , and 7 Wheel Spins"
+  },
+  {
+   "code": "4000LIKES",
+   "reward": "3,000 Coins , 5 Revives , 5 Crates , and 6 Wheel Spins"
+  },
+  {
+   "code": "3000LIKES",
+   "reward": "2,500 Coins , 5 Revives , 5 Crates , and 5 Wheel Spins"
+  },
+  {
+   "code": "2000LIKES",
+   "reward": "2,000 Coins , 5 Revives , 5 Crates , and 5 Wheel Spins"
+  },
+  {
+   "code": "1000LIKES",
+   "reward": "3,000 Coins , 5 Revives , 3 Crates , and 5 Wheel Spins"
+  },
+  {
+   "code": "900LIKES",
+   "reward": "1,900 Coins , 4 Revives , and 3 Crates"
+  },
+  {
+   "code": "800LIKES",
+   "reward": "1,800 Coins , 4 Revives , and 4 Wheel Spins"
+  },
+  {
+   "code": "700LIKES",
+   "reward": "1,700 Coins , 3 Revives , and 2 Crates"
+  },
+  {
+   "code": "600LIKES",
+   "reward": "1,600 Coins , 3 Revives , and 3 Wheel Spins"
+  },
+  {
+   "code": "500LIKES",
+   "reward": "1,500 Coins , 3 Revives , and 2 Crates"
+  },
+  {
+   "code": "400LIKES",
+   "reward": "1,400 Coins , 3 Revives , and a Crate"
+  },
+  {
+   "code": "300LIKES",
+   "reward": "7,000 Coins , 3 Revives , and 3 Wheel Spins"
+  },
+  {
+   "code": "200LIKES",
+   "reward": "1,200 Coins , 3 Revives , and 2 Wheel Spins"
+  },
+  {
+   "code": "100LIKES",
+   "reward": "1,000 Coins , 3 Revives , and a Wheel Spin"
   }
  ],
- "updated": "2026-12-01T01:43:37.174Z",
+ "updated": "2026-12-04T20:40:37.180Z",
  "source": "https://robloxden.com/game-codes/cars-overboard"
 }

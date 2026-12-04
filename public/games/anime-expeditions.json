@@ -27,14 +27,6 @@
    "reward": "75 Candy Corns and 50 Trait Crystals"
   },
   {
-   "code": "SummerSiege",
-   "reward": "50 Equipment Rerolls and 800 Sand Dollars . You need to be at least Le"
-  },
-  {
-   "code": "LighthingGod",
-   "reward": "20 Trait Crystals and 500 Sand Dollars . You need to be at least Level"
-  },
-  {
    "code": "awakening",
    "reward": "150 Trait Crystals , 20 Equipment Rerolls , 10 Equipment Locks , and 1"
   },
@@ -105,6 +97,14 @@
   {
    "code": "Eclipse",
    "reward": "50 Trait Crystals and 25 Equipment Rerolls"
+  },
+  {
+   "code": "SummerSiege",
+   "reward": "50 Equipment Rerolls and 800 Sand Dollars . You need to be at least Le"
+  },
+  {
+   "code": "LighthingGod",
+   "reward": "20 Trait Crystals and 500 Sand Dollars . You need to be at least Level"
   },
   {
    "code": "Update2",
@@ -207,6 +207,6 @@
    "reward": "20 Trait Crystals and 2,500 Gems . You must have the Early Access Role"
   }
  ],
- "updated": "2026-12-01T01:43:11.083Z",
+ "updated": "2026-12-04T20:40:11.964Z",
  "source": "https://robloxden.com/game-codes/anime-expeditions"
 }

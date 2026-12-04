@@ -7,10 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "RoyalUpdate!",
+   "reward": "1 Crimson Eye"
+  },
+  {
+   "code": "UPD4",
+   "reward": "75 Weather Rerolls, 100 Rerolls and 50 Grade Rerolls"
+  },
+  {
+   "code": "TRAUMATEAM",
+   "reward": "10 Immuno Suppressants"
+  },
+  {
+   "code": "CHROME",
+   "reward": "2 Cybernetic Chips and 1K Eddies"
+  },
+  {
    "code": "Release",
    "reward": "free loot"
   }
  ],
- "updated": "2026-12-01T01:45:05.814Z",
+ "updated": "2026-12-04T20:41:58.689Z",
  "source": "https://robloxden.com/game-codes/anime-case-rng"
 }

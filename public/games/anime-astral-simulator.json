@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "MAPBONUS",
+   "reward": "250 F2P Tickets , 1 Damage II Potion , 1 Power II Potion , 1 XP II Pot"
+  },
+  {
+   "code": "SUPPORTUNITS",
+   "reward": "250 F2P Tickets , 1 Damage II Potion , 1 Power II Potion , 1 XP II Pot"
+  },
+  {
+   "code": "COMMANDSEALS",
+   "reward": "250 F2P Tickets , 1 Damage II Potion , 1 Power II Potion , 1 XP II Pot"
+  },
+  {
    "code": "ATOMIC",
    "reward": "250 F2P Tickets , 1 Damage II Potion , 1 Power II Potion , 1 XP II Pot"
   },
@@ -719,10 +731,14 @@
    "reward": "250 F2P Tickets and 12 Potions"
   },
   {
-   "code": "18MVISITS",
-   "reward": "250 F2P Tickets , 1 Damage II Potion , 1 Luck II Potion , 1 Power II P"
+   "code": "15KLIKES",
+   "reward": "250 F2P Tickets and 1 Of Each Tier II Potion"
+  },
+  {
+   "code": "24KPLAYERS",
+   "reward": "150 F2P Tickets and 1 Of Each Tier II Potion"
   }
  ],
- "updated": "2026-12-01T01:39:05.701Z",
+ "updated": "2026-12-04T20:36:42.250Z",
  "source": "https://robloxden.com/game-codes/anime-astral-simulator"
 }

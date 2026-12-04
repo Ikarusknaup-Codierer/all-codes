@@ -1,7 +1,28 @@
 {
  "slug": "cook-and-sell",
  "name": "Cook & Sell!",
- "codes": [],
- "updated": "2026-12-01T01:46:03.403Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "HAUNTED",
+   "reward": "20 Candies and 200 Cash"
+  },
+  {
+   "code": "MONEYBAG",
+   "reward": "250 Cash"
+  },
+  {
+   "code": "BONUS",
+   "reward": "200 Cash"
+  },
+  {
+   "code": "YUM",
+   "reward": "150 Cash"
+  }
+ ],
+ "updated": "2026-12-04T20:42:51.360Z",
  "source": "https://robloxden.com/game-codes/cook-and-sell"
 }

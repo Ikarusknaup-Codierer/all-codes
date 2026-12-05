@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "MOTION",
+   "reward": "1K XP and 1 Roll"
+  },
+  {
    "code": "MIMIC",
    "reward": "1K XP and 1 Roll"
   },
@@ -23,6 +27,6 @@
    "reward": "2K XP, 1K Halloween Coins and 2 Roll"
   }
  ],
- "updated": "2026-12-03T06:48:54.578Z",
+ "updated": "2026-12-05T20:13:14.155Z",
  "source": "https://robloxden.com/game-codes/backrooms"
 }

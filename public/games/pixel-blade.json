@@ -8,7 +8,7 @@
   },
   {
    "code": "SERPENT",
-   "reward": "1 Wish and 90 Coins"
+   "reward": "1 Wish and 250 Coins"
   },
   {
    "code": "MYTHICALS",
@@ -17,10 +17,6 @@
   {
    "code": "1MOREDAY",
    "reward": "1 The Golden COD , 25 Angler Fish , 5 Class Dice , 300 Coins , and 67 "
-  },
-  {
-   "code": "NEWPATCH",
-   "reward": "a Super Ring , 3 Revives and 500 Coins"
   },
   {
    "code": "SORRY4BUG",
@@ -47,6 +43,30 @@
    "reward": "2 Ominous Chests , 26 Coins , and 10 Dead Sticks"
   },
   {
+   "code": "FREELOOT",
+   "reward": "1 Wish , 2 Class Dice , 3 Revives , 1 Daily Chest , and 500 Coins"
+  },
+  {
+   "code": "WISHINGSTAR",
+   "reward": "1 Wish , 30 Angler Fish , and 400 Coins"
+  },
+  {
+   "code": "GOODLUCK",
+   "reward": "the Relic Charm and a Wish"
+  },
+  {
+   "code": "NEWBANNER",
+   "reward": "the Deadstick x10 and 1 Wish"
+  },
+  {
+   "code": "ILOVEFISHING",
+   "reward": "1 Wish and 25 Angler Fish"
+  },
+  {
+   "code": "NEWPATCH",
+   "reward": "a Super Ring , 3 Revives and 500 Coins"
+  },
+  {
    "code": "LASTCHANCE",
    "reward": "250 Candy and 1 Wish"
   },
@@ -67,6 +87,6 @@
    "reward": "a Wish"
   }
  ],
- "updated": "2026-12-03T06:54:39.074Z",
+ "updated": "2026-12-05T20:19:43.061Z",
  "source": "https://robloxden.com/game-codes/pixel-blade"
 }

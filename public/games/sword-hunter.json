@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "WORLD3",
+   "reward": "the 1 Halloween Chest"
+  },
+  {
    "code": "WORLDBOSS",
    "reward": "2 +200% Base Cash Potions , 2 +200% Base Loot Potions , 5 Infinite Tow"
   },
@@ -131,6 +135,6 @@
    "reward": "a Valor Sword"
   }
  ],
- "updated": "2026-12-03T06:46:35.960Z",
+ "updated": "2026-12-05T20:10:35.932Z",
  "source": "https://robloxden.com/game-codes/sword-hunter"
 }

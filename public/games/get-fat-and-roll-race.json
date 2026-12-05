@@ -1,7 +1,24 @@
 {
  "slug": "get-fat-and-roll-race",
  "name": "Get Fat And Roll Race",
- "codes": [],
- "updated": "2026-12-03T06:55:23.742Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SERVERSECRET",
+   "reward": "Reward"
+  },
+  {
+   "code": "WELOVEPUG",
+   "reward": "Reward"
+  },
+  {
+   "code": "pug64",
+   "reward": "Reward"
+  }
+ ],
+ "updated": "2026-12-05T20:20:34.305Z",
  "source": "https://robloxden.com/game-codes/get-fat-and-roll-race"
 }

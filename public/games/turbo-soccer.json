@@ -1,7 +1,28 @@
 {
  "slug": "turbo-soccer",
  "name": "Turbo Soccer",
- "codes": [],
- "updated": "2026-12-03T06:55:12.899Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BONUS10",
+   "reward": "an additional 10% coins on your next coin purchase"
+  },
+  {
+   "code": "TYFOR200MIL",
+   "reward": "10 Epic Packs"
+  },
+  {
+   "code": "PUMPKIN",
+   "reward": "2 Epic Packs"
+  },
+  {
+   "code": "HALLOWEEN",
+   "reward": "2 Epic Packs"
+  }
+ ],
+ "updated": "2026-12-05T20:20:21.872Z",
  "source": "https://robloxden.com/game-codes/turbo-soccer"
 }

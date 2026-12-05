@@ -1,7 +1,16 @@
 {
  "slug": "catch-a-pet-and-ride-it",
  "name": "Catch A Pet And Ride it",
- "codes": [],
- "updated": "2026-12-03T06:55:47.580Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "TURKEY2026",
+   "reward": "1,000 Turkey Coins and x2 Lasso Power Potion (10 minutes)"
+  }
+ ],
+ "updated": "2026-12-05T20:21:00.726Z",
  "source": "https://robloxden.com/game-codes/catch-a-pet-and-ride-it"
 }

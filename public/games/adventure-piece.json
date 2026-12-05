@@ -23,14 +23,14 @@
    "reward": "25,000 Cash"
   },
   {
-   "code": "!RESETSTAT2",
-   "reward": "Stat Reset"
+   "code": "!reseter3",
+   "reward": "Point Reset"
   },
   {
-   "code": "!race",
-   "reward": "Race Spin"
+   "code": "RESET1AP",
+   "reward": "Stat Point Reset"
   }
  ],
- "updated": "2026-12-03T06:52:06.174Z",
+ "updated": "2026-12-05T20:16:53.090Z",
  "source": "https://robloxden.com/game-codes/adventure-piece"
 }

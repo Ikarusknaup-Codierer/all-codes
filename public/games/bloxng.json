@@ -1,7 +1,16 @@
 {
  "slug": "bloxng",
  "name": "BloxNG",
- "codes": [],
- "updated": "2026-12-03T06:56:13.793Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "GARAGE",
+   "reward": "$20,000 Free Cash"
+  }
+ ],
+ "updated": "2026-12-05T20:21:28.693Z",
  "source": "https://robloxden.com/game-codes/bloxng"
 }

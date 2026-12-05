@@ -1,7 +1,48 @@
 {
  "slug": "monster-race",
  "name": "Monster Race",
- "codes": [],
- "updated": "2026-12-03T06:56:25.106Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Bugfixes",
+   "reward": "100 Wins"
+  },
+  {
+   "code": "Crazay",
+   "reward": "25 Wins"
+  },
+  {
+   "code": "Floor8",
+   "reward": "200 Wins"
+  },
+  {
+   "code": "Twentymillion",
+   "reward": "500 Wins"
+  },
+  {
+   "code": "Glitch",
+   "reward": "50 Wins"
+  },
+  {
+   "code": "onemillion",
+   "reward": "40 Wins"
+  },
+  {
+   "code": "release",
+   "reward": "25 Wins"
+  },
+  {
+   "code": "floor3",
+   "reward": "100 Wins"
+  },
+  {
+   "code": "sub2dillonfidel",
+   "reward": "25 Wins"
+  }
+ ],
+ "updated": "2026-12-05T20:21:42.128Z",
  "source": "https://robloxden.com/game-codes/monster-race"
 }

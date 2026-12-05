@@ -1,7 +1,16 @@
 {
  "slug": "squabble-game",
  "name": "Squabble Game",
- "codes": [],
- "updated": "2026-12-03T06:55:12.391Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SKY",
+   "reward": "250 Million Won"
+  }
+ ],
+ "updated": "2026-12-05T20:20:21.188Z",
  "source": "https://robloxden.com/game-codes/squabble-game"
 }

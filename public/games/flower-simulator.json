@@ -1,7 +1,32 @@
 {
  "slug": "flower-simulator",
  "name": "Flower Simulator",
- "codes": [],
- "updated": "2026-12-03T06:55:27.720Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "10kFavesWow",
+   "reward": "Freebies"
+  },
+  {
+   "code": "5000LikesWow",
+   "reward": "Freebies"
+  },
+  {
+   "code": "7kFavesYay",
+   "reward": "Freebies"
+  },
+  {
+   "code": "3000LikesYay",
+   "reward": "Freebies"
+  },
+  {
+   "code": "LAUNCH",
+   "reward": "1 Golden Scroll"
+  }
+ ],
+ "updated": "2026-12-05T20:20:38.868Z",
  "source": "https://robloxden.com/game-codes/flower-simulator"
 }

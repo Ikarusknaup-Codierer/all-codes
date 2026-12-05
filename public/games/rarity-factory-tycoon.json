@@ -23,10 +23,6 @@
    "reward": "5-Minute 2x Money Boost"
   },
   {
-   "code": "spooky",
-   "reward": "5 Minutes Of 2x Money"
-  },
-  {
    "code": "ZotKittens",
    "reward": "All Boosts (5 minutes)"
   },
@@ -63,14 +59,14 @@
    "reward": "2x Luck Boost (5 minutes)"
   },
   {
-   "code": "20klikes",
-   "reward": "Free Reward"
+   "code": "spooky",
+   "reward": "5 Minutes Of 2x Money"
   },
   {
-   "code": "12klikes",
-   "reward": "Free Reward"
+   "code": "30klikes",
+   "reward": "Luck Boost"
   }
  ],
- "updated": "2026-12-03T06:53:35.746Z",
+ "updated": "2026-12-05T20:18:35.250Z",
  "source": "https://robloxden.com/game-codes/rarity-factory-tycoon"
 }

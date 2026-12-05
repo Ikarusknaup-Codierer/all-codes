@@ -1,7 +1,28 @@
 {
  "slug": "ninjitsu-master-of-elements",
  "name": "Ninjitsu: Master of Elements",
- "codes": [],
- "updated": "2026-12-03T06:55:31.648Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "lightning",
+   "reward": "1 Rare Chest"
+  },
+  {
+   "code": "MOEBloodthirsty",
+   "reward": "1 Net"
+  },
+  {
+   "code": "MOEOperatorFangbam",
+   "reward": "1 Net"
+  },
+  {
+   "code": "talent",
+   "reward": "4 Stat Refunds"
+  }
+ ],
+ "updated": "2026-12-05T20:20:43.365Z",
  "source": "https://robloxden.com/game-codes/ninjitsu-master-of-elements"
 }

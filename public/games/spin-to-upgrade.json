@@ -31,14 +31,14 @@
    "reward": "1 Speed Boost (10 mins) , 1 Variant Luck Boost (10 mins) , 1 Luck Boos"
   },
   {
-   "code": "FIRSTUPDATE",
-   "reward": "a 15 Minutes Luck Boost"
-  },
-  {
    "code": "SPINTOHALLOWEEN",
    "reward": "150 Candy , 1 Halloween Luck Boost (30 mins) , and 1 Candy Boost (30 m"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "15 Gems , 1 Mini Luck Boost (10 mins) , and 1 Mini Ore Boost (15 mins)"
   }
  ],
- "updated": "2026-12-04T07:39:43.928Z",
+ "updated": "2026-12-05T20:22:05.510Z",
  "source": "https://robloxden.com/game-codes/spin-to-upgrade"
 }

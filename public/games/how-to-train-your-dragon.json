@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "DREADBYE",
-   "reward": "3 Reaper Eggs , 3 Blood Moon Eggs , and 3 Crypt Eggs"
-  },
-  {
    "code": "MONARCH",
    "reward": "Rewards"
   },
@@ -27,14 +23,14 @@
    "reward": "1 Spin"
   },
   {
-   "code": "USEYURHEAD",
-   "reward": "Free Reward"
+   "code": "DREADBYE",
+   "reward": "3 Reaper Eggs , 3 Blood Moon Eggs , and 3 Crypt Eggs"
   },
   {
-   "code": "UPDATE6",
-   "reward": "1 Luck Potion"
+   "code": "MEATHEAD",
+   "reward": "1.5K Gems and 15 Meat"
   }
  ],
- "updated": "2026-12-03T06:50:52.446Z",
+ "updated": "2026-12-05T20:15:28.468Z",
  "source": "https://robloxden.com/game-codes/how-to-train-your-dragon"
 }

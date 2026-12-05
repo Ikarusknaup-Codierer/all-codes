@@ -1,7 +1,24 @@
 {
  "slug": "streamer-tycoon",
  "name": "Streamer Tycoon",
- "codes": [],
- "updated": "2026-12-03T06:55:05.811Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Release",
+   "reward": "10,000 Cash"
+  },
+  {
+   "code": "Update",
+   "reward": "8,000 Cash"
+  },
+  {
+   "code": "Austino",
+   "reward": "5,000 Followers"
+  }
+ ],
+ "updated": "2026-12-05T20:20:13.487Z",
  "source": "https://robloxden.com/game-codes/streamer-tycoon"
 }

@@ -1,7 +1,36 @@
 {
  "slug": "pain-simulator",
  "name": "Pain Simulator",
- "codes": [],
- "updated": "2026-12-03T06:55:14.039Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "300 Coins"
+  },
+  {
+   "code": "FUSE",
+   "reward": "400 Coins"
+  },
+  {
+   "code": "ISLAND",
+   "reward": "1,750 Coins"
+  },
+  {
+   "code": "SPINNER",
+   "reward": "750 Coins"
+  },
+  {
+   "code": "ICE",
+   "reward": "750 Coins"
+  },
+  {
+   "code": "BONUSSPACE",
+   "reward": "More Inventory Space"
+  }
+ ],
+ "updated": "2026-12-05T20:20:23.128Z",
  "source": "https://robloxden.com/game-codes/pain-simulator"
 }

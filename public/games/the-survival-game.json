@@ -1,7 +1,52 @@
 {
  "slug": "the-survival-game",
  "name": "The Survival Game",
- "codes": [],
- "updated": "2026-12-03T06:55:06.340Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "ilovesurvival",
+   "reward": "Grey Wolf Pelt Cape"
+  },
+  {
+   "code": "banditesisepic",
+   "reward": "Bandites Bandana"
+  },
+  {
+   "code": "magmamighty",
+   "reward": "Magma Horned Helm"
+  },
+  {
+   "code": "antlersofdoom",
+   "reward": "Black Antlers"
+  },
+  {
+   "code": "iwillsurvive",
+   "reward": "Grey Wolf Pelt Hat"
+  },
+  {
+   "code": "hoopieisepic",
+   "reward": "Magenta Star Crown"
+  },
+  {
+   "code": "mangoisawesome",
+   "reward": "MangoPulls Wings"
+  },
+  {
+   "code": "tanqrisawesome",
+   "reward": "Stellar Gladiator"
+  },
+  {
+   "code": "tankryisawesome",
+   "reward": "Stellar Gladiator Helmet"
+  },
+  {
+   "code": "whoopyisepic",
+   "reward": "Magenta Star Crown"
+  }
+ ],
+ "updated": "2026-12-05T20:20:14.050Z",
  "source": "https://robloxden.com/game-codes/the-survival-game"
 }

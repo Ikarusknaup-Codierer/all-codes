@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "BOARD2PATCH1",
+   "reward": "20 Crowns and 1 Free Capsule Luck Upgrade"
+  },
+  {
+   "code": "UPDATE3DELAY",
+   "reward": "80 Crowns , 3 15-Minute Skips , and 3 Doom Keys"
+  },
+  {
    "code": "RELEASE",
    "reward": "100 Gems , 100 Vouchers , and an Inferno Capsule"
   },
@@ -19,6 +27,6 @@
    "reward": "25 Crowns and a Time Skip (15 Minutes)"
   }
  ],
- "updated": "2026-12-03T06:49:41.569Z",
+ "updated": "2026-12-05T20:14:07.173Z",
  "source": "https://robloxden.com/game-codes/board-game-incremental"
 }

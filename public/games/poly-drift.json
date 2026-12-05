@@ -1,7 +1,40 @@
 {
  "slug": "poly-drift",
  "name": "Poly Drift",
- "codes": [],
- "updated": "2026-12-03T06:55:15.037Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "1KLegends",
+   "reward": "1,000 Bux"
+  },
+  {
+   "code": "FreeUpgrade",
+   "reward": "5,000 Bux"
+  },
+  {
+   "code": "50KVisits",
+   "reward": "5,000 Bux"
+  },
+  {
+   "code": "SmallGift",
+   "reward": "1,500 Bux"
+  },
+  {
+   "code": "FirstCode",
+   "reward": "500 Bux"
+  },
+  {
+   "code": "Christmas2024",
+   "reward": "15,000 Cash"
+  },
+  {
+   "code": "FreeTune",
+   "reward": "2,500 Bux"
+  }
+ ],
+ "updated": "2026-12-05T20:20:24.401Z",
  "source": "https://robloxden.com/game-codes/poly-drift"
 }

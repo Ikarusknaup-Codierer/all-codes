@@ -8,7 +8,7 @@
   },
   {
    "code": "250KLIKES",
-   "reward": "3 Arrows and 2 Rokakaka Fruit"
+   "reward": "2 Arrows and 2 Rokakaka Fruit"
   },
   {
    "code": "100KINTERESTED",
@@ -17,6 +17,10 @@
   {
    "code": "STAGE3FIX",
    "reward": "2 Arrow and 2 Roka"
+  },
+  {
+   "code": "350KLIKES",
+   "reward": "3 Arrows and 2 Rokas"
   },
   {
    "code": "QOLUPD",
@@ -71,14 +75,10 @@
    "reward": "a Rokaka Fruit , 8,000 Cash , and an Arrow"
   },
   {
-   "code": "50KLIKES",
-   "reward": "a Rokaka Fruit , 5,000 Cash , and an Arrow"
-  },
-  {
    "code": "FIXEDANTITEAM",
    "reward": "a Rokaka Fruit and an Arrow"
   }
  ],
- "updated": "2026-12-03T06:48:58.788Z",
+ "updated": "2026-12-05T20:13:19.009Z",
  "source": "https://robloxden.com/game-codes/a-bizarre-run"
 }

@@ -1,7 +1,32 @@
 {
  "slug": "stud-tower-defense",
  "name": "Stud Tower Defense",
- "codes": [],
- "updated": "2026-12-03T06:55:07.380Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "D1VIN3_G4RDEN",
+   "reward": "2,000 Cash and 10 Shards"
+  },
+  {
+   "code": "CHICKENGOD4",
+   "reward": "25 Shards"
+  },
+  {
+   "code": "FLYHIGH",
+   "reward": "30 Shards"
+  },
+  {
+   "code": "DONTBREAKTHEGAME",
+   "reward": "1,000 Cash and 10 Shards"
+  },
+  {
+   "code": "WALLOP",
+   "reward": "3,000 Cash"
+  }
+ ],
+ "updated": "2026-12-05T20:20:15.311Z",
  "source": "https://robloxden.com/game-codes/stud-tower-defense"
 }

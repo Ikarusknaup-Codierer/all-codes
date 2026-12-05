@@ -1,7 +1,20 @@
 {
  "slug": "noob-idle-simulator",
  "name": "Noob Idle Simulator",
- "codes": [],
- "updated": "2026-12-03T06:56:29.488Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "100 Gems"
+  },
+  {
+   "code": "FRIDAY",
+   "reward": "2x Damage boost (5 minutes)"
+  }
+ ],
+ "updated": "2026-12-05T20:21:47.225Z",
  "source": "https://robloxden.com/game-codes/noob-idle-simulator"
 }

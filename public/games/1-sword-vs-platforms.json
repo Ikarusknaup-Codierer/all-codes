@@ -7,6 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "SECRETUPDATE",
+   "reward": "3 Rare Chests"
+  },
+  {
+   "code": "LEGENDARY",
+   "reward": "1 Legendary Chest"
+  },
+  {
+   "code": "WORLD4",
+   "reward": "1 Legendary Chest"
+  },
+  {
+   "code": "COUNTRYEVENT",
+   "reward": "1 Admin Chest"
+  },
+  {
    "code": "UPDATE3",
    "reward": "500 Wins and 1 Magma Chest"
   },
@@ -27,6 +43,6 @@
    "reward": "Free Rewards"
   }
  ],
- "updated": "2026-12-03T06:49:23.082Z",
+ "updated": "2026-12-05T20:13:46.351Z",
  "source": "https://robloxden.com/game-codes/1-sword-vs-platforms"
 }

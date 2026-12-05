@@ -1,7 +1,32 @@
 {
  "slug": "venture-aot",
  "name": "Venture : AOT",
- "codes": [],
- "updated": "2026-12-03T06:56:37.466Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SorryForBug",
+   "reward": "100 Aethers"
+  },
+  {
+   "code": "20KGROUPMEMBERS",
+   "reward": "4,000 Kroner"
+  },
+  {
+   "code": "THANKYOU",
+   "reward": "3K Kroner"
+  },
+  {
+   "code": "VENTUREOG!",
+   "reward": "OG Title"
+  },
+  {
+   "code": "THESEA",
+   "reward": "5K Kroner"
+  }
+ ],
+ "updated": "2026-12-05T20:21:56.558Z",
  "source": "https://robloxden.com/game-codes/venture-aot"
 }

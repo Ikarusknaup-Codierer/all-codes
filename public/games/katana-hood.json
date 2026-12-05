@@ -1,7 +1,16 @@
 {
  "slug": "katana-hood",
  "name": "Katana Hood",
- "codes": [],
- "updated": "2026-12-03T06:56:25.641Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "HALLOWEEN2024!",
+   "reward": "5 Stomp Effects"
+  }
+ ],
+ "updated": "2026-12-05T20:21:42.697Z",
  "source": "https://robloxden.com/game-codes/katana-hood"
 }

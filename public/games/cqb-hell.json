@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "6000LIKES",
+   "reward": "100 Points"
+  },
+  {
    "code": "5500LIKES",
    "reward": "Rewards"
   },
@@ -31,6 +35,6 @@
    "reward": "rewards"
   }
  ],
- "updated": "2026-12-04T07:41:50.524Z",
+ "updated": "2026-12-05T20:24:08.214Z",
  "source": "https://robloxden.com/game-codes/cqb-hell"
 }

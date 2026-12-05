@@ -7,18 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "WELCOME",
+   "reward": "250 Coins"
+  },
+  {
+   "code": "GKBUFFNEXT",
+   "reward": "500 Coins"
+  },
+  {
    "code": "KIT",
    "reward": "500 Coins"
   },
   {
    "code": "THANKS4PLAYING",
-   "reward": "300 Coins"
-  },
-  {
-   "code": "WELCOME",
    "reward": "400 Coins"
   }
  ],
- "updated": "2026-12-03T06:49:36.901Z",
+ "updated": "2026-12-05T20:14:01.904Z",
  "source": "https://robloxden.com/game-codes/ragdoll-soccer"
 }

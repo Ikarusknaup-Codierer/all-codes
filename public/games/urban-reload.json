@@ -7,18 +7,30 @@
    "reward": "Description"
   },
   {
-   "code": "SEASON1",
-   "reward": "300K Cash"
+   "code": "Turkey",
+   "reward": "300,000 Cash"
+  },
+  {
+   "code": "MOON",
+   "reward": "100K Cash"
+  },
+  {
+   "code": "SUN",
+   "reward": "100K Cash"
   },
   {
    "code": "DATA",
    "reward": "100K Cash"
   },
   {
+   "code": "SEASON1",
+   "reward": "300K Cash"
+  },
+  {
    "code": "SORRYFORLATE",
    "reward": "100K Cash"
   }
  ],
- "updated": "2026-12-03T06:53:36.238Z",
+ "updated": "2026-12-05T20:18:35.828Z",
  "source": "https://robloxden.com/game-codes/urban-reload"
 }

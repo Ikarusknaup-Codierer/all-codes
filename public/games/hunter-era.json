@@ -1,7 +1,32 @@
 {
  "slug": "hunter-era",
  "name": "Hunter Era",
- "codes": [],
- "updated": "2026-12-03T06:56:26.784Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "feitan",
+   "reward": "10 Skill Spins"
+  },
+  {
+   "code": "srr4leveling",
+   "reward": "Double XP For 2 Hours"
+  },
+  {
+   "code": "3klikes",
+   "reward": "Free Double XP For 10 Minutes"
+  },
+  {
+   "code": "sorry4delay",
+   "reward": "5 Free Nen Spins"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "10 Free Family Spins"
+  }
+ ],
+ "updated": "2026-12-05T20:21:44.119Z",
  "source": "https://robloxden.com/game-codes/hunter-era"
 }

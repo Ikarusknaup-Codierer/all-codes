@@ -1,7 +1,16 @@
 {
  "slug": "roller-race-champion",
  "name": "Roller Race Champion",
- "codes": [],
- "updated": "2026-12-03T06:55:28.212Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "ARugnO",
+   "reward": "+200% Luck Boost (1 hour)"
+  }
+ ],
+ "updated": "2026-12-05T20:20:39.426Z",
  "source": "https://robloxden.com/game-codes/roller-race-champion"
 }

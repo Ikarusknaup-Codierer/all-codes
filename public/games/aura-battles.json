@@ -1,7 +1,28 @@
 {
  "slug": "aura-battles",
  "name": "Aura Battles",
- "codes": [],
- "updated": "2026-12-03T06:55:11.883Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "LIKES190K",
+   "reward": "250 Gems"
+  },
+  {
+   "code": "LIKES5000",
+   "reward": "250 Gems And 25 Points"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "300 Gems And 30 Points"
+  },
+  {
+   "code": "WOOPS",
+   "reward": "100 Gems"
+  }
+ ],
+ "updated": "2026-12-05T20:20:20.624Z",
  "source": "https://robloxden.com/game-codes/aura-battles"
 }

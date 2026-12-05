@@ -11,18 +11,22 @@
    "reward": "Rare Case"
   },
   {
-   "code": "HereBeUpdate",
-   "reward": "1,000 Cash"
+   "code": "updated",
+   "reward": "Reward"
   },
   {
    "code": "comesoon",
    "reward": "1 Likes Box"
   },
   {
-   "code": "keepitup",
+   "code": "coolandgift",
    "reward": "1 Likes Box"
+  },
+  {
+   "code": "betterfuture",
+   "reward": "500 Coins"
   }
  ],
- "updated": "2026-12-04T07:41:47.532Z",
+ "updated": "2026-12-05T20:24:05.247Z",
  "source": "https://robloxden.com/game-codes/hide-and-sneak"
 }

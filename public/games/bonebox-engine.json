@@ -7,6 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "FREE8",
+   "reward": "50 Kills"
+  },
+  {
+   "code": "FREE7",
+   "reward": "70 Kills"
+  },
+  {
+   "code": "FREE6",
+   "reward": "50 Kills"
+  },
+  {
+   "code": "FREE10",
+   "reward": "50 Kills"
+  },
+  {
+   "code": "FREE9",
+   "reward": "50 Kills"
+  },
+  {
    "code": "FREE1",
    "reward": "50 Kills"
   },
@@ -27,6 +47,6 @@
    "reward": "50 Kills"
   }
  ],
- "updated": "2026-12-03T06:53:30.583Z",
+ "updated": "2026-12-05T20:18:29.320Z",
  "source": "https://robloxden.com/game-codes/bonebox-engine"
 }

@@ -1,7 +1,12 @@
 {
  "slug": "street-painter",
  "name": "Street Painter",
- "codes": [],
- "updated": "2026-12-03T06:55:43.710Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  }
+ ],
+ "updated": "2026-12-05T20:20:56.272Z",
  "source": "https://robloxden.com/game-codes/street-painter"
 }

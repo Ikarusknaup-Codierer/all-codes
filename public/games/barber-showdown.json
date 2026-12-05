@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "BARBERSTREET",
+   "reward": "$500 and $2,500 Shop Cash"
+  },
+  {
    "code": "FRESHCUT",
    "reward": "the Royal Purple Cape"
   },
@@ -23,6 +27,6 @@
    "reward": "the 2.5K Platinum Clippers"
   }
  ],
- "updated": "2026-12-03T06:54:21.896Z",
+ "updated": "2026-12-05T20:19:23.861Z",
  "source": "https://robloxden.com/game-codes/barber-showdown"
 }

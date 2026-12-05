@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "DYNAMIC",
-   "reward": "100K Coins"
-  },
-  {
    "code": "DYNAMIC2",
    "reward": "100K Coins"
   },
@@ -25,8 +21,12 @@
   {
    "code": "10MVISITS",
    "reward": "Reward"
+  },
+  {
+   "code": "NIGHTLIFE",
+   "reward": "250,000 Coins"
   }
  ],
- "updated": "2026-12-03T06:47:22.973Z",
+ "updated": "2026-12-05T20:11:28.903Z",
  "source": "https://robloxden.com/game-codes/heroes-online-world"
 }

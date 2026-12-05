@@ -11,22 +11,22 @@
    "reward": "Free Spin"
   },
   {
-   "code": "FRAME",
-   "reward": "Free Frames Roll"
-  },
-  {
-   "code": "FOUL19XY7",
-   "reward": "Free Spins"
-  },
-  {
    "code": "FRAMEX390",
    "reward": "1 Random Frame"
   },
   {
-   "code": "DANCEX37",
-   "reward": "1 Random Emote"
+   "code": "SKILLQ17",
+   "reward": "1 Random Skill"
+  },
+  {
+   "code": "PASSUP927",
+   "reward": "500 Cash"
+  },
+  {
+   "code": "GOAL999Q",
+   "reward": "1 Random Effect"
   }
  ],
- "updated": "2026-12-03T06:45:06.859Z",
+ "updated": "2026-12-05T20:08:53.077Z",
  "source": "https://robloxden.com/game-codes/power-up-soccer"
 }

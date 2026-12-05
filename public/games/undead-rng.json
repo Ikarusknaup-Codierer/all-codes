@@ -1,7 +1,28 @@
 {
  "slug": "undead-rng",
  "name": "Undead RNG",
- "codes": [],
- "updated": "2026-12-03T06:56:16.210Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "3KLIKES",
+   "reward": "30 Augment Rerolls, 1 Ultra Cash Booster (30m) and 1 Ultra XP Booster "
+  },
+  {
+   "code": "HORDEMODE",
+   "reward": "50 Souls, 10 Class Rerolls and 15 Augment Reroll"
+  },
+  {
+   "code": "UPDATE5",
+   "reward": "100 Souls and 25 Class Rerolls"
+  },
+  {
+   "code": "2KLIKES",
+   "reward": "1 Ultra Luck Booster (60m), 1 Ultra XP Booster (60m) and 1 Ultra Cash "
+  }
+ ],
+ "updated": "2026-12-05T20:21:31.347Z",
  "source": "https://robloxden.com/game-codes/undead-rng"
 }

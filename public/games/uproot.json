@@ -1,7 +1,20 @@
 {
  "slug": "uproot",
  "name": "Uproot",
- "codes": [],
- "updated": "2026-12-03T06:55:45.967Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "MEGAUPDATE",
+   "reward": "1 Speed Potion , 1 Progress Potion , 1 XP Potion , 1 Size Potion , 48,"
+  },
+  {
+   "code": "300LIKES",
+   "reward": "rewards"
+  }
+ ],
+ "updated": "2026-12-05T20:20:58.915Z",
  "source": "https://robloxden.com/game-codes/uproot"
 }

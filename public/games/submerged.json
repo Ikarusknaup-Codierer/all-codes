@@ -7,10 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "UPDATE1",
+   "reward": "1,500 CR"
+  },
+  {
+   "code": "HERTZ",
+   "reward": "500 CR"
+  },
+  {
+   "code": "COOLGAME",
+   "reward": "3,000 CR"
+  },
+  {
    "code": "100KVISITS",
    "reward": "2,500 CR"
   }
  ],
- "updated": "2026-12-02T01:53:54.307Z",
+ "updated": "2026-12-05T07:00:47.954Z",
  "source": "https://robloxden.com/game-codes/submerged"
 }

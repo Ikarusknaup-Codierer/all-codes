@@ -1,7 +1,20 @@
 {
  "slug": "my-stickers",
  "name": "My Stickers",
- "codes": [],
- "updated": "2026-12-02T01:59:54.931Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "EASTER",
+   "reward": "$1,000,000"
+  },
+  {
+   "code": "HELLO",
+   "reward": "$1,000,000"
+  }
+ ],
+ "updated": "2026-12-05T07:07:14.253Z",
  "source": "https://robloxden.com/game-codes/my-stickers"
 }

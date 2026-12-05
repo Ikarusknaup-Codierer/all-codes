@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "UPD6",
-   "reward": "100,000 Coins"
-  },
-  {
    "code": "CRYSTALX",
    "reward": "1k Crystals"
   },
@@ -27,6 +23,10 @@
    "reward": "10,000 Cash"
   },
   {
+   "code": "UPD6",
+   "reward": "100,000 Coins"
+  },
+  {
    "code": "UPD5",
    "reward": "10k Cash"
   },
@@ -35,6 +35,6 @@
    "reward": "100k Cash"
   }
  ],
- "updated": "2026-12-02T01:51:28.245Z",
+ "updated": "2026-12-05T06:58:19.123Z",
  "source": "https://robloxden.com/game-codes/blade-x-zombies"
 }

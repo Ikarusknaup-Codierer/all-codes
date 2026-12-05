@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "RavenRework!",
+   "reward": "25 Spins"
+  },
+  {
+   "code": "InventoryTouchups!",
+   "reward": "15 Spins"
+  },
+  {
    "code": "1MMilestonesAchieved!",
    "reward": "50 Spins"
   },
@@ -251,6 +259,6 @@
    "reward": "15 Spins of all types"
   }
  ],
- "updated": "2026-12-02T01:58:30.978Z",
+ "updated": "2026-12-05T07:05:41.514Z",
  "source": "https://robloxden.com/game-codes/ninja-time"
 }

@@ -1,7 +1,40 @@
 {
  "slug": "momo-city",
  "name": "Momo City",
- "codes": [],
- "updated": "2026-12-02T02:00:26.561Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SPOOKYFUN26!",
+   "reward": "1 Jackpot Backpack (Female)"
+  },
+  {
+   "code": "NYANNYANCAFE!",
+   "reward": "Maid Cafe Persian Cat Aura"
+  },
+  {
+   "code": "20ROBUXTICKETS",
+   "reward": "20 Gacha Tickets"
+  },
+  {
+   "code": "10GACHATICKETS",
+   "reward": "10 Gacha Tickets"
+  },
+  {
+   "code": "SORRYWEWILLSWIMWITHTHEFISHES",
+   "reward": "10,000 Moni"
+  },
+  {
+   "code": "SORRYABOUTTHEMCOINS",
+   "reward": "5,000 Moni"
+  },
+  {
+   "code": "ALPHAPHASEMC",
+   "reward": "7 Gacha Tickets"
+  }
+ ],
+ "updated": "2026-12-05T07:07:49.110Z",
  "source": "https://robloxden.com/game-codes/momo-city"
 }

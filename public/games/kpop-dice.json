@@ -5,8 +5,40 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "100KMEMBERS",
+   "reward": "10 Luck Rolls , 2 Luck Boosts (60 Minutes) , 15 Gems , 4 Trait Rerolls"
+  },
+  {
+   "code": "UPDATE5",
+   "reward": "10 Luck Rolls , 2 Luck Boosts (60 Minutes) , 15 Gems , 5 Trait Rerolls"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "5 Luck Rolls , 2 Luck Boosts (30 Minutes) , 5 Gems , 3 Trait Rerolls ,"
+  },
+  {
+   "code": "UPD1",
+   "reward": "5 Luck Rolls , 2 Luck Boosts (30 Minutes) , 10 Gems , 5 Trait Rerolls "
+  },
+  {
+   "code": "BaseUpdate",
+   "reward": "5 Luck Rolls , 2 Luck Boosts (30 Minutes) , 10 Gems , 5 Trait Rerolls "
+  },
+  {
+   "code": "25KMEMBERS",
+   "reward": "10 Luck Rolls , 2 Luck Boosts (60 Minutes) , 15 Gems , 5 Trait Rerolls"
+  },
+  {
+   "code": "67KVISITS",
+   "reward": "10 Luck Rolls , 2 Luck Boosts (60 Minutes) , 15 Gems , 5 Trait Rerolls"
+  },
+  {
+   "code": "UPDATE4",
+   "reward": "10 Luck Rolls , 2 Luck Boosts (60 Minutes) , 15 Gems , 5 Trait Rerolls"
   }
  ],
- "updated": "2026-12-02T01:53:51.201Z",
+ "updated": "2026-12-05T07:00:44.740Z",
  "source": "https://robloxden.com/game-codes/kpop-dice"
 }

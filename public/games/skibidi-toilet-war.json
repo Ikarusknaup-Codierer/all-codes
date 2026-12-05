@@ -7,28 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "megavault",
-   "reward": "15M Gold and 40K Metal"
-  },
-  {
-   "code": "EGGHUNT",
-   "reward": "150 Pet Shards , 1 Titan Pet Egg , and 3 Elite Pet Eggs"
-  },
-  {
-   "code": "GOLDRUSH",
-   "reward": "5M GOld"
-  },
-  {
-   "code": "BOOKWORM",
-   "reward": "40 Skill Books"
-  },
-  {
-   "code": "MOTHERSHIP",
-   "reward": "1,500,000 Gold and 1,000 Metal"
-  },
-  {
    "code": "ALIENTOILET",
    "reward": "8K Metal and 3 Pet Eggs"
+  },
+  {
+   "code": "PUMPKINTITAN",
+   "reward": "40K Cash and 4K Metal"
   },
   {
    "code": "KLANWAR",
@@ -47,6 +31,6 @@
    "reward": "1K Gold and 150 Metal"
   }
  ],
- "updated": "2026-12-02T01:54:06.169Z",
+ "updated": "2026-12-05T07:01:00.759Z",
  "source": "https://robloxden.com/game-codes/skibidi-toilet-war"
 }

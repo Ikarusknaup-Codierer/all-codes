@@ -7,14 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "ARMORA",
-   "reward": "Rewards . For level 3+ only"
-  },
-  {
-   "code": "CandyCane",
-   "reward": "Rewards . For level 2+ only"
-  },
-  {
    "code": "ChristmasGift",
    "reward": "a Combat_P"
   },
@@ -23,76 +15,8 @@
    "reward": "a Pistol .50"
   },
   {
-   "code": "ChristmasLights",
-   "reward": "Rewards . For level 2+ only"
-  },
-  {
-   "code": "Gingerbread",
-   "reward": "Rewards . For level 2+ only"
-  },
-  {
-   "code": "Frostbite",
-   "reward": "Rewards . For level 2+ only"
-  },
-  {
-   "code": "Reindeer",
-   "reward": "Rewards . For level 2+ only"
-  },
-  {
-   "code": "CinderPlume",
-   "reward": "Rewards . For level 2+ only"
-  },
-  {
-   "code": "MarrowWisp",
-   "reward": "Rewards . For level 2+ only"
-  },
-  {
-   "code": "Glassleaf",
-   "reward": "Rewards . For level 3+ only"
-  },
-  {
-   "code": "XCARD",
-   "reward": "Rewards . For level 3+ only"
-  },
-  {
-   "code": "BANDAGE1K",
-   "reward": "Rewards . For level 3+ only"
-  },
-  {
    "code": "XMAS",
    "reward": "1,000 Cash"
-  },
-  {
-   "code": "XDIAS",
-   "reward": "100 Diamonds"
-  },
-  {
-   "code": "SILENTONI",
-   "reward": "Rewards . For level 2+ only"
-  },
-  {
-   "code": "SILENTSHADOW",
-   "reward": "Rewards . For level 2+ only"
-  },
-  {
-   "code": "DIASX5",
-   "reward": "Rewards . For level 3+ only"
-  },
-  {
-   "code": "xcard2",
-   "reward": "Rewards . You must be at least level 2 to use this code"
-  },
-  {
-   "code": "Prim",
-   "reward": "100 Diamonds . You need to reach Level 5 to use this code"
-  },
-  {
-   "code": "Freegamepass",
-   "reward": "Free Gun . You must reach Level 8 to use this code"
-  },
-  {
-   "code": "freegamepass2",
-   "reward": "Rewards . You need to be level 5 to redeem this code"
   },
   {
    "code": "2HDIA",
@@ -147,8 +71,76 @@
    "reward": "a Pistol .50"
   },
   {
+   "code": "ARMORA",
+   "reward": "Rewards . For level 3+ only"
+  },
+  {
+   "code": "CandyCane",
+   "reward": "Rewards . For level 2+ only"
+  },
+  {
+   "code": "ChristmasLights",
+   "reward": "Rewards . For level 2+ only"
+  },
+  {
+   "code": "Gingerbread",
+   "reward": "Rewards . For level 2+ only"
+  },
+  {
+   "code": "Frostbite",
+   "reward": "Rewards . For level 2+ only"
+  },
+  {
+   "code": "Reindeer",
+   "reward": "Rewards . For level 2+ only"
+  },
+  {
+   "code": "CinderPlume",
+   "reward": "Rewards . For level 2+ only"
+  },
+  {
+   "code": "MarrowWisp",
+   "reward": "Rewards . For level 2+ only"
+  },
+  {
+   "code": "Glassleaf",
+   "reward": "Rewards . For level 3+ only"
+  },
+  {
+   "code": "XCARD",
+   "reward": "Rewards . For level 3+ only"
+  },
+  {
    "code": "ARMOR1K",
    "reward": "Rewards . For level 3+ only"
+  },
+  {
+   "code": "BANDAGE1K",
+   "reward": "Rewards . For level 3+ only"
+  },
+  {
+   "code": "XDIAS",
+   "reward": "100 Diamonds"
+  },
+  {
+   "code": "SILENTONI",
+   "reward": "Rewards . For level 2+ only"
+  },
+  {
+   "code": "SILENTSHADOW",
+   "reward": "Rewards . For level 2+ only"
+  },
+  {
+   "code": "DIASX5",
+   "reward": "Rewards . For level 3+ only"
+  },
+  {
+   "code": "xcard2",
+   "reward": "Rewards . You must be at least level 2 to use this code"
+  },
+  {
+   "code": "Prim",
+   "reward": "100 Diamonds . You need to reach Level 5 to use this code"
   },
   {
    "code": "KODE",
@@ -527,6 +519,14 @@
    "reward": "300 Cash"
   },
   {
+   "code": "Freegamepass",
+   "reward": "Free Gun . You must reach Level 8 to use this code"
+  },
+  {
+   "code": "freegamepass2",
+   "reward": "Rewards . You need to be level 5 to redeem this code"
+  },
+  {
    "code": "ALADIAONTOP",
    "reward": "50 Diamonds"
   },
@@ -567,6 +567,6 @@
    "reward": "25 Diamonds"
   }
  ],
- "updated": "2026-12-02T01:56:20.919Z",
+ "updated": "2026-12-05T07:03:18.722Z",
  "source": "https://robloxden.com/game-codes/aladia"
 }

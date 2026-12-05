@@ -1,7 +1,36 @@
 {
  "slug": "choose-an-ability",
  "name": "Choose An Ability",
- "codes": [],
- "updated": "2026-12-02T01:59:21.825Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "25KLIKES",
+   "reward": "200 Cash"
+  },
+  {
+   "code": "20KLIKES",
+   "reward": "200 Cash"
+  },
+  {
+   "code": "waifu67",
+   "reward": "150 Cash"
+  },
+  {
+   "code": "V0ID",
+   "reward": "200 Cash"
+  },
+  {
+   "code": "FREE",
+   "reward": "250 Cash"
+  },
+  {
+   "code": "AverageNozza",
+   "reward": "90 Cash"
+  }
+ ],
+ "updated": "2026-12-05T07:06:40.743Z",
  "source": "https://robloxden.com/game-codes/choose-an-ability"
 }

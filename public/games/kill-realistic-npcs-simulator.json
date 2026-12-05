@@ -1,7 +1,20 @@
 {
  "slug": "kill-realistic-npcs-simulator",
  "name": "Kill Realistic NPCs simulator",
- "codes": [],
- "updated": "2026-12-02T02:00:09.620Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "100KVISITS",
+   "reward": "Reward"
+  },
+  {
+   "code": "8MILVISITS",
+   "reward": "Reward"
+  }
+ ],
+ "updated": "2026-12-05T07:07:30.645Z",
  "source": "https://robloxden.com/game-codes/kill-realistic-npcs-simulator"
 }

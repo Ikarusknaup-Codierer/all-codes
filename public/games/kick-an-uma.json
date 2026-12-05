@@ -15,10 +15,6 @@
    "reward": "the Silence Suzuka"
   },
   {
-   "code": "NEWUPDATE2",
-   "reward": "1,500 Carats"
-  },
-  {
    "code": "IWAK2",
    "reward": "Exclusive Iwak Uma"
   },
@@ -49,8 +45,12 @@
   {
    "code": "IWAK",
    "reward": "the IWAK"
+  },
+  {
+   "code": "NEWUPDATE2",
+   "reward": "1,500 Carats"
   }
  ],
- "updated": "2026-12-02T01:51:58.542Z",
+ "updated": "2026-12-05T06:58:50.747Z",
  "source": "https://robloxden.com/game-codes/kick-an-uma"
 }

@@ -15,38 +15,18 @@
    "reward": "25 Moon Shards"
   },
   {
-   "code": "500FOLLOWS",
-   "reward": "700 Moon Shards"
-  },
-  {
-   "code": "8KLIKES",
-   "reward": "450 Moon Shards"
-  },
-  {
-   "code": "7KLIKES",
-   "reward": "600 Moon Shards"
-  },
-  {
-   "code": "UPDATE",
-   "reward": "400 Moon Shards"
-  },
-  {
-   "code": "FACTION",
-   "reward": "500 Moon Shards"
-  },
-  {
-   "code": "HUNTER",
-   "reward": "500 Moon Shards"
-  },
-  {
    "code": "FANTASY",
    "reward": "500 Moon Shards"
   },
   {
    "code": "STATRESET",
    "reward": "a Stat and Combat Point Reset"
+  },
+  {
+   "code": "NEEDFACEMAKER",
+   "reward": "rewards"
   }
  ],
- "updated": "2026-12-02T01:49:10.028Z",
+ "updated": "2026-12-05T06:55:59.775Z",
  "source": "https://robloxden.com/game-codes/supernatural-realm"
 }

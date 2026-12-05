@@ -11,20 +11,8 @@
    "reward": "Free Rewards . You must be at least Level 500 to use this code"
   },
   {
-   "code": "Maintenance",
-   "reward": "Free Rewards . You must be at least level 200 to use this code"
-  },
-  {
    "code": "Halloween",
    "reward": "Freebies . To use this code, you must be at least level 200 in-game"
-  },
-  {
-   "code": "Legendary",
-   "reward": "50 Tickets and 50 Trait Rerolls . You must be at least level 100 to us"
-  },
-  {
-   "code": "BannerShop",
-   "reward": "Freebies . You need to be level 100 to redeem this code"
   },
   {
    "code": "SON",
@@ -33,10 +21,6 @@
   {
    "code": "Riku",
    "reward": "1x Ticket , 1 Cash , 1x Crystal , and 1x Trait Reroll"
-  },
-  {
-   "code": "23KActives",
-   "reward": "Free Rewards . You must be at least Level 500 to use this code"
   },
   {
    "code": "Welcome",
@@ -71,12 +55,24 @@
    "reward": "Free Rewards . You must be at least level 100 to use this code"
   },
   {
+   "code": "Maintenance",
+   "reward": "Free Rewards . You must be at least level 200 to use this code"
+  },
+  {
    "code": "70MVisits",
    "reward": "Rewards . For level 100+ only"
   },
   {
    "code": "WeeklyUPD2",
    "reward": "Freebies . To use this code, you must be at least level 100 in-game"
+  },
+  {
+   "code": "Legendary",
+   "reward": "50 Tickets and 50 Trait Rerolls . You must be at least level 100 to us"
+  },
+  {
+   "code": "BannerShop",
+   "reward": "Freebies . You need to be level 100 to redeem this code"
   },
   {
    "code": "WeeklyUPD1",
@@ -89,6 +85,10 @@
   {
    "code": "25KActives",
    "reward": "Rewards . You need to be level 500 to redeem this code"
+  },
+  {
+   "code": "23KActives",
+   "reward": "Free Rewards . You must be at least Level 500 to use this code"
   },
   {
    "code": "80KLikes",
@@ -307,6 +307,6 @@
    "reward": "10 Tickets , 15 Crystals , and 20,000 Cash . You must be level 20 to c"
   }
  ],
- "updated": "2026-12-03T06:43:01.889Z",
+ "updated": "2026-12-05T07:09:06.914Z",
  "source": "https://robloxden.com/game-codes/heavyweight-fishing"
 }

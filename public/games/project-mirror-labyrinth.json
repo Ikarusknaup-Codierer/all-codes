@@ -11,23 +11,7 @@
    "reward": "405 Fragments"
   },
   {
-   "code": "NCorpUpscake",
-   "reward": "405 Fragments"
-  },
-  {
-   "code": "RememberNovember",
-   "reward": "405 Fragments"
-  },
-  {
-   "code": "gogSneak",
-   "reward": "405 Fragments"
-  },
-  {
    "code": "LiuSectionSix",
-   "reward": "405 Fragments"
-  },
-  {
-   "code": "TenMoreYears",
    "reward": "405 Fragments"
   },
   {
@@ -77,6 +61,26 @@
   {
    "code": "Welcome",
    "reward": "350 Fragments , 500 Condense , and 3 Seeds of Light"
+  },
+  {
+   "code": "DaylightSavingsCompensation",
+   "reward": "400 Event Points"
+  },
+  {
+   "code": "NCorpUpscake",
+   "reward": "405 Fragments"
+  },
+  {
+   "code": "RememberNovember",
+   "reward": "405 Fragments"
+  },
+  {
+   "code": "gogSneak",
+   "reward": "405 Fragments"
+  },
+  {
+   "code": "TenMoreYears",
+   "reward": "405 Fragments"
   },
   {
    "code": "NetworkErrorCompensation",
@@ -167,6 +171,6 @@
    "reward": "1 Mega Reflection Ticket"
   }
  ],
- "updated": "2026-12-03T06:42:57.292Z",
+ "updated": "2026-12-05T07:09:02.232Z",
  "source": "https://robloxden.com/game-codes/project-mirror-labyrinth"
 }

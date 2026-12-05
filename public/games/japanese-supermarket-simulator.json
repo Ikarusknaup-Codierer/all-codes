@@ -1,7 +1,32 @@
 {
  "slug": "japanese-supermarket-simulator",
  "name": "Japanese Supermarket Simulator",
- "codes": [],
- "updated": "2026-12-02T01:59:24.057Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "LEVELUP",
+   "reward": "30 Minute XP Boost"
+  },
+  {
+   "code": "WHOOPS",
+   "reward": "3,000 Coins"
+  },
+  {
+   "code": "GettingBusy",
+   "reward": "4 Max Customers (30 Minutes)"
+  },
+  {
+   "code": "Treat",
+   "reward": "2x Candy Bars"
+  },
+  {
+   "code": "SOFLUFFY",
+   "reward": "2 Pink Lafufu Cases"
+  }
+ ],
+ "updated": "2026-12-05T07:06:43.158Z",
  "source": "https://robloxden.com/game-codes/japanese-supermarket-simulator"
 }

@@ -7,19 +7,19 @@
    "reward": "Description"
   },
   {
-   "code": "RELEASE",
-   "reward": "Reward"
+   "code": "halloween",
+   "reward": "3,500 Coins"
   },
   {
-   "code": "femalewizard",
+   "code": "happy2025",
+   "reward": "Rewards"
+  },
+  {
+   "code": "weareback",
    "reward": "250 Coins"
   },
   {
-   "code": "youhypocrite",
-   "reward": "250 Coins"
-  },
-  {
-   "code": "newyearnewme",
+   "code": "incendia",
    "reward": "250 Coins"
   },
   {
@@ -27,6 +27,6 @@
    "reward": "Free Coins"
   }
  ],
- "updated": "2026-12-03T06:44:38.723Z",
+ "updated": "2026-12-05T07:10:57.223Z",
  "source": "https://robloxden.com/game-codes/realms-of-the-multiverse"
 }

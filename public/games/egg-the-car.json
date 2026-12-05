@@ -1,7 +1,32 @@
 {
  "slug": "egg-the-car",
  "name": "Egg The Car",
- "codes": [],
- "updated": "2026-12-02T01:59:59.860Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "ZOMBIE",
+   "reward": "5,000 Coins"
+  },
+  {
+   "code": "SCARY",
+   "reward": "1,500 Coins"
+  },
+  {
+   "code": "TANK",
+   "reward": "1,000 Coins"
+  },
+  {
+   "code": "POLICE",
+   "reward": ""
+  },
+  {
+   "code": "BOSSES",
+   "reward": "8,000 Coins"
+  }
+ ],
+ "updated": "2026-12-05T07:07:20.315Z",
  "source": "https://robloxden.com/game-codes/egg-the-car"
 }

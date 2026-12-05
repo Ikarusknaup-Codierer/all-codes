@@ -7,8 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "Halloween26",
-   "reward": "5 Rolls"
+   "code": "BalancePatch",
+   "reward": "4 Rolls"
+  },
+  {
+   "code": "Anniversary",
+   "reward": "10 Rolls"
   },
   {
    "code": "Ifrit",
@@ -19,14 +23,14 @@
    "reward": "3 Rolls"
   },
   {
-   "code": "ABSOLUTE",
-   "reward": "7 Rolls"
+   "code": "Halloween26",
+   "reward": "5 Rolls"
   },
   {
    "code": "SEBASTIAN",
    "reward": "1 Roll"
   }
  ],
- "updated": "2026-12-02T01:57:54.914Z",
+ "updated": "2026-12-05T07:04:55.535Z",
  "source": "https://robloxden.com/game-codes/chasing"
 }

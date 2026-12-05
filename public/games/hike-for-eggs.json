@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "BadgeHunter",
+   "reward": "2x Strength (20 minutes) and 150 Quest Tokens"
+  },
+  {
    "code": "VOLTS",
    "reward": "30 Volts"
   },
@@ -20,7 +24,7 @@
   },
   {
    "code": "GroupHike",
-   "reward": "2x Strength (20 mins) and 100 Quest Tokens . Join Hike for... communit"
+   "reward": "2x Strength (20 mins) and 80 Quest Tokens . Join Hike for... community"
   },
   {
    "code": "TOKENS",
@@ -33,8 +37,12 @@
   {
    "code": "PartyTime",
    "reward": "the Balloon Bunch Decoration"
+  },
+  {
+   "code": "AUTUMN",
+   "reward": "a 2x Cash Boost (20 Minutes)"
   }
  ],
- "updated": "2026-12-02T01:58:46.174Z",
+ "updated": "2026-12-05T07:06:03.497Z",
  "source": "https://robloxden.com/game-codes/hike-for-eggs"
 }

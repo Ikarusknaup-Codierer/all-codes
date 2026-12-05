@@ -7,6 +7,30 @@
    "reward": "Description"
   },
   {
+   "code": "HARVEST",
+   "reward": "500 Gold , 3 100-Roll Packs , and 3 Medium Luck Potions"
+  },
+  {
+   "code": "BUCCANEER",
+   "reward": "1,000 Gold , 5 1000-Roll Packs , 5 Medium Rarity Potions , 2 Boss Poti"
+  },
+  {
+   "code": "MEGALODONTE",
+   "reward": "2,000 Gold , 3 5000-Roll Packs , 5 Boss Potions , 3 Trait Rerolls , an"
+  },
+  {
+   "code": "GALEONE",
+   "reward": "4,000 Gold , 1 25000-Roll Pack , 2 Huge Luck Potions , 1 Huge Rarity P"
+  },
+  {
+   "code": "PECORA",
+   "reward": "6,000 Gold , 2 25000-Roll Packs , 2 Huge Luck Potions , 2 Huge Rarity "
+  },
+  {
+   "code": "TORO",
+   "reward": "100,000 Gold , 1 100000-Roll Pack , 2 Huge Luck Potions , 2 Huge Rarit"
+  },
+  {
    "code": "CRYSTALMINE",
    "reward": "500 Gold , 3 100-Roll Packs , and 3 Medium Luck Potions"
   },
@@ -439,6 +463,6 @@
    "reward": "100 Gold , 2 500-Roll Packs , and 2 Medium Luck Potions"
   }
  ],
- "updated": "2026-12-02T01:54:35.255Z",
+ "updated": "2026-12-05T07:01:30.381Z",
  "source": "https://robloxden.com/game-codes/brainrot-card-battles"
 }

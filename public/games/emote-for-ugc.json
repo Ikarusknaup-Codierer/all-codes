@@ -1,7 +1,32 @@
 {
  "slug": "emote-for-ugc",
  "name": "Emote For UGC",
- "codes": [],
- "updated": "2026-12-02T01:59:44.377Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FAVORITETHEGAME",
+   "reward": "50,000 Points"
+  },
+  {
+   "code": "50KLIKES",
+   "reward": "50,000 Points"
+  },
+  {
+   "code": "30KLIKES",
+   "reward": "50,000 Points"
+  },
+  {
+   "code": "10KFAVORITES",
+   "reward": "90,000 Points"
+  },
+  {
+   "code": "LAUNCH",
+   "reward": "50,000 Points"
+  }
+ ],
+ "updated": "2026-12-05T07:07:03.440Z",
  "source": "https://robloxden.com/game-codes/emote-for-ugc"
 }

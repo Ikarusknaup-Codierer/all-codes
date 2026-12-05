@@ -1,7 +1,32 @@
 {
  "slug": "combat-arena",
  "name": "Combat Arena",
- "codes": [],
- "updated": "2026-12-02T02:00:36.797Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "JUSTFORFUN",
+   "reward": "a Primordial Crate"
+  },
+  {
+   "code": "DUELS",
+   "reward": "Luxury Crate"
+  },
+  {
+   "code": "THANKYOU",
+   "reward": "5,000 Coins"
+  },
+  {
+   "code": "ONESHOT",
+   "reward": "A Red AWP"
+  },
+  {
+   "code": "1K",
+   "reward": "10,000 Coins"
+  }
+ ],
+ "updated": "2026-12-05T07:07:59.867Z",
  "source": "https://robloxden.com/game-codes/combat-arena"
 }

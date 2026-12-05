@@ -43,10 +43,6 @@
    "reward": "15 Lucky Spins , 3 Aspect Gems , 5 Exotic Ingots , and 10 Mystery Boxe"
   },
   {
-   "code": "UPDATE3",
-   "reward": "50 Lucky Spins , 10 Affix Seals , and 20 Reforge Stone Bundles"
-  },
-  {
    "code": "SorryForDelay",
    "reward": "15 Perfect Reforge Stones , 15 Spirit Prisms , and 15 Exotic Ingots"
   },
@@ -77,6 +73,10 @@
   {
    "code": "SLIME",
    "reward": "50 Lucky Spins , 5 Perfect Reforge Stones , and 5 Spirit Prisms"
+  },
+  {
+   "code": "UPDATE3",
+   "reward": "50 Lucky Spins , 10 Affix Seals , and 20 Reforge Stone Bundles"
   },
   {
    "code": "HAWK",
@@ -159,6 +159,6 @@
    "reward": "1,000 Coins"
   }
  ],
- "updated": "2026-12-02T01:57:58.024Z",
+ "updated": "2026-12-05T07:04:58.756Z",
  "source": "https://robloxden.com/game-codes/dungeon-lootr"
 }

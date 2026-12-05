@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "HWPT2",
+   "reward": "10 Rolls and 15,000 Silver"
+  },
+  {
    "code": "R1GIFT",
    "reward": "25 Bloodline Rolls , 15,000 Silver , and 1 Common Mount Summon Talisma"
   },
@@ -27,14 +31,14 @@
    "reward": "5 Bloodline Rolls , 5,000 Silver , and 2 Stat Resets"
   },
   {
-   "code": "1MILVISITS",
-   "reward": "50 Bloodline Rolls , X2 Cultivation (30 Minutes) , X2 Mastery (30 Minu"
+   "code": "HALLOWEENXP",
+   "reward": "30 Bloodline Rolls and 1 2x Cultivation (30 mins)"
   },
   {
    "code": "QUICKFIX3",
    "reward": "10 and 5,000 Silver"
   }
  ],
- "updated": "2026-12-02T01:58:30.272Z",
+ "updated": "2026-12-05T07:05:40.743Z",
  "source": "https://robloxden.com/game-codes/martial-arts-world"
 }

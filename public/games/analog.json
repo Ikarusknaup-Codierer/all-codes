@@ -11,26 +11,18 @@
    "reward": "2,000 Cash"
   },
   {
+   "code": "COMMUNITY",
+   "reward": "3 Lucky Rolls"
+  },
+  {
    "code": "BIGBADWOLFREVAMP",
    "reward": "2,000 Cash , 500 XP , and 1 Lucky Roll"
   },
   {
    "code": "DOESMIMICLIKEMONEY",
    "reward": "1K Cash"
-  },
-  {
-   "code": "COMMUNITY",
-   "reward": "3 Lucky Rolls"
-  },
-  {
-   "code": "WINFORICAT",
-   "reward": "1,000 Cash , 1,000 XP , and 3 Lucky Rolls"
-  },
-  {
-   "code": "HALLOWEVENT",
-   "reward": "$1,000"
   }
  ],
- "updated": "2026-12-02T01:57:56.070Z",
+ "updated": "2026-12-05T07:04:56.747Z",
  "source": "https://robloxden.com/game-codes/analog"
 }

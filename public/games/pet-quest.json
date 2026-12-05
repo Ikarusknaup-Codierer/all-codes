@@ -11,22 +11,22 @@
    "reward": "25 of each Tier VI Potions"
   },
   {
-   "code": "thankyou",
+   "code": "100kvisits",
    "reward": "Misc. Rewards"
   },
   {
-   "code": "freepets",
-   "reward": "Misc. Rewards"
-  },
-  {
-   "code": "update15",
+   "code": "Update10",
    "reward": "Freebies"
   },
   {
    "code": "Update9",
    "reward": "Level VI Boost Potions"
+  },
+  {
+   "code": "Trading",
+   "reward": "Free Rewards"
   }
  ],
- "updated": "2026-12-02T01:58:42.132Z",
+ "updated": "2026-12-05T07:05:58.920Z",
  "source": "https://robloxden.com/game-codes/pet-quest"
 }

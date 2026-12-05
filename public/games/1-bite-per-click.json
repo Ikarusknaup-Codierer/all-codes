@@ -1,7 +1,32 @@
 {
  "slug": "1-bite-per-click",
  "name": "+1 Bite Per Click",
- "codes": [],
- "updated": "2026-12-02T01:59:49.187Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "20KPLAYERS",
+   "reward": "a Mythic Block and a 2x Bite Boost (5 Minutes)"
+  },
+  {
+   "code": "WORLD6",
+   "reward": "a 2x Cash Boost (5 Minutes) and a Mythic Lucky Block"
+  },
+  {
+   "code": "ADMINABUSE",
+   "reward": "the Admin Hat Charm"
+  },
+  {
+   "code": "SECRET",
+   "reward": "1 Secret Lucky Block"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "1 Divine Lucky Block"
+  }
+ ],
+ "updated": "2026-12-05T07:07:08.616Z",
  "source": "https://robloxden.com/game-codes/1-bite-per-click"
 }

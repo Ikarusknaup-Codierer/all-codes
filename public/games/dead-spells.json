@@ -7,6 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "34MVISITS",
+   "reward": "75 Burgers"
+  },
+  {
+   "code": "72KLIKES",
+   "reward": "75 Burgers"
+  },
+  {
+   "code": "118KFAVORITES",
+   "reward": "100 Burgers"
+  },
+  {
+   "code": "131KMEMBERS",
+   "reward": "200 Burgers"
+  },
+  {
+   "code": "Carrot",
+   "reward": "150 Burgers"
+  },
+  {
    "code": "Sovereign",
    "reward": "100 Burgers and 100 Candy"
   },
@@ -33,22 +53,6 @@
   {
    "code": "QOLGoesHard",
    "reward": "100 Burgers"
-  },
-  {
-   "code": "34MVISITS",
-   "reward": "75 Burgers"
-  },
-  {
-   "code": "72KLIKES",
-   "reward": "75 Burgers"
-  },
-  {
-   "code": "118KFAVORITES",
-   "reward": "100 Burgers"
-  },
-  {
-   "code": "131KMEMBERS",
-   "reward": "200 Burgers"
   },
   {
    "code": "Machinarch",
@@ -127,6 +131,6 @@
    "reward": "200 Burgers"
   }
  ],
- "updated": "2026-12-02T01:58:22.068Z",
+ "updated": "2026-12-05T07:05:30.129Z",
  "source": "https://robloxden.com/game-codes/dead-spells"
 }

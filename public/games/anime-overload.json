@@ -83,10 +83,14 @@
    "reward": "40 Trait Rerolls , 3,500 Crystals , 1,000 Tokens , 25 Basic Stat Cubes"
   },
   {
-   "code": "HappyEarlyAccess",
-   "reward": "25 Trait Rerolls and 10 of all Pure Stars"
+   "code": "IGRUS",
+   "reward": "10 Trait Rerolls and 500 Crystal Shards"
+  },
+  {
+   "code": "Sorry4Restart",
+   "reward": "12 Trait Rerolls"
   }
  ],
- "updated": "2026-12-03T06:44:04.677Z",
+ "updated": "2026-12-05T07:10:17.609Z",
  "source": "https://robloxden.com/game-codes/anime-overload"
 }

@@ -11,22 +11,22 @@
    "reward": "50 Wins"
   },
   {
-   "code": "Climb",
+   "code": "BugsSquashed",
    "reward": "Double Power Boost (10 Minutes)"
   },
   {
-   "code": "Oatsz",
-   "reward": "Double Coins Boost (5 Minutes)"
+   "code": "Valentine",
+   "reward": "Double Power Boost (10 Minutes)"
+  },
+  {
+   "code": "Ascend",
+   "reward": "Double Power Boost (5 Minutes)"
   },
   {
    "code": "Christmas",
    "reward": "Super Luck Boost (20 Minutes)"
-  },
-  {
-   "code": "Celestial",
-   "reward": "Super Luck Boost (10 Minutes)"
   }
  ],
- "updated": "2026-12-03T06:43:49.862Z",
+ "updated": "2026-12-05T07:09:59.590Z",
  "source": "https://robloxden.com/game-codes/missile-simulator"
 }

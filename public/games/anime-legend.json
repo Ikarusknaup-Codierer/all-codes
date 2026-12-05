@@ -11,6 +11,10 @@
    "reward": "Gems and Stars"
   },
   {
+   "code": "AURAS",
+   "reward": "Coins And Gems"
+  },
+  {
    "code": "ANIM3PLAYTIM3",
    "reward": "Coins And Gems"
   },
@@ -21,12 +25,8 @@
   {
    "code": "release2",
    "reward": "Gift"
-  },
-  {
-   "code": "chavez",
-   "reward": "Gift"
   }
  ],
- "updated": "2026-12-02T01:57:16.718Z",
+ "updated": "2026-12-05T07:04:15.855Z",
  "source": "https://robloxden.com/game-codes/anime-legend"
 }

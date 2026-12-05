@@ -5,8 +5,28 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "TREEBONUS",
+   "reward": "2x Presents (20 minutes)"
+  },
+  {
+   "code": "SNOWDAY",
+   "reward": "2x Luck (10 minutes)"
+  },
+  {
+   "code": "SUPERLUCK",
+   "reward": "1 Super Luck Spin"
+  },
+  {
+   "code": "JINGLEBELLS",
+   "reward": "2x Luck (10 minutes) , 2x Cash (10 minutes) , and 2x Presents (10 minu"
+  },
+  {
+   "code": "MEGASPIN",
+   "reward": "1 Mega Wheel Spin"
   }
  ],
- "updated": "2026-12-02T01:53:47.817Z",
+ "updated": "2026-12-05T07:00:41.241Z",
  "source": "https://robloxden.com/game-codes/light-up-christmas"
 }

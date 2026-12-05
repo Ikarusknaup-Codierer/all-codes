@@ -1,7 +1,32 @@
 {
  "slug": "shuriken-simulator",
  "name": "Shuriken Simulator",
- "codes": [],
- "updated": "2026-12-02T02:00:35.641Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "WumpusReward2025!",
+   "reward": "the Wumpus Pet"
+  },
+  {
+   "code": "WumpusReward2025",
+   "reward": "the Wumpus Pet"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "Free Yen"
+  },
+  {
+   "code": "UPDATE1",
+   "reward": "Free Yen"
+  },
+  {
+   "code": "EmpireBlox",
+   "reward": "EmpireBlox Pet"
+  }
+ ],
+ "updated": "2026-12-05T07:07:58.795Z",
  "source": "https://robloxden.com/game-codes/shuriken-simulator"
 }

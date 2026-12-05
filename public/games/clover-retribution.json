@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "!imbackfromthetrip",
+   "reward": "200 Spins . You need to be at least Level 40 to use this code"
+  },
+  {
    "code": "!keepthisuntillevel600",
    "reward": "8 Spins of all types"
   },
@@ -17,10 +21,6 @@
   {
    "code": "!freeskilltreeresettwo",
    "reward": "Spins . You must be in the First Kingdom to redeem this code"
-  },
-  {
-   "code": "!sovereign",
-   "reward": "Rewards . You must be at least level 40 to redeem this code"
   },
   {
    "code": "!freeskilltreereset",
@@ -45,8 +45,12 @@
   {
    "code": "!iwannasleep3",
    "reward": "Rewards . You must be at least level 150 to redeem this code"
+  },
+  {
+   "code": "!sovereign",
+   "reward": "Rewards . You must be at least level 40 to redeem this code"
   }
  ],
- "updated": "2026-12-03T06:44:21.359Z",
+ "updated": "2026-12-05T07:10:36.763Z",
  "source": "https://robloxden.com/game-codes/clover-retribution"
 }

@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "farmer",
+   "reward": "5 Gold"
+  },
+  {
    "code": "galaxy",
    "reward": "7 Gold"
   },
@@ -83,6 +87,6 @@
    "reward": "5 Gold"
   }
  ],
- "updated": "2026-12-02T01:56:00.717Z",
+ "updated": "2026-12-05T07:02:58.149Z",
  "source": "https://robloxden.com/game-codes/dropper-incremental"
 }

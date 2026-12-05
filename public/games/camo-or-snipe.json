@@ -15,18 +15,18 @@
    "reward": "1,000 Cash"
   },
   {
-   "code": "UPDATE1",
+   "code": "SPINSRAIN",
    "reward": "Cash and Spins"
-  },
-  {
-   "code": "RELEASE",
-   "reward": "1,000 Cash"
   },
   {
    "code": "1KCCU",
    "reward": "Cash and Spins"
+  },
+  {
+   "code": "BUGSFIXED",
+   "reward": "3 Spins and 750 Cash"
   }
  ],
- "updated": "2026-12-02T01:51:34.054Z",
+ "updated": "2026-12-05T06:58:24.909Z",
  "source": "https://robloxden.com/game-codes/camo-or-snipe"
 }

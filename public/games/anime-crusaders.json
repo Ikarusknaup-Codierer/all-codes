@@ -7,26 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "ACCOMEBACK",
-   "reward": "200 Trait Remnants . You must be at least level 20 to claim this code"
-  },
-  {
-   "code": "ANNIVERSARY",
-   "reward": "100 Trait Remnants . You must be at least level 10 to claim this code"
-  },
-  {
-   "code": "AnimeLegends2026",
-   "reward": "100 Divine Reroll Tokens , 25 Tokens of Resonance , 50 Perfect Stat Cu"
-  },
-  {
-   "code": "JUDASUPDATESOON",
-   "reward": "5 Divine Reroll Tokens . You must be at least level 10 to claim this c"
-  },
-  {
-   "code": "HOLDCRUSADERS",
-   "reward": "25 Rerolls and 10,000 Hunter Tokens . You must be at least level 5 to "
-  },
-  {
    "code": "SubToSukimoto",
    "reward": "Free Rewards"
   },
@@ -103,6 +83,30 @@
    "reward": "1 New Style"
   },
   {
+   "code": "100KBABY",
+   "reward": "150 Trait Remnants , 10K Anniversary Stars , and 2,500 Gems"
+  },
+  {
+   "code": "WECAREFORYOUGUYS",
+   "reward": "75 Perfect Stat Cube , 200 Trait Remnant , 10K Anniversary Star , and "
+  },
+  {
+   "code": "PIRATEKING",
+   "reward": "50 Perfect Stat Cubes , 100 Trait Remnants , and 10K Anniversary Stars"
+  },
+  {
+   "code": "ANNIVERSARYP2",
+   "reward": "100 Trait Remnants"
+  },
+  {
+   "code": "TOURNAMENTOFPOWER",
+   "reward": "50 Curse Tokens , 5 Limit Breaker , 50 Relic Cubes , 50 Stat Cubes , a"
+  },
+  {
+   "code": "CLANHIDEOUT",
+   "reward": "100 Trait Remnants , 2.5K Gems , and 50K Gold"
+  },
+  {
    "code": "67",
    "reward": "67 Trait Remnants , 676 Gems , and 6.76K Gold"
   },
@@ -135,6 +139,14 @@
    "reward": "200 Trait Remnants and 5,000 Gems"
   },
   {
+   "code": "ACCOMEBACK",
+   "reward": "200 Trait Remnants . You must be at least level 20 to claim this code"
+  },
+  {
+   "code": "ANNIVERSARY",
+   "reward": "100 Trait Remnants . You must be at least level 10 to claim this code"
+  },
+  {
    "code": "HOLMOLS",
    "reward": "Rerolls and Gems"
   },
@@ -157,6 +169,10 @@
   {
    "code": "AnimeCrusadersX2026",
    "reward": "100 Divine Rerolls Tokens , 25 Tokens of Resonance , 50 Perfect Stat C"
+  },
+  {
+   "code": "AnimeLegends2026",
+   "reward": "100 Divine Reroll Tokens , 25 Tokens of Resonance , 50 Perfect Stat Cu"
   },
   {
    "code": "JoinAnimeLegends",
@@ -259,6 +275,10 @@
    "reward": "75 Rerolls , Currency , Gems , and Other Rewards . You must be at leas"
   },
   {
+   "code": "JUDASUPDATESOON",
+   "reward": "5 Divine Reroll Tokens . You must be at least level 10 to claim this c"
+  },
+  {
    "code": "SorryForShutdown67",
    "reward": "35 Rerolls , Gems , and HXH Currency . You must be at least level 10 t"
   },
@@ -287,6 +307,10 @@
    "reward": "25 Rerolls and 10,000 HxH Currency . You must be at least level 5 to c"
   },
   {
+   "code": "HOLDCRUSADERS",
+   "reward": "25 Rerolls and 10,000 Hunter Tokens . You must be at least level 5 to "
+  },
+  {
    "code": "HUNTERMAYHEM",
    "reward": "50 Divine Rerolls and New Currency"
   },
@@ -307,6 +331,6 @@
    "reward": "85 Rerolls , New Currency , Gems , Stat Cubes , and Other Goodies . Yo"
   }
  ],
- "updated": "2026-12-02T01:53:27.667Z",
+ "updated": "2026-12-05T07:00:20.459Z",
  "source": "https://robloxden.com/game-codes/anime-crusaders"
 }

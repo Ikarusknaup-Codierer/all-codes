@@ -7,6 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "INVISIBLE",
+   "reward": "1 Rainbow Wish and 5 Golden Wishes"
+  },
+  {
+   "code": "MAKIMA",
+   "reward": "a Rainbow Wish"
+  },
+  {
+   "code": "TRAITHUNTER",
+   "reward": "a Diamond Wish and 50 Rerolls"
+  },
+  {
+   "code": "UPD3",
+   "reward": "5 Golden Wish and 50 Rerolls"
+  },
+  {
    "code": "SORRY",
    "reward": "a Diamond Wish"
   },
@@ -43,6 +59,6 @@
    "reward": "500 Rerolls"
   }
  ],
- "updated": "2026-12-02T01:53:51.844Z",
+ "updated": "2026-12-05T07:00:45.421Z",
  "source": "https://robloxden.com/game-codes/anime-mini-fighters"
 }

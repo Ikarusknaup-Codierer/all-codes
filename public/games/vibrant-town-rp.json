@@ -1,7 +1,16 @@
 {
  "slug": "vibrant-town-rp",
  "name": "Vibrant Town RP",
- "codes": [],
- "updated": "2026-12-02T02:00:05.507Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "like",
+   "reward": "a $100"
+  }
+ ],
+ "updated": "2026-12-05T07:07:26.155Z",
  "source": "https://robloxden.com/game-codes/vibrant-town-rp"
 }

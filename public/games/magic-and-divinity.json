@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "UPDATE4",
-   "reward": "2 Lineage Rerolls and 2 Trait Rerolls"
+   "code": "PATCH4",
+   "reward": ""
   },
   {
-   "code": "FAVS15K",
+   "code": "VISITS1M",
    "reward": "2 Lineage Rerolls And 2 Trait Rerolls"
   },
   {
-   "code": "UPDATE2",
+   "code": "DELAY1",
+   "reward": "2 Lineage Rerolls And 2 Trait Rerolls"
+  },
+  {
+   "code": "THANKYOU",
    "reward": "3 Lineage Rerolls And 3 Trait Rerolls"
   },
   {
    "code": "PATCH2",
    "reward": "2 Lineage Rerolls and 2 Trait Rerolls"
-  },
-  {
-   "code": "PATCH1",
-   "reward": "1 Idol of Rebirth"
   }
  ],
- "updated": "2026-12-02T01:54:20.734Z",
+ "updated": "2026-12-05T07:01:15.733Z",
  "source": "https://robloxden.com/game-codes/magic-and-divinity"
 }

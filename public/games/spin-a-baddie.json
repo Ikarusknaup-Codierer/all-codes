@@ -1,7 +1,32 @@
 {
  "slug": "spin-a-baddie",
  "name": "Spin a Baddie",
- "codes": [],
- "updated": "2026-12-02T02:00:27.108Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "WEATHERMACHINE",
+   "reward": "350 Gems"
+  },
+  {
+   "code": "GOLDENDICE",
+   "reward": "50 Golden Dice"
+  },
+  {
+   "code": "GEMSGEMSGEMS3",
+   "reward": "25 Gems"
+  },
+  {
+   "code": "GEMSGEMSGEMS1",
+   "reward": "150 Gems"
+  },
+  {
+   "code": "GEMSGEMSGEMS",
+   "reward": "250 Gems"
+  }
+ ],
+ "updated": "2026-12-05T07:07:49.657Z",
  "source": "https://robloxden.com/game-codes/spin-a-baddie"
 }

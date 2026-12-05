@@ -7,10 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "THISCOMMUNITYROCKS",
+   "reward": "100 Gems and 7 Lucky Spins"
+  },
+  {
+   "code": "FIRSTUPDATE",
+   "reward": "250 Cash , 50 Gems , 8 Lucky Spins"
+  },
+  {
    "code": "RELEASE",
    "reward": "1,500 Cash"
   }
  ],
- "updated": "2026-12-02T01:53:53.018Z",
+ "updated": "2026-12-05T07:00:46.643Z",
  "source": "https://robloxden.com/game-codes/pixel-boxing"
 }

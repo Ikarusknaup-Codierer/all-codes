@@ -1,7 +1,16 @@
 {
  "slug": "drift-it",
  "name": "Drift It!",
- "codes": [],
- "updated": "2026-12-04T20:45:24.270Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "release",
+   "reward": "500 Coins"
+  }
+ ],
+ "updated": "2026-12-06T20:20:15.907Z",
  "source": "https://robloxden.com/game-codes/drift-it"
 }

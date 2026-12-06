@@ -1,7 +1,32 @@
 {
  "slug": "bathtub-universe",
  "name": "Bathtub Universe",
- "codes": [],
- "updated": "2026-12-04T20:46:05.021Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Update17",
+   "reward": "Tank Skebidi Bathtub , 7000 Dollars , 2 Days x2 XP , and 2 Days x2 Dol"
+  },
+  {
+   "code": "Overhaul",
+   "reward": "100 Dollars"
+  },
+  {
+   "code": "NextUpdateWillBeBetter",
+   "reward": "a 5 Day x2 XP Boost and a 5 Days x2 Dollar Boost"
+  },
+  {
+   "code": "NextUpdateWouldBeBetter",
+   "reward": "5 Days Boost"
+  },
+  {
+   "code": "Apologize",
+   "reward": "the Tank Skebidi Bathtub and 2,500 Dollars"
+  }
+ ],
+ "updated": "2026-12-06T20:21:00.923Z",
  "source": "https://robloxden.com/game-codes/bathtub-universe"
 }

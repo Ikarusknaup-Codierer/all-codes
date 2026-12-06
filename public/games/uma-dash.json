@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "UPDATE2",
+   "reward": "25K Gold, 10 Prestige Carats, 10 Prestige Spins and 30 Color Rerolls"
+  },
+  {
+   "code": "15KINTERESTED",
+   "reward": "5K Gold, 2 Prestige Carats, 2 Prestige Spins and 10 Color Rerolls"
+  },
+  {
    "code": "UmaDash!",
    "reward": "5,000 Gold and 10 Color Rerolls"
   },
@@ -51,6 +59,6 @@
    "reward": "20 Color Rerolls"
   }
  ],
- "updated": "2026-12-04T20:35:10.639Z",
+ "updated": "2026-12-06T20:09:06.207Z",
  "source": "https://robloxden.com/game-codes/uma-dash"
 }

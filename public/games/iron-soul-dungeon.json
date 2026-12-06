@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "IRONSOULWEEKEND32",
+   "reward": "3 Race Rerolls"
+  },
+  {
+   "code": "SIEGEROUND2",
+   "reward": "600 Battle Ticket and 150 Season EXP"
+  },
+  {
    "code": "IRONSOULWEEKEND31",
    "reward": "3 Race Rerolls"
   },
@@ -231,6 +239,6 @@
    "reward": "3 S1 Lucky Tickets"
   }
  ],
- "updated": "2026-12-04T20:38:29.799Z",
+ "updated": "2026-12-06T20:12:48.804Z",
  "source": "https://robloxden.com/game-codes/iron-soul-dungeon"
 }

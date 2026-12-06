@@ -1,7 +1,32 @@
 {
  "slug": "spin-anime-cards",
  "name": "Spin Anime Cards",
- "codes": [],
- "updated": "2026-12-04T20:46:11.340Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BIGBITE",
+   "reward": "2,500 Gems"
+  },
+  {
+   "code": "ILIKEGEMS",
+   "reward": "7,500 Gems"
+  },
+  {
+   "code": "GRADING",
+   "reward": "10,000 Gems"
+  },
+  {
+   "code": "TWOCODES",
+   "reward": "Freebies"
+  },
+  {
+   "code": "MOREGEMS",
+   "reward": "Freebies"
+  }
+ ],
+ "updated": "2026-12-06T20:21:08.389Z",
  "source": "https://robloxden.com/game-codes/spin-anime-cards"
 }

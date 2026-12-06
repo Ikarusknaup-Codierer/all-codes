@@ -1,7 +1,32 @@
 {
  "slug": "ice-farm-simulator",
  "name": "Ice Farm Simulator",
- "codes": [],
- "updated": "2026-12-04T20:46:37.606Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "UPDATE",
+   "reward": "2x Money Boost (1 hour)"
+  },
+  {
+   "code": "CROPS2K",
+   "reward": "2x Crops Boost (1 hour)"
+  },
+  {
+   "code": "500KVISITS",
+   "reward": "2x Crops Boost (1 hour)"
+  },
+  {
+   "code": "ITSAFRUIT",
+   "reward": "Tomato Skin"
+  },
+  {
+   "code": "RAINYDAY3",
+   "reward": "Rain Cloud Activation"
+  }
+ ],
+ "updated": "2026-12-06T20:21:38.090Z",
  "source": "https://robloxden.com/game-codes/ice-farm-simulator"
 }

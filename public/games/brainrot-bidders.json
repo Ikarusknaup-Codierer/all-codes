@@ -1,7 +1,20 @@
 {
  "slug": "brainrot-bidders",
  "name": "Brainrot Bidders",
- "codes": [],
- "updated": "2026-12-04T20:46:06.154Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BIDWARS",
+   "reward": "10,000 Cash"
+  },
+  {
+   "code": "Release",
+   "reward": "8,000 Cash"
+  }
+ ],
+ "updated": "2026-12-06T20:21:02.132Z",
  "source": "https://robloxden.com/game-codes/brainrot-bidders"
 }

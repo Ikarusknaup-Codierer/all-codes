@@ -1,7 +1,32 @@
 {
  "slug": "slap",
  "name": "SLAP",
- "codes": [],
- "updated": "2026-12-04T20:45:40.492Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "ultimatedelay",
+   "reward": "10 Lucky Spins"
+  },
+  {
+   "code": "finally",
+   "reward": "7 Lucky Spins"
+  },
+  {
+   "code": "isthatall",
+   "reward": "7 Lucky Spins"
+  },
+  {
+   "code": "XMASDELAY",
+   "reward": "Ten Lucky Spins"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "5 Lucky Spins"
+  }
+ ],
+ "updated": "2026-12-06T20:20:33.506Z",
  "source": "https://robloxden.com/game-codes/slap"
 }

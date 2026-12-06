@@ -1,7 +1,24 @@
 {
  "slug": "pupi-midnight-munchie",
  "name": "Pupi Midnight Munchie",
- "codes": [],
- "updated": "2026-12-04T20:46:28.012Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "MondayIpup",
+   "reward": "10,000 Coins"
+  },
+  {
+   "code": "3MVisit",
+   "reward": "100 Season pass"
+  },
+  {
+   "code": "Sorryfordelayandbug",
+   "reward": "9,000 Coins"
+  }
+ ],
+ "updated": "2026-12-06T20:21:26.510Z",
  "source": "https://robloxden.com/game-codes/pupi-midnight-munchie"
 }

@@ -1,7 +1,160 @@
 {
  "slug": "anime-squadron",
  "name": "Anime Squadron",
- "codes": [],
- "updated": "2026-12-04T20:45:03.914Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "DrumsOfLiberation!",
+   "reward": "2,500 Beli and 25 Trait Shards"
+  },
+  {
+   "code": "GEAR5!",
+   "reward": "2,500 Beli and 40 Trait Shards"
+  },
+  {
+   "code": "SryForSillyBugs",
+   "reward": "3,500 Beli , 25 Prisms , and 50 Trait Shards"
+  },
+  {
+   "code": "Dragon!",
+   "reward": "15 Prisms and 25 Trait Shards"
+  },
+  {
+   "code": "Slime!",
+   "reward": "25 Trait Shards and 40 Reroll Cubes"
+  },
+  {
+   "code": "Cyberpsycho!",
+   "reward": "5 Dragon Coins and 50 Trait Shards"
+  },
+  {
+   "code": "Reawakenings!",
+   "reward": "5 Dragon Coins and 10 Prisms"
+  },
+  {
+   "code": "BigDelay!",
+   "reward": "5 Dragon Coins and 100 Trait Shards"
+  },
+  {
+   "code": "WAdminAbuse!",
+   "reward": "50 Trait Shards , 25 Crusader Capsules , and 1 Devil Capsule"
+  },
+  {
+   "code": "CrystalCompensation",
+   "reward": "3,500 Reijatsu Crystal and 50 Trait Shards"
+  },
+  {
+   "code": "ThePowerToProtect!",
+   "reward": "1,000 Reijatsu Crystals and 50 Trait Shards"
+  },
+  {
+   "code": "TheCalamity!",
+   "reward": "100 Reijatsu Crystals and 50 Reroll Cubes"
+  },
+  {
+   "code": "10KCCUTHANKS!",
+   "reward": "5,000 Reijatsu Crystals and 100 Trait Shards"
+  },
+  {
+   "code": "GearEquipVisualFix!",
+   "reward": "50 Trait Shards , 10 Devil Capsules , 25 Reroll Cubes , and 1,500 Gems"
+  },
+  {
+   "code": "ShadowGarden!",
+   "reward": "50 Trait Shards and 1,500 Gems"
+  },
+  {
+   "code": "5kInterested",
+   "reward": ""
+  },
+  {
+   "code": "CapsuleEventChanges!",
+   "reward": "40 Devil Capsules"
+  },
+  {
+   "code": "PowerOfRivals!",
+   "reward": "3 Perfect Cubes and 500 Yol"
+  },
+  {
+   "code": "RoyalKnights!",
+   "reward": "15 Prism and 1,000 Yol"
+  },
+  {
+   "code": "JJKBugFixes2!",
+   "reward": "10 Prisms , 100 Trait Shards , and 50 Reroll Cubes"
+  },
+  {
+   "code": "JJKBugFixes!",
+   "reward": "5 Perfect Cubes , 50 Trait Shards , and 2,000 Gems"
+  },
+  {
+   "code": "FreeTanjiroEvo!",
+   "reward": "1 Tanjaros Nichirin , 15 Demon Blood Crystals , 7,500 Gold , 200 Wardi"
+  },
+  {
+   "code": "COMETOMERIKA!",
+   "reward": "3 Perfect Prism and 30 Prism"
+  },
+  {
+   "code": "BalanceChangesJJK!",
+   "reward": "100 Trait Shards , 3,000 Gems , and 10 Prism"
+  },
+  {
+   "code": "AdminAbuse!",
+   "reward": "50 Trait Shards , 5,000 Crusader Bills , and 3,000 Gold"
+  },
+  {
+   "code": "AdminAbuse2!",
+   "reward": "100 Trait Shards"
+  },
+  {
+   "code": "SorryForBalancingIssues",
+   "reward": "50 Trait Shards , 5,000 Crusader Bills and 2,000 Gems"
+  },
+  {
+   "code": "MUDAMUDAMUDA!",
+   "reward": "5,000 Crusader Bills"
+  },
+  {
+   "code": "1000YearsMaintenance!",
+   "reward": "10 Perfect Cubes"
+  },
+  {
+   "code": "ObtainmentFixed!",
+   "reward": "100 Trait Shards and 1,000 Gems"
+  },
+  {
+   "code": "100YearsMaintenance!",
+   "reward": "100 Trait Shards"
+  },
+  {
+   "code": "StarterShinobi!",
+   "reward": "a Shuriken , 5,000 Gold , 50 Headbands , 30 Genjutsu Fog Vials , 50 Bi"
+  },
+  {
+   "code": "UnhumanLeaderSkill!",
+   "reward": "50 Trait Shards"
+  },
+  {
+   "code": "SryLongMaintenanceAgain!",
+   "reward": "50 Trait Shards and 3 Perfect Cubes"
+  },
+  {
+   "code": "MonkeyPower!",
+   "reward": "5 Eclipse Godstones , 20 Limitbreak Obsidians , 100 Zeni , 5,000 Gold "
+  },
+  {
+   "code": "Ghouls!",
+   "reward": "50 Trait Shards , 1,000 Gems , and 2,000 Gold"
+  },
+  {
+   "code": "10MilVisits!",
+   "reward": "50 Trait Shards and 2,000 Gold"
+  }
+ ],
+ "updated": "2026-12-06T20:19:53.976Z",
  "source": "https://robloxden.com/game-codes/anime-squadron"
 }

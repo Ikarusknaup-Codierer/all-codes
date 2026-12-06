@@ -7,12 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "THANKSGIVING",
-   "reward": "the Harvest Ltd Wrap"
-  },
-  {
    "code": "DISCORD",
    "reward": "3,333 Cash"
+  },
+  {
+   "code": "5K",
+   "reward": "$5,555 Cash"
+  },
+  {
+   "code": "THANKSGIVING",
+   "reward": "the Harvest Ltd Wrap"
   },
   {
    "code": "1M",
@@ -20,9 +24,9 @@
   },
   {
    "code": "OG",
-   "reward": "5,000 Cash"
+   "reward": "6,000 Cash"
   }
  ],
- "updated": "2026-12-04T20:35:11.761Z",
+ "updated": "2026-12-06T20:09:07.510Z",
  "source": "https://robloxden.com/game-codes/simple-drift"
 }

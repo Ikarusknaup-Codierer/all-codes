@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "moneyshift",
+   "reward": "2x Cash Boost (30 mins)"
+  },
+  {
    "code": "doubleup",
    "reward": "2x Cash Boost (30 mins)"
   },
@@ -39,6 +43,6 @@
    "reward": "20,000 Cash"
   }
  ],
- "updated": "2026-12-04T20:42:47.473Z",
+ "updated": "2026-12-06T20:17:26.500Z",
  "source": "https://robloxden.com/game-codes/nitrolab-drag-racing"
 }

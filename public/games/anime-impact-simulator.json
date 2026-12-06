@@ -19,14 +19,14 @@
    "reward": "3 3x Mana Boosts"
   },
   {
-   "code": "SHUTDOWNAPOLOGIZE",
-   "reward": "a 3x Energy Boost"
-  },
-  {
    "code": "300KMEMBERS",
    "reward": "3 3x Train Boosts"
+  },
+  {
+   "code": "150KMEMBER",
+   "reward": "a 3x Mana Boost"
   }
  ],
- "updated": "2026-12-04T20:37:12.840Z",
+ "updated": "2026-12-06T20:11:25.331Z",
  "source": "https://robloxden.com/game-codes/anime-impact-simulator"
 }

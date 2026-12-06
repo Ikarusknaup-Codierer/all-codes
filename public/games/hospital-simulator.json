@@ -1,7 +1,20 @@
 {
  "slug": "hospital-simulator",
  "name": "Hospital Simulator",
- "codes": [],
- "updated": "2026-12-04T20:45:29.222Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "800Like",
+   "reward": "150 Coins"
+  },
+  {
+   "code": "Like300",
+   "reward": "100 Cash"
+  }
+ ],
+ "updated": "2026-12-06T20:20:21.391Z",
  "source": "https://robloxden.com/game-codes/hospital-simulator"
 }

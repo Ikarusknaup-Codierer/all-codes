@@ -1,7 +1,32 @@
 {
  "slug": "desert-oil-tycoon-scarlet-wells",
  "name": "Desert Oil Tycoon: Scarlet Wells",
- "codes": [],
- "updated": "2026-12-04T20:46:04.533Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "100CCU",
+   "reward": "Rewards"
+  },
+  {
+   "code": "250CCU",
+   "reward": "Rewards"
+  },
+  {
+   "code": "UPDATE1",
+   "reward": "Rewards"
+  },
+  {
+   "code": "PERFORMANCE",
+   "reward": "Rewards"
+  },
+  {
+   "code": "DESTRUCTION",
+   "reward": "Rewards"
+  }
+ ],
+ "updated": "2026-12-06T20:21:00.278Z",
  "source": "https://robloxden.com/game-codes/desert-oil-tycoon-scarlet-wells"
 }

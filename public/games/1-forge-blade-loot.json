@@ -7,6 +7,34 @@
    "reward": "Description"
   },
   {
+   "code": "MERCHANT",
+   "reward": "3 Merchant Tickets , 20 Bloodrune Ores , and 2 Monarch Peaches"
+  },
+  {
+   "code": "LUCKYSPIN",
+   "reward": "3 Lucky Wheel Spins and 2 Luck Potion III"
+  },
+  {
+   "code": "CLANUP",
+   "reward": "2 Power Potion III , 2 Luck Potion III , and 10 Power"
+  },
+  {
+   "code": "GOBBLE",
+   "reward": "300 Turkey Legs , 1 Legendary Egg , and Coin Boost (60 minutes)"
+  },
+  {
+   "code": "ADMIN2",
+   "reward": "3 Power Potion III , 2 Mega Coin Potions , and 10 Power"
+  },
+  {
+   "code": "CRIMSONKING",
+   "reward": "1 Supreme Fortune Rune , 2 Luck Potion III , and 3 Race Rerolls"
+  },
+  {
+   "code": "BLOODRUNE",
+   "reward": "20 Bloodrune Ores , 2 Enchant Scrolls , and 3 Crimson Mangoes"
+  },
+  {
    "code": "FORGEMASTER",
    "reward": "2x Power Potion III , 2x Luck Potion , and 60 Minutes of Idle Power"
   },
@@ -27,6 +55,6 @@
    "reward": "a Legendary Egg , 2x Luck Potion III , and 60 Minutes of Idle Coins"
   }
  ],
- "updated": "2026-12-04T20:39:08.027Z",
+ "updated": "2026-12-06T20:13:30.880Z",
  "source": "https://robloxden.com/game-codes/1-forge-blade-loot"
 }

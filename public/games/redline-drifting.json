@@ -7,15 +7,15 @@
    "reward": "Description"
   },
   {
-   "code": "GOOSE",
-   "reward": "Reward"
+   "code": "TrickOrTreat",
+   "reward": "5K Goosebucks"
   },
   {
    "code": "MAY",
    "reward": "Reward"
   },
   {
-   "code": "1mvisits",
+   "code": "MILESTONES",
    "reward": "Reward"
   },
   {
@@ -27,6 +27,6 @@
    "reward": "Reward"
   }
  ],
- "updated": "2026-12-04T20:39:52.367Z",
+ "updated": "2026-12-06T20:14:19.164Z",
  "source": "https://robloxden.com/game-codes/redline-drifting"
 }

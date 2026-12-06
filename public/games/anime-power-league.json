@@ -1,7 +1,80 @@
 {
  "slug": "anime-power-league",
  "name": "Anime Power League",
- "codes": [],
- "updated": "2026-12-04T20:45:14.213Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "HBombReference",
+   "reward": "200,000 Base Tokens"
+  },
+  {
+   "code": "UpdateBeta1",
+   "reward": "2,000,000 Tokens"
+  },
+  {
+   "code": "OpenTest",
+   "reward": "10,000 Tokens"
+  },
+  {
+   "code": "DraxTop",
+   "reward": "2 Mega Reserves"
+  },
+  {
+   "code": "IUseHungyForTokens67",
+   "reward": "2 Mega Reserves"
+  },
+  {
+   "code": "ENJOY3X",
+   "reward": "3 Training Stats for (10 Hours)"
+  },
+  {
+   "code": "AuraMainsSuckFrFr67",
+   "reward": "2 Mega Reserves"
+  },
+  {
+   "code": "HardDrax",
+   "reward": "2 Mega Reserves"
+  },
+  {
+   "code": "WasBored",
+   "reward": "200,000 Base Tokens"
+  },
+  {
+   "code": "Insomnia",
+   "reward": "Double Training Stats (30 Minutes)"
+  },
+  {
+   "code": "DemonicDogGuy67",
+   "reward": "2x Training Stats (60 Minutes)"
+  },
+  {
+   "code": "MinersGonnaMine",
+   "reward": "2x Training Stats (60 Minutes)"
+  },
+  {
+   "code": "NanashiHaveHorns",
+   "reward": "200,000 Base Tokens"
+  },
+  {
+   "code": "NEWUPDATE",
+   "reward": "1 Freedom Dominus"
+  },
+  {
+   "code": "SoulHunters",
+   "reward": "2x Training Stats (60 Minutes)"
+  },
+  {
+   "code": "enjoy1token",
+   "reward": "1 Token"
+  },
+  {
+   "code": "DATSU",
+   "reward": "2x Training Stats (60 Minutes)"
+  }
+ ],
+ "updated": "2026-12-06T20:20:05.252Z",
  "source": "https://robloxden.com/game-codes/anime-power-league"
 }

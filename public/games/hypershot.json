@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "HALLOWEEN26",
-   "reward": "100,000 Coins , the Halloween Skin Case , and 1,000 Pumpkin Tokens"
-  },
-  {
    "code": "ONEBILLION",
    "reward": "One Billion Charms, 1 Diamond Skin Case, and 100,000 Coins"
   },
@@ -25,8 +21,12 @@
   {
    "code": "NEWUPDATE",
    "reward": "Free Rewards"
+  },
+  {
+   "code": "CHRISTMAS2025",
+   "reward": "1 Present"
   }
  ],
- "updated": "2026-12-04T20:42:19.769Z",
+ "updated": "2026-12-06T20:16:55.937Z",
  "source": "https://robloxden.com/game-codes/hypershot"
 }

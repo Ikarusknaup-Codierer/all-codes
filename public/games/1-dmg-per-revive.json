@@ -1,7 +1,136 @@
 {
  "slug": "1-dmg-per-revive",
  "name": "+1 DMG Per Revive",
- "codes": [],
- "updated": "2026-12-04T20:45:06.092Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "updmentor",
+   "reward": "5 Evolution Stone , 20 Upgrade Stone and 1 Hell Fire"
+  },
+  {
+   "code": "hellmode",
+   "reward": "10 Labyrinth Tickets"
+  },
+  {
+   "code": "ticket",
+   "reward": "3 Tickets"
+  },
+  {
+   "code": "key-halloween-26270580",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "key-soulluck-17088478",
+   "reward": "10 Soul Luck"
+  },
+  {
+   "code": "upd122",
+   "reward": "Rewards"
+  },
+  {
+   "code": "key-allchance-37451260",
+   "reward": "Rewards"
+  },
+  {
+   "code": "update11",
+   "reward": "UPD 11 rewards"
+  },
+  {
+   "code": "key-limit1000-86079330",
+   "reward": "rewards"
+  },
+  {
+   "code": "upd12",
+   "reward": "5 Evolutions"
+  },
+  {
+   "code": "labyrinth",
+   "reward": "20 Relic Rerolls and 20 Relic Resets"
+  },
+  {
+   "code": "delay5days",
+   "reward": "25 Evolution Stones"
+  },
+  {
+   "code": "upd113",
+   "reward": "20 Prays"
+  },
+  {
+   "code": "visits15m",
+   "reward": "10 Prays"
+  },
+  {
+   "code": "upd112",
+   "reward": "10 Relic Rerolls , 10 Relic Resets , and 100k Hell Stones"
+  },
+  {
+   "code": "relicmodify",
+   "reward": "1,000,000 Death Coins"
+  },
+  {
+   "code": "upd11",
+   "reward": "2 Evolution Stones"
+  },
+  {
+   "code": "key-hellstone-86271112",
+   "reward": "100,000 Hell Stones"
+  },
+  {
+   "code": "relic",
+   "reward": "5 Relic Rerolls , 5 Relic Resets , and 10,000 Hell Stone"
+  },
+  {
+   "code": "key-summerticket-24294493",
+   "reward": "8 Tickets for Lottery"
+  },
+  {
+   "code": "key-pity-14712728",
+   "reward": "20 Summer Tokens and 2 Evolution Stones"
+  },
+  {
+   "code": "key-dc10000-57416837",
+   "reward": "20 Summer Tokens and 4 Evolution Stones"
+  },
+  {
+   "code": "key-summertoken-45548959",
+   "reward": "10 Summer Tokens"
+  },
+  {
+   "code": "udp10",
+   "reward": "2 Weapons Stones"
+  },
+  {
+   "code": "summer",
+   "reward": "5 Pray"
+  },
+  {
+   "code": "guildboss",
+   "reward": "10 Prays"
+  },
+  {
+   "code": "like50k",
+   "reward": "1 Stone"
+  },
+  {
+   "code": "guildtest",
+   "reward": "5 Prays"
+  },
+  {
+   "code": "update9",
+   "reward": "30 Death Coins"
+  },
+  {
+   "code": "deathcoin",
+   "reward": "100 Weapon Stones , 10 Soul Ring Rerolls , and 5 Prays"
+  },
+  {
+   "code": "welcome",
+   "reward": "100 Weapon Stones and 10 Soul Ring Rerolls"
+  }
+ ],
+ "updated": "2026-12-06T20:19:56.363Z",
  "source": "https://robloxden.com/game-codes/1-dmg-per-revive"
 }

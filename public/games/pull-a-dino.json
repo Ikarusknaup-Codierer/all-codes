@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "MEGAEVENT",
+   "reward": "70x Luck"
+  },
+  {
    "code": "SUPERTHROW",
    "reward": "Super Throw (Your next throw is Legendary or better)"
   },
@@ -35,14 +39,10 @@
    "reward": "100x Luck On Your Next Throw"
   },
   {
-   "code": "Thebestgame",
-   "reward": "50x Luck On Your Next Throw"
-  },
-  {
    "code": "VOLCANO",
    "reward": "100x Luck On Your Next Throw and 144,000 Cash"
   }
  ],
- "updated": "2026-12-04T20:42:30.976Z",
+ "updated": "2026-12-06T20:17:08.362Z",
  "source": "https://robloxden.com/game-codes/pull-a-dino"
 }

@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "PATCH29",
+   "reward": "150M RP"
+  },
+  {
+   "code": "7400LIKE",
+   "reward": "200M RP"
+  },
+  {
    "code": "7100LIKE",
    "reward": "Rp 150,000,000"
   },
@@ -59,6 +67,6 @@
    "reward": "RP"
   }
  ],
- "updated": "2026-12-04T20:40:54.754Z",
+ "updated": "2026-12-06T20:15:24.773Z",
  "source": "https://robloxden.com/game-codes/bus-explorer-indonesia"
 }

@@ -1,7 +1,32 @@
 {
  "slug": "get-muscles-simulator",
  "name": "Get Muscles Simulator",
- "codes": [],
- "updated": "2026-12-04T20:46:17.259Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "launch250",
+   "reward": "250 Gems"
+  },
+  {
+   "code": "strength250",
+   "reward": "250 Strength"
+  },
+  {
+   "code": "fireworks2024",
+   "reward": "150 Strength"
+  },
+  {
+   "code": "fitness10k",
+   "reward": "100 Strength"
+  },
+  {
+   "code": "lift1yr",
+   "reward": "400 Strength and 50 Gems"
+  }
+ ],
+ "updated": "2026-12-06T20:21:14.948Z",
  "source": "https://robloxden.com/game-codes/get-muscles-simulator"
 }

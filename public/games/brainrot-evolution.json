@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "THANKSGIVING2026",
+   "reward": "2 EXP Potions"
+  },
+  {
+   "code": "THANKSGIVINGFUSION",
+   "reward": "2 EXP Potions"
+  },
+  {
    "code": "PUMPKININI",
    "reward": "2 EXP Potions"
   },
@@ -423,6 +431,6 @@
    "reward": "1 Void Ticket"
   }
  ],
- "updated": "2026-12-04T20:41:46.308Z",
+ "updated": "2026-12-06T20:16:19.281Z",
  "source": "https://robloxden.com/game-codes/brainrot-evolution"
 }

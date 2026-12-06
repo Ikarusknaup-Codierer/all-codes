@@ -1,7 +1,24 @@
 {
  "slug": "get-fat-to-break-tape",
  "name": "Get Fat to Break Tape",
- "codes": [],
- "updated": "2026-12-04T20:46:06.680Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "WORLD3",
+   "reward": "1 Luck Potion , 1 Coin Potion , and 1 Train Potion"
+  },
+  {
+   "code": "FAT",
+   "reward": "1 Luck Potion and 1 Coin Potion"
+  },
+  {
+   "code": "WORLD2",
+   "reward": "1 Luck Potion , 1 Coin Potion , and 1 Train Potion"
+  }
+ ],
+ "updated": "2026-12-06T20:21:02.695Z",
  "source": "https://robloxden.com/game-codes/get-fat-to-break-tape"
 }

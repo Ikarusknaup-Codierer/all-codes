@@ -11,12 +11,12 @@
    "reward": "Nep Achievement And \"Woven Insight\" Emote"
   },
   {
-   "code": "RIA2026",
-   "reward": "$100 and the RIA2026 Emote"
-  },
-  {
    "code": "67",
    "reward": "67 Emote"
+  },
+  {
+   "code": "VDAY",
+   "reward": "Valentine's Day Reward"
   },
   {
    "code": "SHUTDOWN",
@@ -27,6 +27,6 @@
    "reward": "5K Likes Reward"
   }
  ],
- "updated": "2026-12-04T20:43:41.164Z",
+ "updated": "2026-12-06T20:18:23.732Z",
  "source": "https://robloxden.com/game-codes/jujutsu-shenanigans"
 }

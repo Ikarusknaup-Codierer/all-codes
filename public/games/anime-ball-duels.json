@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "EXTENDED",
-   "reward": "250 Gems , 5 Trait Rolls , 500 Candy Corn , and 3 Boss Tickets"
-  },
-  {
    "code": "CLANRESET",
    "reward": "20,000 Coins , 1,500 Gems , 75 Crystals , 2,000 Raid Tokens , 6 Boss T"
   },
@@ -135,6 +131,10 @@
    "reward": "500 Candy Corn and 3 Boss Tickets"
   },
   {
+   "code": "EXTENDED",
+   "reward": "250 Gems , 5 Trait Rolls , 500 Candy Corn , and 3 Boss Tickets"
+  },
+  {
    "code": "HALLOWEEN2026",
    "reward": "250 Candy Corns , 5 Trait Crystals , 150 Gems , and 1,500 Coins"
   },
@@ -151,6 +151,6 @@
    "reward": "500 Candy Corns and 3 Boss Tickets"
   }
  ],
- "updated": "2026-12-05T06:56:56.939Z",
+ "updated": "2026-12-06T20:22:44.313Z",
  "source": "https://robloxden.com/game-codes/anime-ball-duels"
 }

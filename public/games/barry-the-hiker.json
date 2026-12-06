@@ -1,7 +1,36 @@
 {
  "slug": "barry-the-hiker",
  "name": "Barry the Hiker",
- "codes": [],
- "updated": "2026-12-04T20:45:38.329Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BUNDUN",
+   "reward": "the Bundun Hair"
+  },
+  {
+   "code": "TRAILER20K",
+   "reward": "a Golden Top Hat"
+  },
+  {
+   "code": "REACHTHESKY",
+   "reward": "a Frozen Top Hat"
+  },
+  {
+   "code": "ANONYMOUSWIKILOVER",
+   "reward": "a Wiki Book Hat"
+  },
+  {
+   "code": "VISITS1K",
+   "reward": "Unknown Reward"
+  },
+  {
+   "code": "HAPPY2YEARSANNIVERSARY",
+   "reward": "a Cake Piece"
+  }
+ ],
+ "updated": "2026-12-06T20:20:31.214Z",
  "source": "https://robloxden.com/game-codes/barry-the-hiker"
 }

@@ -55,14 +55,14 @@
    "reward": "750 Coins"
   },
   {
-   "code": "dawn",
-   "reward": "a Gem"
+   "code": "gems",
+   "reward": "20 Gems"
   },
   {
-   "code": "healme",
-   "reward": "Superior Health Potions"
+   "code": "dusk",
+   "reward": "a Gem"
   }
  ],
- "updated": "2026-12-04T20:36:45.581Z",
+ "updated": "2026-12-06T20:10:51.802Z",
  "source": "https://robloxden.com/game-codes/adventure-guild-battles"
 }

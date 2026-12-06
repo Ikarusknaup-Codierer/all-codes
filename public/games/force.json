@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "1kplayersarereal",
-   "reward": "5,000 Novacrystals"
-  },
-  {
    "code": "summerevent2025",
    "reward": "10,000 Novacrystals"
   },
@@ -25,8 +21,12 @@
   {
    "code": "level101pt2",
    "reward": "This code removes 10 Levels from your account and credits you with som"
+  },
+  {
+   "code": "level101",
+   "reward": "This code removes 10 Levels from your account"
   }
  ],
- "updated": "2026-12-04T20:43:35.172Z",
+ "updated": "2026-12-06T20:18:17.303Z",
  "source": "https://robloxden.com/game-codes/force"
 }

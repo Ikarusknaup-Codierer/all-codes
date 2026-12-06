@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "RAVAGER",
+   "reward": "100 Reactor Cores"
+  },
+  {
    "code": "RUSTEZE",
    "reward": "an Exclusive Restomod mech"
   },
@@ -15,6 +19,6 @@
    "reward": "150 Reactor Cores"
   }
  ],
- "updated": "2026-12-04T20:42:07.596Z",
+ "updated": "2026-12-06T20:16:42.591Z",
  "source": "https://robloxden.com/game-codes/build-a-mech"
 }

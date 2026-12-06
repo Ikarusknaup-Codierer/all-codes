@@ -1,7 +1,28 @@
 {
  "slug": "pets-vs-police",
  "name": "Pets VS Police",
- "codes": [],
- "updated": "2026-12-04T20:46:33.155Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Cole",
+   "reward": "$100 Cash"
+  },
+  {
+   "code": "Jay",
+   "reward": "$100 Cash"
+  },
+  {
+   "code": "Orange",
+   "reward": "150 Cash"
+  },
+  {
+   "code": "TYFORREPORTS",
+   "reward": "250 Cash"
+  }
+ ],
+ "updated": "2026-12-06T20:21:32.710Z",
  "source": "https://robloxden.com/game-codes/pets-vs-police"
 }

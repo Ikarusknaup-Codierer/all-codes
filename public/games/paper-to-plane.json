@@ -7,6 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "DELAY",
+   "reward": "5 Aura Tickets"
+  },
+  {
+   "code": "UPDATE1",
+   "reward": "1 Luck Potion (15 minutes) , 1 Power Potion (15 minutes) , 1 Coin Poti"
+  },
+  {
+   "code": "P2W",
+   "reward": "10M Coins"
+  },
+  {
+   "code": "1M5VISIT",
+   "reward": "2 Luck Potions , 2 Power Potions , 2 Coin Potions , 5 Aura Tickets , a"
+  },
+  {
    "code": "BIDAITHAN",
    "reward": "a Cyber Devil Plane"
   },
@@ -23,6 +39,6 @@
    "reward": "10 Aura Tickets"
   }
  ],
- "updated": "2026-12-04T20:41:54.531Z",
+ "updated": "2026-12-06T20:16:28.253Z",
  "source": "https://robloxden.com/game-codes/paper-to-plane"
 }

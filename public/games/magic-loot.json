@@ -15,10 +15,14 @@
    "reward": "a Super Training Potion and 500 Candies"
   },
   {
-   "code": "UPD2",
-   "reward": "a Super Lucky Potion"
+   "code": "LAPIS",
+   "reward": "a Lapis"
+  },
+  {
+   "code": "TRAININGFIX",
+   "reward": "a Training Potion and a Super Training Potion"
   }
  ],
- "updated": "2026-12-04T20:36:37.324Z",
+ "updated": "2026-12-06T20:10:42.878Z",
  "source": "https://robloxden.com/game-codes/magic-loot"
 }

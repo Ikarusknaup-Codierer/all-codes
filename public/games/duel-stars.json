@@ -1,7 +1,28 @@
 {
  "slug": "duel-stars",
  "name": "WEAPON DUELS",
- "codes": [],
- "updated": "2026-12-04T20:45:10.798Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Rad",
+   "reward": "a Mythic Outfit"
+  },
+  {
+   "code": "DANGO",
+   "reward": "Dango and Dango Gun"
+  },
+  {
+   "code": "PONY",
+   "reward": "an exclusive Purple Pony Weapon"
+  },
+  {
+   "code": "STARS30",
+   "reward": "Free Rewards"
+  }
+ ],
+ "updated": "2026-12-06T20:20:01.639Z",
  "source": "https://robloxden.com/game-codes/duel-stars"
 }

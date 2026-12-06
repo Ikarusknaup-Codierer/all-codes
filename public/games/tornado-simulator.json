@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
+   "code": "SUMMER",
+   "reward": "20k Cash"
+  },
+  {
    "code": "Vortex",
    "reward": "15,000 Cash"
   },
   {
    "code": "Cyclone",
    "reward": "15,000 Cash"
-  },
-  {
-   "code": "INDUSTRIAL",
-   "reward": "6,000 Cash"
   },
   {
    "code": "TWISTER",
@@ -27,6 +27,6 @@
    "reward": "5,000 Cash"
   }
  ],
- "updated": "2026-12-04T07:46:20.662Z",
+ "updated": "2026-12-06T06:48:15.139Z",
  "source": "https://robloxden.com/game-codes/tornado-simulator"
 }

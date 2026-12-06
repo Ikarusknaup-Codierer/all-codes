@@ -15,14 +15,18 @@
    "reward": "500 Texts and 600 Wins"
   },
   {
+   "code": "UPDATE1",
+   "reward": ""
+  },
+  {
    "code": "BACK",
    "reward": "Free Rewards"
   },
   {
-   "code": "SUPERSECRETCODE",
-   "reward": "1000 Wins"
+   "code": "SECRETABC",
+   "reward": "500 Wins"
   }
  ],
- "updated": "2026-12-04T07:52:28.775Z",
+ "updated": "2026-12-06T06:53:28.717Z",
  "source": "https://robloxden.com/game-codes/text-a-friend"
 }

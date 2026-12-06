@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "Unicorn",
+   "reward": "Rewards . Requires a 4-star restaurant and 2,000 dishes served"
+  },
+  {
+   "code": "houseupgrade",
+   "reward": "Rewards . Requires a 4-star restaurant and 2,000 dishes served"
+  },
+  {
    "code": "TURKEYDAY",
    "reward": "12 Harvest Packs . Requires a 4-star restaurant and 2,000 dishes serve"
   },
@@ -19,10 +27,10 @@
    "reward": "Rewards . Requires a 4-star restaurant and 2,000 dishes served"
   },
   {
-   "code": "EARLYUPDATE",
+   "code": "CHIIKAWATRADING",
    "reward": "Rewards . You must Reach day 10 and Serve 500 dishes to use this code"
   }
  ],
- "updated": "2026-12-04T07:44:52.963Z",
+ "updated": "2026-12-06T06:47:01.817Z",
  "source": "https://robloxden.com/game-codes/my-chiikawa-restaurant"
 }

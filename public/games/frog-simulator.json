@@ -1,36 +1,7 @@
 {
  "slug": "frog-simulator",
  "name": "Frog Simulator",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "ORB",
-   "reward": "the Orb Pet"
-  },
-  {
-   "code": "BAT",
-   "reward": "the Bat Pet"
-  },
-  {
-   "code": "HEART",
-   "reward": "the Heart Pet"
-  },
-  {
-   "code": "500",
-   "reward": "the Angel Pet"
-  },
-  {
-   "code": "POISON",
-   "reward": "the Poison Frog Pet"
-  },
-  {
-   "code": "STAR",
-   "reward": "the Star Pet"
-  }
- ],
- "updated": "2026-12-04T20:34:35.178Z",
+ "codes": [],
+ "updated": "2026-12-06T06:58:09.399Z",
  "source": "https://robloxden.com/game-codes/frog-simulator"
 }

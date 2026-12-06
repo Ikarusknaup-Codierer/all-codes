@@ -11,22 +11,22 @@
    "reward": "300 Gold and 2x Gold Boost (15 minutes)"
   },
   {
-   "code": "NEWSEASON",
-   "reward": "Free Rewards"
-  },
-  {
-   "code": "UPDATE2",
-   "reward": "5 x1.5 Money Boosts, 5 Lucky Boosts, And 5 2x Power Boosts"
-  },
-  {
    "code": "WEEKENDGIFT",
    "reward": "5 Money Boosts, 5 Lucky Boosts, And 5 Power Boosts"
   },
   {
    "code": "IAASTTCODE",
    "reward": "50 Boss Token, 10 Ultra Ball, And 10 Summer Super Tokens"
+  },
+  {
+   "code": "JUSTAJOKE",
+   "reward": "100 Summer Coins"
+  },
+  {
+   "code": "THISISAFAKECODE",
+   "reward": "100 Summer Coins"
   }
  ],
- "updated": "2026-12-04T07:49:27.398Z",
+ "updated": "2026-12-06T06:50:53.015Z",
  "source": "https://robloxden.com/game-codes/anime-catching-simulator-x"
 }

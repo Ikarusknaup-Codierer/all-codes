@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "PAUDELIBER",
+   "reward": "Paupahan Bag Skin"
+  },
+  {
    "code": "3MVISIT",
    "reward": "30 Stickers and 30,000 Cash"
   },
@@ -97,8 +101,12 @@
   {
    "code": "OATMEL",
    "reward": "20 Stickers"
+  },
+  {
+   "code": "OGRIDER",
+   "reward": "Rewards"
   }
  ],
- "updated": "2026-12-04T07:43:41.244Z",
+ "updated": "2026-12-06T06:46:01.859Z",
  "source": "https://robloxden.com/game-codes/pa-deliber"
 }

@@ -1,32 +1,7 @@
 {
  "slug": "ai-tycoon",
  "name": "AI Tycoon",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "HATBAF",
-   "reward": "Boost And Small Shard Shuffle"
-  },
-  {
-   "code": "UPDATE1",
-   "reward": "A Reward"
-  },
-  {
-   "code": "HELMET",
-   "reward": "A Reward"
-  },
-  {
-   "code": "FEEDBACK",
-   "reward": "100 Coins and Damage Boost (5 minutes)"
-  },
-  {
-   "code": "UPDATE2",
-   "reward": "Money Boost (5 minutes)"
-  }
- ],
- "updated": "2026-12-04T20:34:59.404Z",
+ "codes": [],
+ "updated": "2026-12-06T06:58:32.339Z",
  "source": "https://robloxden.com/game-codes/ai-tycoon"
 }

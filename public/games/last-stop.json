@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "THEOCEANISBACK!",
+   "reward": "600 Tickets"
+  },
+  {
    "code": "ILOVELASTSTOP",
    "reward": "700 Tickets"
   },
@@ -35,20 +39,8 @@
    "reward": "400 Tickets"
   },
   {
-   "code": "PUMPKIN",
-   "reward": "500 Tickets"
-  },
-  {
-   "code": "HALLOWEEN",
-   "reward": "300 Tickets"
-  },
-  {
    "code": "HEADLESS",
    "reward": "500 Tickets"
-  },
-  {
-   "code": "WLASTSTOP",
-   "reward": "Tickets . You need to reach level 5 to redeem this code"
   },
   {
    "code": "SHORTMODE",
@@ -67,6 +59,6 @@
    "reward": "Tickets"
   }
  ],
- "updated": "2026-12-04T07:43:47.957Z",
+ "updated": "2026-12-06T06:46:07.453Z",
  "source": "https://robloxden.com/game-codes/last-stop"
 }

@@ -7,6 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "PARTYOFEIGHT",
+   "reward": "3 Rewinds and 1 Extra Chance"
+  },
+  {
+   "code": "TOGETHER",
+   "reward": "2 Extra Chances"
+  },
+  {
+   "code": "FIRSTTOIT",
+   "reward": "2 Rewinds"
+  },
+  {
+   "code": "CUPFINAL",
+   "reward": "1 Rewind and 1 Extra Chance"
+  },
+  {
+   "code": "SEVENTYFIVE",
+   "reward": "3 Rewinds"
+  },
+  {
    "code": "RIVALS",
    "reward": "3 Rewinds and 1 Extra Chance"
   },
@@ -95,6 +115,6 @@
    "reward": "2 Rewinds"
   }
  ],
- "updated": "2026-12-04T07:43:08.302Z",
+ "updated": "2026-12-06T06:45:36.302Z",
  "source": "https://robloxden.com/game-codes/become-a-striker"
 }

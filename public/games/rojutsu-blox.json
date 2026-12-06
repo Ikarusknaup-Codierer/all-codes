@@ -15,18 +15,18 @@
    "reward": "a Regular Spin"
   },
   {
-   "code": "!TestNoJutsu",
-   "reward": "a Level Up"
+   "code": "!Spin1",
+   "reward": "50 Spins"
   },
   {
-   "code": "!ReColor3",
-   "reward": "A Random Cursed Energy Color"
+   "code": "!SpinCode4",
+   "reward": "90 Spins"
   },
   {
-   "code": "!PrestCode5",
-   "reward": "a 5% chance to keep your stats and gain a prestige level . Please note"
+   "code": "!ReColor7",
+   "reward": "1 Random Cursed Energy Colour"
   }
  ],
- "updated": "2026-12-04T20:34:40.233Z",
+ "updated": "2026-12-06T06:58:14.331Z",
  "source": "https://robloxden.com/game-codes/rojutsu-blox"
 }

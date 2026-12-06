@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "WORLD12",
+   "reward": "1 Skill Potion , 1 Win Potion , 1 Luck Potion , 3 Wins , 3,940 Skills "
+  },
+  {
+   "code": "SQUEAK",
+   "reward": "1 Skill Potion , 1 Win Potion , 1 Luck Potion , 5 Wins , and 3,940 Ski"
+  },
+  {
    "code": "PHARAOH",
    "reward": "1 Skill Potion , 1 Win Potion , 1 Luck Potion , 4 Wins , 3,940 Skill ,"
   },
@@ -95,6 +103,6 @@
    "reward": "1 Skill Potion , 1 Win Potion , 1 Luck Potion , and 1 Common Egg"
   }
  ],
- "updated": "2026-12-04T20:33:23.496Z",
+ "updated": "2026-12-06T06:56:59.153Z",
  "source": "https://robloxden.com/game-codes/1-stone-skipping"
 }

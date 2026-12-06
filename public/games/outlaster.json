@@ -1,36 +1,7 @@
 {
  "slug": "outlaster",
  "name": "Outlaster",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "CRYS",
-   "reward": "Crys"
-  },
-  {
-   "code": "RELEASE!",
-   "reward": "2,500 Cash (when making an in-game Robux purchase for the next 24 hour"
-  },
-  {
-   "code": "HORNS",
-   "reward": "1 Darkhorn Torch (VIP ONLY)"
-  },
-  {
-   "code": "GIFT",
-   "reward": "$5,000"
-  },
-  {
-   "code": "PAYCHECK",
-   "reward": "1,500 Cash"
-  },
-  {
-   "code": "NEW",
-   "reward": "New"
-  }
- ],
- "updated": "2026-12-04T20:34:38.499Z",
+ "codes": [],
+ "updated": "2026-12-06T06:58:12.587Z",
  "source": "https://robloxden.com/game-codes/outlaster"
 }

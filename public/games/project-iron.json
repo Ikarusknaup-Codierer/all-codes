@@ -39,14 +39,14 @@
    "reward": "50 Rerolls (All Categories)"
   },
   {
-   "code": "ARMWRESTLING",
-   "reward": "15 Rerolls (All Categories)"
-  },
-  {
    "code": "OPTIMIZATION",
    "reward": "35 Rerolls (All Categories)"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "Rewards"
   }
  ],
- "updated": "2026-12-04T07:51:12.959Z",
+ "updated": "2026-12-06T06:52:24.202Z",
  "source": "https://robloxden.com/game-codes/project-iron"
 }

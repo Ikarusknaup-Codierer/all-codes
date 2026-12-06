@@ -59,14 +59,14 @@
    "reward": "20 Spins"
   },
   {
-   "code": "bonuscode1",
-   "reward": "15 Talents Spins"
+   "code": "DelayCode",
+   "reward": "50 Spins"
   },
   {
-   "code": "CONTROLLERFIXED",
-   "reward": "30 Spins"
+   "code": "HAPPYNEWYEAR",
+   "reward": "Unknown Reward"
   }
  ],
- "updated": "2026-12-04T07:43:59.882Z",
+ "updated": "2026-12-06T06:46:17.524Z",
  "source": "https://robloxden.com/game-codes/meta-lock"
 }

@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "NIGHTMARE",
+   "code": "BEASTBDAY",
    "reward": "Coins"
   },
   {
-   "code": "FINALKATSUMI",
-   "reward": "Katsumi Blade Part 3"
-  },
-  {
-   "code": "10MVISITS",
-   "reward": "1 Flame Staff"
-  },
-  {
-   "code": "15KLIKES",
-   "reward": "700 Gold"
+   "code": "NEWYEARS2021",
+   "reward": "A Random Party Hat"
   },
   {
    "code": "5MVISITS",
    "reward": "50 Health Potions"
+  },
+  {
+   "code": "10KLIKES",
+   "reward": "20 Health Potions"
+  },
+  {
+   "code": "STRAWHAT",
+   "reward": "1 Straw-hat"
   }
  ],
- "updated": "2026-12-04T07:43:09.739Z",
+ "updated": "2026-12-06T06:45:37.348Z",
  "source": "https://robloxden.com/game-codes/colossus-legends"
 }

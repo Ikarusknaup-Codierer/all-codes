@@ -1,44 +1,7 @@
 {
  "slug": "loot-quest",
  "name": "Loot Quest",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "VITAMIN",
-   "reward": "the Vitamin Pet"
-  },
-  {
-   "code": "SLEEPY",
-   "reward": "A Free Reward"
-  },
-  {
-   "code": "BIGBOYPATCH",
-   "reward": "100 Diamonds"
-  },
-  {
-   "code": "DIGITO",
-   "reward": "Digito Pet"
-  },
-  {
-   "code": "LCLC",
-   "reward": "Lclc Pet"
-  },
-  {
-   "code": "POPPY",
-   "reward": "Poppy Pet"
-  },
-  {
-   "code": "WELCOME",
-   "reward": "150 Diamonds"
-  },
-  {
-   "code": "TRICKORTREAT",
-   "reward": "2 2x Attack Speed Boosts, 2 2x Health Boosts and a 2x Luck Boost"
-  }
- ],
- "updated": "2026-12-04T20:34:50.044Z",
+ "codes": [],
+ "updated": "2026-12-06T06:58:23.466Z",
  "source": "https://robloxden.com/game-codes/loot-quest"
 }

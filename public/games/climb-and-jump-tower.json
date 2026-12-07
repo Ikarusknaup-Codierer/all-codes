@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "GOBBLE",
+   "reward": "1 Harvest Egg"
+  },
+  {
    "code": "STPATRICKS",
    "reward": "3x Admin Luck Boost"
   },
@@ -119,6 +123,6 @@
    "reward": "Free Rewards"
   }
  ],
- "updated": "2026-12-05T07:06:17.423Z",
+ "updated": "2026-12-07T07:24:03.153Z",
  "source": "https://robloxden.com/game-codes/climb-and-jump-tower"
 }

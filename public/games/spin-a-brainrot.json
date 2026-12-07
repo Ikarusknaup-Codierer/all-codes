@@ -27,10 +27,14 @@
    "reward": "2 Divine Luck Potions"
   },
   {
-   "code": "10MVisits",
-   "reward": "1 Divine Luck Potion"
+   "code": "NewYear",
+   "reward": "One Divine Luck Potion"
+  },
+  {
+   "code": "Christmas",
+   "reward": "1 Prismatic Potion"
   }
  ],
- "updated": "2026-12-05T07:07:17.042Z",
+ "updated": "2026-12-07T07:25:04.307Z",
  "source": "https://robloxden.com/game-codes/spin-a-brainrot"
 }

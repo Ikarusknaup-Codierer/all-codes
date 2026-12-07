@@ -1,7 +1,36 @@
 {
  "slug": "reincarnated",
  "name": "Reincarnated",
- "codes": [],
- "updated": "2026-12-05T07:09:56.922Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SMARTFELLA",
+   "reward": "5,000 Candy and 3 Trick Boxes"
+  },
+  {
+   "code": "MORECHANGES",
+   "reward": "25 Cosmite"
+  },
+  {
+   "code": "STOKING",
+   "reward": "3 Trick Boxes and 1 Prismatic Crate"
+  },
+  {
+   "code": "HALLOWEEN2026",
+   "reward": "3 Trick Boxes"
+  },
+  {
+   "code": "PatchinStuff",
+   "reward": "25 Cosmite"
+  },
+  {
+   "code": "Release",
+   "reward": "Reward"
+  }
+ ],
+ "updated": "2026-12-07T07:27:42.575Z",
  "source": "https://robloxden.com/game-codes/reincarnated"
 }

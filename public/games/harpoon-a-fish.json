@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "THANKSGIVING",
+   "reward": "1 Bag Potion and 1 Fat Potion"
+  },
+  {
    "code": "EXTINCT",
    "reward": "3K XP, 1 Bag Potion and 1 Fat Potion"
   },
@@ -15,10 +19,14 @@
    "reward": "3,000 EXP and 3 Ruby Keys"
   },
   {
-   "code": "JURASSIC",
-   "reward": "5,000 XP , 2 Fat Potion , and 2,100 Fat"
+   "code": "SECRET",
+   "reward": "3,000 XP and 1 Secret Key"
+  },
+  {
+   "code": "BLACKMARKET",
+   "reward": "1 Gold Key"
   }
  ],
- "updated": "2026-12-05T07:03:12.984Z",
+ "updated": "2026-12-07T07:21:09.817Z",
  "source": "https://robloxden.com/game-codes/harpoon-a-fish"
 }

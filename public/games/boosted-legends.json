@@ -7,6 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "SMOOTHRIDE",
+   "reward": "$20,000"
+  },
+  {
+   "code": "NOMORECRASHES",
+   "reward": "$15,000 and 1 Parts Crate"
+  },
+  {
+   "code": "CHALLENGEACCEPTED",
+   "reward": "$15,000 and 1 Engine Crate"
+  },
+  {
+   "code": "FULLSEND",
+   "reward": "$30,000 , 1 Parts Crate , and 1 Engine Crate"
+  },
+  {
    "code": "DUSKWORKS",
    "reward": "20,000 Cash , an Engine Crate , and a Parts Crate"
   },
@@ -43,6 +59,6 @@
    "reward": "6,000 Cash and a Parts Crate"
   }
  ],
- "updated": "2026-12-05T07:00:39.610Z",
+ "updated": "2026-12-07T07:18:33.288Z",
  "source": "https://robloxden.com/game-codes/boosted-legends"
 }

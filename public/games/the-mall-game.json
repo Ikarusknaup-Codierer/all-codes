@@ -7,8 +7,16 @@
    "reward": "Description"
   },
   {
+   "code": "40KLIKES!",
+   "reward": "500 Valu and 1 Revive"
+  },
+  {
    "code": "2MILVISITS",
    "reward": "250 Tix"
+  },
+  {
+   "code": "1MILVISITS",
+   "reward": "150 Tix"
   },
   {
    "code": "50KFAVORITES",
@@ -17,16 +25,8 @@
   {
    "code": "SORRY4DAWAIT",
    "reward": "1 Revive Ticket"
-  },
-  {
-   "code": "10KLIKES",
-   "reward": "250 Tix and 1 Revive Ticket"
-  },
-  {
-   "code": "SORRYHIDERS",
-   "reward": "2 Revive Tickets"
   }
  ],
- "updated": "2026-12-05T07:10:23.292Z",
+ "updated": "2026-12-07T07:28:06.859Z",
  "source": "https://robloxden.com/game-codes/the-mall-game"
 }

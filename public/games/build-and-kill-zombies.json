@@ -23,10 +23,6 @@
    "reward": "90 Crypt Tokens"
   },
   {
-   "code": "DOCTORSORDERS",
-   "reward": "250 Crypt Tokens"
-  },
-  {
    "code": "TRUSTTHEJUICE",
    "reward": "100 Crypt Tokens and 4 Luck Boost (10 Minutes)"
   },
@@ -63,10 +59,10 @@
    "reward": "50 Lightning Tokens"
   },
   {
-   "code": "CYBERHACK",
-   "reward": "2,500 Hacker Tokens"
+   "code": "LASTHACKEREVENT",
+   "reward": "Rewards and requires you to have a best distance of 2,500 Studs to red"
   }
  ],
- "updated": "2026-12-05T07:03:56.947Z",
+ "updated": "2026-12-07T07:21:54.792Z",
  "source": "https://robloxden.com/game-codes/build-and-kill-zombies"
 }

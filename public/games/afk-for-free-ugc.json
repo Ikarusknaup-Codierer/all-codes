@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "EMOTE",
-   "reward": ""
-  },
-  {
    "code": "SORRY4DELAY",
    "reward": ""
   },
@@ -19,14 +15,18 @@
    "reward": ""
   },
   {
-   "code": "JANDEL",
+   "code": "DEER",
    "reward": ""
   },
   {
-   "code": "NEWUGC",
-   "reward": "30,000 Clicks"
+   "code": "99NIGHT",
+   "reward": "65,000 Clicks"
+  },
+  {
+   "code": "OWL",
+   "reward": "20,000 Clicks"
   }
  ],
- "updated": "2026-12-05T07:01:40.530Z",
+ "updated": "2026-12-07T07:19:34.824Z",
  "source": "https://robloxden.com/game-codes/afk-for-free-ugc"
 }

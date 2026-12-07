@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "ARCADEISLAND",
+   "reward": "25 Arcade Apples"
+  },
+  {
    "code": "COOKIEISLAND",
    "reward": "25 Cookies"
   },
@@ -99,6 +103,6 @@
    "reward": "10 Apple Baits"
   }
  ],
- "updated": "2026-12-05T06:58:38.751Z",
+ "updated": "2026-12-07T07:16:26.246Z",
  "source": "https://robloxden.com/game-codes/catch-and-tame"
 }

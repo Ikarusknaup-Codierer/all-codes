@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "ARCHITECT",
+   "reward": "250 Tickets , 1,250 Soul Candy , 4 Legendary Cores , 4 Potion Bundles "
+  },
+  {
+   "code": "LABYRINTH",
+   "reward": "1,000 Soul Candy , 3 Ultimate Rank Up Runes , 150 Mythical Dust , 3 Ar"
+  },
+  {
    "code": "ECLIPSE",
    "reward": "3 Halloween Keys , 1,000 Soul Candies , 1 Gems Pack 3 , 1 Cash Pack 3 "
   },
@@ -119,6 +127,6 @@
    "reward": "99 Tickets"
   }
  ],
- "updated": "2026-12-05T07:08:01.820Z",
+ "updated": "2026-12-07T07:25:49.681Z",
  "source": "https://robloxden.com/game-codes/arise-crossover"
 }

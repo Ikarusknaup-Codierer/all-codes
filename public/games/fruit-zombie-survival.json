@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "Disc0rd",
+   "reward": "1,500 Diamonds"
+  },
+  {
+   "code": "VibeStarter",
+   "reward": "1 Revive"
+  },
+  {
    "code": "LastNight",
    "reward": "150 Paws"
   },
@@ -63,20 +71,12 @@
    "reward": "3x Roll Tickets"
   },
   {
-   "code": "95per100LikesLetsGo",
-   "reward": "1 Artifact Crate Roll with x8 Luck"
-  },
-  {
-   "code": "Disc0rd",
-   "reward": "1,500 Diamonds"
-  },
-  {
-   "code": "VibeStarter",
-   "reward": "1 Revive"
-  },
-  {
    "code": "LetsFarmKitsune!",
    "reward": "x2 Wisps (120 mins)"
+  },
+  {
+   "code": "95per100LikesLetsGo",
+   "reward": "1 Artifact Crate Roll with x8 Luck"
   },
   {
    "code": "Up5ndc0ming",
@@ -91,6 +91,6 @@
    "reward": "1 Artifact Crate Roll with x2 Luck"
   }
  ],
- "updated": "2026-12-05T07:07:21.527Z",
+ "updated": "2026-12-07T07:25:09.575Z",
  "source": "https://robloxden.com/game-codes/fruit-zombie-survival"
 }

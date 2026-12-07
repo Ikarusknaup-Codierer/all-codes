@@ -1,7 +1,20 @@
 {
  "slug": "miami-streets",
  "name": "Miami Streets",
- "codes": [],
- "updated": "2026-12-05T07:09:49.607Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "XMAS",
+   "reward": "5,000 Cash"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "8,000 Cash"
+  }
+ ],
+ "updated": "2026-12-07T07:27:35.943Z",
  "source": "https://robloxden.com/game-codes/miami-streets"
 }

@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "100KLIKESJAILBIRD",
+   "reward": "1 Cosmos Crate"
+  },
+  {
+   "code": "90KLIKESJAILBIRD",
+   "reward": "1 Stellar Crate"
+  },
+  {
+   "code": "FIRSTPERSON",
+   "reward": "1 Elite Crate"
+  },
+  {
    "code": "DEV_CONSOLE",
    "reward": "the Codebase Set"
   },
@@ -83,10 +95,10 @@
    "reward": "1 Elite Crate"
   },
   {
-   "code": "25KLIKES",
-   "reward": "Free Rewards"
+   "code": "1MILJAILBIRD",
+   "reward": "1 Regular Crate and 1 EXP Booster"
   }
  ],
- "updated": "2026-12-05T20:09:03.689Z",
+ "updated": "2026-12-07T07:29:18.697Z",
  "source": "https://robloxden.com/game-codes/jailbird"
 }

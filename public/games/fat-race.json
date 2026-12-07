@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "SUN",
+   "reward": "2x Wins Potion"
+  },
+  {
+   "code": "P4LMS",
+   "reward": "Hatch Only Toxic Food Potion"
+  },
+  {
    "code": "6M",
    "reward": "Hatch Only Toxic Food Potion"
   },
@@ -15,18 +23,10 @@
    "reward": "2x Luck Potion"
   },
   {
-   "code": "CYB3RPUNK",
-   "reward": "2x Wins Potion"
-  },
-  {
-   "code": "LuckyDay",
-   "reward": "15-Minute 2x Luck Potion"
-  },
-  {
-   "code": "EASTER",
-   "reward": "50 Easter Eggs"
+   "code": "2M",
+   "reward": "2x Luck Potion"
   }
  ],
- "updated": "2026-12-05T20:09:53.571Z",
+ "updated": "2026-12-07T07:30:04.272Z",
  "source": "https://robloxden.com/game-codes/fat-race"
 }

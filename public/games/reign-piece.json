@@ -1,7 +1,200 @@
 {
  "slug": "reign-piece",
  "name": "REIGN PIECE",
- "codes": [],
- "updated": "2026-12-05T07:09:55.631Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SHIGARAKI",
+   "reward": "Rewards"
+  },
+  {
+   "code": "IMBUES",
+   "reward": "Rewards"
+  },
+  {
+   "code": "REIGNONTOP",
+   "reward": "Rewards"
+  },
+  {
+   "code": "CODESFORALL",
+   "reward": "Rewards"
+  },
+  {
+   "code": "KIRIN",
+   "reward": "Freebies . You need to be at least Level 4,000 to redeem this code"
+  },
+  {
+   "code": "MAGICMANACRYSTALS",
+   "reward": "Freebies . You need to reach Level 7,500 to use this code"
+  },
+  {
+   "code": "FRIEREN",
+   "reward": "Freebies . You need to be at least level 7,500 to redeem this code"
+  },
+  {
+   "code": "THEALMIGHTY",
+   "reward": "Freebies . You must be at least level 7,000 to use this code"
+  },
+  {
+   "code": "SINBADTHEGOAT",
+   "reward": "Freebies . You must be at least level 5,000 to use this code"
+  },
+  {
+   "code": "CODESFOREVERYONE",
+   "reward": "5,000 Yen , 1,000 Crytals , 20 Race Tokens , 10 Clan Relics and 5 Rero"
+  },
+  {
+   "code": "BEGINNERBOOST",
+   "reward": "2.5K Yen, 500 Crystals, 20 Race Tokens and 10 Clan Relics"
+  },
+  {
+   "code": "SLCSOHUMBLE",
+   "reward": "Freebies . You need to be at least level 1,500 to redeem this code"
+  },
+  {
+   "code": "FOUNDTHEGOAT",
+   "reward": "Freebies . You need to be at least level 5,750 to redeem this code"
+  },
+  {
+   "code": "FREERACEREROLLS",
+   "reward": "10 Race Tokens"
+  },
+  {
+   "code": "FROZENKING",
+   "reward": "Freebies . You must be at least level 500 to use this code"
+  },
+  {
+   "code": "FREECLANRELICS",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "CLANS",
+   "reward": "Free Rewards . You must be at least level 4,500 to use this code"
+  },
+  {
+   "code": "THANKSFOR200K",
+   "reward": "Freebies . You must be at least level 5,000 to use this code"
+  },
+  {
+   "code": "ASTRALEVENT",
+   "reward": "Rewards . You need to be at least Level 6,500 to redeem this code"
+  },
+  {
+   "code": "HANTENGU",
+   "reward": "Freebies . You must reach Level 7000 to use this code"
+  },
+  {
+   "code": "KOKUSHIBO",
+   "reward": "Rewards . You need to be at least level 6,500 to redeem this code"
+  },
+  {
+   "code": "MODULO",
+   "reward": "Free Rewards . You must be at least level 6,500 to use this code"
+  },
+  {
+   "code": "ICHIGOTYBWUPDATE",
+   "reward": "Free Rewards . You must be at least Level 6,250 to use this code"
+  },
+  {
+   "code": "RESTRICTED",
+   "reward": "Free Rewards . You must be at least Level 6,000 to use this code"
+  },
+  {
+   "code": "SHADOWSARISE",
+   "reward": "Freebies . You must be at least Level 6,000 to use this code"
+  },
+  {
+   "code": "THEFIRSTSLAYER",
+   "reward": "Freebies . You must be at least Level 5,000 to use this code"
+  },
+  {
+   "code": "IAMTHESTORM",
+   "reward": "Freebies . To use this code, you must at least reach Level 6,000"
+  },
+  {
+   "code": "DEKUVIGILANTE",
+   "reward": "Freebies . You need to be at least level 4,500 to redeem this code"
+  },
+  {
+   "code": "ANTIMAGIC",
+   "reward": "Freebies . You need to be at least level 4,000 to redeem this code"
+  },
+  {
+   "code": "ASTAUPDATE",
+   "reward": "Freebies . You need to be at least level 5,300 to redeem this code"
+  },
+  {
+   "code": "ANOSUPDATE",
+   "reward": "Freebies . You must be at least level 3000 to use this code"
+  },
+  {
+   "code": "PRIDEVSLOVE",
+   "reward": "Freebies"
+  },
+  {
+   "code": "1500CCU!",
+   "reward": "Freebies . You must be at least level 1,000 to claim this code"
+  },
+  {
+   "code": "SORRYFORSLIGHTDELAY",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "ULQUPDATE",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "GOATOFTHEESPADAS",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "AKAZAUPDATE",
+   "reward": "Freebies"
+  },
+  {
+   "code": "750INTERESTED",
+   "reward": "Freebies"
+  },
+  {
+   "code": "SLASHERDEMON",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "GYUTARO",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "AKAZASOON",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "SORRYFORSJWDELAY",
+   "reward": "Freebies"
+  },
+  {
+   "code": "SUNGJINWOO",
+   "reward": "Freebies"
+  },
+  {
+   "code": "IGRISUPDATE",
+   "reward": "Freebies"
+  },
+  {
+   "code": "BLESSEDUPBYSLCTHEGOAT",
+   "reward": "Freebies"
+  },
+  {
+   "code": "FREEREROLLS",
+   "reward": "Freebies"
+  },
+  {
+   "code": "500INTERESTED",
+   "reward": "Free Rewards"
+  }
+ ],
+ "updated": "2026-12-07T07:27:41.395Z",
  "source": "https://robloxden.com/game-codes/reign-piece"
 }

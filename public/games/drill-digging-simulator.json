@@ -15,18 +15,18 @@
    "reward": "250,000 Cash"
   },
   {
+   "code": "Easter",
+   "reward": "100 Easter Tokens"
+  },
+  {
    "code": "MarchFoolshehe",
    "reward": "10 Necro Eggs"
   },
   {
-   "code": "Adventurer",
-   "reward": "250,000 Cash"
-  },
-  {
-   "code": "Drill",
-   "reward": "200,000 Cash"
+   "code": "HelloWorld",
+   "reward": "100,000 Cash"
   }
  ],
- "updated": "2026-12-05T20:08:45.550Z",
+ "updated": "2026-12-07T07:29:02.938Z",
  "source": "https://robloxden.com/game-codes/drill-digging-simulator"
 }

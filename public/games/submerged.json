@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "1MILVISITS",
+   "reward": "Rewards"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "Rewards"
+  },
+  {
    "code": "UPDATE1",
    "reward": "1,500 CR"
   },
@@ -23,6 +31,6 @@
    "reward": "2,500 CR"
   }
  ],
- "updated": "2026-12-05T07:00:47.954Z",
+ "updated": "2026-12-07T07:18:42.380Z",
  "source": "https://robloxden.com/game-codes/submerged"
 }

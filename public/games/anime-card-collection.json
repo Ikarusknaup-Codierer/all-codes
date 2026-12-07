@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "SeventyFiveCode",
+   "reward": "200 Pet Tokens , 200 Trait Tokens , and 200 Grade Tokens"
+  },
+  {
    "code": "SeventyFourCode",
    "reward": "200 Pet Tokens , 200 Trait Tokens , and 200 Grade Tokens"
   },
@@ -331,10 +335,10 @@
    "reward": "5 X-Large Luck Potions , 5 X-Large Roll Speed Potions , 5 Boss Chance "
   },
   {
-   "code": "ANNIDELAY4",
+   "code": "ANNIDELAY3",
    "reward": "5 X-Large Luck Potions , 5 X-Large Roll Speed Potions , 5 Boss Chance "
   }
  ],
- "updated": "2026-12-05T07:02:06.154Z",
+ "updated": "2026-12-07T07:20:02.139Z",
  "source": "https://robloxden.com/game-codes/anime-card-collection"
 }

@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "Magma",
+   "reward": "25 All Potions"
+  },
+  {
    "code": "Update13",
    "reward": "10 All Potions"
   },
@@ -201,8 +205,12 @@
   {
    "code": "Release",
    "reward": "+1 All Potions"
+  },
+  {
+   "code": "MiniPatch",
+   "reward": "+2 All Potions"
   }
  ],
- "updated": "2026-12-05T07:02:15.785Z",
+ "updated": "2026-12-07T07:20:12.583Z",
  "source": "https://robloxden.com/game-codes/resource-incremental"
 }

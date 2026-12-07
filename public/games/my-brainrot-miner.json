@@ -1,7 +1,16 @@
 {
  "slug": "my-brainrot-miner",
  "name": "My Brainrot Miner",
- "codes": [],
- "updated": "2026-12-05T07:09:09.320Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "1 Small Golden Egg"
+  }
+ ],
+ "updated": "2026-12-07T07:26:56.024Z",
  "source": "https://robloxden.com/game-codes/my-brainrot-miner"
 }

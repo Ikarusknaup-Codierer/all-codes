@@ -11,22 +11,22 @@
    "reward": "2,000 Yen"
   },
   {
+   "code": "update1",
+   "reward": "1,000 Yen"
+  },
+  {
    "code": "spinwheel",
    "reward": "a Spin Wheel Ticket"
   },
   {
-   "code": "1MILLION",
-   "reward": "1,000 Yen"
+   "code": "infinitemoney",
+   "reward": "3 Athlete Packs"
   },
   {
-   "code": "afk",
-   "reward": "3,000 Yen"
-  },
-  {
-   "code": "privateservers",
-   "reward": "an Ability Pack"
+   "code": "ranked",
+   "reward": "4,000 Yen"
   }
  ],
- "updated": "2026-12-05T06:59:55.667Z",
+ "updated": "2026-12-07T07:17:48.218Z",
  "source": "https://robloxden.com/game-codes/volleyball-ascended"
 }

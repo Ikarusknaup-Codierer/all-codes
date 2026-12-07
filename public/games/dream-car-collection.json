@@ -23,24 +23,8 @@
    "reward": "1 x3 Luck Potion"
   },
   {
-   "code": "LUCIABADDIE",
-   "reward": "3,000 Gems"
-  },
-  {
-   "code": "LASTSPIN",
-   "reward": "1 Automatic Spin"
-  },
-  {
    "code": "FINALHALLOWEEN",
    "reward": "1 Halloween Pack"
-  },
-  {
-   "code": "VICECITY",
-   "reward": "1 Automatic Spin"
-  },
-  {
-   "code": "INSTAGROW02",
-   "reward": "Instant Max Crate Growth (1 Hour)"
   },
   {
    "code": "SKULLGRIND",
@@ -87,6 +71,6 @@
    "reward": "3,000 Gems"
   }
  ],
- "updated": "2026-12-05T07:09:47.681Z",
+ "updated": "2026-12-07T07:27:34.334Z",
  "source": "https://robloxden.com/game-codes/dream-car-collection"
 }

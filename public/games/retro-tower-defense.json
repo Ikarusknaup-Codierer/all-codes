@@ -1,7 +1,60 @@
 {
  "slug": "retro-tower-defense",
  "name": "Retro Tower Defense",
- "codes": [],
- "updated": "2026-12-05T07:09:21.105Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FREETIX",
+   "reward": "100 Money"
+  },
+  {
+   "code": "NEW",
+   "reward": "100 Money"
+  },
+  {
+   "code": "TELAMON",
+   "reward": "50 Tix"
+  },
+  {
+   "code": "DUSEKKAR",
+   "reward": "50 Tix"
+  },
+  {
+   "code": "1X1X1X1",
+   "reward": "50 Tix"
+  },
+  {
+   "code": "BLOXXER",
+   "reward": "50 Tix"
+  },
+  {
+   "code": "V3RT",
+   "reward": "100 Tix And Some Experience"
+  },
+  {
+   "code": "RETRO",
+   "reward": "50 Tix"
+  },
+  {
+   "code": "GULLIBLE",
+   "reward": "1 Revive"
+  },
+  {
+   "code": "JOHNDOE",
+   "reward": "70 Tix"
+  },
+  {
+   "code": "MMMPIZZA",
+   "reward": "1.15x Money Boost and 1.10x Damage Boost"
+  },
+  {
+   "code": "NEVERMOOR",
+   "reward": "500 Tix and +15% Tix Boost (1 Hour)"
+  }
+ ],
+ "updated": "2026-12-07T07:27:09.466Z",
  "source": "https://robloxden.com/game-codes/retro-tower-defense"
 }

@@ -7,10 +7,38 @@
    "reward": "Description"
   },
   {
+   "code": "10MVISITS",
+   "reward": "the Visiting Hours Glove and 400 Pass XP"
+  },
+  {
+   "code": "CELLMATES",
+   "reward": "250 Pass XP and The Cell Buddy Title"
+  },
+  {
+   "code": "BUBBLEUP",
+   "reward": "the Deep Bubbles Hit Effect and 300 Pass XP"
+  },
+  {
+   "code": "HAPPY1MONTH",
+   "reward": "the File Cake Gloves and 400 Pass XP"
+  },
+  {
+   "code": "150KFAVS",
+   "reward": "400 Pass XP and The Fan Favorite Title"
+  },
+  {
+   "code": "5KLIKES",
+   "reward": "the Thumbs Up Gloves and 400 Pass XP"
+  },
+  {
+   "code": "500KCREW",
+   "reward": "the Hype Horns Gloves and 500 Pass XP"
+  },
+  {
    "code": "200kmembers",
    "reward": "the Crew Knuckles Gloves"
   }
  ],
- "updated": "2026-12-05T07:06:02.826Z",
+ "updated": "2026-12-07T07:23:48.762Z",
  "source": "https://robloxden.com/game-codes/punch-out-of-prison"
 }

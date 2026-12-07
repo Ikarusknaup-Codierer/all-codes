@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "SQUASHBUGS",
+   "reward": "Rewards"
+  },
+  {
+   "code": "THANKSGIVING",
+   "reward": "Rerolls and Yen"
+  },
+  {
+   "code": "FOX",
+   "reward": "Rerolls and Yen"
+  },
+  {
    "code": "DELAYSRY",
    "reward": "Rerolls"
   },
@@ -19,18 +31,10 @@
    "reward": "Rewards"
   },
   {
-   "code": "SQUASHBUGS",
-   "reward": "Rewards"
-  },
-  {
-   "code": "STICKERS",
-   "reward": "65 Rerolls"
-  },
-  {
    "code": "NEWUI",
    "reward": "12,500 Yen"
   }
  ],
- "updated": "2026-12-05T07:05:25.819Z",
+ "updated": "2026-12-07T07:23:20.807Z",
  "source": "https://robloxden.com/game-codes/ishin"
 }

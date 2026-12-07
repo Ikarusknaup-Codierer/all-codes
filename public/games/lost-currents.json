@@ -1,7 +1,36 @@
 {
  "slug": "lost-currents",
  "name": "Lost Currents",
- "codes": [],
- "updated": "2026-12-05T07:09:13.360Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BLUEPRINTS",
+   "reward": "10 Gold"
+  },
+  {
+   "code": "QUESTLINE",
+   "reward": "15 Gold"
+  },
+  {
+   "code": "SAWFISH",
+   "reward": "5 Gold"
+  },
+  {
+   "code": "DELAY",
+   "reward": "10 Gold"
+  },
+  {
+   "code": "ISLANDS",
+   "reward": "10 Gold"
+  },
+  {
+   "code": "HAPPYNEWYEAR",
+   "reward": "15 Gold"
+  }
+ ],
+ "updated": "2026-12-07T07:27:00.731Z",
  "source": "https://robloxden.com/game-codes/lost-currents"
 }

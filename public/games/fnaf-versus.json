@@ -1,7 +1,32 @@
 {
  "slug": "fnaf-versus",
  "name": "FNAF: Versus",
- "codes": [],
- "updated": "2026-12-05T07:09:23.816Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "THEPUPPET",
+   "reward": "800 Chips"
+  },
+  {
+   "code": "FNAF2V2SOON",
+   "reward": "1K Remnants"
+  },
+  {
+   "code": "HELLOWORLD",
+   "reward": "1.5K Credits"
+  },
+  {
+   "code": "FRONTPAGE",
+   "reward": "400 Remnant"
+  },
+  {
+   "code": "200LIKES",
+   "reward": "Reward"
+  }
+ ],
+ "updated": "2026-12-07T07:27:13.105Z",
  "source": "https://robloxden.com/game-codes/fnaf-versus"
 }

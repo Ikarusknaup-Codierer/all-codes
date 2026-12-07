@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "BONK",
+   "reward": "250 Quest Tokens"
+  },
+  {
    "code": "BadgeHunter",
    "reward": "2x Strength (20 minutes) and 150 Quest Tokens"
   },
@@ -43,6 +47,6 @@
    "reward": "a 2x Cash Boost (20 Minutes)"
   }
  ],
- "updated": "2026-12-05T07:06:03.497Z",
+ "updated": "2026-12-07T07:23:49.430Z",
  "source": "https://robloxden.com/game-codes/hike-for-eggs"
 }

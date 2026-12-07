@@ -1,7 +1,40 @@
 {
  "slug": "blades",
  "name": "BLADES",
- "codes": [],
- "updated": "2026-12-05T07:09:34.910Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "UPDATE2!",
+   "reward": "Rewards"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "UPDATE1",
+   "reward": "Freebies"
+  },
+  {
+   "code": "SORRY4DELAY",
+   "reward": "Freebies"
+  },
+  {
+   "code": "20KLIKES",
+   "reward": "100 Coins"
+  },
+  {
+   "code": "LUCKY5",
+   "reward": "100 Coins"
+  },
+  {
+   "code": "RELEASE!",
+   "reward": "75 Coins"
+  }
+ ],
+ "updated": "2026-12-07T07:27:22.800Z",
  "source": "https://robloxden.com/game-codes/blades"
 }

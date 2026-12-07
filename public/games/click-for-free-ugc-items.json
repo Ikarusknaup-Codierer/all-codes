@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "SAMMY",
-   "reward": "Clicks And UGC Rewards"
+   "code": "FOREST",
+   "reward": "Clicks"
   },
   {
-   "code": "HAIR",
+   "code": "CHRISTMAS",
+   "reward": "Clicks"
+  },
+  {
+   "code": "VALENTINE",
    "reward": "Clicks And Potions"
   },
   {
-   "code": "8KLIKES",
+   "code": "15KLIKES",
    "reward": "Extra Boosts"
-  },
-  {
-   "code": "UGC",
-   "reward": "20,000 Clicks and 150 Gems"
   },
   {
    "code": "OWL",
    "reward": "20,000 Clicks"
   }
  ],
- "updated": "2026-12-05T20:09:48.818Z",
+ "updated": "2026-12-07T07:30:00.259Z",
  "source": "https://robloxden.com/game-codes/click-for-free-ugc-items"
 }

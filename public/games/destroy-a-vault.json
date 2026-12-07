@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "KINGDOM",
+   "reward": "the Kingdom Commander Crate"
+  },
+  {
+   "code": "KINGSHARDS",
+   "reward": "20 Admin Shards"
+  },
+  {
+   "code": "ADMINCRATE",
+   "reward": "an Admin Crate"
+  },
+  {
    "code": "RAIDS",
    "reward": "an Admin Crate"
   },
@@ -71,6 +83,6 @@
    "reward": "25,000 Gems"
   }
  ],
- "updated": "2026-12-05T20:09:56.824Z",
+ "updated": "2026-12-07T07:30:07.043Z",
  "source": "https://robloxden.com/game-codes/destroy-a-vault"
 }

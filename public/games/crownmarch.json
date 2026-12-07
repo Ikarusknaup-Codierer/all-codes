@@ -1,24 +1,7 @@
 {
  "slug": "crownmarch",
  "name": "CROWNMARCH",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "TEAMUP",
-   "reward": "100 Crowns"
-  },
-  {
-   "code": "KINGMAKER",
-   "reward": "80 Crowns"
-  },
-  {
-   "code": "FIRSTCROWN",
-   "reward": "60 Crowns"
-  }
- ],
- "updated": "2026-12-05T07:10:44.477Z",
+ "codes": [],
+ "updated": "2026-12-07T07:28:26.438Z",
  "source": "https://robloxden.com/game-codes/crownmarch"
 }

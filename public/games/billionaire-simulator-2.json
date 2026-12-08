@@ -1,7 +1,52 @@
 {
  "slug": "billionaire-simulator-2",
  "name": "Billionaire Simulator 2",
- "codes": [],
- "updated": "2026-12-06T06:58:33.876Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "100VISITS",
+   "reward": "100k Valk Hat"
+  },
+  {
+   "code": "WOW",
+   "reward": "the WOW!"
+  },
+  {
+   "code": "100KVISITS",
+   "reward": "the 100K Valk Hat"
+  },
+  {
+   "code": "FreeGems",
+   "reward": "10 Gems"
+  },
+  {
+   "code": "FreeCash",
+   "reward": "1,000 Money"
+  },
+  {
+   "code": "HEAVEN",
+   "reward": "1,500 Heaven Money"
+  },
+  {
+   "code": "VOID",
+   "reward": "1,000 Void Money"
+  },
+  {
+   "code": "INTERSTELLAR",
+   "reward": "2 Dark Matter"
+  },
+  {
+   "code": "Release",
+   "reward": "In-Game Rewards"
+  },
+  {
+   "code": "100Likes",
+   "reward": "In-Game Rewards"
+  }
+ ],
+ "updated": "2026-12-08T18:11:10.274Z",
  "source": "https://robloxden.com/game-codes/billionaire-simulator-2"
 }

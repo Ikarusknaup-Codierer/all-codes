@@ -1,7 +1,32 @@
 {
  "slug": "ethereal-battlegrounds",
  "name": "Ethereal Battlegrounds",
- "codes": [],
- "updated": "2026-12-06T06:58:25.075Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "5klikesminicode",
+   "reward": "50 Money"
+  },
+  {
+   "code": "2klikesbimbam!",
+   "reward": "125 Money"
+  },
+  {
+   "code": "1klikes!",
+   "reward": "Money"
+  },
+  {
+   "code": "250likes!",
+   "reward": "100 Money"
+  },
+  {
+   "code": "Release",
+   "reward": "500 Money"
+  }
+ ],
+ "updated": "2026-12-08T18:10:59.011Z",
  "source": "https://robloxden.com/game-codes/ethereal-battlegrounds"
 }

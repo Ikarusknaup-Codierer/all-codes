@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "nohacking",
+   "reward": "A Free Orange Sparkle Board & A Trail"
+  },
+  {
    "code": "HOLIDAY",
    "reward": "A Candy Cane Board And Snowflake Wheels"
   },
@@ -15,18 +19,14 @@
    "reward": "Free Credits"
   },
   {
-   "code": "razor",
+   "code": "vacation",
    "reward": "Free Credits"
   },
   {
    "code": "SORRY",
    "reward": "1,000 Credits"
-  },
-  {
-   "code": "7K",
-   "reward": "1,000 Credits"
   }
  ],
- "updated": "2026-12-06T06:49:03.209Z",
+ "updated": "2026-12-08T17:59:44.069Z",
  "source": "https://robloxden.com/game-codes/skate-park"
 }

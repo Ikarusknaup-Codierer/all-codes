@@ -1,7 +1,44 @@
 {
  "slug": "a-hero-s-destiny",
  "name": "A Hero's Destiny",
- "codes": [],
- "updated": "2026-12-06T06:58:16.351Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "choid",
+   "reward": "2 Hours Of Every Boost"
+  },
+  {
+   "code": "rose",
+   "reward": "All Boosts (2 hours)"
+  },
+  {
+   "code": "santa2024",
+   "reward": "All Boosts (3 hours)"
+  },
+  {
+   "code": "slime",
+   "reward": "All Boosts (2 hours)"
+  },
+  {
+   "code": "refund4",
+   "reward": "Stat Reset"
+  },
+  {
+   "code": "refund1",
+   "reward": "Stat Reset"
+  },
+  {
+   "code": "25k",
+   "reward": "2x Strength And Experience"
+  },
+  {
+   "code": "HOLIDAY2022",
+   "reward": "a 2 Hour 2x EXP Boost, a 2 Hour 2x Yen Boost and a 2 Hour 2x STR Boost"
+  }
+ ],
+ "updated": "2026-12-08T18:10:47.937Z",
  "source": "https://robloxden.com/game-codes/a-hero-s-destiny"
 }

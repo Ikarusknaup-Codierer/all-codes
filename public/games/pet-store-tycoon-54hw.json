@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "THANKS",
+   "reward": "100 Fall Coins, 5 Secret Tickets, 10K Cash, 200XP and 1 Exotic Pet Pac"
+  },
+  {
    "code": "MINI",
    "reward": "15 Secret Tickets , 10,000 Coins , 200 XP , and a Leaping Coin Pond"
   },
@@ -37,8 +41,12 @@
   {
    "code": "SPOOKY",
    "reward": "10K Cash, 3-Day Cashier, 2x XP (30 Minutes) and 2 Exotic Pet Packs"
+  },
+  {
+   "code": "SECRET25",
+   "reward": "Secret Tickets"
   }
  ],
- "updated": "2026-12-06T06:52:11.223Z",
+ "updated": "2026-12-08T18:03:26.795Z",
  "source": "https://robloxden.com/game-codes/pet-store-tycoon-54hw"
 }

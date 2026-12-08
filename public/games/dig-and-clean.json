@@ -1,7 +1,40 @@
 {
  "slug": "dig-and-clean",
  "name": "Dig & Clean",
- "codes": [],
- "updated": "2026-12-06T06:56:48.876Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "UPDATE9",
+   "reward": "2x Luck (10 Minutes)"
+  },
+  {
+   "code": "UPDATE5",
+   "reward": "3 Instant Cleans"
+  },
+  {
+   "code": "UPDATE6",
+   "reward": "x2 Luck (10 mins)"
+  },
+  {
+   "code": "UPDATE4",
+   "reward": "5 Levels"
+  },
+  {
+   "code": "UPDATE3",
+   "reward": "2x Luck (30 Minutes)"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "4 Instant Cleans"
+  },
+  {
+   "code": "SECRET10",
+   "reward": "10x Luck (10 Minutes)"
+  }
+ ],
+ "updated": "2026-12-08T18:09:01.876Z",
  "source": "https://robloxden.com/game-codes/dig-and-clean"
 }

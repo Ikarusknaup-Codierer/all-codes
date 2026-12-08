@@ -1,7 +1,16 @@
 {
  "slug": "vb26",
  "name": "VB26",
- "codes": [],
- "updated": "2026-12-06T06:57:38.123Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FIXED_FREEZING",
+   "reward": "1,500 V$"
+  }
+ ],
+ "updated": "2026-12-08T18:10:00.824Z",
  "source": "https://robloxden.com/game-codes/vb26"
 }

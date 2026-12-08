@@ -35,22 +35,18 @@
    "reward": "1 Gem Potion And 1 Power Potion"
   },
   {
-   "code": "UPDATE4",
-   "reward": "2 Lucky Potions, 2 Power Potions, 50,000 Gems"
-  },
-  {
    "code": "1MVISITS",
    "reward": "60,000 Gems"
   },
   {
-   "code": "UPDATE1",
-   "reward": "30,000 Gems, 1 Gem Potion, and 1 Power Potion"
+   "code": "1KLIKES",
+   "reward": "2 Lucky Potions, 2 Power Potions, and 50,000 Gems"
   },
   {
    "code": "5KLIKES",
    "reward": "50,000 Gems"
   }
  ],
- "updated": "2026-12-06T06:52:33.806Z",
+ "updated": "2026-12-08T18:03:53.368Z",
  "source": "https://robloxden.com/game-codes/anime-islands"
 }

@@ -1,7 +1,28 @@
 {
  "slug": "killspree",
  "name": "KILLSPREE",
- "codes": [],
- "updated": "2026-12-06T06:56:55.240Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "COMPUTERNERD",
+   "reward": "1 Lucky Spin"
+  },
+  {
+   "code": "10KLIKES",
+   "reward": "the Secret Killer"
+  },
+  {
+   "code": "blamehaze",
+   "reward": "1 Lucky Free Spin"
+  },
+  {
+   "code": "Ilovealphaplayers",
+   "reward": "Unknown Rewards"
+  }
+ ],
+ "updated": "2026-12-08T18:09:09.298Z",
  "source": "https://robloxden.com/game-codes/killspree"
 }

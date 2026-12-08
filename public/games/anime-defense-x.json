@@ -1,7 +1,32 @@
 {
  "slug": "anime-defense-x",
  "name": "Anime Defense X",
- "codes": [],
- "updated": "2026-12-06T06:58:19.499Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "TEAMSUPD",
+   "reward": "250 Gems , 15 Scrolls , 5 Perfect Scrolls , a Radiant XP Orb , 8 Contr"
+  },
+  {
+   "code": "THANKSFORPLAYING",
+   "reward": "100 Gems, 5 Cubes, 5 Scrolls, 3 Perfect Scrolls, 5 Luck Potions II, 5 "
+  },
+  {
+   "code": "THERETURN",
+   "reward": "125 Gems, 10 Cubes, 10 Scrolls, 5 Perfect Scrolls, 5 Luck Potions II, "
+  },
+  {
+   "code": "50KLIKES",
+   "reward": "350 Gems , 15 Scrolls , 5 Super Scrolls , 5 All Potions , 5 Instant Po"
+  },
+  {
+   "code": "UPDATE",
+   "reward": "150 Gems , 30 Scrolls , 5 Super Scrolls , 5 All Potions , 5 Instant Po"
+  }
+ ],
+ "updated": "2026-12-08T18:10:52.576Z",
  "source": "https://robloxden.com/game-codes/anime-defense-x"
 }

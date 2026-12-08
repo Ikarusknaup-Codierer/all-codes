@@ -5,8 +5,20 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "CHAOSBOOST",
+   "reward": "2K Cash"
+  },
+  {
+   "code": "MEDALS",
+   "reward": "300 Cash and 2 Tacos"
+  },
+  {
+   "code": "BASTILLE",
+   "reward": "Bastille Frame"
   }
  ],
- "updated": "2026-12-06T06:51:24.611Z",
+ "updated": "2026-12-08T18:02:30.796Z",
  "source": "https://robloxden.com/game-codes/chaos-city"
 }

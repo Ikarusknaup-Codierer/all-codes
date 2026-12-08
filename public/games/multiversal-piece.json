@@ -7,6 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "BIBOSS",
+   "reward": "5 Stellarites"
+  },
+  {
+   "code": "BONUS",
+   "reward": "1 Katana , 2 Material Boxes III , 10 Race Rerolls , and 2 Stellarites"
+  },
+  {
+   "code": "PIKACHU",
+   "reward": "4 Stellarites"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "5 Stellarites"
+  },
+  {
    "code": "DELAY",
    "reward": "5 Stellarites"
   },
@@ -15,6 +31,6 @@
    "reward": "10 Stellarites"
   }
  ],
- "updated": "2026-12-06T06:51:24.025Z",
+ "updated": "2026-12-08T18:02:30.052Z",
  "source": "https://robloxden.com/game-codes/multiversal-piece"
 }

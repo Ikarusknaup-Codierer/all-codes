@@ -7,18 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "SeaBeastUpdate!",
-   "reward": "5x Teleport Crystals and a 2x Exp Potion"
+   "code": "SorryForUpdateDelay",
+   "reward": "1 Gacha Cooldown Potion and 5 Health Potions . This code requires you "
   },
   {
-   "code": "SorryForBigUpdateDelay!",
-   "reward": "5x Health Potions"
+   "code": "Update2",
+   "reward": "5 Race Spin Potions . This code requires you to join the Anime Piece G"
   },
   {
-   "code": "PeakGame!",
-   "reward": "5x Health Potions"
+   "code": "AnimePieceUpdate1",
+   "reward": "10 Race Spins and 5 Teleport Crystals"
+  },
+  {
+   "code": "400kVisits!",
+   "reward": "2x Drop (10 Minutes) and 6 Race Spins"
+  },
+  {
+   "code": "RELEASE!",
+   "reward": "5 Race Spins and 2x Drop (15 Minutes)"
   }
  ],
- "updated": "2026-12-06T06:54:41.558Z",
+ "updated": "2026-12-08T18:06:28.729Z",
  "source": "https://robloxden.com/game-codes/anime-piece"
 }

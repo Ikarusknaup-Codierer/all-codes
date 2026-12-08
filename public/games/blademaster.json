@@ -1,7 +1,32 @@
 {
  "slug": "blademaster",
  "name": "Blademaster",
- "codes": [],
- "updated": "2026-12-06T06:57:07.446Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "30KFAVS",
+   "reward": "200 Gems"
+  },
+  {
+   "code": "3MVISITS",
+   "reward": "1,000 Gems"
+  },
+  {
+   "code": "OMG3500LIKES",
+   "reward": "600 Gems"
+  },
+  {
+   "code": "BIG300LIKESCODE",
+   "reward": "500 Gems"
+  },
+  {
+   "code": "2000LIKESMILESTONE",
+   "reward": "250 Gems"
+  }
+ ],
+ "updated": "2026-12-08T18:09:24.087Z",
  "source": "https://robloxden.com/game-codes/blademaster"
 }

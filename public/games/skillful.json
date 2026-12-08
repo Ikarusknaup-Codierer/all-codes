@@ -11,22 +11,22 @@
    "reward": "30,000 Cash"
   },
   {
-   "code": "thankyoufor2klikes",
-   "reward": ""
-  },
-  {
-   "code": "thankyoufor6klikes",
+   "code": "thankyoufor10kmembers",
    "reward": "Cash"
   },
   {
-   "code": "thankyoufor20kmembers",
-   "reward": "30,000 Cash"
+   "code": "sorryforshutdown",
+   "reward": "Cash"
   },
   {
-   "code": "thankyoufor2mvisits",
-   "reward": "70,000 Cash"
+   "code": "thankyoufor3klikes",
+   "reward": "Cash"
+  },
+  {
+   "code": "thankyoufor15klikes",
+   "reward": "20,000 Cash"
   }
  ],
- "updated": "2026-12-06T06:47:51.842Z",
+ "updated": "2026-12-08T17:58:19.509Z",
  "source": "https://robloxden.com/game-codes/skillful"
 }

@@ -1,7 +1,36 @@
 {
  "slug": "1-speed-keyboard-escape",
  "name": "+1 Speed Keyboard Escape",
- "codes": [],
- "updated": "2026-12-06T06:56:56.252Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "STEAKISANEGG",
+   "reward": "67 Wins"
+  },
+  {
+   "code": "SAMMYLOOSER",
+   "reward": "1x Strawberry Milkshake"
+  },
+  {
+   "code": "STEAKTREADMILL",
+   "reward": "Treadmill Skin"
+  },
+  {
+   "code": "BYP4SS1",
+   "reward": "15,000 Speed . This is a Social Code"
+  },
+  {
+   "code": "2026",
+   "reward": "rewards"
+  },
+  {
+   "code": "CHOCO2026",
+   "reward": "rewards"
+  }
+ ],
+ "updated": "2026-12-08T18:09:10.594Z",
  "source": "https://robloxden.com/game-codes/1-speed-keyboard-escape"
 }

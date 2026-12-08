@@ -27,14 +27,14 @@
    "reward": "800,000 Cash"
   },
   {
-   "code": "CASH",
-   "reward": "500,000 Cash"
-  },
-  {
    "code": "NEWYACHT",
    "reward": "50,000 Cash"
+  },
+  {
+   "code": "Treasure",
+   "reward": "12,500 Cash"
   }
  ],
- "updated": "2026-12-06T06:51:57.767Z",
+ "updated": "2026-12-08T18:03:09.887Z",
  "source": "https://robloxden.com/game-codes/yacht-tycoon-quack-studio-s"
 }

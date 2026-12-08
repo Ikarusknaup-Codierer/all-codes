@@ -5,8 +5,20 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "INEEDCOINS",
+   "reward": "50% More Coins (1 Hour)"
+  },
+  {
+   "code": "INEEDXP",
+   "reward": "Double XP (1 Hour)"
+  },
+  {
+   "code": "DESC",
+   "reward": "300 Coins"
   }
  ],
- "updated": "2026-12-06T06:51:22.907Z",
+ "updated": "2026-12-08T18:02:27.659Z",
  "source": "https://robloxden.com/game-codes/war-commander"
 }

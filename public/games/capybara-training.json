@@ -1,7 +1,28 @@
 {
  "slug": "capybara-training",
  "name": "Capybara Training",
- "codes": [],
- "updated": "2026-12-06T06:57:35.916Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "race",
+   "reward": "3 Wins Potions"
+  },
+  {
+   "code": "winner",
+   "reward": "3 Energy Potions"
+  },
+  {
+   "code": "mysterygift",
+   "reward": "3 Golden Potions and 4 Energy Potions"
+  },
+  {
+   "code": "capybara",
+   "reward": "rewards"
+  }
+ ],
+ "updated": "2026-12-08T18:09:58.203Z",
  "source": "https://robloxden.com/game-codes/capybara-training"
 }

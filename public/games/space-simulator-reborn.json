@@ -1,7 +1,36 @@
 {
  "slug": "space-simulator-reborn",
  "name": "Space Simulator Reborn",
- "codes": [],
- "updated": "2026-12-06T06:58:27.106Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASEOCLOCK",
+   "reward": "350 Gold"
+  },
+  {
+   "code": "THANKSEVERYONE",
+   "reward": "400 Gold"
+  },
+  {
+   "code": "HEADSTART",
+   "reward": "500 Gold"
+  },
+  {
+   "code": "GHAZTGUYGAMES",
+   "reward": "300 Gold"
+  },
+  {
+   "code": "UPDATEHYPE2024",
+   "reward": "Five-Minute Mining Boost"
+  },
+  {
+   "code": "100kthanks!",
+   "reward": "Mining Boost"
+  }
+ ],
+ "updated": "2026-12-08T18:11:01.488Z",
  "source": "https://robloxden.com/game-codes/space-simulator-reborn"
 }

@@ -1,7 +1,24 @@
 {
  "slug": "weird-strict-boss",
  "name": "Weird Strict Boss",
- "codes": [],
- "updated": "2026-12-06T06:58:00.565Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "REALPONCHO",
+   "reward": "25 Coins"
+  },
+  {
+   "code": "WORKHARDER",
+   "reward": "60 Coins"
+  },
+  {
+   "code": "IMZWFTY",
+   "reward": "25 Coins"
+  }
+ ],
+ "updated": "2026-12-08T18:10:27.520Z",
  "source": "https://robloxden.com/game-codes/weird-strict-boss"
 }

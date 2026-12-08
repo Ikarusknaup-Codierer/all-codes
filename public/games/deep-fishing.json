@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "thanksgiving",
+   "reward": "5 Meadow Baits"
+  },
+  {
+   "code": "update16",
+   "reward": "3 Tide Baits and 1 Luck Potion"
+  },
+  {
+   "code": "crews",
+   "reward": "5 Meadow Baits"
+  },
+  {
    "code": "update15",
    "reward": "3 Tide Baits and a Luck Potion"
   },
@@ -57,10 +69,6 @@
   {
    "code": "pets",
    "reward": "5 Meadow Baits"
-  },
-  {
-   "code": "update9",
-   "reward": "3x Tide Baits and 1x Luck Potion"
   },
   {
    "code": "volcano",
@@ -131,18 +139,14 @@
    "reward": "3 Tide Baits and 1 Luck Potion"
   },
   {
-   "code": "Update3",
-   "reward": "$2,500 and 3 Tide Baits"
-  },
-  {
-   "code": "Update6",
-   "reward": "3 Tide Baits and a Luck Potion"
+   "code": "update9",
+   "reward": "3x Tide Baits and 1x Luck Potion"
   },
   {
    "code": "update4",
    "reward": "3 Tide Baits and 1 Luck Potion"
   }
  ],
- "updated": "2026-12-06T06:55:15.293Z",
+ "updated": "2026-12-08T18:07:09.679Z",
  "source": "https://robloxden.com/game-codes/deep-fishing"
 }

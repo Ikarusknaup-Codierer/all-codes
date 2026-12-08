@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "SORRYFREEKICK",
-   "reward": "3 Dungeon Keys"
-  },
-  {
    "code": "SORRY6",
    "reward": "an Old Card Box , a Dungeon Key , and 2 EXP Potions +50%"
   },
   {
    "code": "SORRY5",
    "reward": "1 Drop Potion, 1 XP Potion and 1 Dungeon Key"
+  },
+  {
+   "code": "DUNGEON",
+   "reward": "4 Dungeon Keys and 1 Heart Shard"
   },
   {
    "code": "HALLOWEEN",
@@ -27,6 +27,6 @@
    "reward": "Rewards"
   }
  ],
- "updated": "2026-12-06T06:55:30.453Z",
+ "updated": "2026-12-08T18:07:27.936Z",
  "source": "https://robloxden.com/game-codes/hunting-together"
 }

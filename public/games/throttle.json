@@ -1,7 +1,24 @@
 {
  "slug": "throttle",
  "name": "Throttle",
- "codes": [],
- "updated": "2026-12-06T06:58:10.423Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "10KLIKES",
+   "reward": "4,000 Cash"
+  },
+  {
+   "code": "6MILL",
+   "reward": "5,000 Cash and 1 2x Cash Token"
+  },
+  {
+   "code": "FALLTHROTTLE",
+   "reward": "$5,000"
+  }
+ ],
+ "updated": "2026-12-08T18:10:40.550Z",
  "source": "https://robloxden.com/game-codes/throttle"
 }

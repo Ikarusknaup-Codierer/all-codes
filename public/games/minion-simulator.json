@@ -1,7 +1,32 @@
 {
  "slug": "minion-simulator",
  "name": "Minion Simulator",
- "codes": [],
- "updated": "2026-12-06T06:57:35.410Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "release",
+   "reward": "1,000 Taps and 1,000 Gems"
+  },
+  {
+   "code": "LIKE180K",
+   "reward": "a Mega Lucky Booster"
+  },
+  {
+   "code": "LIKE170K",
+   "reward": "2 Triple Damage Boosters"
+  },
+  {
+   "code": "LIKE110K",
+   "reward": "a Triple Gems Booster and a Triple Damage Booster"
+  },
+  {
+   "code": "LIKE5000",
+   "reward": "2 Lucky Boosters"
+  }
+ ],
+ "updated": "2026-12-08T18:09:57.631Z",
  "source": "https://robloxden.com/game-codes/minion-simulator"
 }

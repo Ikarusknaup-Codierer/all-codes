@@ -1,7 +1,24 @@
 {
  "slug": "freddy-incremental",
  "name": "Freddy Incremental",
- "codes": [],
- "updated": "2026-12-06T06:57:15.359Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "CCU500",
+   "reward": "Rune potions"
+  },
+  {
+   "code": "LIKES1000",
+   "reward": "Tier Luck, Speed and Bulk Potion (10 Minutes)"
+  },
+  {
+   "code": "CODE10T",
+   "reward": "10 Tickets"
+  }
+ ],
+ "updated": "2026-12-08T18:09:33.279Z",
  "source": "https://robloxden.com/game-codes/freddy-incremental"
 }

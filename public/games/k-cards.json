@@ -15,10 +15,6 @@
    "reward": "2x Coins Boost (15 minutes)"
   },
   {
-   "code": "GUILDED",
-   "reward": "20,000 Gems"
-  },
-  {
    "code": "ZESTYHAN",
    "reward": "Zesty Han"
   },
@@ -93,8 +89,12 @@
   {
    "code": "HBDALEX",
    "reward": "Special Birthday Soobin"
+  },
+  {
+   "code": "GUILDED",
+   "reward": "20,000 Gems"
   }
  ],
- "updated": "2026-12-06T06:47:02.347Z",
+ "updated": "2026-12-08T17:57:18.803Z",
  "source": "https://robloxden.com/game-codes/k-cards"
 }

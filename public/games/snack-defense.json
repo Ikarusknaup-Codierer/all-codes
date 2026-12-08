@@ -7,6 +7,30 @@
    "reward": "Description"
   },
   {
+   "code": "TURKEYTIME",
+   "reward": "2 Trait Dice and 2 Leaves Summons"
+  },
+  {
+   "code": "HARVESTPART2",
+   "reward": "2K Leaves and 7 Leaves Summons"
+  },
+  {
+   "code": "ADMINFEAST",
+   "reward": "3 Trait Dice, 2.5K Leaves and 5 Leaves Summons"
+  },
+  {
+   "code": "BIGFEAST",
+   "reward": "1K Leaves and 2 Leaves Summons"
+  },
+  {
+   "code": "GOBBLEGOBBLE",
+   "reward": "3 Leaves Summons"
+  },
+  {
+   "code": "INSIDER",
+   "reward": "500 Gems and Insider Title"
+  },
+  {
    "code": "bugsturkeyspecial",
    "reward": "10 Leaves Summons , 10 Trait Dice , and 2,500 Leaves"
   },
@@ -43,6 +67,6 @@
    "reward": "5 Candy Corn Summons"
   }
  ],
- "updated": "2026-12-06T06:51:19.678Z",
+ "updated": "2026-12-08T18:02:23.877Z",
  "source": "https://robloxden.com/game-codes/snack-defense"
 }

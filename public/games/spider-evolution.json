@@ -1,7 +1,24 @@
 {
  "slug": "spider-evolution",
  "name": "Spider Evolution",
- "codes": [],
- "updated": "2026-12-06T06:57:58.346Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "WEBUPDATE",
+   "reward": "a 2x Wins Boost (30 Minutes)"
+  },
+  {
+   "code": "GEARUPDATE",
+   "reward": "a 2x Web Power Boost (30 Minutes)"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "a 2x Wins Boost (30 Minutes) and a 2x Web Power Boost (30 Minutes)"
+  }
+ ],
+ "updated": "2026-12-08T18:10:24.996Z",
  "source": "https://robloxden.com/game-codes/spider-evolution"
 }

@@ -27,10 +27,6 @@
    "reward": "$4,500 Free Cash And Two Minutes Of Sugar Rush Boost"
   },
   {
-   "code": "15KLIKES",
-   "reward": "Double Cash And 2 Minutes Of Sugar Rush"
-  },
-  {
    "code": "45KLIKES",
    "reward": "Double Money And Two Minutes Of Sugar Rush Boost"
   },
@@ -97,8 +93,12 @@
   {
    "code": "UPGRADER4100K",
    "reward": "100k Upgrade And 3 Minutes Of Sugar Rush"
+  },
+  {
+   "code": "15KLIKES",
+   "reward": "Double Cash And 2 Minutes Of Sugar Rush"
   }
  ],
- "updated": "2026-12-06T06:48:18.720Z",
+ "updated": "2026-12-08T17:58:51.208Z",
  "source": "https://robloxden.com/game-codes/gumball-factory-tycoon"
 }

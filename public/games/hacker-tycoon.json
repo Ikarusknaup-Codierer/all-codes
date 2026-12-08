@@ -1,7 +1,36 @@
 {
  "slug": "hacker-tycoon",
  "name": "Hacker Tycoon",
- "codes": [],
- "updated": "2026-12-06T06:57:51.339Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "10KWOW",
+   "reward": "25 Gems"
+  },
+  {
+   "code": "25KHACK",
+   "reward": "25 Gems"
+  },
+  {
+   "code": "5KTY",
+   "reward": "25 Diamonds"
+  },
+  {
+   "code": "WELCOME",
+   "reward": "10 Diamonds"
+  },
+  {
+   "code": "1KWOW",
+   "reward": "12 Diamonds"
+  },
+  {
+   "code": "500LIKEX",
+   "reward": "10 Diamonds"
+  }
+ ],
+ "updated": "2026-12-08T18:10:16.357Z",
  "source": "https://robloxden.com/game-codes/hacker-tycoon"
 }

@@ -1,7 +1,28 @@
 {
  "slug": "war-tycoon",
  "name": "War Tycoon",
- "codes": [],
- "updated": "2026-12-06T06:57:45.906Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Socks",
+   "reward": "the SocksBlox Skin"
+  },
+  {
+   "code": "Wiki200K",
+   "reward": "Magmaflow Weapon Skin"
+  },
+  {
+   "code": "Boom",
+   "reward": "Verdant Gun Skin"
+  },
+  {
+   "code": "250K",
+   "reward": "25,000 Cash, 1 FAL Heavy and a 25 Minute 2x Cash Boost"
+  }
+ ],
+ "updated": "2026-12-08T18:10:10.120Z",
  "source": "https://robloxden.com/game-codes/war-tycoon"
 }

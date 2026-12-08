@@ -1,7 +1,76 @@
 {
  "slug": "gakuran",
  "name": "Gakuran",
- "codes": [],
- "updated": "2026-12-06T06:58:20.610Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "9999rerolls",
+   "reward": "a Reroll"
+  },
+  {
+   "code": "THANKSGIVING",
+   "reward": "67 Rerolls"
+  },
+  {
+   "code": "VET",
+   "reward": "67 Rerolls"
+  },
+  {
+   "code": "riptaiman",
+   "reward": "30 Rerolls"
+  },
+  {
+   "code": "strays",
+   "reward": "67 Rerolls"
+  },
+  {
+   "code": "random",
+   "reward": "67 Rerolls"
+  },
+  {
+   "code": "MANGA",
+   "reward": "37 Rerolls and 500 Yen"
+  },
+  {
+   "code": "limitedhalloweenitemsgogetthemtoflex",
+   "reward": "30 Rerolls"
+  },
+  {
+   "code": "PHONEDECO",
+   "reward": "67 Rerolls and 1,000 Yen"
+  },
+  {
+   "code": "Gakuween",
+   "reward": "67 Rerolls and 670 Yen"
+  },
+  {
+   "code": "QOL4",
+   "reward": "67 Rerolls and 5,000 Yen"
+  },
+  {
+   "code": "FRESHLOOK",
+   "reward": "40 Rerolls"
+  },
+  {
+   "code": "discordfixed",
+   "reward": "33 Rerolls"
+  },
+  {
+   "code": "doublerestart",
+   "reward": "21 Rerolls"
+  },
+  {
+   "code": "CLUBAKUMASOBACK",
+   "reward": "30 Rerolls"
+  },
+  {
+   "code": "EATUP",
+   "reward": "20 Rerolls"
+  }
+ ],
+ "updated": "2026-12-08T18:10:53.919Z",
  "source": "https://robloxden.com/game-codes/gakuran"
 }

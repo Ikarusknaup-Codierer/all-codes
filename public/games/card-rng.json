@@ -1,7 +1,12 @@
 {
  "slug": "card-rng",
  "name": "Card RNG",
- "codes": [],
- "updated": "2026-12-06T06:57:55.772Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  }
+ ],
+ "updated": "2026-12-08T18:10:22.104Z",
  "source": "https://robloxden.com/game-codes/card-rng"
 }

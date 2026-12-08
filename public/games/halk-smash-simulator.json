@@ -1,7 +1,24 @@
 {
  "slug": "halk-smash-simulator",
  "name": "Hulk Smash Simulator",
- "codes": [],
- "updated": "2026-12-06T06:56:08.123Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "1000likes",
+   "reward": "Shiny Boost"
+  },
+  {
+   "code": "2000likes",
+   "reward": "Gamma Boost"
+  },
+  {
+   "code": "5000likes",
+   "reward": "Gamma Boost"
+  }
+ ],
+ "updated": "2026-12-08T18:08:12.943Z",
  "source": "https://robloxden.com/game-codes/halk-smash-simulator"
 }

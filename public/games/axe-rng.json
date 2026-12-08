@@ -1,7 +1,48 @@
 {
  "slug": "axe-rng",
  "name": "Axe RNG",
- "codes": [],
- "updated": "2026-12-06T06:57:45.394Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "HONEYFIXED",
+   "reward": "Logs and Honey Potions"
+  },
+  {
+   "code": "VOIDPOTIONS",
+   "reward": "1 Void Dice and 5 of Every Potion"
+  },
+  {
+   "code": "SOMETHINGISCOMING",
+   "reward": "All Sorts of Potions"
+  },
+  {
+   "code": "NOTIFY4EVENT",
+   "reward": "a Logs Potion and a Honey Potion"
+  },
+  {
+   "code": "SORRY4FUSION",
+   "reward": "one of each Potion and some Crystals"
+  },
+  {
+   "code": "SUMMERSOON",
+   "reward": "a Logs Potion and a Honey Potion"
+  },
+  {
+   "code": "BIGPLANS",
+   "reward": "a Logs Potion and a Honey Potion"
+  },
+  {
+   "code": "CRYSTALS",
+   "reward": "500 Crystals"
+  },
+  {
+   "code": "FUSIONISHERE",
+   "reward": "2 Super Luck Potions"
+  }
+ ],
+ "updated": "2026-12-08T18:10:09.405Z",
  "source": "https://robloxden.com/game-codes/axe-rng"
 }

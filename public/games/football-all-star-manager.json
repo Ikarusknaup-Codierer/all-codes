@@ -5,8 +5,44 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "Craft",
+   "reward": "50K UCoins, 3 Anti-Break and 3 All-Star Packs"
+  },
+  {
+   "code": "MANAGERAUCTION",
+   "reward": "50K UCoins and 1 Auction Token"
+  },
+  {
+   "code": "MOMENTUM",
+   "reward": "50K UCoins, 10 Flow Tokens and 7 Anti-Break"
+  },
+  {
+   "code": "RANKS",
+   "reward": "50K UCoins and 5 Anti-Break"
+  },
+  {
+   "code": "100CCU",
+   "reward": "50K UCoins, 100 Flow Tokens, 3 Anti-Break and 5 Drills"
+  },
+  {
+   "code": "MACK",
+   "reward": "1 All-Star Pack"
+  },
+  {
+   "code": "50CCU",
+   "reward": "20K UCoins, 5 Anti-Break, 1 Drill, 1 Carnelian III and 5 All Star Pack"
+  },
+  {
+   "code": "30CCU",
+   "reward": "50K UCoins"
+  },
+  {
+   "code": "EGOANDNOA",
+   "reward": "30K UCoin, 5 Anti-Break, 3 Drills and 3 Random Gems"
   }
  ],
- "updated": "2026-12-06T06:51:25.197Z",
+ "updated": "2026-12-08T18:02:31.552Z",
  "source": "https://robloxden.com/game-codes/football-all-star-manager"
 }

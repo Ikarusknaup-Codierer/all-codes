@@ -1,7 +1,28 @@
 {
  "slug": "war-rivals",
  "name": "War Rivals",
- "codes": [],
- "updated": "2026-12-06T06:56:56.756Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FIVES",
+   "reward": "3x Field Crates"
+  },
+  {
+   "code": "LUCKY",
+   "reward": "Lucky Charm"
+  },
+  {
+   "code": "ELITE",
+   "reward": "1 Elite Supply Crate"
+  },
+  {
+   "code": "500MEDALS",
+   "reward": "500 Medals"
+  }
+ ],
+ "updated": "2026-12-08T18:09:11.178Z",
  "source": "https://robloxden.com/game-codes/war-rivals"
 }

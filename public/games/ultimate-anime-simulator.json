@@ -1,7 +1,52 @@
 {
  "slug": "ultimate-anime-simulator",
  "name": "Ultimate Anime Simulator",
- "codes": [],
- "updated": "2026-12-06T06:57:54.659Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Char246",
+   "reward": "Mythical Hero"
+  },
+  {
+   "code": "Char321",
+   "reward": "Legendary Hero"
+  },
+  {
+   "code": "Char123",
+   "reward": "Epic Hero"
+  },
+  {
+   "code": "Gem150",
+   "reward": "200 Gems"
+  },
+  {
+   "code": "Group110",
+   "reward": "200 Gems"
+  },
+  {
+   "code": "Discord200",
+   "reward": "200 Gems"
+  },
+  {
+   "code": "Update140",
+   "reward": "200 Gems"
+  },
+  {
+   "code": "Coin555",
+   "reward": "1,000 Coins"
+  },
+  {
+   "code": "Gem699",
+   "reward": "699 Gems"
+  },
+  {
+   "code": "Update900",
+   "reward": "200 Gems"
+  }
+ ],
+ "updated": "2026-12-08T18:10:20.658Z",
  "source": "https://robloxden.com/game-codes/ultimate-anime-simulator"
 }

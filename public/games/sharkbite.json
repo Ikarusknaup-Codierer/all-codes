@@ -11,6 +11,10 @@
    "reward": "50 Shark Teeth"
   },
   {
+   "code": "SHARKBITE2",
+   "reward": "200 Shark Teeth"
+  },
+  {
    "code": "1BILLION",
    "reward": "100 Shark Teeth"
   },
@@ -23,14 +27,14 @@
    "reward": "50 Shark Teeth"
   },
   {
-   "code": "TWOYEARS",
-   "reward": "Free Rewards"
+   "code": "SwimingLizard",
+   "reward": "50 Shark Teeth"
   },
   {
-   "code": "SHARKBITE2",
-   "reward": "200 Shark Teeth"
+   "code": "TWOYEARS",
+   "reward": "Free Rewards"
   }
  ],
- "updated": "2026-12-06T06:55:45.599Z",
+ "updated": "2026-12-08T18:07:45.854Z",
  "source": "https://robloxden.com/game-codes/sharkbite"
 }

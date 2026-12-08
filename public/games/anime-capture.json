@@ -1,7 +1,576 @@
 {
  "slug": "anime-capture",
  "name": "Anime Capture",
- "codes": [],
- "updated": "2026-12-06T06:58:15.848Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "PITTYCHALLENGER",
+   "reward": "1x Energy Potion I , 1x Damage Potion I , 1x Gems Potion I , 1x Drop P"
+  },
+  {
+   "code": "TITANUPDATE",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "UPDATE6",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "THANKSFORUPDATE6",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "evolutionmonster",
+   "reward": "450 Tickets and 3 of Each Tier I Potion"
+  },
+  {
+   "code": "newrarity",
+   "reward": "350 Tickets and 2 of Each Tier I Potion"
+  },
+  {
+   "code": "72kfavs",
+   "reward": "200 Tickets and 2 of Each Tier I Potion"
+  },
+  {
+   "code": "update5",
+   "reward": "1x Energy Potion II , 1x Damage Potion II , 1x Gems Potion II , 1x Dro"
+  },
+  {
+   "code": "slime",
+   "reward": "1x Energy Potion I , 1x Damage Potion I , 1x Gems Potion I , 1x Drops "
+  },
+  {
+   "code": "slimefood",
+   "reward": "1x Energy Potion I , 1x Damage Potion I , 1x Gems Potion I , 1x Drops "
+  },
+  {
+   "code": "update5now",
+   "reward": "1x Energy Potion II , 1x Damage Potion II , 1x Gems Potion II , 1x Dro"
+  },
+  {
+   "code": "thanksforupdate5",
+   "reward": "1x Energy Potion I , 1x Damage Potion I , 1x Gems Potion I , 1x Drops "
+  },
+  {
+   "code": "thanksforplaygame",
+   "reward": "a Energy Potion II , a Damage Potion II , a Gems Potion II , a Drops P"
+  },
+  {
+   "code": "updatenow",
+   "reward": "a Energy Potion II , a Damage Potion II , a Gems Potion II , a Drops P"
+  },
+  {
+   "code": "4mvisits",
+   "reward": "a Energy Potion I , a Damage Potion I , a Gems Potion I , a Drops Poti"
+  },
+  {
+   "code": "playerpassives",
+   "reward": "a Energy Potion I , a Damage Potion I , a Gems Potion I , a Drops Poti"
+  },
+  {
+   "code": "71kfavs",
+   "reward": "a Energy Potion I , a Damage Potion I , a Gems Potion I , a Drops Poti"
+  },
+  {
+   "code": "morecontent",
+   "reward": "a Energy Potion II , a Damage Potion II , a Gems Potion II , a Drops P"
+  },
+  {
+   "code": "newgacha",
+   "reward": "1 Energy Potion, 1 Damage Potion, 1 Gems Potion, 1 Drops Potion, 1 Luc"
+  },
+  {
+   "code": "contracts",
+   "reward": "1 Energy Potion, 1 Damage Potion, 1 Gems Potion, 1 Drops Potion, 1 Luc"
+  },
+  {
+   "code": "assassin",
+   "reward": "1 Energy Potion, 1 Damage Potion, 1 Gems Potion, 1 Drops Potion, 1 Luc"
+  },
+  {
+   "code": "bounty",
+   "reward": "1 Energy Potion, 1 Damage Potion, 1 Gems Potion, 1 Drops Potion, 1 Luc"
+  },
+  {
+   "code": "sakamoto",
+   "reward": "1 Energy Potion, 1 Damage Potion, 1 Gems Potion, 1 Drops Potion, 1 Luc"
+  },
+  {
+   "code": "update4",
+   "reward": "1 Energy Potion, 1 Damage Potion, 1 Gems Potion, 1 Drops Potion, 1 Luc"
+  },
+  {
+   "code": "shutdownandfixes",
+   "reward": "1 Energy Potion, 1 Damage Potion, 1 Gems Potion, 1 Drops Potion, 1 Luc"
+  },
+  {
+   "code": "Sorryforshutdown11",
+   "reward": "1 Energy Potion, 1 Damage Potion, 1 Gems Potion, 1 Drops Potion, 1 Luc"
+  },
+  {
+   "code": "Sorryforshutdown10",
+   "reward": "1 Energy Potion, 1 Damage Potion, 1 Gems Potion, 1 Drops Potion, 1 Luc"
+  },
+  {
+   "code": "70kfavs",
+   "reward": "1 Energy Potion, 1 Damage Potion, 1 Gems Potion, 1 Drops Potion, 1 Luc"
+  },
+  {
+   "code": "welcome",
+   "reward": "1 Energy Potion, 1 Damage Potion, 1 Gems Potion, 1 Drops Potion, 1 Luc"
+  },
+  {
+   "code": "67kfav",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "thanksgameplayer",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "14klikes",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "69kfav",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "68kfav",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "cardgame",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "guardiansystem",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "blackclover",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "sorryforshutdown7",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "sorryforshutdown6",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "fixlog",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "sorrydelay99",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "3mvisits",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "67kfavs",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "update3clover",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "update3",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "sorryforshutdown8",
+   "reward": "250 Tickets and 1 of Every Potion"
+  },
+  {
+   "code": "QOL",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "PotionsTier2",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "Fixes",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "Sorryshut99",
+   "reward": "2 Energy Potion , 2 Damage Potion , 2 Gems Potion , 2 Drops Potion , 2"
+  },
+  {
+   "code": "65kfav",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "64kfav",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "13klikes",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "hollow",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "bankai",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "newfighters",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "thanksplayers",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "sorryforbugs1",
+   "reward": "2 Energy Potions , 2 Damage Potions , 2 Gems Potions , 2 Drops Potions"
+  },
+  {
+   "code": "animecapture",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "bugsfixed3",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "thanksforplaying",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "sorryshut3",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "ARTIFACT",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "TOWER",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "57KFAVS",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "56KFAVS",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "55KFAVS",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "54KFAVS",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "53KFAVS",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "52KFAVS",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "51KFAVS",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "SORRYFORDELAY",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "BLEACHUPDATE",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "BUGSFIXES",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "11KLIKES",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "sorryforupdshutdowns",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "sorryshutdown6",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "wings",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "thanks10klikes",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "9klikes",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "50kfav",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "48kfav",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "46kfav",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "44kfav",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "42kfav",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "sorryshutdown5",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "sorryshutdown4",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "sorryshutdown3",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "sorryshutdown2",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "sorryshutdown1",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "THXPLAYGAME",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "swordspassives",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "TREASUREHUNT",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "40KFAVS",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "39KFAVS",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "38KFAVS",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "37KFAVS",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "8KLIKES",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "7KLIKES",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "6KLIKES",
+   "reward": "a Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , a"
+  },
+  {
+   "code": "Update1",
+   "reward": "1 Gems Potion , 1 Damage Potion , 200 F2P Tickets , 1 Luck Potion , 1 "
+  },
+  {
+   "code": "36KFavs",
+   "reward": "1 Drops Potion , 1 Energy Potion , 1 Luck Potion , 100 F2P Tickets , 1"
+  },
+  {
+   "code": "Cursed",
+   "reward": "1 Damage Potion , 1 Gems Potion , 1 Energy Potion , 100 F2P Tickets , "
+  },
+  {
+   "code": "33kFavs",
+   "reward": "100 F2P Tickets , 1 Drops Potion , 1 Luck Potion , 1 Damage Potion , 1"
+  },
+  {
+   "code": "31kFavs",
+   "reward": "100 F2P Tickets , 1 Drops Potion , 1 Luck Potion , 1 Damage Potion , 1"
+  },
+  {
+   "code": "Jujutsuup1",
+   "reward": "1 Energy Potion , 200 F2P Tickets , 1 Damage Potion , 1 Luck Potion , "
+  },
+  {
+   "code": "sorryforshut",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "sorryforshutdown5",
+   "reward": "1 Luck Potion , 100 F2P Tickets , 1 Energy Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "progressionbugfix",
+   "reward": "100 F2P Tickets , 1 Drops Potion , 1 Luck Potion , 1 Damage Potion , 1"
+  },
+  {
+   "code": "sorryforshutdown4",
+   "reward": "100 F2P Tickets , 1 Drops Potion , 1 Luck Potion , 1 Damage Potion , 1"
+  },
+  {
+   "code": "DefenseCursed",
+   "reward": "1 Luck Potion , 100 F2P Tickets , 1 Energy Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "bugsfixed!",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "30kfavs",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "25kfavs",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "20kfavs",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "RELEASEPT3",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "1MVISITS",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "4KLIKES",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "5KLIKES",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "sorryforshutdown3",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "sorryforshutdown2",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "sorryforshutdown",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "15kfavs",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "10kfavs",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "5kfavs",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "3KLikes",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "2KLikes",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "1KLikes",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "RELEASEPT2",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "thanksfor5k",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "SorryForBugs",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "FixesAndImprovements",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "SORRYTIMECHAMBER",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "THANKS4K",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "bugsfixed",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "minorbugsfixed",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "sorryshut",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "RELEASE",
+   "reward": "an Energy Potion , a Damage Potion , a Gems Potion , a Drops Potion , "
+  },
+  {
+   "code": "66kfav",
+   "reward": "1 Energy Potion , 1 Damage Potion , 1 Gems Potion , 1 Drops Potion , 1"
+  },
+  {
+   "code": "PITYCHALLENGE",
+   "reward": "Potions , 250 F2P Tickets , and a Commander Sword"
+  }
+ ],
+ "updated": "2026-12-08T18:10:47.380Z",
  "source": "https://robloxden.com/game-codes/anime-capture"
 }

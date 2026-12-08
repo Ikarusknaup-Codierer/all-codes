@@ -7,12 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "UPDATE2",
-   "reward": "25K Gold, 10 Prestige Carats, 10 Prestige Spins and 30 Color Rerolls"
+   "code": "25KINTERESTED",
+   "reward": "10,000 Gold , 10 Prestige Carats , 5 Prestige Spins , and 20 Color Rer"
   },
   {
-   "code": "15KINTERESTED",
-   "reward": "5K Gold, 2 Prestige Carats, 2 Prestige Spins and 10 Color Rerolls"
+   "code": "UPDATE2",
+   "reward": "25K Gold, 10 Prestige Carats, 10 Prestige Spins and 30 Color Rerolls"
   },
   {
    "code": "UmaDash!",
@@ -21,14 +21,6 @@
   {
    "code": "krampus",
    "reward": "5,000 Gold , 5 Prestige Carats , 5 Prestige Spins , and 15 Color Rerol"
-  },
-  {
-   "code": "TY8KLIKES",
-   "reward": "5,000 Gold , 3 Prestige Carats , and 2 Prestige Spins"
-  },
-  {
-   "code": "TY10KLIKES",
-   "reward": "5,000 Gold , 3 Prestige Carats , and 2 Prestige Spins"
   },
   {
    "code": "SORRYFORSHUTDOWN",
@@ -55,10 +47,22 @@
    "reward": "10,000 Gold , 3 Prestige Carats , and 25 Color Rerolls"
   },
   {
+   "code": "15KINTERESTED",
+   "reward": "5K Gold, 2 Prestige Carats, 2 Prestige Spins and 10 Color Rerolls"
+  },
+  {
    "code": "Welcome!",
    "reward": "20 Color Rerolls"
+  },
+  {
+   "code": "TY8KLIKES",
+   "reward": "5,000 Gold , 3 Prestige Carats , and 2 Prestige Spins"
+  },
+  {
+   "code": "TY10KLIKES",
+   "reward": "5,000 Gold , 3 Prestige Carats , and 2 Prestige Spins"
   }
  ],
- "updated": "2026-12-06T20:09:06.207Z",
+ "updated": "2026-12-08T18:11:42.326Z",
  "source": "https://robloxden.com/game-codes/uma-dash"
 }

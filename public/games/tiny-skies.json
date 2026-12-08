@@ -5,8 +5,16 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "WELCOME",
+   "reward": "1,000 Credits"
+  },
+  {
+   "code": "BOMBERS",
+   "reward": "2,500 Credits"
   }
  ],
- "updated": "2026-12-06T06:51:22.303Z",
+ "updated": "2026-12-08T18:02:27.051Z",
  "source": "https://robloxden.com/game-codes/tiny-skies"
 }

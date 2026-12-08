@@ -1,7 +1,28 @@
 {
  "slug": "inkhead",
  "name": "Inkhead",
- "codes": [],
- "updated": "2026-12-06T06:57:49.731Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SORRY",
+   "reward": "100 Ink and 3 Revives"
+  },
+  {
+   "code": "midnight",
+   "reward": "90 Ink and 2 Revives"
+  },
+  {
+   "code": "supersecretcode",
+   "reward": "50 Ink and 1 Revive"
+  },
+  {
+   "code": "3Mvisits",
+   "reward": "100 Ink and 2 Revives"
+  }
+ ],
+ "updated": "2026-12-08T18:10:14.506Z",
  "source": "https://robloxden.com/game-codes/inkhead"
 }

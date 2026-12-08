@@ -15,18 +15,18 @@
    "reward": "2x Score Boost (5 minutes)"
   },
   {
-   "code": "Likes1000",
+   "code": "Likes6000",
+   "reward": "2x Score Buff For Three Minutes"
+  },
+  {
+   "code": "Likes3000",
    "reward": "2x Score Buff For Three Minutes"
   },
   {
    "code": "Likes20k",
    "reward": "2x Score Buff For Five Minutes"
-  },
-  {
-   "code": "Likes10k",
-   "reward": "2x Score Buff For Four Minutes"
   }
  ],
- "updated": "2026-12-06T06:48:26.469Z",
+ "updated": "2026-12-08T17:59:00.419Z",
  "source": "https://robloxden.com/game-codes/worm-2048"
 }

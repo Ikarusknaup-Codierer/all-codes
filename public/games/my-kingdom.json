@@ -1,7 +1,28 @@
 {
  "slug": "my-kingdom",
  "name": "My Kingdom",
- "codes": [],
- "updated": "2026-12-06T06:58:28.123Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "THEMIGHTYDAN",
+   "reward": "1,000 Gold"
+  },
+  {
+   "code": "GOLD",
+   "reward": "600 Gold"
+  },
+  {
+   "code": "TREASURE",
+   "reward": "1,000 Gold"
+  },
+  {
+   "code": "HAPPYHOLIDAYS",
+   "reward": "1,000 Gold"
+  }
+ ],
+ "updated": "2026-12-08T18:11:02.630Z",
  "source": "https://robloxden.com/game-codes/my-kingdom"
 }

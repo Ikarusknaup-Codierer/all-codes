@@ -1,7 +1,36 @@
 {
  "slug": "sumo-wrestling-simulator",
  "name": "Sumo Wrestling Simulator",
- "codes": [],
- "updated": "2026-12-06T06:58:30.810Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "bigsumo",
+   "reward": "Reward"
+  },
+  {
+   "code": "strong",
+   "reward": "Reward"
+  },
+  {
+   "code": "wintergiveaway",
+   "reward": "Rewards"
+  },
+  {
+   "code": "THX2500",
+   "reward": "2 Wins Potions"
+  },
+  {
+   "code": "icestrong",
+   "reward": "Rewards"
+  },
+  {
+   "code": "THX5000",
+   "reward": "Reward"
+  }
+ ],
+ "updated": "2026-12-08T18:11:06.089Z",
  "source": "https://robloxden.com/game-codes/sumo-wrestling-simulator"
 }

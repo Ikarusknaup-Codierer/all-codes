@@ -1,7 +1,32 @@
 {
  "slug": "panik",
  "name": "Panik",
- "codes": [],
- "updated": "2026-12-06T06:58:21.139Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "200M",
+   "reward": "350 Coins"
+  },
+  {
+   "code": "SPRING2024",
+   "reward": "350 Coins"
+  },
+  {
+   "code": "500M",
+   "reward": "Coins"
+  },
+  {
+   "code": "HAPPYBIRTHDAYNAHID",
+   "reward": "Reward"
+  },
+  {
+   "code": "TY10KLIKES",
+   "reward": "350 Coins"
+  }
+ ],
+ "updated": "2026-12-08T18:10:54.467Z",
  "source": "https://robloxden.com/game-codes/panik"
 }

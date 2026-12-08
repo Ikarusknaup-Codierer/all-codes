@@ -1,7 +1,32 @@
 {
  "slug": "own-a-catboy-cafe",
  "name": "Own a Catboy Café",
- "codes": [],
- "updated": "2026-12-06T06:58:02.041Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Chudmaster_sevv",
+   "reward": "a Sevv Catboy and a Sevv Disciple Title"
+  },
+  {
+   "code": "1100likes!",
+   "reward": "1 Halloween Catboy Pod"
+  },
+  {
+   "code": "900likes!",
+   "reward": "1 Halloween Catboy Pod"
+  },
+  {
+   "code": "700likes!",
+   "reward": "1 Halloween Catboy Pod"
+  },
+  {
+   "code": "200kVisits!",
+   "reward": "5 Anime Catboy Pods"
+  }
+ ],
+ "updated": "2026-12-08T18:10:29.544Z",
  "source": "https://robloxden.com/game-codes/own-a-catboy-cafe"
 }

@@ -1,7 +1,20 @@
 {
  "slug": "pls-donate-but-infinite",
  "name": "PLS DONATE BUT INFINITE",
- "codes": [],
- "updated": "2026-12-06T06:57:14.854Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "13K_LIKES",
+   "reward": "350,000 Robux"
+  },
+  {
+   "code": "Eagle_15",
+   "reward": "15 Giftbux"
+  }
+ ],
+ "updated": "2026-12-08T18:09:32.667Z",
  "source": "https://robloxden.com/game-codes/pls-donate-but-infinite"
 }

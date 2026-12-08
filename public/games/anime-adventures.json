@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "SWORDSMITH",
+   "reward": "Rewards . You must be at least level 20 to redeem this code"
+  },
+  {
    "code": "SUMMERCOMEBACK",
    "reward": "Rewards . You must be at least level 20 to redeem this code"
   },
@@ -31,6 +35,6 @@
    "reward": "1,500 Holiday Stars and 500 Gems"
   }
  ],
- "updated": "2026-12-06T06:54:21.352Z",
+ "updated": "2026-12-08T18:06:05.508Z",
  "source": "https://robloxden.com/game-codes/anime-adventures"
 }

@@ -1,7 +1,32 @@
 {
  "slug": "ai-tycoon",
  "name": "AI Tycoon",
- "codes": [],
- "updated": "2026-12-06T06:58:32.339Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "PVP",
+   "reward": "A Reward"
+  },
+  {
+   "code": "UPDATE1",
+   "reward": "A Reward"
+  },
+  {
+   "code": "FEEDBACK",
+   "reward": "100 Coins and Damage Boost (5 minutes)"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "80 Coins and Money Boost (5 minutes)"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "Money Boost (5 minutes)"
+  }
+ ],
+ "updated": "2026-12-08T18:11:08.221Z",
  "source": "https://robloxden.com/game-codes/ai-tycoon"
 }

@@ -7,15 +7,11 @@
    "reward": "Description"
   },
   {
-   "code": "turkey",
-   "reward": "Free Rewards"
-  },
-  {
    "code": "azia",
    "reward": "Free Rewards"
   },
   {
-   "code": "jokester",
+   "code": "bglcansnipe",
    "reward": "Free Rewards"
   },
   {
@@ -25,8 +21,12 @@
   {
    "code": "media",
    "reward": "Free Rewards"
+  },
+  {
+   "code": "lollipop",
+   "reward": "A Level-Up And Coins"
   }
  ],
- "updated": "2026-12-06T06:49:51.391Z",
+ "updated": "2026-12-08T18:00:41.756Z",
  "source": "https://robloxden.com/game-codes/no-scope-arcade"
 }

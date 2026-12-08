@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "BANKAIMAINTENANCE",
+   "reward": "4 Hogyoku Fragments"
+  },
+  {
+   "code": "COMMUNITYGOALS",
+   "reward": "1 Stat Reset"
+  },
+  {
+   "code": "TIMECHAMBER",
+   "reward": "5 Body Rerolls"
+  },
+  {
    "code": "SORRY4DELAY",
    "reward": "15 Ability Rerolls"
   },
@@ -47,6 +59,6 @@
    "reward": "10 Ability Rerolls"
   }
  ],
- "updated": "2026-12-06T20:10:26.622Z",
+ "updated": "2026-12-08T18:13:17.353Z",
  "source": "https://robloxden.com/game-codes/hollow"
 }

@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "BLACKCLOVER",
+   "reward": "5,000 Gems , 500 Trait Crystals , 50 Stat Tokens , 25 Stat Locks , and"
+  },
+  {
+   "code": "WIZARDKING",
+   "reward": "2,500 Gems , 500 Trait Crystals , 500,000 Coins , and 1 Trait Changer "
+  },
+  {
    "code": "THANKU",
    "reward": "300 Trait Crystals . You must be at least level 100 to redeem this cod"
   },
@@ -91,6 +99,6 @@
    "reward": "500 Rainbow Stars and 10 Event Capsules"
   }
  ],
- "updated": "2026-12-06T06:55:28.255Z",
+ "updated": "2026-12-08T18:07:25.257Z",
  "source": "https://robloxden.com/game-codes/anime-galaxies"
 }

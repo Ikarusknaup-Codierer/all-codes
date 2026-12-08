@@ -1,7 +1,20 @@
 {
  "slug": "1-fish-speed-escape",
  "name": "+1 Fish Speed Escape",
- "codes": [],
- "updated": "2026-12-06T06:58:18.439Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "10K_ForYou",
+   "reward": "10K Speed"
+  },
+  {
+   "code": "STAGE13",
+   "reward": "130 Wins"
+  }
+ ],
+ "updated": "2026-12-08T18:10:51.254Z",
  "source": "https://robloxden.com/game-codes/1-fish-speed-escape"
 }

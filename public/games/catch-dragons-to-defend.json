@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "Racing",
+   "reward": "a Charm Capsule"
+  },
+  {
    "code": "Trade",
    "reward": "a Charm Capsule"
   },
@@ -63,6 +67,6 @@
    "reward": "2 Apex Capture Balls"
   }
  ],
- "updated": "2026-12-06T06:55:55.090Z",
+ "updated": "2026-12-08T18:07:57.488Z",
  "source": "https://robloxden.com/game-codes/catch-dragons-to-defend"
 }

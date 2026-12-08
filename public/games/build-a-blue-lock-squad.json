@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "CUPMODEIMPROVEMENTS",
+   "reward": "800,000 Coins , 300 Rerolls , and 100 Refreshes"
+  },
+  {
+   "code": "SEASONS",
+   "reward": "500,000 Coins , 300 Rerolls , and 100 Refreshes"
+  },
+  {
+   "code": "LEADERBOARDS",
+   "reward": "200,000 Coins , 100 Rerolls , and 100 Refreshes"
+  },
+  {
    "code": "UPDNEXTWEEK",
    "reward": "150,000 Coins , 150 Rerolls , and 100 Refreshes"
   },
@@ -167,6 +179,6 @@
    "reward": "50 Refreshes"
   }
  ],
- "updated": "2026-12-06T06:47:11.984Z",
+ "updated": "2026-12-08T17:57:30.395Z",
  "source": "https://robloxden.com/game-codes/build-a-blue-lock-squad"
 }

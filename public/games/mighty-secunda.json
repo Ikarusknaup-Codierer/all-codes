@@ -1,7 +1,28 @@
 {
  "slug": "mighty-secunda",
  "name": "Mighty Secunda",
- "codes": [],
- "updated": "2026-12-06T06:58:07.845Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "KindaEz",
+   "reward": "in-game rewards"
+  },
+  {
+   "code": "Animations!",
+   "reward": "in-game rewards"
+  },
+  {
+   "code": "Ancient!",
+   "reward": "in-game rewards"
+  },
+  {
+   "code": "BalanceChanges!",
+   "reward": "in-game rewards"
+  }
+ ],
+ "updated": "2026-12-08T18:10:37.465Z",
  "source": "https://robloxden.com/game-codes/mighty-secunda"
 }

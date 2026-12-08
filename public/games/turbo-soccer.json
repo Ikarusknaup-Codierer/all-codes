@@ -7,22 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "SHADOW",
+   "reward": "Rewards"
+  },
+  {
    "code": "BONUS10",
    "reward": "an additional 10% coins on your next coin purchase"
   },
   {
-   "code": "TYFOR200MIL",
-   "reward": "10 Epic Packs"
+   "code": "HALLOWEEN2",
+   "reward": "100 Candies"
+  },
+  {
+   "code": "85KLIKES",
+   "reward": "3 Epic Packs"
   },
   {
    "code": "PUMPKIN",
    "reward": "2 Epic Packs"
-  },
-  {
-   "code": "HALLOWEEN",
-   "reward": "2 Epic Packs"
   }
  ],
- "updated": "2026-12-05T20:20:21.872Z",
+ "updated": "2026-12-08T01:47:23.640Z",
  "source": "https://robloxden.com/game-codes/turbo-soccer"
 }

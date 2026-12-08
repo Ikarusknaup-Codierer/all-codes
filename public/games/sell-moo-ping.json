@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "BUGS",
+   "reward": "a 2x Money Boost (10 Minutes)"
+  },
+  {
+   "code": "50LIKES",
+   "reward": "50,000 Cash"
+  },
+  {
+   "code": "MEGA",
+   "reward": "a Security Guard (1 Hour)"
+  },
+  {
    "code": "COOP",
    "reward": "rewards"
   },
@@ -15,6 +27,6 @@
    "reward": "rewards"
   }
  ],
- "updated": "2026-12-05T20:20:58.216Z",
+ "updated": "2026-12-08T01:47:56.387Z",
  "source": "https://robloxden.com/game-codes/sell-moo-ping"
 }

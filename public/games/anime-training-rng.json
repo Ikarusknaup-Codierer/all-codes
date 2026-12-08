@@ -223,14 +223,18 @@
    "reward": "+1 Luck Boost (2 minutes)"
   },
   {
-   "code": "fish",
-   "reward": "A Void Potion"
+   "code": "Code1",
+   "reward": "10 Item Lootboxes"
+  },
+  {
+   "code": "easter",
+   "reward": "3 Item Lootboxes And 34 Easter Eggs"
   },
   {
    "code": "new",
    "reward": "2 Super Roll"
   }
  ],
- "updated": "2026-12-05T20:18:04.115Z",
+ "updated": "2026-12-08T01:45:20.006Z",
  "source": "https://robloxden.com/game-codes/anime-training-rng"
 }

@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "50KVISITS",
+   "reward": "an XP Potion , a Luck Potion , a Progress Potion , a Size Potion , and"
+  },
+  {
+   "code": "30KVISITS",
+   "reward": "3 Speed Potions , 2 Progress Potions , a Luck Potion , and 20,000 Coin"
+  },
+  {
+   "code": "100KVISITS",
+   "reward": "a Size Potion , 2 Progress Potions , a Luck Potion , and 48,000 Coins"
+  },
+  {
    "code": "MEGAUPDATE",
    "reward": "1 Speed Potion , 1 Progress Potion , 1 XP Potion , 1 Size Potion , 48,"
   },
@@ -15,6 +27,6 @@
    "reward": "rewards"
   }
  ],
- "updated": "2026-12-05T20:20:58.915Z",
+ "updated": "2026-12-08T01:47:56.973Z",
  "source": "https://robloxden.com/game-codes/uproot"
 }

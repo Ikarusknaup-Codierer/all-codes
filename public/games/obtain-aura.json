@@ -1,7 +1,16 @@
 {
  "slug": "obtain-aura",
  "name": "Obtain Aura",
- "codes": [],
- "updated": "2026-12-05T20:22:32.046Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "a 2x Wins Boost"
+  }
+ ],
+ "updated": "2026-12-08T01:49:21.514Z",
  "source": "https://robloxden.com/game-codes/obtain-aura"
 }

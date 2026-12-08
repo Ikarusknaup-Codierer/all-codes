@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "500M",
-   "reward": "a 200 Yen , a Spirit Pack , 2 Standard Packs , a Rackets Pack , and a "
-  },
-  {
    "code": "RANKEDCANDY",
    "reward": "750 Yen"
   },
@@ -56,7 +52,7 @@
   },
   {
    "code": "DIVINE",
-   "reward": "300 Yen"
+   "reward": "750 Yen"
   },
   {
    "code": "APOLOGY",
@@ -75,10 +71,14 @@
    "reward": "750 Yen"
   },
   {
+   "code": "500M",
+   "reward": "a 200 Yen , a Spirit Pack , 2 Standard Packs , a Rackets Pack , and a "
+  },
+  {
    "code": "SEASON2BUG",
    "reward": "1,500 Season Pass XP"
   }
  ],
- "updated": "2026-12-05T20:23:45.738Z",
+ "updated": "2026-12-08T01:50:24.892Z",
  "source": "https://robloxden.com/game-codes/racket-rivals"
 }

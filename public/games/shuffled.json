@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "tiktok",
+   "reward": "1 Prism Pack"
+  },
+  {
+   "code": "15k",
+   "reward": "2 Prism Packs"
+  },
+  {
    "code": "10K",
    "reward": "5 Obsidian Packs"
   },
@@ -15,6 +23,6 @@
    "reward": "1 Prism Pack"
   }
  ],
- "updated": "2026-12-05T20:24:34.761Z",
+ "updated": "2026-12-08T01:51:09.091Z",
  "source": "https://robloxden.com/game-codes/shuffled"
 }

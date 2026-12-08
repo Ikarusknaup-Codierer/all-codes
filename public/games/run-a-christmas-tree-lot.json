@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "CAROL",
+   "reward": "2x Cash for (30 Minutes)"
+  },
+  {
+   "code": "SCROOGE",
+   "reward": "$30,000 Cash"
+  },
+  {
    "code": "YETI",
    "reward": "2,000 Reputation"
   },
@@ -15,20 +23,12 @@
    "reward": "$30,000"
   },
   {
-   "code": "NICELIST",
-   "reward": "2x Reputation for 10 Minutes"
-  },
-  {
    "code": "JINGLEBELLS",
    "reward": "1,000 Reputation"
   },
   {
    "code": "BUDDYTHEELF",
    "reward": "$10,000"
-  },
-  {
-   "code": "IMBROKE",
-   "reward": "$25,000"
   },
   {
    "code": "HOHOHO",
@@ -41,8 +41,28 @@
   {
    "code": "MISTLETOE",
    "reward": "2x Cash for 30 Minutes"
+  },
+  {
+   "code": "TURKEY",
+   "reward": "a Tree Roll"
+  },
+  {
+   "code": "THANKFUL",
+   "reward": "75,000 Cash"
+  },
+  {
+   "code": "MASHEDPOTATOES",
+   "reward": "a 2x Cash Boost (30 Minutes)"
+  },
+  {
+   "code": "NICELIST",
+   "reward": "2x Reputation for 10 Minutes"
+  },
+  {
+   "code": "IMBROKE",
+   "reward": "$25,000"
   }
  ],
- "updated": "2026-12-05T20:18:30.718Z",
+ "updated": "2026-12-08T01:45:43.860Z",
  "source": "https://robloxden.com/game-codes/run-a-christmas-tree-lot"
 }

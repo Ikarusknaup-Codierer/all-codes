@@ -5,8 +5,44 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "5KCCU",
+   "reward": "+1X Lucky Roll"
+  },
+  {
+   "code": "3KCCU",
+   "reward": "+1X Lucky Roll"
+  },
+  {
+   "code": "1KCCU",
+   "reward": "+1X Lucky Roll"
+  },
+  {
+   "code": "300LIKES",
+   "reward": "50 Boss Coins"
+  },
+  {
+   "code": "200LIKES",
+   "reward": "80 Boss Coins"
+  },
+  {
+   "code": "100LIKES",
+   "reward": "50 Boss Coins"
+  },
+  {
+   "code": "SHINOBI",
+   "reward": "x2 Chakra (5 minutes)"
+  },
+  {
+   "code": "WORLD3",
+   "reward": "100 Boss Coins"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "1 Hateched Hound Egg"
   }
  ],
- "updated": "2026-12-05T20:10:51.889Z",
+ "updated": "2026-12-08T01:39:02.238Z",
  "source": "https://robloxden.com/game-codes/1-jutsu-evolution"
 }

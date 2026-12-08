@@ -7,6 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "DECAYGIFT",
+   "reward": "1 Clear Negative Nen Orb , 1 Reset Orb , and 10 Spins"
+  },
+  {
+   "code": "SORRY4DELAY",
+   "reward": "30 Spins"
+  },
+  {
+   "code": "CHAINSUPDATE",
+   "reward": "30 Spins"
+  },
+  {
+   "code": "GOATDUO",
+   "reward": "5 Spins and 1 Reset Orb"
+  },
+  {
+   "code": "HOTFIX",
+   "reward": "10 Spins and 2 Reset Orbs"
+  },
+  {
    "code": "50KLIKES",
    "reward": "20 Spins and a Nen Color Reroll Orb . You must redeem this code in the"
   },
@@ -35,6 +55,6 @@
    "reward": "15 Spins"
   }
  ],
- "updated": "2026-12-05T20:17:58.949Z",
+ "updated": "2026-12-08T01:45:15.522Z",
  "source": "https://robloxden.com/game-codes/beyond-nen"
 }

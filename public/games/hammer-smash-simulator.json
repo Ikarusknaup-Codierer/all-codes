@@ -23,10 +23,14 @@
    "reward": "3 2x Wins Boosts (20 minutes)"
   },
   {
-   "code": "trades",
+   "code": "200Likes",
+   "reward": "Strength Boost"
+  },
+  {
+   "code": "halloween",
    "reward": "2x Win Boost"
   }
  ],
- "updated": "2026-12-05T20:18:14.724Z",
+ "updated": "2026-12-08T01:45:29.723Z",
  "source": "https://robloxden.com/game-codes/hammer-smash-simulator"
 }

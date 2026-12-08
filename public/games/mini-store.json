@@ -11,6 +11,10 @@
    "reward": "2,000 Cash"
   },
   {
+   "code": "ThankYou",
+   "reward": "500 Cash"
+  },
+  {
    "code": "30klike",
    "reward": "2,000 Cash"
   },
@@ -21,12 +25,8 @@
   {
    "code": "like2000",
    "reward": "2,000 Cash"
-  },
-  {
-   "code": "500like",
-   "reward": "2,000 Cash"
   }
  ],
- "updated": "2026-12-05T20:19:19.465Z",
+ "updated": "2026-12-08T01:46:27.506Z",
  "source": "https://robloxden.com/game-codes/mini-store"
 }

@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "DIRTBIKE",
+   "reward": "3,000 Cash"
+  },
+  {
    "code": "CHOPPER",
    "reward": "3K Cash"
   },
@@ -33,8 +37,16 @@
   {
    "code": "FIXED",
    "reward": "2,500 Cash"
+  },
+  {
+   "code": "VAMPIRE",
+   "reward": "Rewards"
+  },
+  {
+   "code": "BATRIDE",
+   "reward": "Rewards"
   }
  ],
- "updated": "2026-12-05T20:17:52.295Z",
+ "updated": "2026-12-08T01:45:09.801Z",
  "source": "https://robloxden.com/game-codes/scooter-gang"
 }

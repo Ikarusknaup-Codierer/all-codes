@@ -7,10 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "EXTRA3",
+   "reward": "3 Extra Dungeon Entries"
+  },
+  {
+   "code": "COINBOOST1120",
+   "reward": "2x Coin Potions (10 minutes)"
+  },
+  {
    "code": "Light",
    "reward": "a 1‑Star Electric Lampflower"
   }
  ],
- "updated": "2026-12-05T20:24:06.358Z",
+ "updated": "2026-12-08T01:50:43.607Z",
  "source": "https://robloxden.com/game-codes/merge-plants-vs-zombies"
 }

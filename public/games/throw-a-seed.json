@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "Worldtree",
+   "reward": "2x XP (30 minutes) and 3 Lucky Throws (10x Luck)"
+  },
+  {
+   "code": "HARVEST",
+   "reward": "5x Luck (30 minutes) and 5 Lucky Throws (10x Luck)"
+  },
+  {
+   "code": "Bigtom",
+   "reward": "2x Money (30 minutes) and 3 Lucky Throws (10x Luck)"
+  },
+  {
    "code": "allages",
    "reward": "1,000,000 Cash , 1 Mega Luck Potion , and 1 Lucky Throws"
   },
@@ -35,6 +47,6 @@
    "reward": "5,000 Cash and 1 Luck Potion"
   }
  ],
- "updated": "2026-12-05T20:18:33.227Z",
+ "updated": "2026-12-08T01:45:46.053Z",
  "source": "https://robloxden.com/game-codes/throw-a-seed"
 }

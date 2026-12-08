@@ -11,6 +11,14 @@
    "reward": "100,000 Cash"
   },
   {
+   "code": "80MVISITS",
+   "reward": "a Cash Potion and 80,000 Cash"
+  },
+  {
+   "code": "HALLOWEEN",
+   "reward": "1,000 Halloween Candies"
+  },
+  {
    "code": "KIGLAT",
    "reward": "50,000 Cash and 1 Cash Potion"
   },
@@ -27,20 +35,8 @@
    "reward": "1,000 Halloween Candy"
   },
   {
-   "code": "80MVISITS",
-   "reward": "a Cash Potion and 80,000 Cash"
-  },
-  {
    "code": "TRIDENT",
    "reward": "30,000 Cash , 2x Cash Potion , and 2x Ultra Luck Potion"
-  },
-  {
-   "code": "HALLOWEEN",
-   "reward": "1,000 Halloween Candies"
-  },
-  {
-   "code": "75MVISITS",
-   "reward": "75,000 Cash and 2x Cash Potions"
   },
   {
    "code": "CUSHIONCHAIR",
@@ -79,14 +75,6 @@
    "reward": "10,000 Cash , a Butterfly Table Black and a Butterfly Chair Black"
   },
   {
-   "code": "100KCCU",
-   "reward": "100,000 Cash"
-  },
-  {
-   "code": "DECOPART1",
-   "reward": "5K Pesos and 2x Cash Potion"
-  },
-  {
    "code": "2MVISITS",
    "reward": "5,000 Cash and a Deluxe Stove"
   },
@@ -99,6 +87,6 @@
    "reward": "3,000 Cash , 1 Cash Potion , and 1 Luck Potion"
   }
  ],
- "updated": "2026-12-05T20:15:56.806Z",
+ "updated": "2026-12-08T01:43:27.982Z",
  "source": "https://robloxden.com/game-codes/karinderya"
 }

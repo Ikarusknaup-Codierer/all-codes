@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "AI20",
+   "reward": "Gems And A Bunch Of Free Rewards"
+  },
+  {
    "code": "BLOOM",
    "reward": "100 Gems And 100 Mythic Bloom Stones"
   },
@@ -15,18 +19,14 @@
    "reward": "2 Legendary Orbs Of Potential And 100 Gems"
   },
   {
-   "code": "UPDATE12",
-   "reward": "3 Legendary Orbs Of Potential And 200 Gems"
+   "code": "UPDATE6",
+   "reward": "3 Orbs of Potential and 250 Gems"
   },
   {
-   "code": "GIMME",
-   "reward": "3 Legendary Orbs Of Potential"
-  },
-  {
-   "code": "SMALL",
-   "reward": "2 Orbs of Potential and 300 Gems"
+   "code": "SORRYBUG",
+   "reward": "50 Evil Gems"
   }
  ],
- "updated": "2026-12-06T06:45:28.523Z",
+ "updated": "2026-12-08T01:51:53.508Z",
  "source": "https://robloxden.com/game-codes/anime-immortals"
 }

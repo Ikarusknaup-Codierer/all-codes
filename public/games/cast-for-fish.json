@@ -5,8 +5,24 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "3 Lucky Casts"
+  },
+  {
+   "code": "FISHY",
+   "reward": "10 minutes Worth of Cash Income"
+  },
+  {
+   "code": "CASTAWAY",
+   "reward": "5 Cast Power"
+  },
+  {
+   "code": "LUCKY20",
+   "reward": "15 Lucky Casts"
   }
  ],
- "updated": "2026-12-05T20:10:52.576Z",
+ "updated": "2026-12-08T01:39:02.851Z",
  "source": "https://robloxden.com/game-codes/cast-for-fish"
 }

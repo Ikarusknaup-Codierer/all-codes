@@ -11,10 +11,6 @@
    "reward": "2,500 Cash"
   },
   {
-   "code": "NO_COLLISION",
-   "reward": "2,500 Cash"
-  },
-  {
    "code": "BL2_UP",
    "reward": "7,000 Cash"
   },
@@ -25,8 +21,12 @@
   {
    "code": "WHIP_1",
    "reward": "5,000 Cash"
+  },
+  {
+   "code": "REVAMP_FR",
+   "reward": "5,000 Cash"
   }
  ],
- "updated": "2026-12-05T20:22:43.132Z",
+ "updated": "2026-12-08T01:49:31.267Z",
  "source": "https://robloxden.com/game-codes/bikelife-miami-2"
 }

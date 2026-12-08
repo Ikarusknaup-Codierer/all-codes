@@ -7,8 +7,8 @@
    "reward": "Description"
   },
   {
-   "code": "MINIUPDATE2",
-   "reward": "a Pickaxe Crate , a Rune Luck Potion , a Rune Speed Potion , and a Run"
+   "code": "UPDATE1",
+   "reward": "Pickaxe Crate , a Rune Luck Potion , a Rune Speed Potion , a Rune Bulk"
   },
   {
    "code": "SORRYSHUTDOWN",
@@ -23,6 +23,6 @@
    "reward": "a Pickaxe Crate and 5 Wooden Chests"
   }
  ],
- "updated": "2026-12-05T20:16:16.682Z",
+ "updated": "2026-12-08T01:43:45.602Z",
  "source": "https://robloxden.com/game-codes/eternal-mining-incremental"
 }

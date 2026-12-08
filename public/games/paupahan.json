@@ -7,6 +7,38 @@
    "reward": "Description"
   },
   {
+   "code": "PAUDELIBER",
+   "reward": "1 Pa-Deliber Sofa"
+  },
+  {
+   "code": "1MVISITS",
+   "reward": "1 Cash Potionm 1 Luck Potion, 1 Time Potion and 10K Cash"
+  },
+  {
+   "code": "500KMEMBERS",
+   "reward": "1 Cash Potionm 1 Luck Potion, 1 Time Potion and 2.5K Cash"
+  },
+  {
+   "code": "XMASPART1",
+   "reward": "1 Cash Potionm 1 Luck Potion, 1 Time Potion, 10 Holiday Bells and 5K C"
+  },
+  {
+   "code": "BERRYHANDSOME",
+   "reward": "1 Luck Potion and 2.5K Cash"
+  },
+  {
+   "code": "6KLIKES",
+   "reward": "1 Cash Potion and 3K Potion"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "1 Cash Potionm 1 Luck Potion, 1 Time Potion and 5K Cash"
+  },
+  {
+   "code": "WHENEVER",
+   "reward": "1 Time Potion and 2K Cash"
+  },
+  {
    "code": "500KVISITS",
    "reward": "10,000 Cash , 1 Luck Potion , 1 Time Potion , and 1 Cash Potion"
   },
@@ -31,6 +63,6 @@
    "reward": "5 Fuse , 5 Pipe , 5 Router , and 5,000 Cash"
   }
  ],
- "updated": "2026-12-05T20:17:56.975Z",
+ "updated": "2026-12-08T01:45:13.844Z",
  "source": "https://robloxden.com/game-codes/paupahan"
 }

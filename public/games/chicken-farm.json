@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "thankful",
+   "reward": "a 5 Cash Boost (10 Minutes)"
+  },
+  {
+   "code": "70chickens",
+   "reward": "a 5 Eggs Boost (5 Minutes)"
+  },
+  {
    "code": "update8",
    "reward": "x5 Cash Boost (10m)"
   },
@@ -55,6 +63,6 @@
    "reward": "rewards"
   }
  ],
- "updated": "2026-12-05T20:22:20.465Z",
+ "updated": "2026-12-08T01:49:10.758Z",
  "source": "https://robloxden.com/game-codes/chicken-farm"
 }

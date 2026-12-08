@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "THANKSGIVING",
+   "reward": "2x Rep (3 hours)"
+  },
+  {
    "code": "LJCURVEBALL",
    "reward": "50 Attribute Points and Removes 2 Losses"
   },
@@ -51,6 +55,6 @@
    "reward": "Double Rep (2 hours)"
   }
  ],
- "updated": "2026-12-06T06:45:56.817Z",
+ "updated": "2026-12-08T01:52:23.171Z",
  "source": "https://robloxden.com/game-codes/driven-football"
 }

@@ -1,32 +1,7 @@
 {
  "slug": "leviathan-evolution",
  "name": "Leviathan Evolution",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "SERVERRESTART",
-   "reward": "50,000 Coins and 10 Levels"
-  },
-  {
-   "code": "SORRY4RESTART",
-   "reward": "25,000 Coins and 2x XP (15 Minutes)"
-  },
-  {
-   "code": "CRYOWORM",
-   "reward": "3,000 Coins , 1 Spin , and 2x XP (5 minutes)"
-  },
-  {
-   "code": "UPDATE3",
-   "reward": "2K XP and 2x XP (5 Minutes)"
-  },
-  {
-   "code": "VOID",
-   "reward": "5K Coins and 2x XP (5 Minutes)"
-  }
- ],
- "updated": "2026-12-06T06:45:06.557Z",
+ "codes": [],
+ "updated": "2026-12-08T01:51:32.903Z",
  "source": "https://robloxden.com/game-codes/leviathan-evolution"
 }

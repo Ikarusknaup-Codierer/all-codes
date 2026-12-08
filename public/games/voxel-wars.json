@@ -7,10 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "FREESCRAP",
+   "reward": "500 Scrap"
+  },
+  {
    "code": "WARFRONT",
    "reward": "1 Weapon Crate"
   }
  ],
- "updated": "2026-12-05T20:24:30.885Z",
+ "updated": "2026-12-08T01:51:05.777Z",
  "source": "https://robloxden.com/game-codes/voxel-wars"
 }

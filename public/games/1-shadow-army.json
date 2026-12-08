@@ -11,12 +11,8 @@
    "reward": "2x Power (30 Minutes) and 150 Wins"
   },
   {
-   "code": "TITLES",
-   "reward": "2x Power (30 Minutes) and 2x Win (30 Minutes)"
-  },
-  {
-   "code": "SORRY",
-   "reward": "2x Power (15 Minutes) and 2x Win (15 Minutes)"
+   "code": "WORLD10",
+   "reward": "a 3x Power Boost (15 Minutes) and 200 Wins"
   },
   {
    "code": "RESTART2",
@@ -25,8 +21,12 @@
   {
    "code": "RESTART",
    "reward": "rewards"
+  },
+  {
+   "code": "TOWER",
+   "reward": "10 Tower Tokens"
   }
  ],
- "updated": "2026-12-05T20:21:06.790Z",
+ "updated": "2026-12-08T01:48:04.120Z",
  "source": "https://robloxden.com/game-codes/1-shadow-army"
 }

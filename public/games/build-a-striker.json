@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "SECONDSELECTION",
+   "reward": "20 Team Rerolls and 20 Player Rerolls"
+  },
+  {
+   "code": "PRODIGY",
+   "reward": "20 Team Rerolls and 20 Player Rerolls"
+  },
+  {
+   "code": "LUCK",
+   "reward": "1 Free Lucky Roll"
+  },
+  {
    "code": "SELECTION",
    "reward": "12 Team Rerolls and 20 Player Rerolls"
   },
@@ -29,10 +41,6 @@
   {
    "code": "CONVERSION",
    "reward": "15 Team Rerolls and 15 Player Rerolls"
-  },
-  {
-   "code": "CRYSTAL",
-   "reward": "1 Shiny Crystal"
   },
   {
    "code": "CHEMISTRY",
@@ -79,6 +87,6 @@
    "reward": "25,000 Yen"
   }
  ],
- "updated": "2026-12-05T20:13:16.128Z",
+ "updated": "2026-12-08T01:41:08.432Z",
  "source": "https://robloxden.com/game-codes/build-a-striker"
 }

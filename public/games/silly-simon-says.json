@@ -1,7 +1,132 @@
 {
  "slug": "silly-simon-says",
  "name": "Silly Simon Says",
- "codes": [],
- "updated": "2026-12-05T20:22:15.944Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "WOWPEARLZ",
+   "reward": "50 Pearls"
+  },
+  {
+   "code": "winter",
+   "reward": "Snow Speech Bubble"
+  },
+  {
+   "code": "winter6",
+   "reward": "Christmas Wreath Speech Bubble"
+  },
+  {
+   "code": "winter5",
+   "reward": "Fireplace Speech Bubble"
+  },
+  {
+   "code": "winter4",
+   "reward": "Snow Speech Bubble"
+  },
+  {
+   "code": "winter3",
+   "reward": "Christmas Gifts Speech Bubble"
+  },
+  {
+   "code": "winter2",
+   "reward": "Santa Hat Speech Bubble"
+  },
+  {
+   "code": "winter1",
+   "reward": "Christmas Tree Speech Bubble"
+  },
+  {
+   "code": "Merchant",
+   "reward": "60 Pearls"
+  },
+  {
+   "code": "likeandsub",
+   "reward": "Win Phrase"
+  },
+  {
+   "code": "pickypicker",
+   "reward": "Rewards"
+  },
+  {
+   "code": "hammytime",
+   "reward": "Human Hammer Emote"
+  },
+  {
+   "code": "floppyprop",
+   "reward": "Fish Prop"
+  },
+  {
+   "code": "grimace",
+   "reward": "Grimace Shake Emote"
+  },
+  {
+   "code": "toytumble",
+   "reward": "Toy Tumble Emote"
+  },
+  {
+   "code": "toemaster",
+   "reward": "Ballet Dance Emote"
+  },
+  {
+   "code": "5miltysm",
+   "reward": "Effect"
+  },
+  {
+   "code": "ssslaunched",
+   "reward": "Phrase And Move"
+  },
+  {
+   "code": "ilovesimon",
+   "reward": "100 Coins"
+  },
+  {
+   "code": "wakeupsimon",
+   "reward": "5 Tokens"
+  },
+  {
+   "code": "time2workhard",
+   "reward": "Phrase And Move"
+  },
+  {
+   "code": "venividivici",
+   "reward": "Speech Bubble"
+  },
+  {
+   "code": "thecrownsays",
+   "reward": "Speech Bubble"
+  },
+  {
+   "code": "gogorilla",
+   "reward": "Emote"
+  },
+  {
+   "code": "mrspinny",
+   "reward": "Emote"
+  },
+  {
+   "code": "bestpeteva",
+   "reward": "Simon Pet"
+  },
+  {
+   "code": "coinboooost",
+   "reward": "Coin Boost (15 minutes)"
+  },
+  {
+   "code": "merryglow",
+   "reward": "Speech Bubble"
+  },
+  {
+   "code": "cupgame",
+   "reward": "1 Minigame"
+  },
+  {
+   "code": "200kfans",
+   "reward": "200 Coins"
+  }
+ ],
+ "updated": "2026-12-08T01:49:06.584Z",
  "source": "https://robloxden.com/game-codes/silly-simon-says"
 }

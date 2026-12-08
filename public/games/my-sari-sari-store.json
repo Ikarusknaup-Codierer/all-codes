@@ -7,16 +7,8 @@
    "reward": "Description"
   },
   {
-   "code": "UPDATE6",
-   "reward": "5,000 Cash"
-  },
-  {
    "code": "UPDATE5",
    "reward": "5,000 Cash"
-  },
-  {
-   "code": "3MVISITS",
-   "reward": "2,000 Cash"
   },
   {
    "code": "UPDATE1",
@@ -63,6 +55,10 @@
    "reward": "100 Parol Tokens"
   },
   {
+   "code": "UPDATE6",
+   "reward": "5,000 Cash"
+  },
+  {
    "code": "NEWPROD",
    "reward": "2,500 Cash and 1 Customer Rush Potion"
   },
@@ -73,6 +69,10 @@
   {
    "code": "APPLYAKO",
    "reward": "2,500 Cash"
+  },
+  {
+   "code": "3MVISITS",
+   "reward": "2,000 Cash"
   },
   {
    "code": "NEWTOWN",
@@ -87,14 +87,10 @@
    "reward": "150 Pumpkin Tokens"
   },
   {
-   "code": "RENOVATE",
-   "reward": "1,500 Cash"
-  },
-  {
    "code": "SPOOKY",
    "reward": "200 Pumpin Tokens"
   }
  ],
- "updated": "2026-12-05T20:11:38.475Z",
+ "updated": "2026-12-08T01:39:44.396Z",
  "source": "https://robloxden.com/game-codes/my-sari-sari-store"
 }

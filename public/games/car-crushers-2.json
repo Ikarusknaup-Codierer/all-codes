@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "MAYDAY",
+   "reward": "3,200 Cash"
+  },
+  {
    "code": "DELETEGRASS",
    "reward": "3,000 Cash"
   },
@@ -19,10 +23,10 @@
    "reward": "50 Candies and 150 Credits"
   },
   {
-   "code": "UNLIMITEDPOWER",
-   "reward": "2,400 Cash"
+   "code": "SOLARVORTEX",
+   "reward": "Free Exclusive Car"
   }
  ],
- "updated": "2026-12-05T20:22:12.788Z",
+ "updated": "2026-12-08T01:49:03.743Z",
  "source": "https://robloxden.com/game-codes/car-crushers-2"
 }

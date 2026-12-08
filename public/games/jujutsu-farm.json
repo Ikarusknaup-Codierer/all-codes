@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "COMPANION",
+   "reward": "2 Honored One Tokens , 5 Spin Tokens , and 3 Hours of Cash"
+  },
+  {
+   "code": "BOOP",
+   "reward": "2 Luck Potions , 2 Cash Potions , 2 Token Speed Potions , 15 Ranking F"
+  },
+  {
    "code": "CURSED",
    "reward": "5 Weapon Rolls , 2 Luck Potions , 30 Trait Fingers , and 1 Honored One"
   },
@@ -17,12 +25,8 @@
   {
    "code": "LUCKY",
    "reward": "75,000 Cash , 5 Spin Tokens , and 30 Ranking Fingers"
-  },
-  {
-   "code": "DOMAIN",
-   "reward": "25M Cash, 1 Cash Potion and 1 Luck Potion"
   }
  ],
- "updated": "2026-12-05T20:13:48.468Z",
+ "updated": "2026-12-08T01:41:35.982Z",
  "source": "https://robloxden.com/game-codes/jujutsu-farm"
 }

@@ -7,8 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "THANKSGIVING",
-   "reward": "2 x99 Luck Rolls"
+   "code": "STACK150",
+   "reward": "3,200 Cash and a Giraffe"
+  },
+  {
+   "code": "TURKEY",
+   "reward": "500 Cash"
   },
   {
    "code": "MATCHA",
@@ -29,8 +33,12 @@
   {
    "code": "SQUISHY",
    "reward": "the Kangaroo Pet"
+  },
+  {
+   "code": "THANKSGIVING",
+   "reward": "2 x99 Luck Rolls"
   }
  ],
- "updated": "2026-12-05T20:13:42.646Z",
+ "updated": "2026-12-08T01:41:31.064Z",
  "source": "https://robloxden.com/game-codes/stack-a-butter-squishy"
 }

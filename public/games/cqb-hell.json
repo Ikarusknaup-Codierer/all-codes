@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "MELEEUPD",
+   "reward": "rewards"
+  },
+  {
    "code": "6000LIKES",
    "reward": "100 Points"
   },
@@ -35,6 +39,6 @@
    "reward": "rewards"
   }
  ],
- "updated": "2026-12-05T20:24:08.214Z",
+ "updated": "2026-12-08T01:50:45.488Z",
  "source": "https://robloxden.com/game-codes/cqb-hell"
 }

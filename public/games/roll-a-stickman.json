@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "THANKSGIVING",
+   "reward": "50 Gems and 3 Cornucopia Eggs"
+  },
+  {
    "code": "ADVENTURE",
    "reward": "25 Gems"
   },
@@ -99,6 +103,6 @@
    "reward": "2,300 Instant Rolls , 4 Luck Potions , 3 Haste Potions , 3 War Potions"
   }
  ],
- "updated": "2026-12-05T20:17:09.486Z",
+ "updated": "2026-12-08T01:44:33.236Z",
  "source": "https://robloxden.com/game-codes/roll-a-stickman"
 }

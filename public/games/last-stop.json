@@ -39,26 +39,14 @@
    "reward": "400 Tickets"
   },
   {
-   "code": "HEADLESS",
-   "reward": "500 Tickets"
-  },
-  {
-   "code": "SHORTMODE",
-   "reward": "Tickets . You need to reach level 5 to redeem this code"
-  },
-  {
-   "code": "UPDATE4",
-   "reward": "Tickets"
-  },
-  {
    "code": "wsaveupdate",
    "reward": "Tickets"
   },
   {
-   "code": "welovef2p",
+   "code": "WUPDATE",
    "reward": "Tickets"
   }
  ],
- "updated": "2026-12-06T06:46:07.453Z",
+ "updated": "2026-12-08T01:52:32.950Z",
  "source": "https://robloxden.com/game-codes/last-stop"
 }

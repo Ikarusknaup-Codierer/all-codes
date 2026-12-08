@@ -1,7 +1,36 @@
 {
  "slug": "floor-is-lava",
  "name": "Floor is Lava",
- "codes": [],
- "updated": "2026-12-05T20:21:52.497Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FREECOINS",
+   "reward": "75 Free Coins"
+  },
+  {
+   "code": "FREEGEMS",
+   "reward": "25 Free Gems"
+  },
+  {
+   "code": "TRAMPOLINE",
+   "reward": "Free Trampoline"
+  },
+  {
+   "code": "IMTOOFAST",
+   "reward": "Speedcoil"
+  },
+  {
+   "code": "GEMSPLEASE",
+   "reward": "50 Coins"
+  },
+  {
+   "code": "IWANTCOINS",
+   "reward": "100 Coins"
+  }
+ ],
+ "updated": "2026-12-08T01:48:45.874Z",
  "source": "https://robloxden.com/game-codes/floor-is-lava"
 }

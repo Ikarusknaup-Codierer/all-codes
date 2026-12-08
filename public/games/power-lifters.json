@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "CLUBS!",
+   "reward": "25,000 Cash , 5 Gene Rolls , 150 Club Tokens , and 2x Gains (20 minute"
+  },
+  {
+   "code": "SORRYFORDELAY2",
+   "reward": "20,000 Cash and 3 Gene Rolls"
+  },
+  {
    "code": "JUANMOREGENEROLL",
    "reward": "1 Gene Roll"
   },
   {
-   "code": "SORRYFORDELAY",
-   "reward": "5 Gene Rolls , $25,000 , a 2x Gains Boost (15 Minutes) , and a 2x Stam"
-  },
-  {
-   "code": "HALLOWEEN",
-   "reward": "$5,000 and 400 Candy"
-  },
-  {
-   "code": "MoreCandy!",
-   "reward": "300 Candy"
+   "code": "CASH",
+   "reward": "$10,000 , 2x Gains (10 minutes) , and 1.5x Regen (10 minutes)"
   },
   {
    "code": "GENESPART2",
    "reward": "$10,000 and 5 Gene Rolls"
   }
  ],
- "updated": "2026-12-05T20:13:58.049Z",
+ "updated": "2026-12-08T01:41:44.459Z",
  "source": "https://robloxden.com/game-codes/power-lifters"
 }

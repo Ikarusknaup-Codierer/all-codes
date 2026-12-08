@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "1MVISITS",
+   "reward": "1,500 RP"
+  },
+  {
+   "code": "FLESH",
+   "reward": "600 RP"
+  },
+  {
    "code": "VOICES",
    "reward": "500 RP"
   },
@@ -19,6 +27,6 @@
    "reward": "rewards"
   }
  ],
- "updated": "2026-12-06T06:45:11.869Z",
+ "updated": "2026-12-08T01:51:37.716Z",
  "source": "https://robloxden.com/game-codes/survive-the-scps"
 }

@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "SEATRIALS",
+   "reward": "3,000 Gold , 2,000 Power , 1 Berry Seed , 1 Clover Seed , 1 Bamboo See"
+  },
+  {
+   "code": "ENDLESS",
+   "reward": "5 Summoning Scroll"
+  },
+  {
+   "code": "AWAKENING",
+   "reward": "900 Gold , 1 Nut Seed , 2 Bean Seeds , 2 Wheat Seeds , and 1 Basic See"
+  },
+  {
    "code": "WORLD6",
    "reward": "3,000 Gold , 2,000 Power , 1 Cotton Seed , 1 Onion Seed , 1 Melon Seed"
   },
@@ -55,6 +67,6 @@
    "reward": "7,500 Power"
   }
  ],
- "updated": "2026-12-05T20:13:42.077Z",
+ "updated": "2026-12-08T01:41:30.467Z",
  "source": "https://robloxden.com/game-codes/1-power-fruit-evolution"
 }

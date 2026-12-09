@@ -19,10 +19,6 @@
    "reward": "100 of Each Elemental Crystal and 5 Random Advanced Crystal"
   },
   {
-   "code": "wing",
-   "reward": "30 Color Feathers and 50 Color Stones"
-  },
-  {
    "code": "first",
    "reward": "5,000 Coins , 2 Lifespan Flowers , 2 Trait Potions and 2 Advanced Trai"
   },
@@ -39,6 +35,10 @@
    "reward": "2,000 Coins and 2 Spirit Wing Shards"
   },
   {
+   "code": "wing",
+   "reward": "30 Color Feathers and 50 Color Stones"
+  },
+  {
    "code": "iceman",
    "reward": "2,500 Coins and 5 Random Advanced Crystals"
   },
@@ -51,6 +51,6 @@
    "reward": "5 Random Advanced Crystals and 1,000 Endless Coins"
   }
  ],
- "updated": "2026-12-07T07:30:17.333Z",
+ "updated": "2026-12-09T20:30:48.945Z",
  "source": "https://robloxden.com/game-codes/nook-loot"
 }

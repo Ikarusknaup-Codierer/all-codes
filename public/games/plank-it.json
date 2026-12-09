@@ -1,7 +1,28 @@
 {
  "slug": "plank-it",
  "name": "Plank It",
- "codes": [],
- "updated": "2026-12-07T07:29:04.092Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "TUNGTUNGTUNGSAHUR",
+   "reward": "Limited Plank"
+  },
+  {
+   "code": "BOO",
+   "reward": "Boo Plank"
+  },
+  {
+   "code": "CIRCUS",
+   "reward": "Pompi Plank"
+  },
+  {
+   "code": "SPENDITWISELY",
+   "reward": "2,000 Coins"
+  }
+ ],
+ "updated": "2026-12-09T20:29:42.997Z",
  "source": "https://robloxden.com/game-codes/plank-it"
 }

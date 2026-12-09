@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "GTA6",
+   "reward": "6 Lucky Spins and 10k Yen"
+  },
+  {
+   "code": "USBISSUE",
+   "reward": "10 Normal Spins and 10k Yen"
+  },
+  {
+   "code": "STREAMMM",
+   "reward": "10 Lucky Spins and 20k Yen"
+  },
+  {
    "code": "DRUMSOON",
    "reward": "15,000 Yen"
   },
@@ -95,6 +107,6 @@
    "reward": "100K Yen"
   }
  ],
- "updated": "2026-12-07T07:23:44.719Z",
+ "updated": "2026-12-09T20:24:58.737Z",
  "source": "https://robloxden.com/game-codes/mugen"
 }

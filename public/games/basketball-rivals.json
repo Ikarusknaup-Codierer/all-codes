@@ -1,7 +1,40 @@
 {
  "slug": "basketball-rivals",
  "name": "Basketball: Rivals",
- "codes": [],
- "updated": "2026-12-07T07:28:27.061Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "webman!",
+   "reward": "20 Spins and 550 Cc"
+  },
+  {
+   "code": "lightningday!",
+   "reward": "20 Spins and 550 Court Credits"
+  },
+  {
+   "code": "updateday!",
+   "reward": "20 Spins and 550 Court Credits"
+  },
+  {
+   "code": "400kvisits!",
+   "reward": "25 Spins , 650 Court Credits , and 1 Ultimate Shard"
+  },
+  {
+   "code": "Update1!",
+   "reward": "20 Spins and 300 Credits"
+  },
+  {
+   "code": "200kvisits!",
+   "reward": "20 Spins , 550 Court Credits , and 1 Ultimate Shard"
+  },
+  {
+   "code": "100kvisits!",
+   "reward": "20 Spins , 550 Court Credits , and 1 Ultimate Shard"
+  }
+ ],
+ "updated": "2026-12-09T20:29:08.493Z",
  "source": "https://robloxden.com/game-codes/basketball-rivals"
 }

@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "halloween",
+   "reward": "3,500 Coins"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "Reward"
+  },
+  {
    "code": "taversia",
    "reward": "250 Coins"
   },
   {
-   "code": "whatmouth",
-   "reward": "250 Coins"
+   "code": "ALEX",
+   "reward": "1,000 Coins"
   },
   {
-   "code": "100K",
-   "reward": "250 Coins"
-  },
-  {
-   "code": "incendia",
-   "reward": "250 Coins"
-  },
-  {
-   "code": "granger",
-   "reward": "500 Coins"
+   "code": "scott",
+   "reward": "350 Coins"
   }
  ],
- "updated": "2026-12-07T07:28:37.947Z",
+ "updated": "2026-12-09T20:29:18.571Z",
  "source": "https://robloxden.com/game-codes/realms-of-the-multiverse"
 }

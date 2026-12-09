@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "!treereset",
+   "reward": "1 Elixir of Reflection"
+  },
+  {
+   "code": "!spins200surelythiswasntused",
+   "reward": "200 Magic Spins , 200 Race Spins , and 200 Trait Spins"
+  },
+  {
    "code": "!imbackfromthetrip",
    "reward": "200 Spins . You need to be at least Level 40 to use this code"
   },
@@ -51,6 +59,6 @@
    "reward": "Rewards . You must be at least level 40 to redeem this code"
   }
  ],
- "updated": "2026-12-07T07:28:19.315Z",
+ "updated": "2026-12-09T20:29:01.828Z",
  "source": "https://robloxden.com/game-codes/clover-retribution"
 }

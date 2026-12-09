@@ -1,7 +1,16 @@
 {
  "slug": "anime-swordman-training",
  "name": "Anime Swordsman",
- "codes": [],
- "updated": "2026-12-07T07:28:38.960Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Release",
+   "reward": "2 Power Potions"
+  }
+ ],
+ "updated": "2026-12-09T20:29:19.429Z",
  "source": "https://robloxden.com/game-codes/anime-swordman-training"
 }

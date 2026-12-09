@@ -7,6 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "UpdRuby10",
+   "reward": "10 Rubies"
+  },
+  {
+   "code": "RockProtons",
+   "reward": "2x Protons (5 Minutes)"
+  },
+  {
+   "code": "SnowyLuck",
+   "reward": "2x Luck (5 Minutes)"
+  },
+  {
+   "code": "Spaceluck",
+   "reward": "2x Luck (5 Minutes)"
+  },
+  {
+   "code": "AtomPeak",
+   "reward": "2x Atoms (5 Minutes)"
+  },
+  {
    "code": "frozenminerals",
    "reward": "x2 Minerals (15 minutes)"
   },
@@ -59,6 +79,6 @@
    "reward": "x2 Protons (10 mins)"
   }
  ],
- "updated": "2026-12-07T07:29:46.416Z",
+ "updated": "2026-12-09T20:30:20.492Z",
  "source": "https://robloxden.com/game-codes/atomic-incremental"
 }

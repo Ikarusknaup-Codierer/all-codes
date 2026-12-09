@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "part2isout",
+   "reward": "50 Meta Orbs , 1,000 Trait Tokens , and 5 Anniversary Chests"
+  },
+  {
+   "code": "blackholehatching",
+   "reward": "1,500 Stat Chips , 1,000 Elite Stat Chips , and 5 Anniversary Chests"
+  },
+  {
+   "code": "eba3rewards",
+   "reward": "100 Skill Orbs , 2,500 Stat Chips , and 2,500 Elite Stat Chips"
+  },
+  {
    "code": "reallysorryfordelay",
    "reward": "100K Gems, 1K Trait Tokens, 5 Luck II Potions, 50 Elite Stat Chips, 25"
   },
@@ -223,6 +235,6 @@
    "reward": "150 Trait Tokens and 10 Ascended Orbs"
   }
  ],
- "updated": "2026-12-07T07:27:02.709Z",
+ "updated": "2026-12-09T20:27:55.434Z",
  "source": "https://robloxden.com/game-codes/anime-story"
 }

@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "FIVEMILLIONGIFT",
-   "reward": "5 Furniture Items"
-  },
-  {
    "code": "BLURPLE",
    "reward": "5 Unique Exclusive-tier Furniture"
   },
   {
    "code": "BEGINNER",
    "reward": "3 Shelf Table and 4 Coffee Table"
+  },
+  {
+   "code": "FIVEMILLIONGIFT",
+   "reward": "5 Furniture Items"
   },
   {
    "code": "MILLIONGIFT",
@@ -27,6 +27,6 @@
    "reward": "One of Every Common Thanksgiving Furniture"
   }
  ],
- "updated": "2026-12-07T07:23:14.312Z",
+ "updated": "2026-12-09T20:24:29.163Z",
  "source": "https://robloxden.com/game-codes/grab-and-decorate"
 }

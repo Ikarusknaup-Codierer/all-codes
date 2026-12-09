@@ -7,14 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "Sub2Benti",
-   "reward": "100 Experience"
-  },
-  {
-   "code": "Sub2LOGAGENT7",
-   "reward": "100 Experience"
-  },
-  {
    "code": "Sub2Demonathre",
    "reward": "100 Experience"
   },
@@ -39,10 +31,18 @@
    "reward": "100 Experience"
   },
   {
+   "code": "Sub2Benti",
+   "reward": "100 Experience"
+  },
+  {
    "code": "Sub2PPHS72",
+   "reward": "100 Experience"
+  },
+  {
+   "code": "Sub2LOGAGENT7",
    "reward": "100 Experience"
   }
  ],
- "updated": "2026-12-07T07:29:54.380Z",
+ "updated": "2026-12-09T20:30:27.756Z",
  "source": "https://robloxden.com/game-codes/sans-aus-fighter-2"
 }

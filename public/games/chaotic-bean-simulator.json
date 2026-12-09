@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "GoldRush",
+   "reward": "3x Coins Boost"
+  },
+  {
+   "code": "10MVisits",
+   "reward": "a 4.5K Cash"
+  },
+  {
    "code": "FlatBean",
    "reward": "This code makes your bean flat , which affects your movement"
   },
@@ -35,6 +43,6 @@
    "reward": "1,000 Coins"
   }
  ],
- "updated": "2026-12-07T07:17:29.891Z",
+ "updated": "2026-12-09T20:19:25.440Z",
  "source": "https://robloxden.com/game-codes/chaotic-bean-simulator"
 }

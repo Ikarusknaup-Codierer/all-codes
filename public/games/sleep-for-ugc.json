@@ -7,20 +7,16 @@
    "reward": "Description"
   },
   {
+   "code": "POLARBEAR",
+   "reward": "7,500 Cash and 10,000 Shards"
+  },
+  {
    "code": "2MILMEMBERS",
    "reward": "the 15,000 Cash and 15,000 Shards"
   },
   {
-   "code": "WITCHHAT",
-   "reward": "7,500 Coins and 10,000 Shards"
-  },
-  {
    "code": "HALLOWEEN2026",
    "reward": "20,000 Coins and 30,000 Shards"
-  },
-  {
-   "code": "HALLOWEENSOON",
-   "reward": "5,000 coins and 5,000 Shards"
   },
   {
    "code": "GALANTOSTUDIOS",
@@ -35,14 +31,18 @@
    "reward": "7,000 Coins and 72,000 Shards"
   },
   {
-   "code": "DAISY",
-   "reward": "5k Coins and 5k Shards"
+   "code": "HOTCOCOA",
+   "reward": "5,000 Coins and 5,000 Shards"
   },
   {
-   "code": "616KMEMBERS",
-   "reward": "6.5k Coins"
+   "code": "WITCHHAT",
+   "reward": "7,500 Coins and 10,000 Shards"
+  },
+  {
+   "code": "HALLOWEENSOON",
+   "reward": "5,000 coins and 5,000 Shards"
   }
  ],
- "updated": "2026-12-07T07:28:55.185Z",
+ "updated": "2026-12-09T20:29:34.800Z",
  "source": "https://robloxden.com/game-codes/sleep-for-ugc"
 }

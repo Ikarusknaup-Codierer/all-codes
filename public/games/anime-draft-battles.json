@@ -1,7 +1,16 @@
 {
  "slug": "anime-draft-battles",
  "name": "Anime Draft Battles",
- "codes": [],
- "updated": "2026-12-07T07:29:39.941Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Remaster",
+   "reward": "250 Yen"
+  }
+ ],
+ "updated": "2026-12-09T20:30:14.847Z",
  "source": "https://robloxden.com/game-codes/anime-draft-battles"
 }

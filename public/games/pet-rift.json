@@ -1,7 +1,84 @@
 {
  "slug": "pet-rift",
  "name": "Pet Rift",
- "codes": [],
- "updated": "2026-12-07T07:28:50.348Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "OrcaReset",
+   "reward": "1 Huge Orcat"
+  },
+  {
+   "code": "FixTheFix",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "1RZ",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "1RZ2",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "REWORK",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "XBOX",
+   "reward": "500 Emeralds"
+  },
+  {
+   "code": "MonkeyLuck",
+   "reward": "20 Luck Potions"
+  },
+  {
+   "code": "SecretModelCode",
+   "reward": "10 Luck, Damage And XP Potions, And 20k Diamonds"
+  },
+  {
+   "code": "LcLc",
+   "reward": "Exclusive LcLc Pet"
+  },
+  {
+   "code": "nikibee",
+   "reward": "2,500 Diamonds and 15 of Each Potion"
+  },
+  {
+   "code": "Bunnnny",
+   "reward": "5,000 Diamonds and 15 of Each Potion"
+  },
+  {
+   "code": "ez",
+   "reward": "2,500 Diamonds and 15 of Each Potion"
+  },
+  {
+   "code": "LuLu",
+   "reward": "2,500 Diamonds and 15 of Each Potion"
+  },
+  {
+   "code": "Savannah",
+   "reward": "2,500 Diamonds and 15 of Each Potion"
+  },
+  {
+   "code": "40KLIKES",
+   "reward": "Huge Candy Phoenix Pet"
+  },
+  {
+   "code": "35KLIKES",
+   "reward": "1,500 Emeralds and 100 of Each Potion"
+  },
+  {
+   "code": "1500LIKES",
+   "reward": "7,500 Diamonds And 5 Damage Potions"
+  },
+  {
+   "code": "LUCKEVENT",
+   "reward": "25 Luck Potions And 500 Diamonds"
+  }
+ ],
+ "updated": "2026-12-09T20:29:30.241Z",
  "source": "https://robloxden.com/game-codes/pet-rift"
 }

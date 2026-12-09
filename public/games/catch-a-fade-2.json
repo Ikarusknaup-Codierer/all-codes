@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "PowerBomb!",
+   "reward": "2 Spins and the Blizzard Crate"
+  },
+  {
+   "code": "ANGELIC",
+   "reward": "2 Spins and 1,000 Credits"
+  },
+  {
    "code": "JUGGERNAUT",
    "reward": "2 Wheel Spins and 1,000 Credits"
   },
@@ -29,10 +37,6 @@
   {
    "code": "FixedItFinally!",
    "reward": "Fade11 Crate and 750 Credits"
-  },
-  {
-   "code": "HeightFix",
-   "reward": "10 QC , 2 Spins , and 500 Credits"
   },
   {
    "code": "HeightOrFight",
@@ -99,6 +103,6 @@
    "reward": "3,000 Credits and x2 Cash Boost (20 mins)"
   }
  ],
- "updated": "2026-12-07T07:30:29.097Z",
+ "updated": "2026-12-09T20:30:59.778Z",
  "source": "https://robloxden.com/game-codes/catch-a-fade-2"
 }

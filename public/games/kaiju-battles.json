@@ -5,8 +5,20 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "WELCOME",
+   "reward": "500 Scraps"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "250 Scraps"
+  },
+  {
+   "code": "KAIJU",
+   "reward": "1 Lucky Roll"
   }
  ],
- "updated": "2026-12-07T07:20:39.617Z",
+ "updated": "2026-12-09T20:22:10.600Z",
  "source": "https://robloxden.com/game-codes/kaiju-battles"
 }

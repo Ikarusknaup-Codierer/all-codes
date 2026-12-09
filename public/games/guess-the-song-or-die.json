@@ -1,7 +1,16 @@
 {
  "slug": "guess-the-song-or-die",
  "name": "Guess the Song or Die",
- "codes": [],
- "updated": "2026-12-07T07:29:16.728Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Spidey",
+   "reward": "rewards"
+  }
+ ],
+ "updated": "2026-12-09T20:29:53.421Z",
  "source": "https://robloxden.com/game-codes/guess-the-song-or-die"
 }

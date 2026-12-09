@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "SQUASHBUGS",
-   "reward": "Rewards"
-  },
-  {
    "code": "THANKSGIVING",
    "reward": "Rerolls and Yen"
   },
@@ -29,12 +25,8 @@
   {
    "code": "fixedlol",
    "reward": "Rewards"
-  },
-  {
-   "code": "NEWUI",
-   "reward": "12,500 Yen"
   }
  ],
- "updated": "2026-12-07T07:23:20.807Z",
+ "updated": "2026-12-09T20:24:34.709Z",
  "source": "https://robloxden.com/game-codes/ishin"
 }

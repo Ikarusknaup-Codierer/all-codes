@@ -1,7 +1,40 @@
 {
  "slug": "mine-your-way-up",
  "name": "Mine Your Way UP",
- "codes": [],
- "updated": "2026-12-07T07:28:42.609Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "XMAS",
+   "reward": "100 Gems"
+  },
+  {
+   "code": "TWOMILLION",
+   "reward": "Freebies"
+  },
+  {
+   "code": "NEWINDEX",
+   "reward": "Freebies"
+  },
+  {
+   "code": "ISLAND",
+   "reward": "40 Gems"
+  },
+  {
+   "code": "MINER",
+   "reward": "30 Gems"
+  },
+  {
+   "code": "WORLDS",
+   "reward": "Freebies"
+  },
+  {
+   "code": "SUMMER",
+   "reward": "Freebies"
+  }
+ ],
+ "updated": "2026-12-09T20:29:22.797Z",
  "source": "https://robloxden.com/game-codes/mine-your-way-up"
 }

@@ -1,36 +1,7 @@
 {
  "slug": "fake-sick",
  "name": "Fake Sick!",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "GERMS",
-   "reward": "50 Tickets"
-  },
-  {
-   "code": "FAKESICK",
-   "reward": "75 Tickets"
-  },
-  {
-   "code": "ACHOO",
-   "reward": "60 Tickets"
-  },
-  {
-   "code": "BACONMOM",
-   "reward": "100 Tickets"
-  },
-  {
-   "code": "SICKDAY",
-   "reward": "75 Tickets"
-  },
-  {
-   "code": "NOSCHOOL",
-   "reward": "75 Tickets"
-  }
- ],
- "updated": "2026-12-08T01:39:03.454Z",
+ "codes": [],
+ "updated": "2026-12-09T20:31:26.332Z",
  "source": "https://robloxden.com/game-codes/fake-sick"
 }

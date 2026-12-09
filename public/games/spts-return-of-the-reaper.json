@@ -1,7 +1,28 @@
 {
  "slug": "spts-return-of-the-reaper",
  "name": "Spts : Return Of The Reaper",
- "codes": [],
- "updated": "2026-12-07T07:28:58.770Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Update8",
+   "reward": "5,000 Universal Coins"
+  },
+  {
+   "code": "ApologiesForDelay",
+   "reward": "Reawakening Token"
+  },
+  {
+   "code": "2XTPM",
+   "reward": "2,000 Universal"
+  },
+  {
+   "code": "SORRYFORBEINGSTUPID",
+   "reward": "2,000 Universal"
+  }
+ ],
+ "updated": "2026-12-09T20:29:38.399Z",
  "source": "https://robloxden.com/game-codes/spts-return-of-the-reaper"
 }

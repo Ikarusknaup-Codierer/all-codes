@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "QUICKFIX",
+   "reward": "2 Coins"
+  },
+  {
    "code": "20KLIKES!",
    "reward": "3 Speed Potions and a Legendary Rift"
   },
@@ -23,6 +27,6 @@
    "reward": "x2 Gold (30 Minutes)"
   }
  ],
- "updated": "2026-12-07T07:29:48.969Z",
+ "updated": "2026-12-09T20:30:22.750Z",
  "source": "https://robloxden.com/game-codes/build-a-tower-defense"
 }

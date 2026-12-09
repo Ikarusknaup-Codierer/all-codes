@@ -5,8 +5,60 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "SorryForRaidShutdown",
+   "reward": "150 Tickets"
+  },
+  {
+   "code": "ThanksTestersForSupport",
+   "reward": "300 Tickets"
+  },
+  {
+   "code": "AnimeShutdown",
+   "reward": "250 Tickets"
+  },
+  {
+   "code": "FinallyKeysInCodes",
+   "reward": "3 Konohe Keys, 3 Piece Keys, 3 Nimbus Keys and 3 Demon Keys"
+  },
+  {
+   "code": "SorryForTheBugs",
+   "reward": "200 Tickets"
+  },
+  {
+   "code": "MeruTrolledEverything",
+   "reward": "1 Ticket"
+  },
+  {
+   "code": "Release",
+   "reward": "250 Gems and 250 Power"
+  },
+  {
+   "code": "SorryForShutdown",
+   "reward": "200 Tickets"
+  },
+  {
+   "code": "SorryForShutdown2",
+   "reward": "200 Tickets"
+  },
+  {
+   "code": "SorryForShutdown3",
+   "reward": "125 Tickets"
+  },
+  {
+   "code": "FixingBugs",
+   "reward": "100 Tickets"
+  },
+  {
+   "code": "WeAreBack",
+   "reward": "200 Tickets"
+  },
+  {
+   "code": "FastShutdown",
+   "reward": "50 Tickets"
   }
  ],
- "updated": "2026-12-07T07:17:26.269Z",
+ "updated": "2026-12-09T20:19:22.064Z",
  "source": "https://robloxden.com/game-codes/anime-divine"
 }

@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "Random",
+   "reward": "rewards"
+  },
+  {
    "code": "300LIKES",
    "reward": "rewards"
   },
@@ -25,12 +29,8 @@
   {
    "code": "R3TR0",
    "reward": "rewards"
-  },
-  {
-   "code": "Random",
-   "reward": "rewards"
   }
  ],
- "updated": "2026-12-07T07:18:43.029Z",
+ "updated": "2026-12-09T20:20:29.541Z",
  "source": "https://robloxden.com/game-codes/random-tower-defense"
 }

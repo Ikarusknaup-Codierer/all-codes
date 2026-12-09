@@ -7,18 +7,34 @@
    "reward": "Description"
   },
   {
+   "code": "HARBOR",
+   "reward": "50,000 Cash"
+  },
+  {
+   "code": "BOATPATROL",
+   "reward": "2x Cash (20 Minutes)"
+  },
+  {
+   "code": "VIPESCORT",
+   "reward": "2x XP (20 Minutes)"
+  },
+  {
+   "code": "TRAFFICSTOP",
+   "reward": "30% Faster (20 Miinutes)"
+  },
+  {
+   "code": "FIRECREW",
+   "reward": "2x Training (30 Minutes)"
+  },
+  {
+   "code": "RIVERCOP",
+   "reward": "Officer Marina Calloway (Skill 60)"
+  },
+  {
    "code": "UPDATE5",
    "reward": "Boosts for all (15 Minutes)"
-  },
-  {
-   "code": "3KLIKES",
-   "reward": "a 2x XP Boost (20 Minutes)"
-  },
-  {
-   "code": "50KVISITS",
-   "reward": "a 2x Cash Boost (15 Minutes)"
   }
  ],
- "updated": "2026-12-07T07:18:46.732Z",
+ "updated": "2026-12-09T20:20:33.058Z",
  "source": "https://robloxden.com/game-codes/run-a-police-station"
 }

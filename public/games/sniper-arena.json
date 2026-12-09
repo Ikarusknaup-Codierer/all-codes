@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "FREELIKE7",
+   "reward": "rewards"
+  },
+  {
    "code": "FREELIKE6",
    "reward": "the Random Mystic Knife and 1 Dream Case"
   },
@@ -23,10 +27,6 @@
    "reward": "a Random Mystic Knife . You need to be level 5 to redeem this code"
   },
   {
-   "code": "FREELIKE4",
-   "reward": "a Random Mystic Knife . You need to be level 5 to redeem this code"
-  },
-  {
    "code": "FREELIKE2",
    "reward": "a Random Mystic Knife . You need to be level 5 to redeem this code"
   },
@@ -35,6 +35,6 @@
    "reward": "a Random Mystic Knife . You need to be level 5 to redeem this code"
   }
  ],
- "updated": "2026-12-07T07:19:17.979Z",
+ "updated": "2026-12-09T20:21:00.291Z",
  "source": "https://robloxden.com/game-codes/sniper-arena"
 }

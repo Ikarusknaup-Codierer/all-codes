@@ -7,18 +7,18 @@
    "reward": "Description"
   },
   {
-   "code": "RELEASE",
-   "reward": "2,300 Cash"
-  },
-  {
    "code": "GYM",
    "reward": "1.4x Muscle Gain (5 mins)"
   },
   {
    "code": "MEGAFLEX",
    "reward": "1.5x Cash (5 mins)"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "2,300 Cash"
   }
  ],
- "updated": "2026-12-07T07:29:43.954Z",
+ "updated": "2026-12-09T20:30:18.387Z",
  "source": "https://robloxden.com/game-codes/gym-legacy"
 }

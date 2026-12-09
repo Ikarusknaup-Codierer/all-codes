@@ -11,10 +11,6 @@
    "reward": "2 Luck Potion III and 5 Grade Tokens"
   },
   {
-   "code": "LAUNCH",
-   "reward": "2 Luck Potions III , a Cash Potion III , 5 Trait Tokens , and a Legend"
-  },
-  {
    "code": "LIKES100",
    "reward": "a Luck Potion II , 3 Luck Potions III , 2 Cash Potions III , 5 Grade T"
   },
@@ -37,8 +33,12 @@
   {
    "code": "WELCOME",
    "reward": "2 Luck Potions II and 4 Grade Tokens"
+  },
+  {
+   "code": "LAUNCH",
+   "reward": "2 Luck Potions III , a Cash Potion III , 5 Trait Tokens , and a Legend"
   }
  ],
- "updated": "2026-12-07T07:18:44.931Z",
+ "updated": "2026-12-09T20:20:31.349Z",
  "source": "https://robloxden.com/game-codes/fish-a-pirate"
 }

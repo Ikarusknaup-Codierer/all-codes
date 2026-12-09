@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "SPINNER",
+   "reward": "Free Spin"
+  },
+  {
    "code": "EMOTE",
    "reward": "Free Emotes Roll"
   },
   {
-   "code": "GOAL",
-   "reward": "Free Effects Roll"
+   "code": "FRAME",
+   "reward": "Free Frames Roll"
   },
   {
-   "code": "FOUL19XY",
-   "reward": "Free Rewards"
+   "code": "FOUL19XY7",
+   "reward": "Free Spins"
   },
   {
-   "code": "GOAL999Q",
-   "reward": "1 Random Effect"
-  },
-  {
-   "code": "SPINNER21X",
-   "reward": "Free Rewards"
+   "code": "EMOTEZ46",
+   "reward": "1 Random Emote"
   }
  ],
- "updated": "2026-12-07T07:29:09.100Z",
+ "updated": "2026-12-09T20:29:47.252Z",
  "source": "https://robloxden.com/game-codes/power-up-soccer"
 }

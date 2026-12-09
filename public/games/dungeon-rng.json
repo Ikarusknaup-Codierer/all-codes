@@ -1,32 +1,7 @@
 {
  "slug": "dungeon-rng",
  "name": "Dungeon RNG",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "NoPotionLag",
-   "reward": "2 Leprechaun Potions"
-  },
-  {
-   "code": "Easter2026",
-   "reward": "2 Leprechaun Potions"
-  },
-  {
-   "code": "Winter2026",
-   "reward": "5 Leprechaun Potions"
-  },
-  {
-   "code": "SkillTree",
-   "reward": "1 OP Potion"
-  },
-  {
-   "code": "TwentyMillionVisits",
-   "reward": "2 Magic Potions"
-  }
- ],
- "updated": "2026-12-08T01:40:18.399Z",
+ "codes": [],
+ "updated": "2026-12-09T20:32:36.410Z",
  "source": "https://robloxden.com/game-codes/dungeon-rng"
 }

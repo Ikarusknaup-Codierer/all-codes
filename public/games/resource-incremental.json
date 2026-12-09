@@ -209,8 +209,12 @@
   {
    "code": "MiniPatch",
    "reward": "+2 All Potions"
+  },
+  {
+   "code": "MiniUpdate",
+   "reward": "10 Diamonds and 25 Red Stars"
   }
  ],
- "updated": "2026-12-07T07:20:12.583Z",
+ "updated": "2026-12-09T20:21:47.110Z",
  "source": "https://robloxden.com/game-codes/resource-incremental"
 }

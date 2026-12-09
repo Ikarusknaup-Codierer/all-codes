@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "patrik",
+   "reward": "1 Spin"
+  },
+  {
+   "code": "kodzik",
+   "reward": "15K Cash"
+  },
+  {
    "code": "rip",
    "reward": "1 Spin"
   },
@@ -231,6 +239,6 @@
    "reward": "100 Cash"
   }
  ],
- "updated": "2026-12-07T07:28:02.856Z",
+ "updated": "2026-12-09T20:28:47.515Z",
  "source": "https://robloxden.com/game-codes/case-world"
 }

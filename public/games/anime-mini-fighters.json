@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "DEADGAME",
+   "reward": "2 Diamond Wishes and 100 Rerolls"
+  },
+  {
    "code": "TURKEY",
    "reward": "2 Rainbow Wishes"
   },
@@ -63,6 +67,6 @@
    "reward": "500 Rerolls"
   }
  ],
- "updated": "2026-12-07T07:18:39.720Z",
+ "updated": "2026-12-09T20:20:26.568Z",
  "source": "https://robloxden.com/game-codes/anime-mini-fighters"
 }

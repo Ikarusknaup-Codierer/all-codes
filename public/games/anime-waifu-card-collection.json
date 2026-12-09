@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "RAINBOW6X",
+   "reward": "2 Relic Chests"
+  },
+  {
+   "code": "PRESTIGE",
+   "reward": "3 Grade ZZZ Tokens and 10 Level Up Potions"
+  },
+  {
    "code": "GRADEUP",
    "reward": "3 Grade ZZ Tokens"
   },
@@ -167,6 +175,6 @@
    "reward": "a Free Cash Pack"
   }
  ],
- "updated": "2026-12-06T20:20:42.454Z",
+ "updated": "2026-12-09T03:42:35.744Z",
  "source": "https://robloxden.com/game-codes/anime-waifu-card-collection"
 }

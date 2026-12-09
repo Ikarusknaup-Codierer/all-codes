@@ -1,7 +1,24 @@
 {
  "slug": "strongman-smash",
  "name": "Strongman Smash",
- "codes": [],
- "updated": "2026-12-06T20:22:33.724Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "smash5000",
+   "reward": "2x Walking Speed Boost (20 minutes)"
+  },
+  {
+   "code": "smash2500",
+   "reward": "2x Strength Boost (20 minutes)"
+  },
+  {
+   "code": "smash500",
+   "reward": "2x Smash Speed Boost (10 minutes)"
+  }
+ ],
+ "updated": "2026-12-09T03:44:35.396Z",
  "source": "https://robloxden.com/game-codes/strongman-smash"
 }

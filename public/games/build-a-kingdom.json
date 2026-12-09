@@ -35,14 +35,14 @@
    "reward": "1,000 Gold and 3 Chest"
   },
   {
-   "code": "TWOHUNDREDTHOUSAND",
-   "reward": "10,000 Gold , 3 Premium Chests , and 2 Ultimate Chests"
-  },
-  {
    "code": "SORRY",
    "reward": "50,000 Gold , 2 Elite Chests , and Credits"
+  },
+  {
+   "code": "ONEHUNDREDTHOUSAND",
+   "reward": "10,000 Gold and 3 Premium Chests"
   }
  ],
- "updated": "2026-12-06T20:22:51.819Z",
+ "updated": "2026-12-09T03:44:55.284Z",
  "source": "https://robloxden.com/game-codes/build-a-kingdom"
 }

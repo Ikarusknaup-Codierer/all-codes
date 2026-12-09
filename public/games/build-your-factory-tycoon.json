@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "xmas2025",
-   "reward": "1 Christmas Crate"
-  },
-  {
    "code": "JFLYC1125",
    "reward": "1 Common Crate , 1 Rare Crate and 1 Epic Crate"
   },
@@ -25,8 +21,12 @@
   {
    "code": "UPDATEWHEN",
    "reward": "5 Common Crates and 3 Rare Crates"
+  },
+  {
+   "code": "xmas2025",
+   "reward": "1 Christmas Crate"
   }
  ],
- "updated": "2026-12-06T20:19:45.989Z",
+ "updated": "2026-12-09T03:41:35.264Z",
  "source": "https://robloxden.com/game-codes/build-your-factory-tycoon"
 }

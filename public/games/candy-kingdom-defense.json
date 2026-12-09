@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "BACONPANCAKES",
+   "reward": "20 Units of Juice and 10 Trait Crystals"
+  },
+  {
+   "code": "POTLUCK",
+   "reward": "1,000 Gems and 5 Enchiridion Pages"
+  },
+  {
    "code": "UPDATE2",
    "reward": "20 Juice"
   },
@@ -55,6 +63,6 @@
    "reward": "1,500 Gems , 15 Trait Crystals , and 5 Units of Juice"
   }
  ],
- "updated": "2026-12-06T20:18:44.971Z",
+ "updated": "2026-12-09T03:40:29.812Z",
  "source": "https://robloxden.com/game-codes/candy-kingdom-defense"
 }

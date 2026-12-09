@@ -23,14 +23,14 @@
    "reward": "2x Mutation (15 Minutes)"
   },
   {
-   "code": "DugeonLuck",
-   "reward": "2 Dungeon Drop Chances Potion (3 Hours)"
-  },
-  {
    "code": "DoubleDugeon",
    "reward": "x2 Dungeon Speed Potion (1 hour and 30 minutes)"
+  },
+  {
+   "code": "BuubWasHere",
+   "reward": "x2 Speed (10 mins)"
   }
  ],
- "updated": "2026-12-06T20:20:30.683Z",
+ "updated": "2026-12-09T03:42:22.940Z",
  "source": "https://robloxden.com/game-codes/steal-an-anime-pack"
 }

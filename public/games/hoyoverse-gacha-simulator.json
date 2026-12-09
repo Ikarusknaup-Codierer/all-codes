@@ -7,16 +7,24 @@
    "reward": "Description"
   },
   {
-   "code": "EVANGELION",
-   "reward": "50K Nexus Gems and Sync Ratio 400%"
-  },
-  {
    "code": "WELCOME",
    "reward": "15,000 Nexus Gems , a Gacha Luck , and 6,000 Primogems"
   },
   {
+   "code": "UPDATE11",
+   "reward": "150,000 Nexus Gems , 1 Update Thank You and 1,000 Essence"
+  },
+  {
+   "code": "ZENLESS",
+   "reward": "50,000 Nexus Gems and 1 Signal Search Boost"
+  },
+  {
    "code": "UPDATE10",
    "reward": "150K Nexus Gem, 1 Update Thank You and 1K Essence"
+  },
+  {
+   "code": "EVANGELION",
+   "reward": "50K Nexus Gems and Sync Ratio 400%"
   },
   {
    "code": "UPDATE9",
@@ -28,7 +36,7 @@
   },
   {
    "code": "UPDATE8",
-   "reward": "150,000 Nexus Gems , 1 Update Thank You , and 1,000 Essence"
+   "reward": "60,000 Nexus Gems , 1 Update Thank You , and 1,000 Essence"
   },
   {
    "code": "RONOVA",
@@ -43,6 +51,6 @@
    "reward": "50,000 Nexus Gems"
   }
  ],
- "updated": "2026-12-06T20:12:38.379Z",
+ "updated": "2026-12-09T03:34:03.663Z",
  "source": "https://robloxden.com/game-codes/hoyoverse-gacha-simulator"
 }

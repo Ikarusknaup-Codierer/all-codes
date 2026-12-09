@@ -1,7 +1,36 @@
 {
  "slug": "rob-the-place",
  "name": "Rob the place",
- "codes": [],
- "updated": "2026-12-06T20:22:28.706Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "NEWUPDATE10",
+   "reward": "$400"
+  },
+  {
+   "code": "20KPLAYERS",
+   "reward": "One Wheel Spin"
+  },
+  {
+   "code": "apologiesforunbalancedgameplay",
+   "reward": "400 Cash"
+  },
+  {
+   "code": "2MFAVS",
+   "reward": "250 Cash and 1 Golden Crate"
+  },
+  {
+   "code": "100KLIKES",
+   "reward": "500 Cash and 2 Wooden Crates"
+  },
+  {
+   "code": "NEWUPD",
+   "reward": "200 Cash and 1 Spin"
+  }
+ ],
+ "updated": "2026-12-09T03:44:29.857Z",
  "source": "https://robloxden.com/game-codes/rob-the-place"
 }

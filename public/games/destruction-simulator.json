@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "gottagrind",
-   "reward": "1,000 Coins"
+   "code": "freebee",
+   "reward": "7,500 Coins"
   },
   {
-   "code": "updatealmostready",
-   "reward": "3 Free Levels"
+   "code": "cit",
+   "reward": ""
   },
   {
-   "code": "UPDATE5",
-   "reward": "Free Diamonds"
-  },
-  {
-   "code": "1000LIKES",
-   "reward": "120 Diamonds"
+   "code": "500LIKES",
+   "reward": "50 Diamonds"
   },
   {
    "code": "BLACKCLOUDS",
    "reward": "15,000 Cash"
+  },
+  {
+   "code": "LEVELBOOST",
+   "reward": "a 1 Level Boost"
   }
  ],
- "updated": "2026-12-06T20:11:23.299Z",
+ "updated": "2026-12-09T03:32:43.944Z",
  "source": "https://robloxden.com/game-codes/destruction-simulator"
 }

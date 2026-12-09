@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "PANDIGMA",
+   "reward": "Lucky Charm (15 Minutes), 1 Coron Skin Crate and 1K Cash"
+  },
+  {
+   "code": "KRAKEN",
+   "reward": "1K Cash, 500 XP, 1 Lagoon Skin Crate and 1 Big Catch Potion (15 Minute"
+  },
+  {
    "code": "JOMARIMORES",
    "reward": "1 Big Catch Potion (15 Minutes) and 1 Mutation Potion (15 Minutes)"
   },
@@ -27,26 +35,18 @@
    "reward": "10K Cash, 2K XP and 2x XP (30 Minutes)"
   },
   {
+   "code": "UPDATETOMORROW",
+   "reward": "1K Cash, 1 Mutation Potion (15 Minutes), 1 Double XP (30 Minutes), 2K "
+  },
+  {
    "code": "THANKYOU",
    "reward": "15 Lucky Charms"
   },
   {
    "code": "RELEASE",
    "reward": "500 Cash , 10 Bulate , 30 XP , and 1 Bowl of Kinilaw"
-  },
-  {
-   "code": "PANDIGMA",
-   "reward": "Lucky Charm (15 Minutes), 1 Coron Skin Crate and 1K Cash"
-  },
-  {
-   "code": "KRAKEN",
-   "reward": "1K Cash, 500 XP, 1 Lagoon Skin Crate and 1 Big Catch Potion (15 Minute"
-  },
-  {
-   "code": "UPDATETOMORROW",
-   "reward": "1K Cash, 1 Mutation Potion (15 Minutes), 1 Double XP (30 Minutes), 2K "
   }
  ],
- "updated": "2026-12-06T20:16:39.771Z",
+ "updated": "2026-12-09T03:38:18.150Z",
  "source": "https://robloxden.com/game-codes/mangingisda"
 }

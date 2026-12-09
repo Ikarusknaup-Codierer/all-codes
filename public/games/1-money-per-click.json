@@ -1,7 +1,32 @@
 {
  "slug": "1-money-per-click",
  "name": "+1 Money Per Click",
- "codes": [],
- "updated": "2026-12-06T20:22:43.645Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "9000LIKES",
+   "reward": "a 2x Speed Boost (15 Minutes) , a 2x Luck Boost (15 Minutes) , and a 2"
+  },
+  {
+   "code": "7500LIKES",
+   "reward": "2x Luck (15 Minutes) , 2x Wins (15 Minutes) , and 2x Speed (15 Minutes"
+  },
+  {
+   "code": "5000LIKES",
+   "reward": "2x Luck (15 Minutes) and 3 Common Eggs"
+  },
+  {
+   "code": "1500LIKES",
+   "reward": "2x Luck (15 mins) and 1 Pet Egg"
+  },
+  {
+   "code": "500LIKES",
+   "reward": "2x Speed (15 Minutes) and 1 random pet egg"
+  }
+ ],
+ "updated": "2026-12-09T03:44:46.408Z",
  "source": "https://robloxden.com/game-codes/1-money-per-click"
 }

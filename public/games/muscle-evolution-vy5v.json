@@ -1,7 +1,28 @@
 {
  "slug": "muscle-evolution-vy5v",
  "name": "Muscle Evolution",
- "codes": [],
- "updated": "2026-12-06T20:22:14.743Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Trading",
+   "reward": "1 Rebirth"
+  },
+  {
+   "code": "Yeti",
+   "reward": "Ice Cube"
+  },
+  {
+   "code": "SpecialPet",
+   "reward": "Parrot Pet"
+  },
+  {
+   "code": "Cement",
+   "reward": "2.5K Wins"
+  }
+ ],
+ "updated": "2026-12-09T03:44:15.620Z",
  "source": "https://robloxden.com/game-codes/muscle-evolution-vy5v"
 }

@@ -1,7 +1,28 @@
 {
  "slug": "launch",
  "name": "Launch!",
- "codes": [],
- "updated": "2026-12-06T20:22:10.607Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "1MVISITS",
+   "reward": "3x Launch Power (30 mins) and 100 Smantix"
+  },
+  {
+   "code": "LAUNCH",
+   "reward": "3x Launch Power (10 Minutes)"
+  },
+  {
+   "code": "MODES",
+   "reward": "1x Super Noob (1 Hour)"
+  },
+  {
+   "code": "10000LIKES",
+   "reward": ""
+  }
+ ],
+ "updated": "2026-12-09T03:44:11.160Z",
  "source": "https://robloxden.com/game-codes/launch"
 }

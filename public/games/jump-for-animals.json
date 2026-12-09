@@ -1,7 +1,36 @@
 {
  "slug": "jump-for-animals",
  "name": "Jump for Animals!",
- "codes": [],
- "updated": "2026-12-06T20:21:36.754Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "100M",
+   "reward": "the Wolf Egg"
+  },
+  {
+   "code": "ZIVQUAN",
+   "reward": "a Deathbringer Egg"
+  },
+  {
+   "code": "AWESOMEADMIN",
+   "reward": "2 Hatch Speed (24 Hours)"
+  },
+  {
+   "code": "DISCORD",
+   "reward": "a Discord Egg"
+  },
+  {
+   "code": "VANISH",
+   "reward": "Golden Retriever Egg"
+  },
+  {
+   "code": "adminabuse",
+   "reward": "a 5x Hatch Speed Boost (6 Hours)"
+  }
+ ],
+ "updated": "2026-12-09T03:43:35.273Z",
  "source": "https://robloxden.com/game-codes/jump-for-animals"
 }

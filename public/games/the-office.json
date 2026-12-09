@@ -1,7 +1,32 @@
 {
  "slug": "the-office",
  "name": "The Office",
- "codes": [],
- "updated": "2026-12-06T20:22:30.421Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SORRYFORDELAY",
+   "reward": "7,500 Cups"
+  },
+  {
+   "code": "SECRET",
+   "reward": "500 Cups"
+  },
+  {
+   "code": "TYFOR1MVISITS",
+   "reward": "10,000 Cups"
+  },
+  {
+   "code": "FIVEHUNDO",
+   "reward": "750 Cups"
+  },
+  {
+   "code": "RELEASESET",
+   "reward": "Party Desk , Party Chair , and Party Computer"
+  }
+ ],
+ "updated": "2026-12-09T03:44:31.742Z",
  "source": "https://robloxden.com/game-codes/the-office"
 }

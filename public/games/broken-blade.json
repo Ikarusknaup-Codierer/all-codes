@@ -43,10 +43,6 @@
    "reward": "5 Arkenstone"
   },
   {
-   "code": "BBDC50k",
-   "reward": "5 Arkenstone"
-  },
-  {
    "code": "BB30KLIKES",
    "reward": "2 Space Chests"
   },
@@ -71,14 +67,14 @@
    "reward": "10 Thunder"
   },
   {
-   "code": "BBDC10K",
-   "reward": "5 Holy"
+   "code": "BBDC20K",
+   "reward": "3 Holy"
   },
   {
-   "code": "BB10KCCU",
-   "reward": "300 Sky Keys"
+   "code": "BB20KCCU",
+   "reward": "1,000 Sky Keys"
   }
  ],
- "updated": "2026-12-06T20:21:13.105Z",
+ "updated": "2026-12-09T03:43:08.612Z",
  "source": "https://robloxden.com/game-codes/broken-blade"
 }

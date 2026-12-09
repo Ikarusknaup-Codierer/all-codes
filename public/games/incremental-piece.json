@@ -11,10 +11,6 @@
    "reward": "10 Haki Scrolls , 1,500 Gems and 10 Clan Scrolls"
   },
   {
-   "code": "300LIKES!",
-   "reward": "1.8k Gems , 20 Haki Rolls , and 20 Clan Rolls"
-  },
-  {
    "code": "BugFixingTap",
    "reward": "900k Gems , 10 Haki Rolls , and 10 Clan Rolls"
   },
@@ -53,8 +49,12 @@
   {
    "code": "UPDATE1",
    "reward": "1.8k Gems , 10 Haki Rolls , and 10 Clan Rolls"
+  },
+  {
+   "code": "300LIKES!",
+   "reward": "1.8k Gems , 20 Haki Rolls , and 20 Clan Rolls"
   }
  ],
- "updated": "2026-12-06T20:17:55.602Z",
+ "updated": "2026-12-09T03:39:38.175Z",
  "source": "https://robloxden.com/game-codes/incremental-piece"
 }

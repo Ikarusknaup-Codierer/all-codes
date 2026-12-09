@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "TY14000",
-   "reward": "159K Cash, 2 Guard Tickets and 10 Gems"
-  },
-  {
    "code": "HALLOWEEN",
    "reward": "480 Cash , 20 Gems , and 2x Cash (3 Minutes)"
   },
@@ -27,8 +23,12 @@
    "reward": "1,000 Cash and 1 Guard Ticket"
   },
   {
+   "code": "TY14000",
+   "reward": "159K Cash, 2 Guard Tickets and 10 Gems"
+  },
+  {
    "code": "SCP173",
-   "reward": "960 Cash , 1 Guard Ticket , 15 Gems , and 2x Cash (3 Minutes)"
+   "reward": "960 Cash , 1 Guard Ticket , 10 Gems , and 2x Cash (3 Minutes)"
   },
   {
    "code": "TY7500",
@@ -36,21 +36,17 @@
   },
   {
    "code": "TY4500",
-   "reward": "240 Cash , 1 Airstrike , 1 Guard Ticket , 5 Gems , and a 2x Cash Boost"
+   "reward": "240 Cash , 1 Airstrike , 1 Guard Ticket , 12 Gems , and a 2x Cash Boos"
   },
   {
    "code": "THX400",
    "reward": "a 2x Cash Boost (3 Minutes)"
   },
   {
-   "code": "TY5500",
-   "reward": "1 Airstrike , 1 Guard Ticket , 25 Gems , and x2 Cash (3 mins)"
-  },
-  {
    "code": "VERITY",
    "reward": "1 Airstrike , 1 Guard Ticket , 25 Gems , and x2 Cash (5 mins)"
   }
  ],
- "updated": "2026-12-06T20:12:12.684Z",
+ "updated": "2026-12-09T03:33:36.918Z",
  "source": "https://robloxden.com/game-codes/2-player-raid-tycoon"
 }

@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "MUTATIONS",
-   "reward": "75 Coins , 2 Surge Tickets , 210 XP , and a Greenwood Egg"
-  },
-  {
    "code": "TESTCODE",
    "reward": "15 Coins and 135 EXP"
   },
   {
-   "code": "SPOOKYLOOT",
-   "reward": "30 Coins and 270 EXP"
+   "code": "MUTATIONS",
+   "reward": "75 Coins , 2 Surge Tickets , 210 XP , and a Greenwood Egg"
   },
   {
    "code": "STARFALL",
    "reward": "40 Coins , 50 Season Tokens , 210 XP , and a Greenwood Egg"
   },
   {
+   "code": "SPOOKYLOOT",
+   "reward": "30 Coins and 270 EXP"
+  },
+  {
    "code": "HUNTERSMOON",
    "reward": "30 Coins , 50 Season Tokens , 50 XP , and 1 Greenwood Egg"
   }
  ],
- "updated": "2026-12-06T20:13:51.188Z",
+ "updated": "2026-12-09T03:35:19.256Z",
  "source": "https://robloxden.com/game-codes/1-bow-forge"
 }

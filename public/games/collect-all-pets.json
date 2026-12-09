@@ -7,18 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "PenicilliumRubens",
-   "reward": "a x2 Gold Boost (2 Hours)"
-  },
-  {
-   "code": "Benzylpenicillin",
-   "reward": "a x2 Shiny Boost (2 Hours)"
-  },
-  {
-   "code": "C16H18N2O4S",
-   "reward": "a x2 Metallic Boost (2 Hours)"
-  },
-  {
    "code": "STONEHENGE",
    "reward": "2x Gold Boost (8 Hours)"
   },
@@ -207,6 +195,18 @@
    "reward": "a 1 Hour 2x Gold Boost"
   },
   {
+   "code": "PenicilliumRubens",
+   "reward": "a x2 Gold Boost (2 Hours)"
+  },
+  {
+   "code": "Benzylpenicillin",
+   "reward": "a x2 Shiny Boost (2 Hours)"
+  },
+  {
+   "code": "C16H18N2O4S",
+   "reward": "a x2 Metallic Boost (2 Hours)"
+  },
+  {
    "code": "NightwhispWeavesThroughMoonlitTrees",
    "reward": "2 Hours of Shiny Luck"
   },
@@ -251,6 +251,6 @@
    "reward": "a 2 Hour 2x Gold Boost"
   }
  ],
- "updated": "2026-12-06T20:10:38.192Z",
+ "updated": "2026-12-09T03:31:59.420Z",
  "source": "https://robloxden.com/game-codes/collect-all-pets"
 }

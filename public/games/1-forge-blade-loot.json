@@ -7,6 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "WORLD2",
+   "reward": "a Legendary Egg , 3 Power Potion III , and 60 Minutes of Coin Boost"
+  },
+  {
+   "code": "BANHAMMER",
+   "reward": "3 Power Potion III and 60 Minutes of Power Boost"
+  },
+  {
+   "code": "PARTYUP",
+   "reward": "2 Luck Potion III , 2 Coin Potion I , and 60 Minutes of Coin Boost"
+  },
+  {
+   "code": "DIVINEFORGE",
+   "reward": "1 R21 Rune , 2 Power Potion III , and 3 Luck Potion III"
+  },
+  {
+   "code": "THANKYOU",
+   "reward": "5 Race Reroll and 2 Rare Eggs"
+  },
+  {
    "code": "MERCHANT",
    "reward": "3 Merchant Tickets , 20 Bloodrune Ores , and 2 Monarch Peaches"
   },
@@ -55,6 +75,6 @@
    "reward": "a Legendary Egg , 2x Luck Potion III , and 60 Minutes of Idle Coins"
   }
  ],
- "updated": "2026-12-06T20:13:30.880Z",
+ "updated": "2026-12-09T03:34:58.475Z",
  "source": "https://robloxden.com/game-codes/1-forge-blade-loot"
 }

@@ -1,7 +1,28 @@
 {
  "slug": "towers-of-fortune",
  "name": "Towers of Fortune",
- "codes": [],
- "updated": "2026-12-06T20:21:47.069Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Release",
+   "reward": "500 Coins"
+  },
+  {
+   "code": "MACENERF",
+   "reward": "6 Lucky Spins"
+  },
+  {
+   "code": "Shutdown2",
+   "reward": "rewards"
+  },
+  {
+   "code": "Shutdown1",
+   "reward": "10 Lucky Spins and 5 Spins"
+  }
+ ],
+ "updated": "2026-12-09T03:43:46.558Z",
  "source": "https://robloxden.com/game-codes/towers-of-fortune"
 }

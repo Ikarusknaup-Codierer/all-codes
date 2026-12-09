@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "10000LIKES",
+   "reward": "10 Revives , 10 Wheel Spins , 10 Crates , and 7,500 Coins"
+  },
+  {
    "code": "5000LIKES",
    "reward": "5,000 Coins , 7 Revives , 7 Crates , and 7 Wheel Spins"
   },
@@ -63,6 +67,6 @@
    "reward": "1,000 Coins , 3 Revives , and a Wheel Spin"
   }
  ],
- "updated": "2026-12-06T20:15:06.655Z",
+ "updated": "2026-12-09T03:36:40.019Z",
  "source": "https://robloxden.com/game-codes/cars-overboard"
 }

@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "QUESTS",
-   "reward": "1 Variant Token , 25 Trait Tokens , and 25 Grade Tokens"
-  },
-  {
    "code": "WEATHER",
    "reward": "5 Grade Tokens and a Luck Potion"
   },
@@ -19,18 +15,18 @@
    "reward": "3 Cash Potions , 3 Luck Potions , and 3 Grade Speed Potions"
   },
   {
-   "code": "HALLOWEENEVENT",
-   "reward": "a Halloween Variant Token"
+   "code": "QUESTS",
+   "reward": "1 Variant Token , 25 Trait Tokens , and 25 Grade Tokens"
   },
   {
-   "code": "ADMINABUSE3",
-   "reward": "10x Grade Tokens , 10x Trait Tokens , and 1x Duck Potion"
+   "code": "BALLS",
+   "reward": "1 Monster Ball , 1 Supercharged Ball , and 1 Beach Ball"
   },
   {
-   "code": "ADMINABUSE2",
-   "reward": "the Monster Ball"
+   "code": "POLISHER",
+   "reward": "1 Jackpot Token"
   }
  ],
- "updated": "2026-12-06T20:11:14.903Z",
+ "updated": "2026-12-09T03:32:35.399Z",
  "source": "https://robloxden.com/game-codes/blue-lock-farm"
 }

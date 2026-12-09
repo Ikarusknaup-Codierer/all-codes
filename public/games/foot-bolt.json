@@ -1,7 +1,32 @@
 {
  "slug": "foot-bolt",
  "name": "Foot Bolt",
- "codes": [],
- "updated": "2026-12-06T20:22:42.585Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "YallSoHungry",
+   "reward": "20,000 Cash"
+  },
+  {
+   "code": "LAZYGENIUS",
+   "reward": "5K Cash"
+  },
+  {
+   "code": "GOATMARU",
+   "reward": "500 XP and 3K Cash"
+  },
+  {
+   "code": "THINGBUGGEDAGAIN",
+   "reward": "4,000 Cash"
+  },
+  {
+   "code": "SORRYFORBUGS",
+   "reward": "6,000 Cash"
+  }
+ ],
+ "updated": "2026-12-09T03:44:45.044Z",
  "source": "https://robloxden.com/game-codes/foot-bolt"
 }

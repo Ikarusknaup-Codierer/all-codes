@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "Dragon",
+   "reward": "Sushi Rolls"
+  },
+  {
    "code": "Revamp",
    "reward": "15 Sushi Rolls"
   },
@@ -15,14 +19,14 @@
    "reward": "100 Sushi Rolls"
   },
   {
-   "code": "Bakery",
-   "reward": "Bakery Rewards"
+   "code": "Party",
+   "reward": "10 Sushi Rolls"
   },
   {
-   "code": "Kohau",
-   "reward": "Rewards"
+   "code": "Bakery",
+   "reward": "Bakery Rewards"
   }
  ],
- "updated": "2026-12-06T20:17:49.336Z",
+ "updated": "2026-12-09T03:39:31.785Z",
  "source": "https://robloxden.com/game-codes/kohau-hibachi-restaurant"
 }

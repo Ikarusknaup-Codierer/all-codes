@@ -7,6 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "POCHITA",
+   "reward": "250 F2P Tickets , 1 Damage II Potion , 1 Power II Potion , 1 XP II Pot"
+  },
+  {
+   "code": "DEVILCONTRACTS",
+   "reward": "250 F2P Tickets , 1 Damage II Potion , 1 Power II Potion , 1 XP II Pot"
+  },
+  {
+   "code": "PUBLICSAFETY",
+   "reward": "250 F2P Tickets , 1 Damage II Potion , 1 Power II Potion , 1 XP II Pot"
+  },
+  {
+   "code": "UPDATE24",
+   "reward": "250 F2P Tickets , 1 Damage II Potion , 1 Power II Potion , 1 XP II Pot"
+  },
+  {
    "code": "MAPBONUS",
    "reward": "250 F2P Tickets , 1 Damage II Potion , 1 Power II Potion , 1 XP II Pot"
   },
@@ -731,10 +747,10 @@
    "reward": "250 F2P Tickets and 12 Potions"
   },
   {
-   "code": "BACKTOASTRAL",
-   "reward": "Tickets , Potions , or Boosts"
+   "code": "5KLIKES",
+   "reward": "150 F2P Tickets , 1 XP Potion , 1 Power Potion , 1 Damage Potion , 1 Y"
   }
  ],
- "updated": "2026-12-06T20:10:48.107Z",
+ "updated": "2026-12-09T03:32:10.336Z",
  "source": "https://robloxden.com/game-codes/anime-astral-simulator"
 }

@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "UPDATE2",
+   "reward": "15 Rerolls"
+  },
+  {
+   "code": "BONUS",
+   "reward": "1,000 Yen and 10 Rerolls"
+  },
+  {
    "code": "DISCORD",
    "reward": "20 Rerolls"
   },
@@ -15,6 +23,6 @@
    "reward": "30 Rerolls"
   }
  ],
- "updated": "2026-12-06T20:16:36.805Z",
+ "updated": "2026-12-09T03:38:14.923Z",
  "source": "https://robloxden.com/game-codes/gakusen"
 }

@@ -1,7 +1,184 @@
 {
  "slug": "launch-a-wheel",
  "name": "Launch a Wheel",
- "codes": [],
- "updated": "2026-12-06T20:22:33.210Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "royalgem",
+   "reward": "1 Royal Potion"
+  },
+  {
+   "code": "partybrew",
+   "reward": "5 Cocktail Potions"
+  },
+  {
+   "code": "voidtime",
+   "reward": "2 Void Eggs and 5 Timeless Eggs"
+  },
+  {
+   "code": "timecache",
+   "reward": "10 Timeless Eggs"
+  },
+  {
+   "code": "timekeep",
+   "reward": "5 Timeless Eggs"
+  },
+  {
+   "code": "voidstack",
+   "reward": "2 Void Eggs"
+  },
+  {
+   "code": "juicecraft",
+   "reward": "3 Cocktail Potions"
+  },
+  {
+   "code": "cashbunch",
+   "reward": "5 Cash Potions and 10 Bananas"
+  },
+  {
+   "code": "applemight",
+   "reward": "5 Power Potions and 10 Apples"
+  },
+  {
+   "code": "cropluck",
+   "reward": "5 Luck Potions and 10 Carrots"
+  },
+  {
+   "code": "juiceblend",
+   "reward": "3 Cocktail Potions"
+  },
+  {
+   "code": "cashpeel",
+   "reward": "5 Cash Potions and 10 Bananas"
+  },
+  {
+   "code": "strongfruit",
+   "reward": "5 Power Potions and 10 Apples"
+  },
+  {
+   "code": "carrotluck",
+   "reward": "5 Luck Potions and 10 Carrots"
+  },
+  {
+   "code": "voidyy",
+   "reward": "2 Void Eggs"
+  },
+  {
+   "code": "banana",
+   "reward": "5 Bananas"
+  },
+  {
+   "code": "update1",
+   "reward": "3 Cash Potions"
+  },
+  {
+   "code": "void",
+   "reward": "1 Void Egg"
+  },
+  {
+   "code": "time",
+   "reward": "3 Timesless Eggs"
+  },
+  {
+   "code": "cash",
+   "reward": "3 Cash Potions"
+  },
+  {
+   "code": "power",
+   "reward": "3 Power Potions"
+  },
+  {
+   "code": "lucky",
+   "reward": "2 Luck Potions"
+  },
+  {
+   "code": "release",
+   "reward": "2 Power Potions"
+  },
+  {
+   "code": "money",
+   "reward": "25K Cash"
+  },
+  {
+   "code": "update3",
+   "reward": "1 Cocktail"
+  },
+  {
+   "code": "royalcup",
+   "reward": "1 Royal Potion"
+  },
+  {
+   "code": "happycup",
+   "reward": "5 Cocktail Potions"
+  },
+  {
+   "code": "spacegift",
+   "reward": "2 Void Eggs and 5 Timeless Eggs"
+  },
+  {
+   "code": "ancientgift",
+   "reward": "10 Timeless Eggs"
+  },
+  {
+   "code": "clockgift",
+   "reward": "5 Timeless Eggs"
+  },
+  {
+   "code": "voidpair",
+   "reward": "2 Void Eggs"
+  },
+  {
+   "code": "voidcrate",
+   "reward": "1 Void Egg"
+  },
+  {
+   "code": "timebag",
+   "reward": "10 Timeless Eggs"
+  },
+  {
+   "code": "riftchest",
+   "reward": "2 Void Eggs and 5 Timeless Eggs"
+  },
+  {
+   "code": "juicecup",
+   "reward": "5 Cocktail Potions"
+  },
+  {
+   "code": "royaljar",
+   "reward": "a Royal Potion"
+  },
+  {
+   "code": "bananagold",
+   "reward": "5 Cash Potions and 10 Banana Fruits"
+  },
+  {
+   "code": "mixcup",
+   "reward": "3 Cocktail Potions"
+  },
+  {
+   "code": "deepbox",
+   "reward": "a Void Egg"
+  },
+  {
+   "code": "deepduo",
+   "reward": "2 Void Eggs"
+  },
+  {
+   "code": "oldchest",
+   "reward": "5 Timeless Eggs"
+  },
+  {
+   "code": "luckfield",
+   "reward": "5 Luck Potions and 10 Carrot Fruits"
+  },
+  {
+   "code": "appleforce",
+   "reward": "5 Power Potions and 10 Apple Fruits"
+  }
+ ],
+ "updated": "2026-12-09T03:44:34.839Z",
  "source": "https://robloxden.com/game-codes/launch-a-wheel"
 }

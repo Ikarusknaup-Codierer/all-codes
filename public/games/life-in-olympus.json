@@ -7,24 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "Update8",
-   "reward": "30 Drachma and 100 Reroll Tokens"
-  },
-  {
    "code": "8000LIKES",
    "reward": "50 Drachma and 100 Reroll Tokens"
   },
   {
-   "code": "7000LIKES",
-   "reward": "35 Drachma and 60 Reroll Tokens"
-  },
-  {
-   "code": "UPDATE7",
-   "reward": "35 Drachmas and 100 Reroll Tokens"
-  },
-  {
    "code": "RELEASE",
    "reward": "20 Drachma and 15 Reroll Tokens"
+  },
+  {
+   "code": "THANKSGIVING2026",
+   "reward": "45 Drachma and 50 Reroll Tokens"
   },
   {
    "code": "4500LIKES",
@@ -39,12 +31,28 @@
    "reward": "Free Rewards"
   },
   {
+   "code": "UPDATE9",
+   "reward": "35 Drachma and 100 Reroll Tokens"
+  },
+  {
+   "code": "Update8",
+   "reward": "30 Drachma and 100 Reroll Tokens"
+  },
+  {
    "code": "BUGFIX5",
-   "reward": "70 Reroll Tokens"
+   "reward": "100 Reroll Tokens"
   },
   {
    "code": "BUGFIX2",
    "reward": "40 Drachma and 40 Reroll Tokens"
+  },
+  {
+   "code": "7000LIKES",
+   "reward": "35 Drachma and 60 Reroll Tokens"
+  },
+  {
+   "code": "UPDATE7",
+   "reward": "35 Drachmas and 100 Reroll Tokens"
   },
   {
    "code": "UPDATE6",
@@ -52,9 +60,9 @@
   },
   {
    "code": "6000LIKES",
-   "reward": "60 Reroll Tokens"
+   "reward": "80 Reroll Tokens"
   }
  ],
- "updated": "2026-12-06T20:11:11.318Z",
+ "updated": "2026-12-09T03:32:34.280Z",
  "source": "https://robloxden.com/game-codes/life-in-olympus"
 }

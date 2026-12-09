@@ -7,20 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "Waffle1234",
-   "reward": "Waffle Maker . You need to have a Gamepass to use this code"
-  },
-  {
    "code": "59",
    "reward": "army hat"
   },
   {
    "code": "MP",
    "reward": "Alt Defenders = Mid Plate"
-  },
-  {
-   "code": "876",
-   "reward": "Blue Hood"
   },
   {
    "code": "NYAW",
@@ -33,10 +25,6 @@
   {
    "code": "RIP",
    "reward": "Tiger Hat"
-  },
-  {
-   "code": "HDN",
-   "reward": "Dragon Hat"
   },
   {
    "code": "SWD",
@@ -155,8 +143,20 @@
    "reward": "Hot Pink Pixel Crown"
   },
   {
+   "code": "Waffle1234",
+   "reward": "Waffle Maker . You need to have a Gamepass to use this code"
+  },
+  {
+   "code": "876",
+   "reward": "Blue Hood"
+  },
+  {
    "code": "R3DD",
    "reward": "Red Scythe"
+  },
+  {
+   "code": "HDN",
+   "reward": "Dragon Hat"
   },
   {
    "code": "rainglowb",
@@ -179,6 +179,6 @@
    "reward": "the Green Sword"
   }
  ],
- "updated": "2026-12-06T20:18:55.484Z",
+ "updated": "2026-12-09T03:40:40.698Z",
  "source": "https://robloxden.com/game-codes/ugc-limited-codes"
 }

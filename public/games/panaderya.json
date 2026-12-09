@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "UPDATE2",
+   "reward": "4,000 Pesos , 2 Double Earning Potions , and 1 Ultra Luck Potion"
+  },
+  {
+   "code": "10KFAVORITES",
+   "reward": "5,000 Pesos , 2 Double Earning Potions , and 1 Ultra Luck Potion"
+  },
+  {
+   "code": "PANADERYA",
+   "reward": "1,234 Pesos and 2x Double Earning Potion"
+  },
+  {
    "code": "HALLOWEEN",
    "reward": "4,000 Pesos , 2 Double Earning Potions , and 1 Ultra Luck Potion"
   },
@@ -24,19 +36,7 @@
   },
   {
    "code": "500KVISITS",
-   "reward": "2,500 Pesos , 2 Double Earning Potions , and 2 Ultra Luck Potions"
-  },
-  {
-   "code": "UPDATE2",
-   "reward": "4,000 Pesos , 2 Double Earning Potions , and 1 Ultra Luck Potion"
-  },
-  {
-   "code": "10KFAVORITES",
-   "reward": "5,000 Pesos , 2 Double Earning Potions , and 1 Ultra Luck Potion"
-  },
-  {
-   "code": "PANADERYA",
-   "reward": "3,000 Pesos and 2x Double Earning Potion"
+   "reward": "3,000 Pesos , 2 Double Earning Potions , and 2 Ultra Luck Potions"
   },
   {
    "code": "WELCOME",
@@ -59,6 +59,6 @@
    "reward": "2,345 Pesos , 2x Double Earning , and 1x Ultra Luck"
   }
  ],
- "updated": "2026-12-06T20:14:40.735Z",
+ "updated": "2026-12-09T03:36:13.194Z",
  "source": "https://robloxden.com/game-codes/panaderya"
 }

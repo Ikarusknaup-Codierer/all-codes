@@ -7,6 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "REDMOON",
+   "reward": "3,000 Cash and 2x KO (10 minutes)"
+  },
+  {
+   "code": "MADARA",
+   "reward": "50 Boss Tokens"
+  },
+  {
+   "code": "Dio",
+   "reward": "2x Damage (5 minutes)"
+  },
+  {
+   "code": "DioCash",
+   "reward": "4,000 Cash"
+  },
+  {
    "code": "ROGER",
    "reward": "2x KO (5 minutes)"
   },
@@ -15,6 +31,6 @@
    "reward": "150 Souls"
   }
  ],
- "updated": "2026-12-06T20:15:10.383Z",
+ "updated": "2026-12-09T03:36:43.786Z",
  "source": "https://robloxden.com/game-codes/anime-ragdoll"
 }

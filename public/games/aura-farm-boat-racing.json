@@ -1,7 +1,32 @@
 {
  "slug": "aura-farm-boat-racing",
  "name": "Aura Farm Boat Racing",
- "codes": [],
- "updated": "2026-12-06T20:22:17.622Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Group",
+   "reward": "100 Coins"
+  },
+  {
+   "code": "Update1",
+   "reward": "50 Coins"
+  },
+  {
+   "code": "update2",
+   "reward": "1 Spin"
+  },
+  {
+   "code": "UPD1",
+   "reward": "1 Spin"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "30k Cash"
+  }
+ ],
+ "updated": "2026-12-09T03:44:18.873Z",
  "source": "https://robloxden.com/game-codes/aura-farm-boat-racing"
 }

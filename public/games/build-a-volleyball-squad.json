@@ -7,8 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "AOBAJOHSAI",
-   "reward": "8 Rerolls, 7 Refreshes and 6 Lucky Spins"
+   "code": "WHITEEAGLES",
+   "reward": "8 Rank Spins , 8 Rerolls , 7 Refreshes , 1 Lucky Spin , 200 Story Feat"
+  },
+  {
+   "code": "GUESSMONSTER",
+   "reward": "6 Rank Spins , 7 Rerolls , 6 Refreshes , 1 Lucky Spin , and 150 Story "
   },
   {
    "code": "THEZONE",
@@ -47,6 +51,6 @@
    "reward": "10x Rerolls and 3x Lucky Spins"
   }
  ],
- "updated": "2026-12-06T20:16:17.372Z",
+ "updated": "2026-12-09T03:37:54.936Z",
  "source": "https://robloxden.com/game-codes/build-a-volleyball-squad"
 }

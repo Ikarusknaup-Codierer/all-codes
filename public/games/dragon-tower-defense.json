@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "MEDDY",
-   "reward": "1 Egg"
-  },
-  {
    "code": "secret",
    "reward": "3 Eggs"
   },
@@ -23,10 +19,14 @@
    "reward": "400 Coins , a 2x Luck Potion , and a 2x Coins Potion"
   },
   {
+   "code": "MEDDY",
+   "reward": "1 Egg"
+  },
+  {
    "code": "candy",
    "reward": "300 Coins , 1 Coins Potion , and 1 Luck Potion"
   }
  ],
- "updated": "2026-12-06T20:17:09.571Z",
+ "updated": "2026-12-09T03:38:49.036Z",
  "source": "https://robloxden.com/game-codes/dragon-tower-defense"
 }

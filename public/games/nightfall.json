@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "RABBITS",
+   "reward": "10 Cash"
+  },
+  {
+   "code": "SQUIRRELS",
+   "reward": "15 Cash"
+  },
+  {
+   "code": "CROWS",
+   "reward": "1 Revive"
+  },
+  {
    "code": "LOLDELAY",
    "reward": "350 Candies"
   },
@@ -27,6 +39,6 @@
    "reward": "150 candies"
   }
  ],
- "updated": "2026-12-06T20:22:50.794Z",
+ "updated": "2026-12-09T03:44:54.167Z",
  "source": "https://robloxden.com/game-codes/nightfall"
 }

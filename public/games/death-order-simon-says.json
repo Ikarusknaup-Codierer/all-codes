@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "WARDEN",
-   "reward": "5,000 Cash"
-  },
-  {
    "code": "HEART",
    "reward": "5,000 Cash"
   },
@@ -36,7 +32,7 @@
   },
   {
    "code": "MIRSANDLIFE",
-   "reward": "1,000 Cash"
+   "reward": "1,500 Cash"
   },
   {
    "code": "HOME",
@@ -44,7 +40,7 @@
   },
   {
    "code": "LIFE",
-   "reward": "1,500 Cash"
+   "reward": "1,000 Cash"
   },
   {
    "code": "YASO",
@@ -77,8 +73,12 @@
   {
    "code": "RELEASE",
    "reward": "1,000 Cash"
+  },
+  {
+   "code": "WARDEN",
+   "reward": "5,000 Cash"
   }
  ],
- "updated": "2026-12-06T20:18:18.376Z",
+ "updated": "2026-12-09T03:40:01.637Z",
  "source": "https://robloxden.com/game-codes/death-order-simon-says"
 }

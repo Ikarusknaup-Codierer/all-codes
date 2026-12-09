@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "Zhao",
+   "reward": "50 Eternal Potion II , 5 Shard of Terror , and 5 Soul's Fate"
+  },
+  {
    "code": "Meimei",
    "reward": "50 Eternal Potion II and 5 Shard of Terror and 5 Soul's Fate and 1 Mei"
   },
@@ -29,10 +33,6 @@
   {
    "code": "hollow",
    "reward": "100 Eternal II , 10 Soft Cream , and 20 Soul's Fate"
-  },
-  {
-   "code": "durr",
-   "reward": "50 Eternal Potion Ⅱ , 10 Soft Cream , 5 Soul's Fate , and 1 Durr"
   },
   {
    "code": "iriwara",
@@ -233,8 +233,12 @@
   {
    "code": "Bullseye",
    "reward": "50 Eternal Potion II , 10 Soft Cream , and 5 Soul's Fate"
+  },
+  {
+   "code": "durr",
+   "reward": "50 Eternal Potion Ⅱ , 10 Soft Cream , 5 Soul's Fate , and 1 Durr"
   }
  ],
- "updated": "2026-12-06T20:18:00.276Z",
+ "updated": "2026-12-09T03:39:42.402Z",
  "source": "https://robloxden.com/game-codes/hots-rng"
 }

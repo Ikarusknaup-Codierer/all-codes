@@ -1,7 +1,32 @@
 {
  "slug": "supernatural-realm",
  "name": "Supernatural Realm",
- "codes": [],
- "updated": "2026-12-06T20:21:50.821Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "MOONRISE",
+   "reward": "100 Moon Shards"
+  },
+  {
+   "code": "ASHFALL",
+   "reward": "25 Moon Shards"
+  },
+  {
+   "code": "WICKED",
+   "reward": "700 Moon Shards"
+  },
+  {
+   "code": "4KLIKES",
+   "reward": "600 Moon Shards"
+  },
+  {
+   "code": "5KMEMBERS",
+   "reward": "rewards"
+  }
+ ],
+ "updated": "2026-12-09T03:43:50.259Z",
  "source": "https://robloxden.com/game-codes/supernatural-realm"
 }

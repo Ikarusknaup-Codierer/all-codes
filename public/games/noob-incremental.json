@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "HAPPYSHUTDOWN",
+   "reward": "100 Nectar , 100 Roast Shards , 100 Ancient Fragments , 50 Rune Speed "
+  },
+  {
+   "code": "HAPPYTHANKSGIVING",
+   "reward": "250 Card Tokens , 2,000 Chi , 200 Ancient Fragments , 100,000 Enchant "
+  },
+  {
    "code": "SHUTDOWNCODEYES",
    "reward": "100 Nectar , 500 Chi , 50 Rune Speed Potions , 50 Rune Luck Potions , "
   },
@@ -99,14 +107,14 @@
    "reward": "10% Rune Luck (Active) . You must paste it in the Special Code box to "
   },
   {
-   "code": "11KCCU!!",
-   "reward": "100 Enchant Tokens and 20 Tickets"
+   "code": "REFUNDPRISM",
+   "reward": "one day worth of Prism"
   },
   {
-   "code": "12KCCU!!",
-   "reward": "100 Enchant tokens , 8 2x Rune Luck Potions , 8 2x Rune Speed Potions "
+   "code": "11KCCU!!",
+   "reward": "100 Enchant Tokens and 20 Tickets"
   }
  ],
- "updated": "2026-12-06T20:14:56.052Z",
+ "updated": "2026-12-09T03:36:28.826Z",
  "source": "https://robloxden.com/game-codes/noob-incremental"
 }

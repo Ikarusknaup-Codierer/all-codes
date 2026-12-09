@@ -15,6 +15,10 @@
    "reward": "3,000 Gems and 12 Skill Crystals"
   },
   {
+   "code": "BUFFED",
+   "reward": "2,500 Gems and 6 Skill Crystals"
+  },
+  {
    "code": "NAVAL",
    "reward": "2,500 Gems and 10 Skill Crystals"
   },
@@ -23,24 +27,12 @@
    "reward": "2,500 Gems and 10 Skill Crystals"
   },
   {
-   "code": "BUFFED",
-   "reward": "2,500 Gems and 6 Skill Crystals"
-  },
-  {
    "code": "HALLOWEEN",
    "reward": "2,500 Gems and 50 Souls"
   },
   {
    "code": "ROME",
    "reward": "3,000 Gems"
-  },
-  {
-   "code": "SATURDAY",
-   "reward": "1,000 Gems"
-  },
-  {
-   "code": "SKILLTREE",
-   "reward": "5x Skill Crystals"
   },
   {
    "code": "UPDATE3",
@@ -55,10 +47,14 @@
    "reward": "700 Gems and 2x Skill Crystals"
   },
   {
+   "code": "SATURDAY",
+   "reward": "1,000 Gems"
+  },
+  {
    "code": "OCTOBER3",
    "reward": "1,000 Gems"
   }
  ],
- "updated": "2026-12-06T20:18:28.609Z",
+ "updated": "2026-12-09T03:40:11.764Z",
  "source": "https://robloxden.com/game-codes/command-an-army"
 }

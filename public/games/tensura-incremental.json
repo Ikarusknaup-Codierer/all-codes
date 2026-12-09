@@ -11,10 +11,6 @@
    "reward": "15 Race Rolls , 5 Subordinate Rolls , 10 Skill Rolls , 5 Trait Rolls ,"
   },
   {
-   "code": "RIMURUBOSS",
-   "reward": "10 Race Rolls , 10 Subordinate Rolls , 10 Skill Rolls , 10 Trait Rolls"
-  },
-  {
    "code": "2MVISITS",
    "reward": "10 Race Rolls , 10 Subordinate Rolls , 10 Skill Rolls , 10 Trait Rolls"
   },
@@ -23,10 +19,14 @@
    "reward": "rewards"
   },
   {
-   "code": "1MVISITS",
-   "reward": "3 Race Rerolls , 3 Skill Rolls , and 3 Spirit Rolls"
+   "code": "SORRYFORDATALOSS!",
+   "reward": "rewards"
+  },
+  {
+   "code": "150KVISITS",
+   "reward": "Race Rerolls , Skill Rolls , and Spirit Rolls"
   }
  ],
- "updated": "2026-12-06T20:17:44.691Z",
+ "updated": "2026-12-09T03:39:26.756Z",
  "source": "https://robloxden.com/game-codes/tensura-incremental"
 }

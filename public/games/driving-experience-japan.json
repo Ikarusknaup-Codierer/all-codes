@@ -31,20 +31,8 @@
    "reward": "2007 Premio 2.5"
   },
   {
-   "code": "DEJPOKT2026",
-   "reward": "a 2014 Tokoma Pixis Truck"
-  },
-  {
-   "code": "HAPPY40KMEMBERS",
-   "reward": "4,000,000 Yen"
-  },
-  {
    "code": "HBDACCOUNT2026",
    "reward": "6,000,000 Yen"
-  },
-  {
-   "code": "DEJPDEC2025",
-   "reward": "Free Rewards"
   },
   {
    "code": "DEJPNOV2025",
@@ -121,6 +109,14 @@
   {
    "code": "RALLYSTART",
    "reward": "Free Rewards"
+  },
+  {
+   "code": "DEJPOKT2026",
+   "reward": "a 2014 Tokoma Pixis Truck"
+  },
+  {
+   "code": "HAPPY40KMEMBERS",
+   "reward": "4,000,000 Yen"
   },
   {
    "code": "ROADTO40KMEMBERS",
@@ -213,8 +209,12 @@
   {
    "code": "ARIGATOU2025",
    "reward": "Free Rewards"
+  },
+  {
+   "code": "DEJPDEC2025",
+   "reward": "Free Rewards"
   }
  ],
- "updated": "2026-12-06T20:15:45.619Z",
+ "updated": "2026-12-09T03:37:21.060Z",
  "source": "https://robloxden.com/game-codes/driving-experience-japan"
 }

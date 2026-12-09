@@ -1,7 +1,28 @@
 {
  "slug": "time-bomb",
  "name": "Time Bomb",
- "codes": [],
- "updated": "2026-12-06T20:21:52.746Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "feelinglucky",
+   "reward": "1 Lucky Block"
+  },
+  {
+   "code": "PLAYUNDEADSTRIKE12",
+   "reward": "400 Points"
+  },
+  {
+   "code": "HIGHSCHOOLSUCKS",
+   "reward": "450 Points"
+  },
+  {
+   "code": "SORRYFORTHEBUGS",
+   "reward": "450 Points"
+  }
+ ],
+ "updated": "2026-12-09T03:43:52.067Z",
  "source": "https://robloxden.com/game-codes/time-bomb"
 }

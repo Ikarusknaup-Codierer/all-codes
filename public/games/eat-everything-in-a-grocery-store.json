@@ -23,10 +23,6 @@
    "reward": "5M Cash"
   },
   {
-   "code": "MUNCHMANIA",
-   "reward": "2.5M Cash"
-  },
-  {
    "code": "Hungry",
    "reward": "200,000 Cash"
   },
@@ -37,8 +33,12 @@
   {
    "code": "MUNCHFAM",
    "reward": "100,000 Cash"
+  },
+  {
+   "code": "MUNCHMANIA",
+   "reward": "2.5M Cash"
   }
  ],
- "updated": "2026-12-06T20:13:32.839Z",
+ "updated": "2026-12-09T03:35:00.473Z",
  "source": "https://robloxden.com/game-codes/eat-everything-in-a-grocery-store"
 }

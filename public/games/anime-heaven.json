@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "UPDATE1",
+   "reward": "50 Tickets and 1 of Each Potion"
+  },
+  {
+   "code": "SORRYFORSHUTDOWN4",
+   "reward": "25 Tickets and 1 of Each Potion"
+  },
+  {
    "code": "sorryforshutdown3",
    "reward": "25 Tickets and Various Potions"
   },
@@ -79,6 +87,6 @@
    "reward": "50 Tickets and a Tier II Potion of each stat"
   }
  ],
- "updated": "2026-12-06T20:16:46.433Z",
+ "updated": "2026-12-09T03:38:25.077Z",
  "source": "https://robloxden.com/game-codes/anime-heaven"
 }

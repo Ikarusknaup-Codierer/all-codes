@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "Delay",
+   "reward": "a Crossbow Evolution Quest"
+  },
+  {
    "code": "PVPMEDALS",
    "reward": "200 Medals"
   },
@@ -47,6 +51,10 @@
    "reward": "30 Gems"
   },
   {
+   "code": "THANKSGIVING",
+   "reward": "750 Drumsticks"
+  },
+  {
    "code": "EVOLUTION",
    "reward": "a Random Evolution Quest"
   },
@@ -55,6 +63,6 @@
    "reward": "100x Pumpkins and 2,500 Coins"
   }
  ],
- "updated": "2026-12-06T20:15:33.133Z",
+ "updated": "2026-12-09T03:37:07.836Z",
  "source": "https://robloxden.com/game-codes/survive-the-night"
 }

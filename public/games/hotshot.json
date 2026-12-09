@@ -1,7 +1,16 @@
 {
  "slug": "hotshot",
  "name": "Hotshot",
- "codes": [],
- "updated": "2026-12-06T20:22:11.135Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "5K Cash and 1 Premium Chest"
+  }
+ ],
+ "updated": "2026-12-09T03:44:11.722Z",
  "source": "https://robloxden.com/game-codes/hotshot"
 }

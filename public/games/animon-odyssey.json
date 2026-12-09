@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "GRANDTIDE",
+   "reward": "15,000 Coins , 1 Mythic Seal and 30 Minutes Star Luck"
+  },
+  {
+   "code": "SORRYFORSHUTDOWN",
+   "reward": "15,000 Coins , 1 Mythic Seal and 45 Minutes Star Luck . This code requ"
+  },
+  {
    "code": "DEEPSEA",
    "reward": "Star Luck (30 Minutes) and Star Flare (15 Minutes)"
   },
@@ -27,6 +35,6 @@
    "reward": "Star Luck (30 Minutes) and 15K Koins"
   }
  ],
- "updated": "2026-12-06T20:16:21.556Z",
+ "updated": "2026-12-09T03:37:59.290Z",
  "source": "https://robloxden.com/game-codes/animon-odyssey"
 }

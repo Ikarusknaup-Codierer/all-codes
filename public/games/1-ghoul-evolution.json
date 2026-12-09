@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "WORLD4",
+   "reward": "2x Wins (15 minutes) and 5 Ability Tokens"
+  },
+  {
+   "code": "WORLD5",
+   "reward": "2x Wins (15 minutes) and 5 Ability Tokens"
+  },
+  {
+   "code": "WORLD6",
+   "reward": "2x Wins (15 minutes) and 8 Ability Tokens"
+  },
+  {
    "code": "GHOUL",
    "reward": "a x3 Power Boost (15 Minutes) and a Rebirth Skip"
   },
@@ -27,6 +39,6 @@
    "reward": "a 10 Ability Tokens and 3 Trait Crystals"
   }
  ],
- "updated": "2026-12-06T20:15:09.066Z",
+ "updated": "2026-12-09T03:36:42.439Z",
  "source": "https://robloxden.com/game-codes/1-ghoul-evolution"
 }

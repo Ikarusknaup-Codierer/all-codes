@@ -1,7 +1,32 @@
 {
  "slug": "alliance-tower-defense",
  "name": "Alliance Tower Defense",
- "codes": [],
- "updated": "2026-12-06T20:22:21.692Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Halloween",
+   "reward": "200 Coins"
+  },
+  {
+   "code": "SECRET",
+   "reward": "250 Coins"
+  },
+  {
+   "code": "10M",
+   "reward": "300 Coins"
+  },
+  {
+   "code": "20m",
+   "reward": "400 Coins"
+  },
+  {
+   "code": "Insane",
+   "reward": "Free Rewards"
+  }
+ ],
+ "updated": "2026-12-09T03:44:23.395Z",
  "source": "https://robloxden.com/game-codes/alliance-tower-defense"
 }

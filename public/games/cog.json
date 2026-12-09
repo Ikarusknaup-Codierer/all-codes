@@ -1,7 +1,28 @@
 {
  "slug": "cog",
  "name": "Cog",
- "codes": [],
- "updated": "2026-12-06T20:21:53.891Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "MECHANIC",
+   "reward": "Miles"
+  },
+  {
+   "code": "60KFAVORITES",
+   "reward": "125 Miles"
+  },
+  {
+   "code": "40KFAVORITES",
+   "reward": "125 Miles"
+  },
+  {
+   "code": "SIX7",
+   "reward": "67 Miles"
+  }
+ ],
+ "updated": "2026-12-09T03:43:53.494Z",
  "source": "https://robloxden.com/game-codes/cog"
 }

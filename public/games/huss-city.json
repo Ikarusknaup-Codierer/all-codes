@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "EVILCOP",
+   "reward": "20 Heist Bags"
+  },
+  {
+   "code": "HEIST",
+   "reward": "3,000 Cash , 1,250 XP , 25 Rolls , 5 Crates , and 15 Heist Bags"
+  },
+  {
    "code": "HUSSFAM",
    "reward": "750 Credits , 5 Rolls , and 1 Crate"
   },
@@ -23,6 +31,6 @@
    "reward": "1,500 Credits , 750 XP , 9 Rolls , and 3 Crates"
   }
  ],
- "updated": "2026-12-06T20:15:04.841Z",
+ "updated": "2026-12-09T03:36:38.093Z",
  "source": "https://robloxden.com/game-codes/huss-city"
 }

@@ -7,10 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "SORRY1",
-   "reward": "25 Qi Rerolls and 25 Color Rerolls"
+   "code": "HELLSPIRITS",
+   "reward": "1 Qi Condesending Pill"
+  },
+  {
+   "code": "LUCKYDROPS",
+   "reward": "10 Qi Rerolls , 10 Race Rerolls , and a Win-Yang Harmony Pill"
+  },
+  {
+   "code": "DEMONFLUTE",
+   "reward": "15 Qi Rerolls and 15 Race Rerolls"
+  },
+  {
+   "code": "SORRYFORGAMEPASSBUG",
+   "reward": "30 Qi Rerolls , 30 Color Rerolls , and 12 Race Rerolls"
+  },
+  {
+   "code": "RANKEDCODE",
+   "reward": "20 Qi Rerolls, 20 Colour Rerolls and 20 Race Rerolls"
   }
  ],
- "updated": "2026-12-06T20:16:22.769Z",
+ "updated": "2026-12-09T03:38:00.374Z",
  "source": "https://robloxden.com/game-codes/origin"
 }

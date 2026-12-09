@@ -1,7 +1,40 @@
 {
  "slug": "spin-a-anime",
  "name": "Spin a Anime",
- "codes": [],
- "updated": "2026-12-06T20:21:16.654Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "COMMUNITY3000",
+   "reward": "15,000 Gems"
+  },
+  {
+   "code": "COMMUNITY1500",
+   "reward": "15,000 Gems"
+  },
+  {
+   "code": "UPDATE7",
+   "reward": "1 Lucky Block"
+  },
+  {
+   "code": "COMMUNITY500",
+   "reward": "1 Basic Lucky Block"
+  },
+  {
+   "code": "UPDATE6",
+   "reward": "1 Basic Lucky Block and 9,000 Gems"
+  },
+  {
+   "code": "ADOLLA",
+   "reward": "1 Base Lucky Block and 6,000 Gems"
+  },
+  {
+   "code": "SHINRA",
+   "reward": "Free rewards"
+  }
+ ],
+ "updated": "2026-12-09T03:43:12.691Z",
  "source": "https://robloxden.com/game-codes/spin-a-anime"
 }

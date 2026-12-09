@@ -1,7 +1,44 @@
 {
  "slug": "brainrot-training",
  "name": "Brainrot Training",
- "codes": [],
- "updated": "2026-12-06T20:22:11.654Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "release",
+   "reward": "100 Wins and Common Short Swords"
+  },
+  {
+   "code": "UPDATE1",
+   "reward": "200 Gems"
+  },
+  {
+   "code": "POTIONS",
+   "reward": "Potions"
+  },
+  {
+   "code": "POTIONS2",
+   "reward": "Potions"
+  },
+  {
+   "code": "SPINX5",
+   "reward": "200 Gems"
+  },
+  {
+   "code": "UPDATE",
+   "reward": "1 Egg"
+  },
+  {
+   "code": "sorrytwo",
+   "reward": ""
+  },
+  {
+   "code": "newbeginning",
+   "reward": ""
+  }
+ ],
+ "updated": "2026-12-09T03:44:12.417Z",
  "source": "https://robloxden.com/game-codes/brainrot-training"
 }

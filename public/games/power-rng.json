@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "1MVISITS",
+   "reward": "2,000 Diamonds"
+  },
+  {
+   "code": "FISHINGTIME",
+   "reward": "2 Pirate Potions"
+  },
+  {
    "code": "500KVISITS",
    "reward": "3 Rare Rolls"
   },
@@ -15,6 +23,6 @@
    "reward": "5K Cash"
   }
  ],
- "updated": "2026-12-06T20:17:11.383Z",
+ "updated": "2026-12-09T03:38:50.976Z",
  "source": "https://robloxden.com/game-codes/power-rng"
 }

@@ -1,7 +1,28 @@
 {
  "slug": "fruit-fight",
  "name": "Fruit Fight",
- "codes": [],
- "updated": "2026-12-06T20:22:46.578Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "REWORKEDMAGNET",
+   "reward": "3 Wheelspins"
+  },
+  {
+   "code": "DAILYREWARDS",
+   "reward": "2 Wheelspins"
+  },
+  {
+   "code": "TRASHCAN",
+   "reward": "1 Wheelspin"
+  },
+  {
+   "code": "REWORKEDLIGHT",
+   "reward": "10 KOs"
+  }
+ ],
+ "updated": "2026-12-09T03:44:49.722Z",
  "source": "https://robloxden.com/game-codes/fruit-fight"
 }

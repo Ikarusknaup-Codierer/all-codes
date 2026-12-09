@@ -24,7 +24,7 @@
   },
   {
    "code": "QUESTSNEW",
-   "reward": "50 Gems , 5 Refined Dice , a Radiant Dice , 5 Astral Dice , and 25 Gol"
+   "reward": "80 Gems , 5 Refined Dice , a Radiant Dice , 5 Astral Dice , and 25 Gol"
   },
   {
    "code": "MEOW",
@@ -115,6 +115,10 @@
    "reward": "100 Cash and 10 Basic Dice"
   },
   {
+   "code": "TURKEYDINNER",
+   "reward": "500 Gems and a Turkey Dice"
+  },
+  {
    "code": "BLOODOK",
    "reward": "rewards"
   },
@@ -123,6 +127,6 @@
    "reward": "3 Pumpkin Dice"
   }
  ],
- "updated": "2026-12-06T20:17:52.784Z",
+ "updated": "2026-12-09T03:39:35.294Z",
  "source": "https://robloxden.com/game-codes/spin-a-kitty"
 }

@@ -1,7 +1,16 @@
 {
  "slug": "havok",
  "name": "Havok",
- "codes": [],
- "updated": "2026-12-06T20:22:45.380Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "UKMNXGMS",
+   "reward": "2k Coins and 100 Diamonds"
+  }
+ ],
+ "updated": "2026-12-09T03:44:48.308Z",
  "source": "https://robloxden.com/game-codes/havok"
 }

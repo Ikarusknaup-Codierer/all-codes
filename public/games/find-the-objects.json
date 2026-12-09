@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "Jolly",
+   "reward": "150 Coins"
+  },
+  {
+   "code": "Serene",
+   "reward": "90 Coins"
+  },
+  {
    "code": "sunny",
    "reward": "150 coins"
   },
@@ -47,6 +55,6 @@
    "reward": "2 Magnifying Glasses"
   }
  ],
- "updated": "2026-12-06T20:21:22.170Z",
+ "updated": "2026-12-09T03:43:18.568Z",
  "source": "https://robloxden.com/game-codes/find-the-objects"
 }

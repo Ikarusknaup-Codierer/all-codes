@@ -19,10 +19,6 @@
    "reward": "the \"Incredibly Obscure\" Title and 400 BB"
   },
   {
-   "code": "BOWLS",
-   "reward": "600 BB and the Bowler Title"
-  },
-  {
    "code": "BOOTH",
    "reward": "400 BB and Wating At My Stand Title"
   },
@@ -159,6 +155,10 @@
    "reward": "100 BB and 3 Lunar Impacts"
   },
   {
+   "code": "BOWLS",
+   "reward": "600 BB and the Bowler Title"
+  },
+  {
    "code": "PRELUDETOWAR",
    "reward": "750 BB"
   },
@@ -175,6 +175,6 @@
    "reward": "Freebies"
   }
  ],
- "updated": "2026-12-06T20:23:27.752Z",
+ "updated": "2026-12-09T03:45:33.544Z",
  "source": "https://robloxden.com/game-codes/blox-cards-tcg"
 }

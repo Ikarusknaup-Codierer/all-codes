@@ -31,22 +31,18 @@
    "reward": "400 Tickets"
   },
   {
-   "code": "BUSRUSH!",
-   "reward": "150 Tickets"
-  },
-  {
    "code": "ENDLESS",
    "reward": "400 Tickets"
   },
   {
-   "code": "wsaveupdate",
+   "code": "WUPDATE",
    "reward": "Tickets"
   },
   {
-   "code": "WUPDATE",
-   "reward": "Tickets"
+   "code": "AliensAreCool",
+   "reward": "Free rewards"
   }
  ],
- "updated": "2026-12-08T01:52:32.950Z",
+ "updated": "2026-12-10T14:06:30.426Z",
  "source": "https://robloxden.com/game-codes/last-stop"
 }

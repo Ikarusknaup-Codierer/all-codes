@@ -1,7 +1,28 @@
 {
  "slug": "krn-crosshair",
  "name": "KRN: Crosshair",
- "codes": [],
- "updated": "2026-12-08T01:51:30.996Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "TOX1C",
+   "reward": "Reverse Craver"
+  },
+  {
+   "code": "C0L0RS",
+   "reward": "a Seer"
+  },
+  {
+   "code": "AP4L3",
+   "reward": "Apple Knife Skin and Applesom Gun Skin"
+  },
+  {
+   "code": "P4LM",
+   "reward": "Halloween Weapon Skins"
+  }
+ ],
+ "updated": "2026-12-10T14:05:17.323Z",
  "source": "https://robloxden.com/game-codes/krn-crosshair"
 }

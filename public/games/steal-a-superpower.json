@@ -15,6 +15,22 @@
    "reward": "1 Luck Potion IV , 1 Strength Potion IV , and 1 Power Potion IV"
   },
   {
+   "code": "1KCCU",
+   "reward": "1 Power Potion II"
+  },
+  {
+   "code": "10KLIKES",
+   "reward": "1 Power Potion III"
+  },
+  {
+   "code": "20KLIKES",
+   "reward": "1 Luck Potion III"
+  },
+  {
+   "code": "30KLIKES",
+   "reward": "1 Luck Potion III"
+  },
+  {
    "code": "50KLIKES",
    "reward": "1 Luck Potion III , 1 Strength Potion III , 1 Power Potion III , and 1"
   },
@@ -31,26 +47,10 @@
    "reward": "1 Luck Potion II"
   },
   {
-   "code": "1KCCU",
-   "reward": "1 Power Potion II"
-  },
-  {
-   "code": "10KLIKES",
-   "reward": "1 Power Potion III"
-  },
-  {
-   "code": "20KLIKES",
-   "reward": "1 Luck Potion III"
-  },
-  {
    "code": "SOZFORUPDATES",
    "reward": "1 Power Potion III"
-  },
-  {
-   "code": "30KLIKES",
-   "reward": "1 Luck Potion III"
   }
  ],
- "updated": "2026-12-08T01:45:08.103Z",
+ "updated": "2026-12-10T13:58:07.051Z",
  "source": "https://robloxden.com/game-codes/steal-a-superpower"
 }

@@ -7,14 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "SPOOKY",
-   "reward": "Free Hat"
-  },
-  {
-   "code": "20KLIKES",
-   "reward": "200 Cash"
-  },
-  {
    "code": "LASHES",
    "reward": "Free Eyelashes"
   },
@@ -25,8 +17,16 @@
   {
    "code": "SANTA",
    "reward": "Free Hat"
+  },
+  {
+   "code": "SPOOKY",
+   "reward": "Free Hat"
+  },
+  {
+   "code": "20KLIKES",
+   "reward": "200 Cash"
   }
  ],
- "updated": "2026-12-08T17:56:48.339Z",
+ "updated": "2026-12-10T14:07:08.290Z",
  "source": "https://robloxden.com/game-codes/dress-to-slay"
 }

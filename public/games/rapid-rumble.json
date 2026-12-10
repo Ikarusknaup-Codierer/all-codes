@@ -1,7 +1,52 @@
 {
  "slug": "rapid-rumble",
  "name": "Rapid Rumble",
- "codes": [],
- "updated": "2026-12-08T01:52:56.077Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Egg",
+   "reward": "50 Freshtix"
+  },
+  {
+   "code": "1MILLION",
+   "reward": "25 Freshtix"
+  },
+  {
+   "code": "3MILLION",
+   "reward": "25 FreshTix"
+  },
+  {
+   "code": "DODGE",
+   "reward": "40 FreshTix"
+  },
+  {
+   "code": "ROCKET",
+   "reward": "25 FreshTix"
+  },
+  {
+   "code": "Rumble",
+   "reward": "25 FreshTix"
+  },
+  {
+   "code": "RAPID",
+   "reward": "25 FreshTix"
+  },
+  {
+   "code": "10KLIKES",
+   "reward": "25 FreshTix"
+  },
+  {
+   "code": "6KLIKES",
+   "reward": ""
+  },
+  {
+   "code": "7KLIKES",
+   "reward": "25 Freshtix"
+  }
+ ],
+ "updated": "2026-12-10T14:06:56.944Z",
  "source": "https://robloxden.com/game-codes/rapid-rumble"
 }

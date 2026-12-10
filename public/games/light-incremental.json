@@ -1,7 +1,80 @@
 {
  "slug": "light-incremental",
  "name": "Light Incremental",
- "codes": [],
- "updated": "2026-12-08T01:52:52.879Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "update6",
+   "reward": "15 Tickets , a Rune Potion , and 6 Rainbows"
+  },
+  {
+   "code": "update7",
+   "reward": "15 Tickets , an All Stat Potion , and 7 Rainbows"
+  },
+  {
+   "code": "UPDATE5",
+   "reward": "15 Tickets, 1 All Stats Potion and 5 Rainbows"
+  },
+  {
+   "code": "UPDATE4",
+   "reward": "15 Tickets, 1 All Stats Potion and 5 Rainbows"
+  },
+  {
+   "code": "SECRETWATERFALL",
+   "reward": "3 Rainbows and 4 Tickets"
+  },
+  {
+   "code": "DOUBLERAINBOWWHATDOESITMEAN",
+   "reward": "2,500 Lights"
+  },
+  {
+   "code": "POTION1",
+   "reward": "a Double Light Potion"
+  },
+  {
+   "code": "LIGHTINTHEDARK",
+   "reward": "2,500 Lights"
+  },
+  {
+   "code": "GIMMERAINBOW",
+   "reward": "a Rainbow and a Ticket"
+  },
+  {
+   "code": "UPDATE3",
+   "reward": "3 Rainbows , 10 Tickets , and a All Stats Potion"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "2 Rainbows , 7 Tickets , and a Rune Potion"
+  },
+  {
+   "code": "UPDATE1",
+   "reward": "a Rainbow , 5 Tickets , and a Double Light Potion"
+  },
+  {
+   "code": "ROYGBIV",
+   "reward": "1,000 Lights , 5 Tickets , and a Rainbow"
+  },
+  {
+   "code": "BREWING",
+   "reward": "a Rune Potion , an All Stats Potion , and a Double Light Potion"
+  },
+  {
+   "code": "BLINDING",
+   "reward": "10,000 Lights , 3 Tickets , and a Double Light Potion"
+  },
+  {
+   "code": "WELCOME",
+   "reward": "500 Lights and a Ticket"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "2,500 Lights , 3 Tickets , and a Double Light Potion"
+  }
+ ],
+ "updated": "2026-12-10T14:06:53.245Z",
  "source": "https://robloxden.com/game-codes/light-incremental"
 }

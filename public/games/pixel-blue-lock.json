@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "KARASU",
-   "reward": "4 Lucky Weapon Skins and 4 Weapon Spins"
-  },
-  {
    "code": "STORYCOOP",
    "reward": "3 Lucky Awakening Spins and 500 Ego Shards"
-  },
-  {
-   "code": "SAESHIDOUCHEM",
-   "reward": "3 Lucky Flow Spins and 6 Flow Spins"
   },
   {
    "code": "NIGHTMARE",
    "reward": "4 Lucky Awakening Spins . Can only be redeemed on Story Mode"
   },
   {
+   "code": "REORELEASE",
+   "reward": "1,500 Coins , 4 Style Spins , and 4 Lucky Style Spins"
+  },
+  {
    "code": "KUNIGAMI",
    "reward": "4 Flow Spins and 4 Lucky Flow Spins"
+  },
+  {
+   "code": "BUGFIXES",
+   "reward": "1.5K Coins, 2 Lucky Flow Spins and 2 Lucky Style Spins"
   }
  ],
- "updated": "2026-12-08T01:41:34.862Z",
+ "updated": "2026-12-10T13:54:10.155Z",
  "source": "https://robloxden.com/game-codes/pixel-blue-lock"
 }

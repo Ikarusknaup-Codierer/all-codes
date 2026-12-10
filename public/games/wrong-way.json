@@ -1,7 +1,36 @@
 {
  "slug": "wrong-way",
  "name": "WRONG WAY!",
- "codes": [],
- "updated": "2026-12-08T01:52:14.568Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "DOUBLEUP",
+   "reward": "a 2x Boost (30 mins)"
+  },
+  {
+   "code": "YEET",
+   "reward": "1 Eject"
+  },
+  {
+   "code": "MEGAFART",
+   "reward": "3 Mega Fart"
+  },
+  {
+   "code": "FULLSEND",
+   "reward": "5,000 Cash . Must reach level 5 to use this code"
+  },
+  {
+   "code": "TRICKORTREAT",
+   "reward": "150 Candy"
+  },
+  {
+   "code": "HEXED",
+   "reward": "a Hex"
+  }
+ ],
+ "updated": "2026-12-10T14:06:08.536Z",
  "source": "https://robloxden.com/game-codes/wrong-way"
 }

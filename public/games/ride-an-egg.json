@@ -11,14 +11,6 @@
    "reward": "2x Speed (30 Minutes) , 2x Cash (30 Minutes) , and 2x Luck (30 Minutes"
   },
   {
-   "code": "CARNIVAL",
-   "reward": "500 Tickets and a Carnival Spin"
-  },
-  {
-   "code": "RACEDAY",
-   "reward": "300 Tickets and a Carnival Spin"
-  },
-  {
    "code": "RIDE",
    "reward": "150 Speed and 2,500 Cash"
   },
@@ -43,6 +35,14 @@
    "reward": "900 Speed and 15,000 Cash"
   },
   {
+   "code": "CARNIVAL",
+   "reward": "500 Tickets and a Carnival Spin"
+  },
+  {
+   "code": "RACEDAY",
+   "reward": "300 Tickets and a Carnival Spin"
+  },
+  {
    "code": "HACKERUPDATE",
    "reward": "450 Speed and 7,500 Cash"
   },
@@ -51,6 +51,6 @@
    "reward": "500 Chips and a Hacker Spin"
   }
  ],
- "updated": "2026-12-08T01:41:10.242Z",
+ "updated": "2026-12-10T13:53:40.521Z",
  "source": "https://robloxden.com/game-codes/ride-an-egg"
 }

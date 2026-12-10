@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "3500Likes",
-   "reward": "5 Levels"
+   "code": "tokens",
+   "reward": "150 Upgrade Tokens"
   },
   {
-   "code": "10000Likes",
-   "reward": "50 Upgrade Tokens"
+   "code": "11000Likes",
+   "reward": "250 Free Rerolls"
   },
   {
-   "code": "9000Likes",
-   "reward": "100 Stars"
+   "code": "2MVisits",
+   "reward": "2x Money for 2 Matches"
   },
   {
-   "code": "1MVisits",
-   "reward": "100 Stars"
+   "code": "225Likes",
+   "reward": "750 Money"
   },
   {
-   "code": "8250Likes",
-   "reward": "100 Free Rerolls"
+   "code": "RegenJumpscare",
+   "reward": "40 Stars"
   }
  ],
- "updated": "2026-12-08T01:46:58.497Z",
+ "updated": "2026-12-10T14:00:10.455Z",
  "source": "https://robloxden.com/game-codes/pgtd-3"
 }

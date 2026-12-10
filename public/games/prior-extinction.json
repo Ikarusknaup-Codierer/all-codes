@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "HalloweenSorry!",
-   "reward": "200 Halloween Eggs"
-  },
-  {
    "code": "RecodeRelease!",
    "reward": "5,000 Amber , 1 Melanistic Egg , and 1 Leucistic Egg"
   },
   {
    "code": "HaveSomeEggs!",
    "reward": "2 Melanistic Eggs , 2 Leucistic Eggs , 2 Garden Eggs , and 2 Retro Egg"
+  },
+  {
+   "code": "HalloweenSorry!",
+   "reward": "200 Halloween Eggs"
   },
   {
    "code": "BLCKFRDLaa",
@@ -27,6 +27,6 @@
    "reward": "100,000 Amber, 1,000 Fossils, 20 Dvergr Eggs, 10 Jotunn Eggs, 5 ÆSir E"
   }
  ],
- "updated": "2026-12-08T01:48:17.388Z",
+ "updated": "2026-12-10T14:01:37.823Z",
  "source": "https://robloxden.com/game-codes/prior-extinction"
 }

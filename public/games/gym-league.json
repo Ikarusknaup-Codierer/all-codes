@@ -1,7 +1,188 @@
 {
  "slug": "gym-league",
  "name": "Gym League",
- "codes": [],
- "updated": "2026-12-08T01:52:07.093Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "HERO",
+   "reward": "300 Hero Tokens , 1 Power Potion , 1 Money Potion , and 1 Stamina Poti"
+  },
+  {
+   "code": "SCLASS",
+   "reward": "500 Hero Tokens and 2 Power Potions"
+  },
+  {
+   "code": "LIMITBREAKER",
+   "reward": "500 Hero Tokens , 2 Money Potions , and 2 Stamina Potions"
+  },
+  {
+   "code": "PRISON",
+   "reward": "1 Power Potion and 1 Money Potion"
+  },
+  {
+   "code": "SORRYFORBUGSAD",
+   "reward": "5 Mega Potions , 5 Money Potions , and 5 Stamina Potions"
+  },
+  {
+   "code": "DIVINE",
+   "reward": "1 of Each Potion and 1.25x Muscle Gain (20 Minutes)"
+  },
+  {
+   "code": "WORLD10",
+   "reward": "3 of Each Potion and 1.25x Muscle Gain (20 Minutes)"
+  },
+  {
+   "code": "ASCENSION",
+   "reward": "2 Aura Rerolls and 2 Mega Potions"
+  },
+  {
+   "code": "FRESHSTART",
+   "reward": "1.25x Cash (20 Minutes)"
+  },
+  {
+   "code": "Bonusgains2",
+   "reward": "50 Cosmic Potions , 50 Shadow Potions , 50 Lightning Potions , and 50 "
+  },
+  {
+   "code": "2XEVENT",
+   "reward": "5 Lightning Pots, 5 Power Potions, 5 Mega Potions"
+  },
+  {
+   "code": "LIGHTNINGEVENT",
+   "reward": "5 Lightning Potions"
+  },
+  {
+   "code": "TRADINGPLAZA",
+   "reward": "5 Lightning Potions"
+  },
+  {
+   "code": "OLYMPUS",
+   "reward": "5 Lightning Potions"
+  },
+  {
+   "code": "SPARTAN",
+   "reward": "5 Power Potions And 5 Mega Potions"
+  },
+  {
+   "code": "STARLIFT",
+   "reward": "5 Money Potions"
+  },
+  {
+   "code": "COSMICGAINS",
+   "reward": "2 Power Potions"
+  },
+  {
+   "code": "SOLOLEVELING",
+   "reward": "5 Raffle Tickets"
+  },
+  {
+   "code": "FEELINGLUCKY",
+   "reward": "5 Lucky Potions, 3 Power Potions, 3 Mega Potions"
+  },
+  {
+   "code": "Ancient",
+   "reward": "3 Holy Grails And 5 Power Potions"
+  },
+  {
+   "code": "400MVISITS",
+   "reward": "2 Mega Potions And 5 Pose Rerolls"
+  },
+  {
+   "code": "BONUSGAINS",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "BLOODMOON",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "KEEPGRINDING",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "GETMONEY",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "DUNGEONGYM",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "SHADOWS",
+   "reward": "2 Shadow Potions"
+  },
+  {
+   "code": "FLAMING",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "EASYGAINS",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "10KVIEWS",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "BRAINROT",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "SEASON3PASS",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "SUMMERBODY",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "TWILIGHT",
+   "reward": "5 Money Potions"
+  },
+  {
+   "code": "BALANCE",
+   "reward": "3 Cosmic Potions"
+  },
+  {
+   "code": "GYMGAMES",
+   "reward": "5 Mega Potions and 5 Power Potions"
+  },
+  {
+   "code": "PLAYER456",
+   "reward": "5 Money Potions"
+  },
+  {
+   "code": "QualityOfLife",
+   "reward": "3 Mega Potions"
+  },
+  {
+   "code": "BetterGameplay",
+   "reward": "2 Power Potions"
+  },
+  {
+   "code": "HolidaySeasons",
+   "reward": "3 Gingerbreads"
+  },
+  {
+   "code": "MIDUPD",
+   "reward": "6 Mega Potions"
+  },
+  {
+   "code": "LateXMAS",
+   "reward": "3 Christmas Potions"
+  },
+  {
+   "code": "LEAGUES2",
+   "reward": "2 Mega Potions and 2 premium Aura Rerolls"
+  },
+  {
+   "code": "FOLLOWGYMLEAGUERBLX",
+   "reward": "3 Small Speed Potions"
+  }
+ ],
+ "updated": "2026-12-10T14:05:59.855Z",
  "source": "https://robloxden.com/game-codes/gym-league"
 }

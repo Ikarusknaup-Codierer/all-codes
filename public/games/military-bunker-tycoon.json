@@ -1,7 +1,20 @@
 {
  "slug": "military-bunker-tycoon",
  "name": "Military Bunker Tycoon",
- "codes": [],
- "updated": "2026-12-08T01:51:39.787Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "TANKS",
+   "reward": "50,000 Cash"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "40,000 Cash"
+  }
+ ],
+ "updated": "2026-12-10T14:05:27.389Z",
  "source": "https://robloxden.com/game-codes/military-bunker-tycoon"
 }

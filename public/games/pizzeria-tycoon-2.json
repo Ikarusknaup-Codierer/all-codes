@@ -1,7 +1,72 @@
 {
  "slug": "pizzeria-tycoon-2",
  "name": "Pizzeria Tycoon 2",
- "codes": [],
- "updated": "2026-12-08T01:51:51.160Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "1MVISITS",
+   "reward": "10 Minute Cash Boost"
+  },
+  {
+   "code": "500KVisits",
+   "reward": "10 Minute Cash Boost"
+  },
+  {
+   "code": "10KFollowers",
+   "reward": "15 Minute Cash Boost"
+  },
+  {
+   "code": "15KLikes",
+   "reward": "20 Minute Cash Boost"
+  },
+  {
+   "code": "5KFollowers",
+   "reward": "5 Minute Cash Boost"
+  },
+  {
+   "code": "10KLikes",
+   "reward": "5 Minute Cash Boost"
+  },
+  {
+   "code": "FollowTijoro",
+   "reward": "Double Cash Boost"
+  },
+  {
+   "code": "10MVisits",
+   "reward": "Cash Boost"
+  },
+  {
+   "code": "100KFollowers",
+   "reward": "Cash Boost"
+  },
+  {
+   "code": "60KLikes",
+   "reward": "Cash Boost"
+  },
+  {
+   "code": "1KCCU",
+   "reward": "2x Cash Boost (15 minutes)"
+  },
+  {
+   "code": "1KLikes",
+   "reward": "2x Cash Boost (5 minutes)"
+  },
+  {
+   "code": "350KVisits",
+   "reward": "2x Cash Boost (5 minutes)"
+  },
+  {
+   "code": "200KVisits",
+   "reward": ""
+  },
+  {
+   "code": "5KLikes",
+   "reward": ""
+  }
+ ],
+ "updated": "2026-12-10T14:05:42.163Z",
  "source": "https://robloxden.com/game-codes/pizzeria-tycoon-2"
 }

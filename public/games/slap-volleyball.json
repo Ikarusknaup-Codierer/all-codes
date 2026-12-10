@@ -1,7 +1,16 @@
 {
  "slug": "slap-volleyball",
  "name": "Slap Volleyball",
- "codes": [],
- "updated": "2026-12-08T01:51:42.707Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "LAUNCH",
+   "reward": "the Day One Blast Explosion"
+  }
+ ],
+ "updated": "2026-12-10T14:05:30.770Z",
  "source": "https://robloxden.com/game-codes/slap-volleyball"
 }

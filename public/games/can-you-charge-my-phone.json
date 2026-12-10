@@ -1,7 +1,20 @@
 {
  "slug": "can-you-charge-my-phone",
  "name": "Can You Charge My Phone?",
- "codes": [],
- "updated": "2026-12-08T01:52:25.865Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "LOWBATTERY",
+   "reward": "1K Cash"
+  },
+  {
+   "code": "WELCOME",
+   "reward": "50 Free Wins"
+  }
+ ],
+ "updated": "2026-12-10T14:06:20.604Z",
  "source": "https://robloxden.com/game-codes/can-you-charge-my-phone"
 }

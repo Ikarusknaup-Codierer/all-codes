@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "NINJAOGAT",
-   "reward": "Ninja OGAT Tower"
-  },
-  {
    "code": "RAFINHA",
    "reward": "a Rafa Tanker"
   },
   {
    "code": "Spookytoilet",
    "reward": "the Halloween Small Toilet"
+  },
+  {
+   "code": "NINJAOGAT",
+   "reward": "Ninja OGAT Tower"
   },
   {
    "code": "40KLIKES",
@@ -33,12 +33,8 @@
   {
    "code": "20klikes",
    "reward": "20,000 Coins"
-  },
-  {
-   "code": "5KLikes",
-   "reward": "5,000 Coins"
   }
  ],
- "updated": "2026-12-08T01:47:04.652Z",
+ "updated": "2026-12-10T14:00:16.896Z",
  "source": "https://robloxden.com/game-codes/toilet-verse-tower-defense"
 }

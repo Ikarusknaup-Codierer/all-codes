@@ -5,8 +5,16 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "HUNTER",
+   "reward": "1,000 Coins"
+  },
+  {
+   "code": "RIVER",
+   "reward": "750 Coins"
   }
  ],
- "updated": "2026-12-08T01:48:06.813Z",
+ "updated": "2026-12-10T14:01:25.040Z",
  "source": "https://robloxden.com/game-codes/river-hunter"
 }

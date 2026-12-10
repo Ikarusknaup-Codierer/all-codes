@@ -19,14 +19,6 @@
    "reward": "45,070 Cash"
   },
   {
-   "code": "130mvisits",
-   "reward": "the 45,100 Cash"
-  },
-  {
-   "code": "225klikes",
-   "reward": "45,070 Cash"
-  },
-  {
    "code": "1millionmembers",
    "reward": "45,070 Cash"
   },
@@ -53,6 +45,14 @@
   {
    "code": "200kvisits",
    "reward": "45,000 Cash"
+  },
+  {
+   "code": "130mvisits",
+   "reward": "the 45,100 Cash"
+  },
+  {
+   "code": "225klikes",
+   "reward": "45,070 Cash"
   },
   {
    "code": "120mvisits",
@@ -103,6 +103,6 @@
    "reward": "30,000 Cash"
   }
  ],
- "updated": "2026-12-08T01:50:52.280Z",
+ "updated": "2026-12-10T14:04:31.633Z",
  "source": "https://robloxden.com/game-codes/highway-legends"
 }

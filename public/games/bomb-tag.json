@@ -1,7 +1,32 @@
 {
  "slug": "bomb-tag",
  "name": "Bomb Tag",
- "codes": [],
- "updated": "2026-12-08T01:51:49.174Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "magician!",
+   "reward": "2 Supreme Crates"
+  },
+  {
+   "code": "bigrevamp!",
+   "reward": "3 Enchanted Crates"
+  },
+  {
+   "code": "bombtag",
+   "reward": "1 Enchanted Crate"
+  },
+  {
+   "code": "blowup",
+   "reward": "3 Normal Crates"
+  },
+  {
+   "code": "likeformore",
+   "reward": "1 Normal Crate"
+  }
+ ],
+ "updated": "2026-12-10T14:05:39.469Z",
  "source": "https://robloxden.com/game-codes/bomb-tag"
 }

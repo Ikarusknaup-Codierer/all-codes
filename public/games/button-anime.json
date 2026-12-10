@@ -1,7 +1,40 @@
 {
  "slug": "button-anime",
  "name": "Button Anime",
- "codes": [],
- "updated": "2026-12-08T01:52:11.458Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SorryForMapChange",
+   "reward": "4x Luck Potions, 4x Open Potions, 4x Stats Potions and 4x Damage Potio"
+  },
+  {
+   "code": "UPD4",
+   "reward": "5x Luck Potions, 5x Open Potions, 5x Stats Potions and 5x Damage Potio"
+  },
+  {
+   "code": "Tutorial",
+   "reward": "2x Luck Potions, 2x Open Potions, 2x Stats Potions and 2x Damage Potio"
+  },
+  {
+   "code": "TimeTrials",
+   "reward": "1x Luck Potion, 1x Open Potion, 1x Stats Potion and 1x Damage Potion"
+  },
+  {
+   "code": "Verify_Anime_Button",
+   "reward": "1x Luck Potion, 1x Open Potion, 1x Stats Potion and 1x Damage Potion"
+  },
+  {
+   "code": "UPD6",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "FirstCode",
+   "reward": "10 Capsule Tokens, 10 Mark Tokens and 10 Spiritual Tokens"
+  }
+ ],
+ "updated": "2026-12-10T14:06:04.740Z",
  "source": "https://robloxden.com/game-codes/button-anime"
 }

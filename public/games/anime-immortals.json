@@ -11,22 +11,22 @@
    "reward": "Gems And A Bunch Of Free Rewards"
   },
   {
-   "code": "BLOOM",
-   "reward": "100 Gems And 100 Mythic Bloom Stones"
-  },
-  {
    "code": "WOWWOW",
    "reward": "2 Legendary Orbs Of Potential And 100 Gems"
   },
   {
-   "code": "UPDATE6",
-   "reward": "3 Orbs of Potential and 250 Gems"
+   "code": "EVENTEND",
+   "reward": "200 Gems , 50 Evil Gems and 5 Valentines Tickets"
   },
   {
-   "code": "SORRYBUG",
-   "reward": "50 Evil Gems"
+   "code": "LETSGO",
+   "reward": "500 Gems"
+  },
+  {
+   "code": "SMALL",
+   "reward": "2 Orbs of Potential and 300 Gems"
   }
  ],
- "updated": "2026-12-08T01:51:53.508Z",
+ "updated": "2026-12-10T14:05:44.763Z",
  "source": "https://robloxden.com/game-codes/anime-immortals"
 }

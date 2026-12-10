@@ -1,7 +1,28 @@
 {
  "slug": "grow-as-anomaly",
  "name": "Grow As Anomaly",
- "codes": [],
- "updated": "2026-12-08T01:51:37.117Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "VERITY",
+   "reward": "100 Cores and 5 Mass Potions"
+  },
+  {
+   "code": "PROSERVER",
+   "reward": "5 Mass potions and 100 Cores"
+  },
+  {
+   "code": "MAPVOTE",
+   "reward": "3 Attack Size Potions and 80 Cores"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "25 Cores , 300 Tokens , an Attack Speed Potion , an Attack Size Potion"
+  }
+ ],
+ "updated": "2026-12-10T14:05:24.628Z",
  "source": "https://robloxden.com/game-codes/grow-as-anomaly"
 }

@@ -1,7 +1,16 @@
 {
  "slug": "ride-a-bike-downhill",
  "name": "Ride a Bike Downhill!",
- "codes": [],
- "updated": "2026-12-08T01:51:41.318Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "Rewards"
+  }
+ ],
+ "updated": "2026-12-10T14:05:29.057Z",
  "source": "https://robloxden.com/game-codes/ride-a-bike-downhill"
 }

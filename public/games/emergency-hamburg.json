@@ -1,7 +1,32 @@
 {
  "slug": "emergency-hamburg",
  "name": "Emergency Hamburg",
- "codes": [],
- "updated": "2026-12-08T01:51:59.952Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RESPONDER",
+   "reward": "Currency Bonus"
+  },
+  {
+   "code": "CHRISTMAS25",
+   "reward": "10,000 Money"
+  },
+  {
+   "code": "DISCORD150",
+   "reward": "7k Money"
+  },
+  {
+   "code": "BusBuddy",
+   "reward": "Reward"
+  },
+  {
+   "code": "thehunt2024",
+   "reward": "4,000 Cash"
+  }
+ ],
+ "updated": "2026-12-10T14:05:52.342Z",
  "source": "https://robloxden.com/game-codes/emergency-hamburg"
 }

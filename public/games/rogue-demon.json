@@ -1,7 +1,28 @@
 {
  "slug": "rogue-demon",
  "name": "Rogue Demon",
- "codes": [],
- "updated": "2026-12-08T01:51:45.952Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "350KLIKES",
+   "reward": "213 Rogue Coins"
+  },
+  {
+   "code": "100KMembers!",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "55KLOUKA",
+   "reward": "150 Rogue Coins"
+  },
+  {
+   "code": "RDMOTES",
+   "reward": "300 Rogue Coins"
+  }
+ ],
+ "updated": "2026-12-10T14:05:34.538Z",
  "source": "https://robloxden.com/game-codes/rogue-demon"
 }

@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "CHARGE",
+   "reward": "1,000 Francs"
+  },
+  {
    "code": "EMPIRE",
    "reward": "1,100 Francs"
   },
@@ -19,6 +23,6 @@
    "reward": "900 Francs"
   }
  ],
- "updated": "2026-12-08T01:41:46.205Z",
+ "updated": "2026-12-10T13:54:21.584Z",
  "source": "https://robloxden.com/game-codes/be-a-general"
 }

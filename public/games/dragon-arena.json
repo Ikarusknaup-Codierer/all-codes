@@ -1,7 +1,20 @@
 {
  "slug": "dragon-arena",
  "name": "Dragon Arena",
- "codes": [],
- "updated": "2026-12-08T01:51:36.653Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "HarvestHunt",
+   "reward": "Rewards"
+  },
+  {
+   "code": "FreeSpin",
+   "reward": "rewards"
+  }
+ ],
+ "updated": "2026-12-10T14:05:24.018Z",
  "source": "https://robloxden.com/game-codes/dragon-arena"
 }

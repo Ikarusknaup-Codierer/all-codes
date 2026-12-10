@@ -1,7 +1,36 @@
 {
  "slug": "cave-casualties",
  "name": "Cave Casualties",
- "codes": [],
- "updated": "2026-12-08T01:51:41.787Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "TRAITSTIME",
+   "reward": "a Trait Roll"
+  },
+  {
+   "code": "OVERHAUL",
+   "reward": "1,000 Coins , the Golden Katana , and the Psychotic Dose"
+  },
+  {
+   "code": "FERALMODE",
+   "reward": "the Feral Dose"
+  },
+  {
+   "code": "LAIRLAIR",
+   "reward": "the Lair’s Special"
+  },
+  {
+   "code": "BUGREPORT",
+   "reward": "1 Trait Roll and 200 Coins"
+  },
+  {
+   "code": "STILLWAITINGBRUH",
+   "reward": "Free Rewards"
+  }
+ ],
+ "updated": "2026-12-10T14:05:29.667Z",
  "source": "https://robloxden.com/game-codes/cave-casualties"
 }

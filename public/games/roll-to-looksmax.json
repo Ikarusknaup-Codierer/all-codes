@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "RELEASE",
-   "reward": "3,000 Aura and a Title Crate"
-  },
-  {
    "code": "LOOKSMAXXED",
    "reward": "a Small Luck Potion"
   },
@@ -25,8 +21,20 @@
   {
    "code": "GROUPGANG",
    "reward": "a Mog FX Crate . You must join the MOGGY! Roblox Community to redeem t"
+  },
+  {
+   "code": "GOBBLEGOBBLE",
+   "reward": "a Title Crate and a Mog FX Crate"
+  },
+  {
+   "code": "BLACKFRIDAY",
+   "reward": "a Title Crate"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "3,000 Aura and a Title Crate"
   }
  ],
- "updated": "2026-12-08T01:48:01.429Z",
+ "updated": "2026-12-10T14:01:18.196Z",
  "source": "https://robloxden.com/game-codes/roll-to-looksmax"
 }

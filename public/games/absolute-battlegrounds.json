@@ -5,8 +5,48 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "WEREBACK",
+   "reward": "rewards"
+  },
+  {
+   "code": "SORRYFORTHEWAIT",
+   "reward": "rewards"
+  },
+  {
+   "code": "THANKSFORSTAYING",
+   "reward": "rewards"
+  },
+  {
+   "code": "DEVASTATION",
+   "reward": "rewards"
+  },
+  {
+   "code": "ABSOLUTEBACK",
+   "reward": "rewards"
+  },
+  {
+   "code": "UNDYINGHERO",
+   "reward": "rewards"
+  },
+  {
+   "code": "AXEPOINT",
+   "reward": "rewards"
+  },
+  {
+   "code": "FIFTYEMOTES",
+   "reward": "rewards"
+  },
+  {
+   "code": "NEWHOME",
+   "reward": "rewards"
+  },
+  {
+   "code": "RETURNUPDATE",
+   "reward": "rewards"
   }
  ],
- "updated": "2026-12-08T01:48:04.729Z",
+ "updated": "2026-12-10T14:01:22.307Z",
  "source": "https://robloxden.com/game-codes/absolute-battlegrounds"
 }

@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "fall2026",
-   "reward": "20,000 Cash"
-  },
-  {
    "code": "shinycube",
    "reward": "Cash"
   },
@@ -19,23 +15,7 @@
    "reward": "Cash"
   },
   {
-   "code": "SMALLCODE",
-   "reward": "Cash"
-  },
-  {
-   "code": "HIDDENCODE",
-   "reward": "Cash"
-  },
-  {
-   "code": "CODEPOWER",
-   "reward": "Cash"
-  },
-  {
    "code": "WEAPON",
-   "reward": "Cash"
-  },
-  {
-   "code": "DEATH",
    "reward": "Cash"
   },
   {
@@ -107,7 +87,15 @@
    "reward": "20,000 Cash"
   },
   {
+   "code": "fall2026",
+   "reward": "20,000 Cash"
+  },
+  {
    "code": "GIANTCODE",
+   "reward": "Cash"
+  },
+  {
+   "code": "SMALLCODE",
    "reward": "Cash"
   },
   {
@@ -116,6 +104,18 @@
   },
   {
    "code": "RANDOMCODE",
+   "reward": "Cash"
+  },
+  {
+   "code": "HIDDENCODE",
+   "reward": "Cash"
+  },
+  {
+   "code": "CODEPOWER",
+   "reward": "Cash"
+  },
+  {
+   "code": "DEATH",
    "reward": "Cash"
   },
   {
@@ -147,6 +147,6 @@
    "reward": "10,000 Cash"
   }
  ],
- "updated": "2026-12-08T01:45:07.589Z",
+ "updated": "2026-12-10T13:58:06.475Z",
  "source": "https://robloxden.com/game-codes/infinite-tower-tycoon"
 }

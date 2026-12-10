@@ -1,7 +1,32 @@
 {
  "slug": "fallen-lineage",
  "name": "Fallen Lineage",
- "codes": [],
- "updated": "2026-12-08T01:51:31.960Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "HEYOO",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "SORRYY",
+   "reward": "Rewards"
+  },
+  {
+   "code": "SHUTDOWNSHUTDOWNSHUTDOWN",
+   "reward": "Rewards"
+  },
+  {
+   "code": "SOMANYSHUTDOWNS",
+   "reward": "free rewards"
+  },
+  {
+   "code": "UPDATE1",
+   "reward": "free rewards"
+  }
+ ],
+ "updated": "2026-12-10T14:05:18.594Z",
  "source": "https://robloxden.com/game-codes/fallen-lineage"
 }

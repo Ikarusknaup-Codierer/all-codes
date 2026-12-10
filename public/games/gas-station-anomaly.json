@@ -1,7 +1,20 @@
 {
  "slug": "gas-station-anomaly",
  "name": "Gas Station [ANOMALY]",
- "codes": [],
- "updated": "2026-12-08T01:51:35.092Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "ANOMAMART",
+   "reward": "50 Shards"
+  },
+  {
+   "code": "NIGHTSHIFT",
+   "reward": "a Class Spin"
+  }
+ ],
+ "updated": "2026-12-10T14:05:22.389Z",
  "source": "https://robloxden.com/game-codes/gas-station-anomaly"
 }

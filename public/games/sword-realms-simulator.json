@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
+   "code": "150KVISITS",
+   "reward": "750 Gems , 3 Power Potions , 2 Mega Power Potions , 3 Luck Potions , a"
+  },
+  {
+   "code": "400CCU",
+   "reward": "600 Gems , 2 Power Potions , 2 Luck Potions , 2 Egg Speed Potions and "
+  },
+  {
    "code": "100KVISITS",
    "reward": "600 Gems , 3 Power Potions , 2 Mega Power Potions , and 3 Luck Potions"
-  },
-  {
-   "code": "300CCU",
-   "reward": "500 Gems , 2 Power Potions , 2 Luck Potions , an Egg Speed Potion , an"
-  },
-  {
-   "code": "UPDATE3",
-   "reward": "750 Gems , 3 Power Potions , 2 Mega Power Potions , 3 Luck Potions , 2"
   },
   {
    "code": "100CCU",
@@ -33,8 +33,16 @@
   {
    "code": "RELEASE",
    "reward": "500 Gems , 25,000 Gold , 2 Power Potions , a Gold Potion , and 2 Luck "
+  },
+  {
+   "code": "300CCU",
+   "reward": "500 Gems , 2 Power Potions , 2 Luck Potions , an Egg Speed Potion , an"
+  },
+  {
+   "code": "UPDATE3",
+   "reward": "750 Gems , 3 Power Potions , 2 Mega Power Potions , 3 Luck Potions , 2"
   }
  ],
- "updated": "2026-12-08T01:47:58.084Z",
+ "updated": "2026-12-10T14:01:14.748Z",
  "source": "https://robloxden.com/game-codes/sword-realms-simulator"
 }

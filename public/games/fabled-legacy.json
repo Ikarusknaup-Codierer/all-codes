@@ -31,10 +31,6 @@
    "reward": "100 Gems"
   },
   {
-   "code": "TREASURE",
-   "reward": "Tidal Treasure"
-  },
-  {
    "code": "140KLIKES",
    "reward": "400 Gems"
   },
@@ -45,6 +41,10 @@
   {
    "code": "YALDABAOTH",
    "reward": "300 Gems"
+  },
+  {
+   "code": "TREASURE",
+   "reward": "Tidal Treasure"
   },
   {
    "code": "FREEDOM",
@@ -83,6 +83,6 @@
    "reward": "100 Gems"
   }
  ],
- "updated": "2026-12-08T01:44:52.360Z",
+ "updated": "2026-12-10T13:57:49.360Z",
  "source": "https://robloxden.com/game-codes/fabled-legacy"
 }

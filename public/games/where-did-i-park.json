@@ -1,7 +1,40 @@
 {
  "slug": "where-did-i-park",
  "name": "Where Did I Park",
- "codes": [],
- "updated": "2026-12-08T01:51:55.023Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "update4",
+   "reward": "600 Gems"
+  },
+  {
+   "code": "scanner",
+   "reward": "250 Gems"
+  },
+  {
+   "code": "UPDATE3",
+   "reward": "700 Gems"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "200 Gems"
+  },
+  {
+   "code": "MAP",
+   "reward": "400 Gems"
+  },
+  {
+   "code": "release",
+   "reward": "100 Gems"
+  },
+  {
+   "code": "MILLION",
+   "reward": "500 Gems"
+  }
+ ],
+ "updated": "2026-12-10T14:05:46.536Z",
  "source": "https://robloxden.com/game-codes/where-did-i-park"
 }

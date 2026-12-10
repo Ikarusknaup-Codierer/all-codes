@@ -7,12 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "fastspin",
-   "reward": "30 Spins , Fast Spin (30 Minutes) and a Resonated Spin"
-  },
-  {
    "code": "welcome",
    "reward": "30 Spins , 2 Spin Crystals , and 1.5x Exp (20 Minutes)"
+  },
+  {
+   "code": "starterspins2",
+   "reward": "Freebies"
+  },
+  {
+   "code": "deservedit",
+   "reward": "50 Spins . In order to redeem this code, you must have a minimum chara"
   },
   {
    "code": "1000likes!",
@@ -23,6 +27,6 @@
    "reward": "1 Resonated Spin . In order to redeem this code, you must have a minim"
   }
  ],
- "updated": "2026-12-08T17:57:40.078Z",
+ "updated": "2026-12-10T14:07:58.232Z",
  "source": "https://robloxden.com/game-codes/elemental-grounds"
 }

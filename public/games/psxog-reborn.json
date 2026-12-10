@@ -1,7 +1,44 @@
 {
  "slug": "psxog-reborn",
  "name": "PSX:OG",
- "codes": [],
- "updated": "2026-12-08T01:52:12.942Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Tech",
+   "reward": "Rewards"
+  },
+  {
+   "code": "Update6",
+   "reward": "Rewards"
+  },
+  {
+   "code": "Pog",
+   "reward": "rewards"
+  },
+  {
+   "code": "Update5",
+   "reward": "rewards"
+  },
+  {
+   "code": "Heaven",
+   "reward": "rewards"
+  },
+  {
+   "code": "Update4",
+   "reward": "rewards"
+  },
+  {
+   "code": "Sorry!",
+   "reward": "rewards"
+  },
+  {
+   "code": "Release",
+   "reward": "rewards"
+  }
+ ],
+ "updated": "2026-12-10T14:06:06.484Z",
  "source": "https://robloxden.com/game-codes/psxog-reborn"
 }

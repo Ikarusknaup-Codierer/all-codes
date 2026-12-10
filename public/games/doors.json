@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "ONEPIECE",
+   "reward": "5 Knobs"
+  },
+  {
    "code": "PROTOCOL",
    "reward": "20 Stardusts"
   },
@@ -91,6 +95,6 @@
    "reward": "Free Reward"
   }
  ],
- "updated": "2026-12-08T01:40:55.442Z",
+ "updated": "2026-12-10T13:53:22.269Z",
  "source": "https://robloxden.com/game-codes/doors"
 }

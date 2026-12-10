@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "checkgoalpack",
-   "reward": "a Summer Pack"
-  },
-  {
    "code": "basicallyasummerevent",
    "reward": "Summer (95%) or Exotic Pack (5%)"
   },
   {
-   "code": "justdeony",
-   "reward": "Dark Sunglasses"
+   "code": "checkgoalpack",
+   "reward": "a Summer Pack"
+  },
+  {
+   "code": "willmissyouskills",
+   "reward": "the Stepover Out In"
   },
   {
    "code": "50kLikes",
@@ -27,6 +27,6 @@
    "reward": "6,000 Coins"
   }
  ],
- "updated": "2026-12-08T01:49:38.354Z",
+ "updated": "2026-12-10T14:03:06.340Z",
  "source": "https://robloxden.com/game-codes/super-league-soccer"
 }

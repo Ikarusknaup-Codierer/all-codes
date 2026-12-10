@@ -1,7 +1,32 @@
 {
  "slug": "colossus-legends",
  "name": "Colossus Legends",
- "codes": [],
- "updated": "2026-12-08T01:52:02.157Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BEASTBDAY",
+   "reward": "Coins"
+  },
+  {
+   "code": "10MVISITS",
+   "reward": "1 Flame Staff"
+  },
+  {
+   "code": "15KLIKES",
+   "reward": "700 Gold"
+  },
+  {
+   "code": "STRAWHAT",
+   "reward": "1 Straw-hat"
+  },
+  {
+   "code": "JULYBETA",
+   "reward": "500 Gold"
+  }
+ ],
+ "updated": "2026-12-10T14:05:55.004Z",
  "source": "https://robloxden.com/game-codes/colossus-legends"
 }

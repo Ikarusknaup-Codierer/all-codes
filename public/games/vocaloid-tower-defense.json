@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
+   "code": "STARTERMIKU",
+   "reward": "1,000 Fans and 20 Crests"
+  },
+  {
    "code": "STICKERFRIDGE",
    "reward": "the No Fridge Teto Sticker"
   },
   {
    "code": "EXCUSEME",
    "reward": "the Miku Excuse Me Sticker"
-  },
-  {
-   "code": "STARTERMIKU",
-   "reward": "1,000 Fans and 10 Crests"
   },
   {
    "code": "IOWEYOU",
@@ -27,6 +27,6 @@
    "reward": "a Level 6+ Free Tower"
   }
  ],
- "updated": "2026-12-08T18:01:34.762Z",
+ "updated": "2026-12-11T09:05:18.290Z",
  "source": "https://robloxden.com/game-codes/vocaloid-tower-defense"
 }

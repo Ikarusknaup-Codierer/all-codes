@@ -1,7 +1,28 @@
 {
  "slug": "rempit-rush",
  "name": "Rempit Rush",
- "codes": [],
- "updated": "2026-12-08T18:10:28.072Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SORRYFORDELAY",
+   "reward": "5K RM"
+  },
+  {
+   "code": "REVAMPED",
+   "reward": "7.5K RM"
+  },
+  {
+   "code": "RRXWORKSHOP",
+   "reward": "10K RM"
+  },
+  {
+   "code": "COMEBACK",
+   "reward": "15K RM"
+  }
+ ],
+ "updated": "2026-12-11T09:12:51.145Z",
  "source": "https://robloxden.com/game-codes/rempit-rush"
 }

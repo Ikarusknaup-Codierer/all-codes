@@ -111,14 +111,14 @@
    "reward": "3 Luck Potions"
   },
   {
-   "code": "1mvisits!",
-   "reward": "Potions"
+   "code": "1mvisits",
+   "reward": "1 Luck Potion , 1 Energy Potion , and 1 Win Potion"
   },
   {
-   "code": "SQUID",
-   "reward": "2 Energy Potions"
+   "code": "FIXES",
+   "reward": "2 Luck Potions"
   }
  ],
- "updated": "2026-12-09T03:32:00.106Z",
+ "updated": "2026-12-11T09:15:20.617Z",
  "source": "https://robloxden.com/game-codes/car-training"
 }

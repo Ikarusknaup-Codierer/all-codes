@@ -1,7 +1,56 @@
 {
  "slug": "grow-a-plant",
  "name": "Grow a Plant",
- "codes": [],
- "updated": "2026-12-08T18:10:13.206Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Xmas1",
+   "reward": "5 Epic Seed Packs"
+  },
+  {
+   "code": "Release",
+   "reward": "$1,000 and 3 Basic Seed Packs"
+  },
+  {
+   "code": "LEAFLOVER",
+   "reward": "2 Leaf Seed Packs and 2x Grow Boost (15 Minutes)"
+  },
+  {
+   "code": "SCARECROW",
+   "reward": "a Scarecrow Seed Pack and a Harvest Seed Pack"
+  },
+  {
+   "code": "MOONLIT",
+   "reward": "1 Golden Pumpkin Token and 5 Pumpkin Tokens"
+  },
+  {
+   "code": "Octo31",
+   "reward": "1 Ember Seed Pack"
+  },
+  {
+   "code": "7KCCU",
+   "reward": "1 Ember Seed Pack"
+  },
+  {
+   "code": "SpookyCode",
+   "reward": "100K Cash and 2 Crystal Seed Packs"
+  },
+  {
+   "code": "NewPlayer",
+   "reward": "2 Sunny Seed Packs"
+  },
+  {
+   "code": "XmasThanks",
+   "reward": "1 Frosty Seed Pack"
+  },
+  {
+   "code": "SpookySeedPackPlease",
+   "reward": "Rewards"
+  }
+ ],
+ "updated": "2026-12-11T09:12:38.613Z",
  "source": "https://robloxden.com/game-codes/grow-a-plant"
 }

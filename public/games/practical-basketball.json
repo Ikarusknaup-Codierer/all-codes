@@ -7,22 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "Thanksgivingday",
-   "reward": "20,000 Coins"
-  },
-  {
-   "code": "Thanksgiving2026",
-   "reward": "15,000 Coins and 2x Badge XP for 3 Games"
-  },
-  {
-   "code": "NEWPARK",
-   "reward": "10,000 Coins"
-  },
-  {
-   "code": "SORRYFORINCONVENIENCE",
-   "reward": "5,000 Coins"
-  },
-  {
    "code": "SORRYFORBUGS",
    "reward": "10,000 Coins"
   },
@@ -37,8 +21,12 @@
   {
    "code": "100M",
    "reward": "10,000 Coins , 50 Tickets , 2x Coins Boost (3 Games) , and Cover Athle"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "5,000 Coins and 2x Coins Boost (2 Games)"
   }
  ],
- "updated": "2026-12-08T18:10:41.252Z",
+ "updated": "2026-12-11T09:13:01.918Z",
  "source": "https://robloxden.com/game-codes/practical-basketball"
 }

@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "ThanksGiving2026",
+   "reward": "a 2x Pumpkins Boost (24 Hours)"
+  },
+  {
+   "code": "GivingThanks2026",
+   "reward": "a 2x Pumpkins Boost (24 Hours)"
+  },
+  {
    "code": "Halloween26Part2",
    "reward": "500 Pumpkins, 75 Perk Rerolls, 50 Trait Rerolls, 10 Legendary Grimoire"
   },
@@ -111,10 +119,10 @@
    "reward": "Rewards"
   },
   {
-   "code": "Hardcoreee",
-   "reward": "70 Reroll Potions and 20 EXP Tomes"
+   "code": "StayGreen2022",
+   "reward": ""
   }
  ],
- "updated": "2026-12-09T03:33:11.226Z",
+ "updated": "2026-12-11T09:16:20.845Z",
  "source": "https://robloxden.com/game-codes/ultimate-tower-defense"
 }

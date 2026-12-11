@@ -5,8 +5,20 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "FREESPIN",
+   "reward": "1 Spin"
+  },
+  {
+   "code": "CHAPTER2",
+   "reward": "75 Gems"
+  },
+  {
+   "code": "PERKS",
+   "reward": "50 Gems"
   }
  ],
- "updated": "2026-12-08T17:59:38.189Z",
+ "updated": "2026-12-11T09:03:37.852Z",
  "source": "https://robloxden.com/game-codes/shoot-to-escape"
 }

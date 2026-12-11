@@ -1,44 +1,7 @@
 {
  "slug": "race-animals",
  "name": "Race Animals",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "X20",
-   "reward": "2x Wins Potion"
-  },
-  {
-   "code": "GEM",
-   "reward": "Shiny Potion"
-  },
-  {
-   "code": "UPD",
-   "reward": "2x Win Potion"
-  },
-  {
-   "code": "VAULT",
-   "reward": "2x Win Potion"
-  },
-  {
-   "code": "SNOW",
-   "reward": "1 Golden Potion"
-  },
-  {
-   "code": "MUTATE",
-   "reward": "1 Double Win Potion"
-  },
-  {
-   "code": "RACE",
-   "reward": "1 Golden Potion"
-  },
-  {
-   "code": "ZOO",
-   "reward": "1 Double Win Potion"
-  }
- ],
- "updated": "2026-12-09T03:32:55.725Z",
+ "codes": [],
+ "updated": "2026-12-11T09:16:08.002Z",
  "source": "https://robloxden.com/game-codes/race-animals"
 }

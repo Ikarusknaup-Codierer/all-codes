@@ -7,20 +7,8 @@
    "reward": "Description"
   },
   {
-   "code": "Meguna",
-   "reward": "Free Rewards"
-  },
-  {
-   "code": "14KLIKES",
-   "reward": "Free Rewards"
-  },
-  {
    "code": "StarRage",
    "reward": "75 Tech Spins , 25 Race Spins , and 25 Clan Spins"
-  },
-  {
-   "code": "WuUpd",
-   "reward": "30 Technique Spins . You need to be level 5 to redeem this code"
   },
   {
    "code": "Dabura",
@@ -29,10 +17,6 @@
   {
    "code": "LimitlessV2",
    "reward": "Race , Clan , and Technique Spins"
-  },
-  {
-   "code": "IdleTransfiguration",
-   "reward": "rewards"
   },
   {
    "code": "ShinjukuShowdown",
@@ -64,7 +48,7 @@
   },
   {
    "code": "AlwaysBetOnHakari",
-   "reward": "40 Clan Spins"
+   "reward": "20 Clan Spins"
   },
   {
    "code": "Sorry",
@@ -85,8 +69,24 @@
   {
    "code": "13KLIKES",
    "reward": "In-Game Rewards"
+  },
+  {
+   "code": "Meguna",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "14KLIKES",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "WuUpd",
+   "reward": "30 Technique Spins . You need to be level 5 to redeem this code"
+  },
+  {
+   "code": "IdleTransfiguration",
+   "reward": "rewards"
   }
  ],
- "updated": "2026-12-08T18:10:43.913Z",
+ "updated": "2026-12-11T09:13:04.329Z",
  "source": "https://robloxden.com/game-codes/jujutsu-legacy"
 }

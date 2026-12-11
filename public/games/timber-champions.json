@@ -7,15 +7,15 @@
    "reward": "Description"
   },
   {
-   "code": "luckboost",
-   "reward": "Luck Boost"
-  },
-  {
-   "code": "VOID",
+   "code": "UPD20",
    "reward": "2 Ultra Lucky Boosts"
   },
   {
-   "code": "TECH",
+   "code": "SATURN",
+   "reward": "2 Ultra Lucky Boosts"
+  },
+  {
+   "code": "HELL",
    "reward": "2 Ultra Lucky Boosts"
   },
   {
@@ -23,10 +23,10 @@
    "reward": "3 Lucky Boosts"
   },
   {
-   "code": "STEAMPUNK",
-   "reward": "2 2x Damage Boosts"
+   "code": "CANDY",
+   "reward": "2 2x Candy Boosts"
   }
  ],
- "updated": "2026-12-08T17:59:57.623Z",
+ "updated": "2026-12-11T09:03:54.973Z",
  "source": "https://robloxden.com/game-codes/timber-champions"
 }

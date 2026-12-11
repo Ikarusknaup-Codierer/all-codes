@@ -1,7 +1,32 @@
 {
  "slug": "pet-simulator-x",
  "name": "Pet Simulator X",
- "codes": [],
- "updated": "2026-12-08T18:10:15.776Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "triple800",
+   "reward": "Coin Boost"
+  },
+  {
+   "code": "halfamillion",
+   "reward": "Boost"
+  },
+  {
+   "code": "morecoins4u",
+   "reward": "Triple Coin Boost"
+  },
+  {
+   "code": "Underworld",
+   "reward": "Free Diamonds"
+  },
+  {
+   "code": "yaydiamonds",
+   "reward": "50K Diamonds"
+  }
+ ],
+ "updated": "2026-12-11T09:12:41.006Z",
  "source": "https://robloxden.com/game-codes/pet-simulator-x"
 }

@@ -11,11 +11,7 @@
    "reward": "150 Cash"
   },
   {
-   "code": "5750LIKES",
-   "reward": "300 Money"
-  },
-  {
-   "code": "3500LIKES",
+   "code": "5000LIKES",
    "reward": "300 Money"
   },
   {
@@ -25,8 +21,12 @@
   {
    "code": "ONEYEAR",
    "reward": "750 Money"
+  },
+  {
+   "code": "6000LIKES",
+   "reward": "250 Cash"
   }
  ],
- "updated": "2026-12-08T18:06:06.699Z",
+ "updated": "2026-12-11T09:09:08.981Z",
  "source": "https://robloxden.com/game-codes/tool-tower-defense"
 }

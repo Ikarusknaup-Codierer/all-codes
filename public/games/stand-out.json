@@ -7,8 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "Crazydiamond",
-   "reward": "1 Opal Roka (D Rank) , 20 Steel , and 2,000 Dalas"
+   "code": "THANKFULFORSTANDOUT",
+   "reward": "3 Mysterious Arrows , 500 Dalas , and 2x EXP (60 minutes)"
+  },
+  {
+   "code": "REAL200KLIKES",
+   "reward": "2 Bizarre Arrows and 4,000 Dalas"
   },
   {
    "code": "50KLIKES",
@@ -17,8 +21,12 @@
   {
    "code": "THANKYOUHUGERELEASETHANKS",
    "reward": "2 Mysterious Arrows and 1 Lucky Arrow"
+  },
+  {
+   "code": "STANDOUTAGAIN",
+   "reward": "1 Lucky Arrow"
   }
  ],
- "updated": "2026-12-08T18:01:28.119Z",
+ "updated": "2026-12-11T09:05:12.501Z",
  "source": "https://robloxden.com/game-codes/stand-out"
 }

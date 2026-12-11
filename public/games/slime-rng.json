@@ -11,6 +11,10 @@
    "reward": "1 Coin"
   },
   {
+   "code": "dinoStomp",
+   "reward": "1 Currency Boost Potion and 1 Roll Speed Boost Potion"
+  },
+  {
    "code": "goingBananas",
    "reward": "Ultra Lock Boost and Roll Speed Boost"
   },
@@ -21,12 +25,8 @@
   {
    "code": "GOFAST",
    "reward": "Free Rewards"
-  },
-  {
-   "code": "SUNOB",
-   "reward": "Limited Reward"
   }
  ],
- "updated": "2026-12-08T18:00:09.095Z",
+ "updated": "2026-12-11T09:04:03.929Z",
  "source": "https://robloxden.com/game-codes/slime-rng"
 }

@@ -35,16 +35,16 @@
    "reward": "3 Gold Potions"
   },
   {
+   "code": "MINIADMINABUSE1",
+   "reward": "500,000 Cash and 5,000 Speed"
+  },
+  {
    "code": "EVENTS",
    "reward": "100,000 Cash and 750 Speed"
   },
   {
    "code": "RIDEPET",
    "reward": "250,000 Cash and 3,000 Speed"
-  },
-  {
-   "code": "MINIADMINABUSE1",
-   "reward": "500,000 Cash and 5,000 Speed"
   },
   {
    "code": "ZONE9",
@@ -67,6 +67,6 @@
    "reward": "1,000 Speed and $100,000 Cash"
   }
  ],
- "updated": "2026-12-08T18:10:03.945Z",
+ "updated": "2026-12-11T09:12:30.664Z",
  "source": "https://robloxden.com/game-codes/steal-a-balut"
 }

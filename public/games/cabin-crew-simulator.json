@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "thanksgiving",
+   "reward": "$5,000"
+  },
+  {
    "code": "airbus",
    "reward": "$3,000"
   },
@@ -79,10 +83,10 @@
    "reward": "2,000 Skybux"
   },
   {
-   "code": "pilot",
-   "reward": "1,100 SkyBux"
+   "code": "turbulence",
+   "reward": "1,000 SkyBux"
   }
  ],
- "updated": "2026-12-08T18:10:45.946Z",
+ "updated": "2026-12-11T09:13:06.137Z",
  "source": "https://robloxden.com/game-codes/cabin-crew-simulator"
 }

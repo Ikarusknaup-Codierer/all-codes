@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "MAGICELEMENTS2",
-   "reward": "25 Spins"
-  },
-  {
    "code": "SECRETCODE",
    "reward": "Code XP"
   },
@@ -19,10 +15,14 @@
    "reward": "40,000 Rious"
   },
   {
+   "code": "SOMUCHPLAYERS",
+   "reward": "69 Spins"
+  },
+  {
    "code": "Spin2Win",
    "reward": "40 Spins"
   }
  ],
- "updated": "2026-12-08T18:07:54.767Z",
+ "updated": "2026-12-11T09:10:38.888Z",
  "source": "https://robloxden.com/game-codes/magic-elements-reborn"
 }

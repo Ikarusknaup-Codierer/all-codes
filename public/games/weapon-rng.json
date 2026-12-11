@@ -1,52 +1,7 @@
 {
  "slug": "weapon-rng",
  "name": "Weapon RNG",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "UPD6",
-   "reward": "1 Maintenance Chest and 2 Oysters"
-  },
-  {
-   "code": "WEAREBACK",
-   "reward": "Potions"
-  },
-  {
-   "code": "GRAVEYARD",
-   "reward": "1 Spin Ticket, 1 Power Potion, 3 Luck Potions, 2 Maintenance Chests an"
-  },
-  {
-   "code": "UPD4",
-   "reward": "3 Spin Tickets and 4 Oysters"
-  },
-  {
-   "code": "UPD3",
-   "reward": "1 Maintenance Chest"
-  },
-  {
-   "code": "20KLIKE",
-   "reward": "a Spin Ticket"
-  },
-  {
-   "code": "BOSSES",
-   "reward": "a Spin Ticket"
-  },
-  {
-   "code": "3000RNG",
-   "reward": "a Spin Ticket"
-  },
-  {
-   "code": "Release",
-   "reward": "a Reward"
-  },
-  {
-   "code": "500RNG",
-   "reward": "a Reward"
-  }
- ],
- "updated": "2026-12-08T18:12:19.096Z",
+ "codes": [],
+ "updated": "2026-12-11T09:14:24.628Z",
  "source": "https://robloxden.com/game-codes/weapon-rng"
 }

@@ -1,7 +1,20 @@
 {
  "slug": "parkour-simulator",
  "name": "Parkour Simulator",
- "codes": [],
- "updated": "2026-12-08T18:09:27.825Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "GIVEMEEXP",
+   "reward": "600 EXP"
+  },
+  {
+   "code": "FOLLOWER",
+   "reward": "the Twitter Trail"
+  }
+ ],
+ "updated": "2026-12-11T09:11:58.369Z",
  "source": "https://robloxden.com/game-codes/parkour-simulator"
 }

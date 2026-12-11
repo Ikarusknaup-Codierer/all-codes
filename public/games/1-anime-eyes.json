@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "WUPDATE",
+   "reward": "an Akatsuki Egg , a 2x Chakra Boost (10 Minutes) , and a 2x Trophies B"
+  },
+  {
+   "code": "EnjoyUpdate",
+   "reward": "200 Menoz Coins"
+  },
+  {
    "code": "ADMINEGG",
    "reward": "1 Egg"
   },
@@ -51,6 +59,6 @@
    "reward": "x2 Trophies (10 mins)"
   }
  ],
- "updated": "2026-12-08T18:07:28.642Z",
+ "updated": "2026-12-11T09:10:18.784Z",
  "source": "https://robloxden.com/game-codes/1-anime-eyes"
 }

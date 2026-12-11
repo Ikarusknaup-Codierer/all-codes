@@ -31,10 +31,6 @@
    "reward": "the Fire Effect"
   },
   {
-   "code": "CRINGE",
-   "reward": "the Cringe Chat Message"
-  },
-  {
    "code": "GIVESWORD",
    "reward": "the Dull Sword"
   },
@@ -47,14 +43,10 @@
    "reward": "a 60 Minute 1.5x Coin Boost"
   },
   {
-   "code": "Update4",
-   "reward": "25 Minutes of Each Boost"
-  },
-  {
-   "code": "BlameTip",
-   "reward": "25 Minutes of Each Boost"
+   "code": "Melkavor",
+   "reward": "the Night Time Effect"
   }
  ],
- "updated": "2026-12-08T18:05:53.320Z",
+ "updated": "2026-12-11T09:08:58.177Z",
  "source": "https://robloxden.com/game-codes/slime-tower-tycoon"
 }

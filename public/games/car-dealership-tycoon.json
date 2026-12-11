@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "GIVETHANKS",
+   "reward": "50,000 Cash"
+  },
+  {
    "code": "REPOTIME",
    "reward": "50,000 Cash"
   },
@@ -143,14 +147,14 @@
    "reward": "50,000 Cash"
   },
   {
-   "code": "EGGHUNT2023",
-   "reward": "70,000 Cash"
+   "code": "LUCKY7",
+   "reward": "80,000 Cash"
   },
   {
-   "code": "TWITTER50K",
-   "reward": "50,000 Cash"
+   "code": "EGGHUNT2023",
+   "reward": "70,000 Cash"
   }
  ],
- "updated": "2026-12-08T18:05:02.174Z",
+ "updated": "2026-12-11T09:08:18.789Z",
  "source": "https://robloxden.com/game-codes/car-dealership-tycoon"
 }

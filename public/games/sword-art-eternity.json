@@ -15,6 +15,10 @@
    "reward": "1.5x EXP for (30) Minutes"
   },
   {
+   "code": "HALLOWEEN",
+   "reward": "2x Luck (1 Hour)"
+  },
+  {
    "code": "DEATHMODE",
    "reward": "1.5x Exp (1 Hour)"
   },
@@ -27,10 +31,10 @@
    "reward": "Floor 1 Boss Code"
   },
   {
-   "code": "HALLOWEEN",
-   "reward": "2x Luck (1 Hour)"
+   "code": "STEEL",
+   "reward": "a Reward"
   }
  ],
- "updated": "2026-12-08T18:10:26.961Z",
+ "updated": "2026-12-11T09:12:50.126Z",
  "source": "https://robloxden.com/game-codes/sword-art-eternity"
 }

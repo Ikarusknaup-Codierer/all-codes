@@ -11,22 +11,22 @@
    "reward": "150 Coins"
   },
   {
-   "code": "48k",
-   "reward": "Experience"
-  },
-  {
    "code": "Spooky",
    "reward": "100 Halloween Coins"
   },
   {
-   "code": "TrophyEvent",
-   "reward": "Free Rewards"
+   "code": "Chance",
+   "reward": "10 Chance Crates"
+  },
+  {
+   "code": "NewMascot",
+   "reward": "80 Coins"
   },
   {
    "code": "30k",
    "reward": "150 EXP"
   }
  ],
- "updated": "2026-12-08T18:04:00.067Z",
+ "updated": "2026-12-11T09:07:26.522Z",
  "source": "https://robloxden.com/game-codes/hoops-life-basketball"
 }

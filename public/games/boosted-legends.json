@@ -7,6 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "MERRYCHRISTMAS",
+   "reward": "25,000 Cash"
+  },
+  {
+   "code": "FROSTBITE",
+   "reward": "20,000 Cash , a Parts Crate , and an Engine Crate"
+  },
+  {
+   "code": "SNOWDAY",
+   "reward": "15,000 Cash and a Parts Crate"
+  },
+  {
+   "code": "SANTASWORKSHOP",
+   "reward": "10,000 Cash and an Engine Crate"
+  },
+  {
+   "code": "SLEIGHRIDE",
+   "reward": "a Car Crate"
+  },
+  {
    "code": "REDLINE",
    "reward": "25,000 Cash and 2 Parts Crates"
   },
@@ -59,6 +79,6 @@
    "reward": "an AE86"
   }
  ],
- "updated": "2026-12-09T20:20:21.318Z",
+ "updated": "2026-12-12T21:51:58.175Z",
  "source": "https://robloxden.com/game-codes/boosted-legends"
 }

@@ -127,10 +127,6 @@
    "reward": "a 3x Stat Boost (72 Hours)"
   },
   {
-   "code": "timetobrew",
-   "reward": "a 3x Stat Boost (72 Hours)"
-  },
-  {
    "code": "breathebro",
    "reward": "3x Stat Boost (72 Hours)"
   },
@@ -515,14 +511,14 @@
    "reward": "+10% Stats"
   },
   {
-   "code": "enjoypartone",
-   "reward": "3x Stat Boost (72 Hours)"
+   "code": "villiancave",
+   "reward": "No Reward Specified"
   },
   {
-   "code": "knighty",
-   "reward": "4 Free Wins"
+   "code": "SCARY",
+   "reward": "+50% Candy"
   }
  ],
- "updated": "2026-12-09T20:32:34.806Z",
+ "updated": "2026-12-12T22:05:59.913Z",
  "source": "https://robloxden.com/game-codes/arm-wrestle-simulator"
 }

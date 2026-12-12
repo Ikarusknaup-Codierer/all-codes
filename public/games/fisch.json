@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "TurkeyTime",
-   "reward": "50 Pumpkin Pie Bits , 50 Stuffing Pieces , 50 Mini Pinecones , and the"
-  },
-  {
    "code": "scarlet",
    "reward": "Scarlet Skin For Nate’s Blade"
   },
   {
    "code": "CARBON",
    "reward": "Carbon Bobber"
+  },
+  {
+   "code": "TurkeyTime",
+   "reward": "50 Pumpkin Pie Bits , 50 Stuffing Pieces , 50 Mini Pinecones , and the"
   },
   {
    "code": "TurkeySoon",
@@ -49,12 +49,8 @@
   {
    "code": "FischFright2026",
    "reward": "2,026 Coins , The Doomsekkar Bobber , Jack-o-Statue Lantern , and 226x"
-  },
-  {
-   "code": "TemporarySubmarine",
-   "reward": "Submarine Parts"
   }
  ],
- "updated": "2026-12-09T20:23:13.148Z",
+ "updated": "2026-12-12T21:55:15.683Z",
  "source": "https://robloxden.com/game-codes/fisch"
 }

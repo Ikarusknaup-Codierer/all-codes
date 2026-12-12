@@ -7,10 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "release",
+   "reward": "50 Gems and 250 Gold"
+  },
+  {
+   "code": "mukbang",
+   "reward": "30 Gems"
+  },
+  {
    "code": "LIGHTSOUT",
    "reward": "25 Gems and 300 Gold"
   }
  ],
- "updated": "2026-12-09T20:20:23.333Z",
+ "updated": "2026-12-12T21:52:01.767Z",
  "source": "https://robloxden.com/game-codes/mukbang-students"
 }

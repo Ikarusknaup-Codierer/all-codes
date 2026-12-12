@@ -5,8 +5,24 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "TIKTOK",
+   "reward": "5K Coins"
+  },
+  {
+   "code": "HAND",
+   "reward": "2.5K Coins"
+  },
+  {
+   "code": "50K",
+   "reward": "5K Coins and The Barret"
+  },
+  {
+   "code": "RAGDOLL",
+   "reward": "a 3K Coins and The Katana"
   }
  ],
- "updated": "2026-12-09T20:22:08.542Z",
+ "updated": "2026-12-12T21:54:05.105Z",
  "source": "https://robloxden.com/game-codes/ragdoll-test-physics"
 }

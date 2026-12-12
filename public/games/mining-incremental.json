@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "Release",
+   "reward": "a Pickaxe Crate"
+  },
+  {
    "code": "UPDATE1",
    "reward": "Pickaxe Crate , a Rune Luck Potion , a Rune Speed Potion , a Rune Bulk"
   },
@@ -23,6 +27,6 @@
    "reward": "a Pickaxe Crate and 5 Wooden Chests"
   }
  ],
- "updated": "2026-12-09T20:31:45.893Z",
+ "updated": "2026-12-12T22:04:52.679Z",
  "source": "https://robloxden.com/game-codes/mining-incremental"
 }

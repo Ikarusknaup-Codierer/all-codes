@@ -7,16 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "naverwebtoon",
-   "reward": "Rewards"
-  },
-  {
    "code": "MRLEAF",
    "reward": "100 Coins"
   },
   {
    "code": "CHIOTOKIO",
-   "reward": "100 Coins"
+   "reward": "75 Coins"
   },
   {
    "code": "RAINE",
@@ -51,14 +47,14 @@
    "reward": "100 Coins"
   },
   {
-   "code": "PUMPKINHALLOWEEN",
-   "reward": "100 Pumpkins"
+   "code": "naverwebtoon",
+   "reward": "Rewards"
   },
   {
-   "code": "FRIDAYEGG",
-   "reward": "Free Rewards"
+   "code": "HELLOSTYLIST",
+   "reward": "50 Coins"
   }
  ],
- "updated": "2026-12-09T20:25:20.009Z",
+ "updated": "2026-12-12T21:57:30.893Z",
  "source": "https://robloxden.com/game-codes/prism-runway-show"
 }

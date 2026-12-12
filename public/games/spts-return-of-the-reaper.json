@@ -7,22 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "Update8",
-   "reward": "5,000 Universal Coins"
+   "code": "ChristmasAC",
+   "reward": "Free Rewards"
   },
   {
-   "code": "ApologiesForDelay",
-   "reward": "Reawakening Token"
+   "code": "Advent24",
+   "reward": "2,000 Universal Coins"
+  },
+  {
+   "code": "SorryForTheLongAwait",
+   "reward": "500 Universal"
+  },
+  {
+   "code": "NEWMAP",
+   "reward": "250 Universal"
   },
   {
    "code": "2XTPM",
    "reward": "2,000 Universal"
-  },
-  {
-   "code": "SORRYFORBEINGSTUPID",
-   "reward": "2,000 Universal"
   }
  ],
- "updated": "2026-12-09T20:29:38.399Z",
+ "updated": "2026-12-12T22:02:17.949Z",
  "source": "https://robloxden.com/game-codes/spts-return-of-the-reaper"
 }

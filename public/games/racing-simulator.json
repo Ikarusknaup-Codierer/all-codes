@@ -15,18 +15,18 @@
    "reward": "2x 10m Luck Potions"
   },
   {
-   "code": "kubo",
-   "reward": "2 Gold Potions , 3 Money Potions , and 10 Luck Potions"
+   "code": "THANKSFORPLAYING",
+   "reward": "Free Potions"
   },
   {
-   "code": "MERRY2",
-   "reward": "2 Speed Potions For 10 Minutes"
-  },
-  {
-   "code": "MERRY",
+   "code": "BOOSTPRO",
    "reward": "2x 10m Speed Potions"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "1x 10m Speed Potion"
   }
  ],
- "updated": "2026-12-09T20:30:42.589Z",
+ "updated": "2026-12-12T22:03:34.780Z",
  "source": "https://robloxden.com/game-codes/racing-simulator"
 }

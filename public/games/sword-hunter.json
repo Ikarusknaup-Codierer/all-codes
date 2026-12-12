@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "BUGFIX",
+   "reward": "3 200% Cash Boost Potions , 3 200% Loot Boost Potions , 5 Tower Ticket"
+  },
+  {
+   "code": "SUPPLYDROP",
+   "reward": "5 Holiday Chests and 20 Tower Tickets"
+  },
+  {
    "code": "LOOTBOOST",
    "reward": "6 Cash Boost III, 4 Cash Boost II, 4 Loot Boost II and 6 Loot Boost II"
   },
@@ -139,6 +147,6 @@
    "reward": "a Valor Sword"
   }
  ],
- "updated": "2026-12-09T20:31:11.717Z",
+ "updated": "2026-12-12T22:04:10.753Z",
  "source": "https://robloxden.com/game-codes/sword-hunter"
 }

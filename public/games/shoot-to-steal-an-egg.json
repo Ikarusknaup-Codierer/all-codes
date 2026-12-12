@@ -5,8 +5,40 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "GOBBLEGOBBLE",
+   "reward": "500 Feathers, 1 Cash Potion and 1 Mutation Gummy"
+  },
+  {
+   "code": "THANKSGIVING",
+   "reward": "1.5K Feathers and 1 Luck Potion"
+  },
+  {
+   "code": "DRAGONROOST",
+   "reward": "1 Luck Potion, 2k Gems and 1 Mutation Gummy"
+  },
+  {
+   "code": "THANKSFOR100KVISITS",
+   "reward": "1 15-Minute Luck Potion, 1 15-Minute Cash Potion and 10k Cash"
+  },
+  {
+   "code": "COOLEGG",
+   "reward": "1 Mystery Egg"
+  },
+  {
+   "code": "MOREDIAMONDS",
+   "reward": "1K Gems"
+  },
+  {
+   "code": "THANKYOU",
+   "reward": "1 15-Minute Speed Potion and 1 15-Minute Treadmill Potion"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "5k Cash and 250 Speed"
   }
  ],
- "updated": "2026-12-09T20:22:10.117Z",
+ "updated": "2026-12-12T21:54:06.733Z",
  "source": "https://robloxden.com/game-codes/shoot-to-steal-an-egg"
 }

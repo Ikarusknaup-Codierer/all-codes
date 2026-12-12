@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "50KMEMBERS",
+   "reward": "30,000 Coins"
+  },
+  {
    "code": "10KMEMBERS",
    "reward": "25,000 Coins"
   },
@@ -23,6 +27,6 @@
    "reward": "Reward"
   }
  ],
- "updated": "2026-12-09T20:25:26.244Z",
+ "updated": "2026-12-12T21:57:37.844Z",
  "source": "https://robloxden.com/game-codes/train-sim"
 }

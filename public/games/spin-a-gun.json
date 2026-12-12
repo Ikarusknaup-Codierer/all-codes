@@ -1,7 +1,20 @@
 {
  "slug": "spin-a-gun",
  "name": "Spin a Gun!",
- "codes": [],
- "updated": "2026-12-09T20:32:00.388Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "AnimalLine",
+   "reward": "7K Cash"
+  },
+  {
+   "code": "JerryTundra",
+   "reward": "8K Cash"
+  }
+ ],
+ "updated": "2026-12-12T22:05:10.804Z",
  "source": "https://robloxden.com/game-codes/spin-a-gun"
 }

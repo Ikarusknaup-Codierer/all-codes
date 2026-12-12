@@ -1,7 +1,32 @@
 {
  "slug": "steal-a-brainrot",
  "name": "Steal a Brainrot",
- "codes": [],
- "updated": "2026-12-09T20:32:35.350Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BLINGBLINGBLING",
+   "reward": "Freebies"
+  },
+  {
+   "code": "Sammy",
+   "reward": "a Reward"
+  },
+  {
+   "code": "DIVINECURSED",
+   "reward": "Strawberry Elephant"
+  },
+  {
+   "code": "MAYMEOWLJANDEL",
+   "reward": "3 Meowl"
+  },
+  {
+   "code": "SUMMERUPD3",
+   "reward": "Rocketini Frostini (75%) or Frullato Framingo (25%)"
+  }
+ ],
+ "updated": "2026-12-12T22:06:00.558Z",
  "source": "https://robloxden.com/game-codes/steal-a-brainrot"
 }

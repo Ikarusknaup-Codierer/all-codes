@@ -5,8 +5,32 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "THANKSGIVING",
+   "reward": "a Legendary Chest"
+  },
+  {
+   "code": "FRIDAY",
+   "reward": "a Metal Chest"
+  },
+  {
+   "code": "PROJECTOR",
+   "reward": "1,000 Scraps"
+  },
+  {
+   "code": "BUILDER",
+   "reward": "a Metal Chest"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "250 Scraps and a Stone Chest"
+  },
+  {
+   "code": "ENGINEERED",
+   "reward": "700 Scraps"
   }
  ],
- "updated": "2026-12-09T20:22:06.069Z",
+ "updated": "2026-12-12T21:54:02.461Z",
  "source": "https://robloxden.com/game-codes/engineered"
 }

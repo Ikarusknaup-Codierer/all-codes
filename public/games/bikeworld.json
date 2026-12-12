@@ -1,7 +1,32 @@
 {
  "slug": "bikeworld",
  "name": "BikeWorld",
- "codes": [],
- "updated": "2026-12-09T20:31:31.211Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BETA",
+   "reward": "10,000 Cash"
+  },
+  {
+   "code": "CLAPD",
+   "reward": "3,000 EXP"
+  },
+  {
+   "code": "UNIX",
+   "reward": "3,000 EXP"
+  },
+  {
+   "code": "500KVISITS",
+   "reward": "EXP"
+  },
+  {
+   "code": "SUMMER",
+   "reward": "15,000 Cash"
+  }
+ ],
+ "updated": "2026-12-12T22:04:34.249Z",
  "source": "https://robloxden.com/game-codes/bikeworld"
 }

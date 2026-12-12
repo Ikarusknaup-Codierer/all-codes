@@ -11,6 +11,10 @@
    "reward": "Unknown Reward"
   },
   {
+   "code": "ALIEN100",
+   "reward": "Freebies"
+  },
+  {
    "code": "2500likes",
    "reward": "Free Rewards"
   },
@@ -21,12 +25,8 @@
   {
    "code": "QUEST300",
    "reward": "300 Coins"
-  },
-  {
-   "code": "21500LIKES",
-   "reward": "1 Dash Skewer"
   }
  ],
- "updated": "2026-12-09T20:20:18.730Z",
+ "updated": "2026-12-12T21:51:52.983Z",
  "source": "https://robloxden.com/game-codes/human-bbq"
 }

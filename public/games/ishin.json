@@ -7,14 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "THANKSGIVING",
-   "reward": "Rerolls and Yen"
-  },
-  {
-   "code": "FOX",
-   "reward": "Rerolls and Yen"
-  },
-  {
    "code": "DELAYSRY",
    "reward": "Rerolls"
   },
@@ -25,8 +17,16 @@
   {
    "code": "fixedlol",
    "reward": "Rewards"
+  },
+  {
+   "code": "srydude",
+   "reward": "35 Rerolls"
+  },
+  {
+   "code": "3KTHANKS",
+   "reward": "60 Rerolls"
   }
  ],
- "updated": "2026-12-09T20:24:34.709Z",
+ "updated": "2026-12-12T21:56:44.170Z",
  "source": "https://robloxden.com/game-codes/ishin"
 }

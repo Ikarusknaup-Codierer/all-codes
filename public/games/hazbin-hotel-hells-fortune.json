@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "blitzo",
+   "reward": "a 2x Luck Potion III"
+  },
+  {
    "code": "Welcome",
    "reward": "Rewards"
   },
@@ -407,10 +411,10 @@
    "reward": "5 Power Rolls"
   },
   {
-   "code": "bloodmoon",
-   "reward": "Bloodmoon Blitzo"
+   "code": "fishy",
+   "reward": "Blooper"
   }
  ],
- "updated": "2026-12-09T20:22:46.802Z",
+ "updated": "2026-12-12T21:54:47.902Z",
  "source": "https://robloxden.com/game-codes/hazbin-hotel-hells-fortune"
 }

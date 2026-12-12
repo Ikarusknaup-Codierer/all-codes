@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "METALSTORM",
-   "reward": "25K Metal"
-  },
-  {
    "code": "BOOKWORM",
    "reward": "40 Skill Books"
   },
@@ -19,14 +15,18 @@
    "reward": "100K Cash and 5K Metal"
   },
   {
-   "code": "TITAN",
-   "reward": "500 Scarps"
+   "code": "UTTVM",
+   "reward": "25K Gold and 1K Metal"
   },
   {
-   "code": "WELCOME",
-   "reward": "1K Gold and 150 Metal"
+   "code": "SKIBIDI",
+   "reward": "1.5K Gold"
+  },
+  {
+   "code": "TITAN",
+   "reward": "500 Scarps"
   }
  ],
- "updated": "2026-12-09T20:20:39.962Z",
+ "updated": "2026-12-12T21:52:22.478Z",
  "source": "https://robloxden.com/game-codes/skibidi-toilet-war"
 }

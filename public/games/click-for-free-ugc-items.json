@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "DEER",
-   "reward": "Clicks And UGC Rewards"
-  },
-  {
    "code": "SAMMY",
    "reward": "Clicks And UGC Rewards"
   },
   {
-   "code": "REBORN",
+   "code": "POTIONS",
    "reward": "Clicks And Potions"
   },
   {
-   "code": "VALENTINE",
+   "code": "2025",
    "reward": "Clicks And Potions"
   },
   {
-   "code": "SORRY4DELAY",
-   "reward": "55,000 Clicks"
+   "code": "UPDATE",
+   "reward": "Extra Boosts"
+  },
+  {
+   "code": "8KLIKES",
+   "reward": "Extra Boosts"
   }
  ],
- "updated": "2026-12-09T20:30:33.046Z",
+ "updated": "2026-12-12T22:03:23.488Z",
  "source": "https://robloxden.com/game-codes/click-for-free-ugc-items"
 }

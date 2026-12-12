@@ -5,8 +5,36 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "SEASON1YAY",
+   "reward": "10,000 Credits"
+  },
+  {
+   "code": "EMOTESET",
+   "reward": "4 Emotes"
+  },
+  {
+   "code": "HAPPYTHANKSGIVING",
+   "reward": "25,000 Credits and an Emote"
+  },
+  {
+   "code": "BIGUPDATE",
+   "reward": "8,000 Credits"
+  },
+  {
+   "code": "JOINTHEGROUP",
+   "reward": "2,000 Credits . You must join the Duels Inc Roblox Community to use th"
+  },
+  {
+   "code": "OVERHAUL",
+   "reward": "2,500 Credits"
+  },
+  {
+   "code": "SEASON1",
+   "reward": "5,000 Credits"
   }
  ],
- "updated": "2026-12-09T20:22:07.058Z",
+ "updated": "2026-12-12T21:54:03.528Z",
  "source": "https://robloxden.com/game-codes/car-soccer"
 }

@@ -1,7 +1,28 @@
 {
  "slug": "build-a-car-empire",
  "name": "Build A Car Empire",
- "codes": [],
- "updated": "2026-12-09T20:32:28.606Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "UPDATE4",
+   "reward": "2x Luck Boost (20min)"
+  },
+  {
+   "code": "UPDATE3",
+   "reward": "100K Gems"
+  },
+  {
+   "code": "FREEGEMS",
+   "reward": "15,000 Gems"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "2x Luck Boost (15min)"
+  }
+ ],
+ "updated": "2026-12-12T22:05:49.836Z",
  "source": "https://robloxden.com/game-codes/build-a-car-empire"
 }

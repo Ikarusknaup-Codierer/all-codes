@@ -11,14 +11,6 @@
    "reward": "rewards"
   },
   {
-   "code": "sorryimlatehaha",
-   "reward": "Freebies"
-  },
-  {
-   "code": "powersTWOWOOHOO",
-   "reward": "3 Spins"
-  },
-  {
    "code": "sorryforshutdowns",
    "reward": "5 Spins"
   },
@@ -55,10 +47,18 @@
    "reward": "1 Max NPCs And 2 Spins"
   },
   {
+   "code": "sorryimlatehaha",
+   "reward": "Freebies"
+  },
+  {
    "code": "yourlongawaitedwonderfulcode",
    "reward": "100 Spins"
+  },
+  {
+   "code": "powersTWOWOOHOO",
+   "reward": "3 Spins"
   }
  ],
- "updated": "2026-12-09T20:22:53.359Z",
+ "updated": "2026-12-12T21:54:55.028Z",
  "source": "https://robloxden.com/game-codes/artificial-warfare"
 }

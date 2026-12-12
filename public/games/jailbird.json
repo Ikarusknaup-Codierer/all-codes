@@ -27,10 +27,6 @@
    "reward": "a Vault Crate"
   },
   {
-   "code": "Sorrydelayskirmish",
-   "reward": "a Cosmos Crate"
-  },
-  {
    "code": "Cargo",
    "reward": "a Vault Crate"
   },
@@ -43,28 +39,8 @@
    "reward": "1 Elite Crate"
   },
   {
-   "code": "MIRAGON",
-   "reward": "1 Elite Crate"
-  },
-  {
-   "code": "SMILEYOVERHAUL",
-   "reward": "1 Exp Booster and 1 Cash Booster"
-  },
-  {
    "code": "JAILBIRDIANS",
    "reward": "1,000 Cash and 1 Crimson Crate"
-  },
-  {
-   "code": "NEWGUNSOUNDS",
-   "reward": "2,500 Cash and 1 Cash Booster"
-  },
-  {
-   "code": "80KLIKESJAILBIRD",
-   "reward": "600 Cash and 200 Credits"
-  },
-  {
-   "code": "S5RELEASE",
-   "reward": "2,500 Cash"
   },
   {
    "code": "MADDERSYT",
@@ -95,10 +71,30 @@
    "reward": "1 Elite Crate"
   },
   {
-   "code": "1MILJAILBIRD",
-   "reward": "1 Regular Crate and 1 EXP Booster"
+   "code": "Sorrydelayskirmish",
+   "reward": "a Cosmos Crate"
+  },
+  {
+   "code": "MIRAGON",
+   "reward": "1 Elite Crate"
+  },
+  {
+   "code": "SMILEYOVERHAUL",
+   "reward": "1 Exp Booster and 1 Cash Booster"
+  },
+  {
+   "code": "NEWGUNSOUNDS",
+   "reward": "2,500 Cash and 1 Cash Booster"
+  },
+  {
+   "code": "80KLIKESJAILBIRD",
+   "reward": "600 Cash and 200 Credits"
+  },
+  {
+   "code": "S5RELEASE",
+   "reward": "2,500 Cash"
   }
  ],
- "updated": "2026-12-09T20:29:55.137Z",
+ "updated": "2026-12-12T22:02:38.008Z",
  "source": "https://robloxden.com/game-codes/jailbird"
 }

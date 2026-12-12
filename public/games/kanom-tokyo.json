@@ -7,28 +7,8 @@
    "reward": "Description"
   },
   {
-   "code": "SomeTicket4Free",
-   "reward": "1 Battlepass Ticket:VI"
-  },
-  {
-   "code": "Sry4SkipWeekendAbuse",
-   "reward": "100,000 Yen and 5 EventPoint"
-  },
-  {
-   "code": "BlahBlahBlahCode",
-   "reward": "10 Mythic Gacha"
-  },
-  {
-   "code": "HelloHalloween",
-   "reward": "1 Pumpkin Mask"
-  },
-  {
    "code": "AuraFarmingHalloween",
    "reward": "the 1 Pumpkin"
-  },
-  {
-   "code": "IXAHASSOUNDYET!",
-   "reward": "X2 Yen and Exp (30 Minutes) and 9 Mythic Gacha"
   },
   {
    "code": "IXA",
@@ -79,10 +59,30 @@
    "reward": "1 Clan Spin"
   },
   {
+   "code": "SomeTicket4Free",
+   "reward": "1 Battlepass Ticket:VI"
+  },
+  {
+   "code": "Sry4SkipWeekendAbuse",
+   "reward": "100,000 Yen and 5 EventPoint"
+  },
+  {
+   "code": "BlahBlahBlahCode",
+   "reward": "10 Mythic Gacha"
+  },
+  {
+   "code": "HelloHalloween",
+   "reward": "1 Pumpkin Mask"
+  },
+  {
+   "code": "IXAHASSOUNDYET!",
+   "reward": "X2 Yen and Exp (30 Minutes) and 9 Mythic Gacha"
+  },
+  {
    "code": "BattlepassTicket",
    "reward": "a Battlepass Level-Up Ticket: IV"
   }
  ],
- "updated": "2026-12-09T20:25:26.855Z",
+ "updated": "2026-12-12T21:57:38.559Z",
  "source": "https://robloxden.com/game-codes/kanom-tokyo"
 }

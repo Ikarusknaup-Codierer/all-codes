@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "WubbaLubba",
+   "reward": "1 Luck Boost"
+  },
+  {
+   "code": "Portal",
+   "reward": "1 Coin Boost"
+  },
+  {
    "code": "900CCU",
    "reward": "1 Coin Boost"
   },
@@ -19,6 +27,6 @@
    "reward": "1 Luck Boost"
   }
  ],
- "updated": "2026-12-09T20:22:05.569Z",
+ "updated": "2026-12-12T21:54:01.931Z",
  "source": "https://robloxden.com/game-codes/portal-tower-defense"
 }

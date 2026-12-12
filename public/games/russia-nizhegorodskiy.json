@@ -1,7 +1,16 @@
 {
  "slug": "russia-nizhegorodskiy",
  "name": "Russia : Nizhegorodskiy",
- "codes": [],
- "updated": "2026-12-09T20:31:39.128Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Nizhegorodskiy",
+   "reward": "500,000 Cash"
+  }
+ ],
+ "updated": "2026-12-12T22:04:44.346Z",
  "source": "https://robloxden.com/game-codes/russia-nizhegorodskiy"
 }

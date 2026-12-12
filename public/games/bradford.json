@@ -1,7 +1,24 @@
 {
  "slug": "bradford",
  "name": "Bradford",
- "codes": [],
- "updated": "2026-12-09T20:31:11.112Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "DELAY",
+   "reward": "2K Cash"
+  },
+  {
+   "code": "SORRY",
+   "reward": "2.5K Cash"
+  },
+  {
+   "code": "HALLOWEEN",
+   "reward": "7.5K Cash"
+  }
+ ],
+ "updated": "2026-12-12T22:04:10.083Z",
  "source": "https://robloxden.com/game-codes/bradford"
 }

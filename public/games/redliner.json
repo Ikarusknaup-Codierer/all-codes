@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "SUNDER",
-   "reward": "a Conjurer Skin"
-  },
-  {
-   "code": "URTOOSLOW",
-   "reward": "1,500 Crimson"
-  },
-  {
    "code": "GOTCHA",
    "reward": "600 Crimson"
   },
   {
-   "code": "ECHOING",
-   "reward": "750 Crimson"
+   "code": "RETURN",
+   "reward": "Rewards"
   },
   {
-   "code": "WORTHTHEWAIT",
-   "reward": "1,000 Crimson"
+   "code": "BLACKHOLE",
+   "reward": "800 Crimson"
+  },
+  {
+   "code": "SRY4DELAY",
+   "reward": "700 Crimson"
+  },
+  {
+   "code": "SRY4DOWNTIME",
+   "reward": "800 Crimson"
   }
  ],
- "updated": "2026-12-09T03:40:49.265Z",
+ "updated": "2026-12-12T05:40:21.233Z",
  "source": "https://robloxden.com/game-codes/redliner"
 }

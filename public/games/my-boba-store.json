@@ -1,28 +1,7 @@
 {
  "slug": "my-boba-store",
  "name": "My Boba Store",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "ThanksPlain",
-   "reward": "1 Cash Potion I"
-  },
-  {
-   "code": "100LIKES",
-   "reward": "1 Cash Potion I"
-  },
-  {
-   "code": "1KLIKES",
-   "reward": "1 Cash Potion I"
-  },
-  {
-   "code": "welcome",
-   "reward": "1 Cash Potion I"
-  }
- ],
- "updated": "2026-12-09T03:47:13.087Z",
+ "codes": [],
+ "updated": "2026-12-12T05:46:27.874Z",
  "source": "https://robloxden.com/game-codes/my-boba-store"
 }

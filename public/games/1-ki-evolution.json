@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "THANKSGIVING",
+   "reward": "250 Wins and 3x Ki Boost"
+  },
+  {
+   "code": "LIMITEDTIME",
+   "reward": "250 Wins and 3x Wins Boost"
+  },
+  {
+   "code": "TURKEYYAY",
+   "reward": "250 Wins and 3x Title Luck Boost"
+  },
+  {
    "code": "QOLUPDATE",
    "reward": "250 Wins and 3x Ki Boost (1 hour)"
   },
@@ -123,6 +135,6 @@
    "reward": "150 Wins"
   }
  ],
- "updated": "2026-12-09T03:35:23.506Z",
+ "updated": "2026-12-12T05:35:07.886Z",
  "source": "https://robloxden.com/game-codes/1-ki-evolution"
 }

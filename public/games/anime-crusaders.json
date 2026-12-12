@@ -79,10 +79,6 @@
    "reward": "A New Style"
   },
   {
-   "code": "THANKSFORTHESUPPORT",
-   "reward": "100 Trait Remnants"
-  },
-  {
    "code": "Follow32_A1",
    "reward": "1 New Style"
   },
@@ -337,8 +333,12 @@
   {
    "code": "ENCHANCEYOURNEN",
    "reward": "85 Rerolls , New Currency , Gems , Stat Cubes , and Other Goodies . Yo"
+  },
+  {
+   "code": "THANKSFORTHESUPPORT",
+   "reward": "100 Trait Remnants"
   }
  ],
- "updated": "2026-12-09T20:20:04.503Z",
+ "updated": "2026-12-12T05:47:39.268Z",
  "source": "https://robloxden.com/game-codes/anime-crusaders"
 }

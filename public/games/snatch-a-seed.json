@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "CONTRABAND",
+   "reward": "50K Cash , 1 Epic Egg , and 1 Bee Wings"
+  },
+  {
+   "code": "SMUGGLER",
+   "reward": "50K Cash , 1 Quantum Sprinkler , and 1 Rare Lucky Block"
+  },
+  {
    "code": "GEARUP",
    "reward": "50,000 Cash , an Epic Egg , and Bee Wings"
   },
@@ -79,6 +87,6 @@
    "reward": "45,000 Cash , a Starfruit Seed , and a Quantum Sprinkler"
   }
  ],
- "updated": "2026-12-09T03:36:19.580Z",
+ "updated": "2026-12-12T05:36:01.058Z",
  "source": "https://robloxden.com/game-codes/snatch-a-seed"
 }

@@ -1,7 +1,16 @@
 {
  "slug": "strike-back",
  "name": "Strike Back",
- "codes": [],
- "updated": "2026-12-09T03:45:13.178Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "STRIKEBACK",
+   "reward": "a Skeleton Chest"
+  }
+ ],
+ "updated": "2026-12-12T05:44:25.972Z",
  "source": "https://robloxden.com/game-codes/strike-back"
 }

@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "ADMINOK",
+   "reward": "150 Gems , 15 Refined Dice , 3 Astral Dice , and 45 Gold Dice"
+  },
+  {
    "code": "GUMMY",
    "reward": "Rewards"
   },
@@ -119,14 +123,10 @@
    "reward": "500 Gems and a Turkey Dice"
   },
   {
-   "code": "BLOODOK",
-   "reward": "rewards"
-  },
-  {
    "code": "SPOOKY",
    "reward": "3 Pumpkin Dice"
   }
  ],
- "updated": "2026-12-09T03:39:35.294Z",
+ "updated": "2026-12-12T05:39:09.600Z",
  "source": "https://robloxden.com/game-codes/spin-a-kitty"
 }

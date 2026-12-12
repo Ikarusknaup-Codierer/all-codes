@@ -1,7 +1,36 @@
 {
  "slug": "find-the-meowls",
  "name": "Find The Meowls",
- "codes": [],
- "updated": "2026-12-09T03:45:40.079Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "HappyHolidays",
+   "reward": "25 Winter Coins"
+  },
+  {
+   "code": "FreeShards",
+   "reward": "10 Shards"
+  },
+  {
+   "code": "Meowl",
+   "reward": "50 Meowl Coins"
+  },
+  {
+   "code": "imANewSoul",
+   "reward": "20 Meowl Coins"
+  },
+  {
+   "code": "HAPPYNEWYEAR",
+   "reward": "50 Meowl Coins"
+  },
+  {
+   "code": "FreeGift",
+   "reward": "the Gift of Chill"
+  }
+ ],
+ "updated": "2026-12-12T05:44:51.000Z",
  "source": "https://robloxden.com/game-codes/find-the-meowls"
 }

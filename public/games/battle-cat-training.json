@@ -23,14 +23,14 @@
    "reward": "3 Win Potions"
   },
   {
-   "code": "iceworld",
-   "reward": "1 Bronze Treasure Chest"
-  },
-  {
    "code": "remain",
    "reward": "1 Bronze Cat Shovel"
+  },
+  {
+   "code": "dccat",
+   "reward": "an NPC Pet"
   }
  ],
- "updated": "2026-12-09T03:43:24.494Z",
+ "updated": "2026-12-12T05:42:45.660Z",
  "source": "https://robloxden.com/game-codes/battle-cat-training"
 }

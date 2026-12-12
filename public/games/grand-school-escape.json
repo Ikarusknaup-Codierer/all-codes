@@ -1,7 +1,16 @@
 {
  "slug": "grand-school-escape",
  "name": "Grand School Escape",
- "codes": [],
- "updated": "2026-12-09T03:45:38.913Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "ESCAPE",
+   "reward": "100 Coins"
+  }
+ ],
+ "updated": "2026-12-12T05:44:49.816Z",
  "source": "https://robloxden.com/game-codes/grand-school-escape"
 }

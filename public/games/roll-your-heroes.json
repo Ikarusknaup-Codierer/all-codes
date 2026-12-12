@@ -5,8 +5,20 @@
   {
    "code": "Code",
    "reward": "Description"
+  },
+  {
+   "code": "TRAITSFORLUCK",
+   "reward": "15 Trait Stones"
+  },
+  {
+   "code": "SOULS",
+   "reward": "1 Chained Crate, 100 Gems and 1 Big Luck Potion"
+  },
+  {
+   "code": "HEROFAM",
+   "reward": "1 Chained Crate and 150 Gems"
   }
  ],
- "updated": "2026-12-09T03:47:31.177Z",
+ "updated": "2026-12-12T05:46:45.012Z",
  "source": "https://robloxden.com/game-codes/roll-your-heroes"
 }

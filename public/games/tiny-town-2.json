@@ -1,7 +1,20 @@
 {
  "slug": "tiny-town-2",
  "name": "Tiny Town 2",
- "codes": [],
- "updated": "2026-12-09T03:45:37.665Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "buygamestop",
+   "reward": "$20,000"
+  },
+  {
+   "code": "500k",
+   "reward": "$100,000"
+  }
+ ],
+ "updated": "2026-12-12T05:44:48.743Z",
  "source": "https://robloxden.com/game-codes/tiny-town-2"
 }

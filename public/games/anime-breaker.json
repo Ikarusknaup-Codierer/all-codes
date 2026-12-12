@@ -7,6 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "AMULETSINGHOSTLY",
+   "reward": "the Free Rewards"
+  },
+  {
+   "code": "SORRYFORDELAY",
+   "reward": "the Free Rewards"
+  },
+  {
+   "code": "MINERSZONE",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "WINGSPASSIVES",
+   "reward": "the Free Rewards"
+  },
+  {
+   "code": "ACCESSORYPASSIVES",
+   "reward": "the Free Rewards"
+  },
+  {
    "code": "29MVISITS",
    "reward": "200 Emeralds"
   },
@@ -431,6 +451,6 @@
    "reward": "250 Emeralds , 2 Gold Potions , 2 Drop Potions , 2 Damage Potions , 2 "
   }
  ],
- "updated": "2026-12-09T03:42:14.802Z",
+ "updated": "2026-12-12T05:41:39.411Z",
  "source": "https://robloxden.com/game-codes/anime-breaker"
 }

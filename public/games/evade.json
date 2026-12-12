@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "HALLOWEEN2026",
-   "reward": "40x Wisps"
-  },
-  {
    "code": "stpatricks2026",
    "reward": "Points"
   },
   {
    "code": "THANKSGIVING2025",
    "reward": "25 Points"
+  },
+  {
+   "code": "halloween_23",
+   "reward": "23 Points"
   },
   {
    "code": "gullible",
@@ -27,6 +27,6 @@
    "reward": "1,000 Tokens"
   }
  ],
- "updated": "2026-12-09T03:40:06.142Z",
+ "updated": "2026-12-12T05:39:39.682Z",
  "source": "https://robloxden.com/game-codes/evade"
 }

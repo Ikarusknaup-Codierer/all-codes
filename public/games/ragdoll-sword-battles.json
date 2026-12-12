@@ -7,12 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "SORRYNOSTORY",
-   "reward": "5,000 Coins"
+   "code": "HAPPYTHANKSGIVING",
+   "reward": "25,000 Coins"
   },
   {
-   "code": "2500LIKES",
-   "reward": "8,000 Coins"
+   "code": "12000LIKES",
+   "reward": "12,000 Coins"
+  },
+  {
+   "code": "SORRYNOSTORY",
+   "reward": "5,000 Coins"
   },
   {
    "code": "4000LIKES",
@@ -71,6 +75,6 @@
    "reward": "10,000 Coins"
   }
  ],
- "updated": "2026-12-09T03:33:19.952Z",
+ "updated": "2026-12-12T05:33:09.311Z",
  "source": "https://robloxden.com/game-codes/ragdoll-sword-battles"
 }

@@ -7,8 +7,8 @@
    "reward": "Description"
   },
   {
-   "code": "ISLAND",
-   "reward": "1,000 Cash"
+   "code": "HEIST",
+   "reward": "1,250 Cash"
   },
   {
    "code": "CITY",
@@ -19,10 +19,14 @@
    "reward": "600 Cash"
   },
   {
+   "code": "BUG",
+   "reward": "a God Mode Use"
+  },
+  {
    "code": "ADMIN",
    "reward": "1 God Mode Use . Limited to 1,000 uses!"
   }
  ],
- "updated": "2026-12-09T03:43:41.776Z",
+ "updated": "2026-12-12T05:43:01.419Z",
  "source": "https://robloxden.com/game-codes/criminal-simulator"
 }

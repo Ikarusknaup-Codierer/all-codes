@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "THANKFULRUSSIANTURKEY",
+   "reward": "1,000 Medals . This code requires you to sign up for 2 events first"
+  },
+  {
    "code": "CODEWORKYPRIVATEPROPERTEH",
    "reward": "500 Medals . This code requires you to sign up for 2 events"
   },
@@ -83,10 +87,6 @@
    "reward": "300 Pumpkins"
   },
   {
-   "code": "PUMPKINPARTY",
-   "reward": "200 Pumpkins"
-  },
-  {
    "code": "COSMETICSNEW",
    "reward": "2 Enlisted Cosmetic Crates"
   },
@@ -111,48 +111,16 @@
    "reward": "the Codex Badge . This code requires you to join the Appy bot in the D"
   },
   {
-   "code": "WOULDYOUCODER",
-   "reward": "the Code Minigame for Medals"
-  },
-  {
-   "code": "MYSTERYCODE100",
-   "reward": "the Special Delivery"
-  },
-  {
-   "code": "DECISION1000",
-   "reward": "the Fate of the Enlisted"
-  },
-  {
    "code": "PROTOTYPECLAIMCODE",
    "reward": "Prototype Weapons"
-  },
-  {
-   "code": "RETURNCODE1000",
-   "reward": "-1 Medal"
   },
   {
    "code": "SUPERCODE1000",
    "reward": "1 Medal"
   },
   {
-   "code": "100KENLISTEES",
-   "reward": "1,000 Medals"
-  },
-  {
-   "code": "5MVISITS",
-   "reward": "800 Medals"
-  },
-  {
-   "code": "BELLSARECHIMING",
-   "reward": "100 Event Bells"
-  },
-  {
    "code": "LIVESTREAMBADGEHUNT",
    "reward": "600 Medals"
-  },
-  {
-   "code": "FINALPUSHUPDATE",
-   "reward": "2,500 Medals and 2 Cosmetic Crates"
   },
   {
    "code": "BRAZILINDEP",
@@ -171,24 +139,12 @@
    "reward": "400 Medals"
   },
   {
-   "code": "HIDDENCODELOLUFOUNDME",
-   "reward": "400 Medals"
-  },
-  {
-   "code": "THETRENCHLIFE",
-   "reward": "the Remnant Of The Keeper"
-  },
-  {
-   "code": "2KCCU",
-   "reward": "400 Medals"
-  },
-  {
-   "code": "3MVISITS",
-   "reward": "800 Medals"
-  },
-  {
    "code": "HERETICHAT",
    "reward": "a Heretic Hat"
+  },
+  {
+   "code": "PUMPKINPARTY",
+   "reward": "200 Pumpkins"
   },
   {
    "code": "CHARMSOHMY",
@@ -203,6 +159,18 @@
    "reward": "1,500 Intel Docs"
   },
   {
+   "code": "WOULDYOUCODER",
+   "reward": "the Code Minigame for Medals"
+  },
+  {
+   "code": "MYSTERYCODE100",
+   "reward": "the Special Delivery"
+  },
+  {
+   "code": "DECISION1000",
+   "reward": "the Fate of the Enlisted"
+  },
+  {
    "code": "INTELFACTOR",
    "reward": "100 Intel Documents"
   },
@@ -215,8 +183,44 @@
    "reward": "3,000 Medals"
   },
   {
+   "code": "RETURNCODE1000",
+   "reward": "-1 Medal"
+  },
+  {
    "code": "INTOTHEDEEP",
    "reward": "3,000 Medals and 2 Enlisted Firearms Crates"
+  },
+  {
+   "code": "100KENLISTEES",
+   "reward": "1,000 Medals"
+  },
+  {
+   "code": "5MVISITS",
+   "reward": "800 Medals"
+  },
+  {
+   "code": "BELLSARECHIMING",
+   "reward": "100 Event Bells"
+  },
+  {
+   "code": "FINALPUSHUPDATE",
+   "reward": "2,500 Medals and 2 Cosmetic Crates"
+  },
+  {
+   "code": "HIDDENCODELOLUFOUNDME",
+   "reward": "400 Medals"
+  },
+  {
+   "code": "THETRENCHLIFE",
+   "reward": "the Remnant Of The Keeper"
+  },
+  {
+   "code": "2KCCU",
+   "reward": "400 Medals"
+  },
+  {
+   "code": "3MVISITS",
+   "reward": "800 Medals"
   },
   {
    "code": "DMH1AMTESTING",
@@ -239,6 +243,6 @@
    "reward": "100 Medals and 1 Enlisted Firearms Crate"
   }
  ],
- "updated": "2026-12-09T03:44:40.101Z",
+ "updated": "2026-12-12T05:43:56.196Z",
  "source": "https://robloxden.com/game-codes/trench-ww1"
 }

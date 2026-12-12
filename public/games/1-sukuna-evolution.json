@@ -7,6 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "THANKSGIVING",
+   "reward": "3 Grade 4 Eggs"
+  },
+  {
+   "code": "SETSAIL",
+   "reward": "5 Cursed Energy for 1 Hour"
+  },
+  {
+   "code": "ONEPIECE",
+   "reward": "a Super OP Egg , 2 Luck , and 2 Wins for 15 Minutes"
+  },
+  {
+   "code": "SORRY2",
+   "reward": "a Super OP Egg , 2 Luck , and 2 Wins for 15 Minutes"
+  },
+  {
+   "code": "LOADINGFIX",
+   "reward": "a Super OP Egg , 2 Luck , and 2 Wins for 15 Minutes"
+  },
+  {
    "code": "NARUTOWORLD",
    "reward": "1 Cursed Egg"
   },
@@ -35,6 +55,6 @@
    "reward": "1 Cursed Egg"
   }
  ],
- "updated": "2026-12-09T03:38:59.567Z",
+ "updated": "2026-12-12T05:38:34.016Z",
  "source": "https://robloxden.com/game-codes/1-sukuna-evolution"
 }

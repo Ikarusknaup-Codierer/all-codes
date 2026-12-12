@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "TECH",
-   "reward": "Freebies"
-  },
-  {
    "code": "2MPLS",
    "reward": "Freebies"
   },
@@ -25,8 +21,12 @@
   {
    "code": "500LIKES",
    "reward": "Freebies"
+  },
+  {
+   "code": "2MWHEN",
+   "reward": "Freebies"
   }
  ],
- "updated": "2026-12-09T03:45:23.312Z",
+ "updated": "2026-12-12T05:44:35.033Z",
  "source": "https://robloxden.com/game-codes/unbox-it"
 }

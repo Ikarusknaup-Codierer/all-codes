@@ -7,6 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "Thanksgiving",
+   "reward": "5 Spins"
+  },
+  {
+   "code": "Blackfriday",
+   "reward": "20 Trait Rerolls"
+  },
+  {
+   "code": "HaveAGreatDay",
+   "reward": "100% Luck for 20 Minutes"
+  },
+  {
    "code": "marketisback",
    "reward": "10 Trait Rerolls"
   },
@@ -67,6 +79,6 @@
    "reward": "Free Rewards . You must reach Level 10 to use this code"
   }
  ],
- "updated": "2026-12-09T03:40:34.432Z",
+ "updated": "2026-12-12T05:40:06.966Z",
  "source": "https://robloxden.com/game-codes/case-simulator-rng"
 }

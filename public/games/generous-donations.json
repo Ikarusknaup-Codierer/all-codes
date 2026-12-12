@@ -1,7 +1,16 @@
 {
  "slug": "generous-donations",
  "name": "Generous Donations",
- "codes": [],
- "updated": "2026-12-09T03:45:04.721Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "Rewards"
+  }
+ ],
+ "updated": "2026-12-12T05:44:18.690Z",
  "source": "https://robloxden.com/game-codes/generous-donations"
 }

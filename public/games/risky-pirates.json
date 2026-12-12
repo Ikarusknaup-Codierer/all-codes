@@ -7,14 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "GOBBLE",
+   "reward": "a Turkey Hat and 500 Bounty"
+  },
+  {
+   "code": "ICE",
+   "reward": "Ice Chain and 500 Bounty"
+  },
+  {
    "code": "67",
    "reward": "670 Bounty"
   },
   {
    "code": "LOOKATME",
    "reward": "700 Bounty"
+  },
+  {
+   "code": "100K",
+   "reward": "1,000 Bounty"
   }
  ],
- "updated": "2026-12-09T03:38:04.416Z",
+ "updated": "2026-12-12T05:37:40.607Z",
  "source": "https://robloxden.com/game-codes/risky-pirates"
 }

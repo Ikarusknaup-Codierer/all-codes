@@ -7,14 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "flowery",
-   "reward": "1,000 Gold"
-  },
-  {
-   "code": "alpha",
-   "reward": "1,000 Souls"
-  },
-  {
    "code": "goldgoldgold",
    "reward": "500 Gold"
   },
@@ -23,14 +15,18 @@
    "reward": "500 Souls"
   },
   {
-   "code": "billsans",
-   "reward": "500 Gold"
+   "code": "flowery",
+   "reward": "1,000 Gold"
+  },
+  {
+   "code": "alpha",
+   "reward": "1,000 Souls"
   },
   {
    "code": "spdustsans",
    "reward": "500 Gold"
   }
  ],
- "updated": "2026-12-09T03:41:23.596Z",
+ "updated": "2026-12-12T05:40:52.363Z",
  "source": "https://robloxden.com/game-codes/undertale-rp-mess-timeline"
 }

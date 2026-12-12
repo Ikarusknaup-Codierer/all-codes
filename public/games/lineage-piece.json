@@ -31,6 +31,10 @@
    "reward": "Rewards . To use this code, you must first reach Level 6,000"
   },
   {
+   "code": "260KLIKES",
+   "reward": "a Mythical Chest , a Legendary Chest , an Epic Chest , a Trait Reroll "
+  },
+  {
    "code": "FIRSTPOWERSPEC",
    "reward": "Free Rewards . To use this code, you must first reach Level 350"
   },
@@ -53,6 +57,10 @@
   {
    "code": "SORRYFORDELAYAGAINANDAGAIN",
    "reward": "Free Rewards . To use this code, you must first reach Level 5,000"
+  },
+  {
+   "code": "PRLZWONTSHUTDOWNAGAIN",
+   "reward": "Rewards . You must reach Level 50 to use this code"
   },
   {
    "code": "YUTAWOW",
@@ -85,14 +93,6 @@
   {
    "code": "NARUTONOWAY",
    "reward": "Free Rewards . Requires level 250"
-  },
-  {
-   "code": "260KLIKES",
-   "reward": "a Mythical Chest , a Legendary Chest , an Epic Chest , a Trait Reroll "
-  },
-  {
-   "code": "PRLZWONTSHUTDOWNAGAIN",
-   "reward": "Rewards . You must reach Level 50 to use this code"
   },
   {
    "code": "FRIERENOMG",
@@ -199,6 +199,6 @@
    "reward": "Rerolls , Coins , and Gems . You must be at least level 125 to use thi"
   }
  ],
- "updated": "2026-12-09T03:38:43.586Z",
+ "updated": "2026-12-12T05:38:19.318Z",
  "source": "https://robloxden.com/game-codes/lineage-piece"
 }

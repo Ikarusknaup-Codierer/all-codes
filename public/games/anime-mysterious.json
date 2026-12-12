@@ -1,7 +1,188 @@
 {
  "slug": "anime-mysterious",
  "name": "Anime Mysterious",
- "codes": [],
- "updated": "2026-12-09T03:45:54.954Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SUMMEREVENTPART2",
+   "reward": "25 Summer Capsules , 50 Characteristics , 1,000 Coins , and 1,000 Jewe"
+  },
+  {
+   "code": "SORRYFORLATE",
+   "reward": "100 Characteristics , 1,000 Coins , and 1,000 Jewels"
+  },
+  {
+   "code": "SORRYFORBUG",
+   "reward": "25 Characteristics , 1,000 Coins , and 1,000 Jewels"
+  },
+  {
+   "code": "SORRYFORRESTART",
+   "reward": "25 Characteristics , 1,000 Coins , and 1,000 Jewels"
+  },
+  {
+   "code": "SORRYFORLATEDELAY",
+   "reward": "100 Characteristics , 25 Summer Capsules , 25 Release Capsules , 25 Ha"
+  },
+  {
+   "code": "FIXEDUPDATE2",
+   "reward": "rewards"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "25 Characteristics , 25 Release Capsules , 20 Bingo Coins , 20 Drop Co"
+  },
+  {
+   "code": "SUMMEREVENT",
+   "reward": "25 Summer Capsules , 50 Characteristics , 1,000 Coins , and 1,000 Jewe"
+  },
+  {
+   "code": "ENJOYUPDATE2",
+   "reward": "25 Characteristics , 1,000 Coins , and 1,000 Jewels"
+  },
+  {
+   "code": "BIGCODE",
+   "reward": "100 Characteristics , 1,000 Coins , and 1,000 Jewels"
+  },
+  {
+   "code": "THANKSFOR10MVISITS",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "ONEMONTHANIMEMYSTERIOUS",
+   "reward": "50 Characteristics , 30 Release Capsules , 30 Halloween Capsules , 50 "
+  },
+  {
+   "code": "SRYFORLATEUPDATE",
+   "reward": "Rewards"
+  },
+  {
+   "code": "DARKNESSISENDINGSOON",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "SRYFORNEWMODEBUGGEDS",
+   "reward": "25 Characteristics , 20 Drop Coins , 25 Halloween Capsules , 1,000 Coi"
+  },
+  {
+   "code": "HALLOWEENPART2",
+   "reward": "50 Characteristics , 1,000 Coins , and 1,000 Jewels"
+  },
+  {
+   "code": "ENJOYUPDATE",
+   "reward": "25 Characteristics , 1,000 Coins , and 1,000 Jewels"
+  },
+  {
+   "code": "UPDATE1",
+   "reward": "20 Characteristics , 25 Release Capsules , 25 Halloween Capsules , 20 "
+  },
+  {
+   "code": "SORRYFORDELAY",
+   "reward": "50 Characteristics , 1,000 Coins , and 1,000 Jewels"
+  },
+  {
+   "code": "THANKSFORWAITING",
+   "reward": "25 Characteristics , 25 Stats Rerolls , 25 Reroll All Stats , 1,000 Co"
+  },
+  {
+   "code": "SHARDSPEND",
+   "reward": "2 Mythical Fragments , 5 Mythic Fragments , 10 Legend Fragments , 10 E"
+  },
+  {
+   "code": "ILOVEUALLGUYS",
+   "reward": "Rewards"
+  },
+  {
+   "code": "HAPPYHALLOWEEN",
+   "reward": "10 Characteristics , 20 Bingo Coins , 1,000 Coins and 1,000 Jewels"
+  },
+  {
+   "code": "IAMATOMIC",
+   "reward": "10 Characteristics , 20 Bingo Coins , 1,000 Coins and 1,000 Jewels"
+  },
+  {
+   "code": "UPDATE075",
+   "reward": "20 Characteristics , 50 Release Capsules , 1,000 Coins and 1,000 Jewel"
+  },
+  {
+   "code": "HALLOWEENEVENT",
+   "reward": "20 Characteristics , 50 Release Capsules , 1,000 Coins and 1,000 Jewel"
+  },
+  {
+   "code": "THANKFOR12KCCU",
+   "reward": "10 Characteristics and 50 Release Capsules"
+  },
+  {
+   "code": "THANKFOR13KCCU",
+   "reward": "10 Characteristics and 50 Release Capsules"
+  },
+  {
+   "code": "UPDATE05",
+   "reward": "20x Characteristic , 50x Release Capsule , 1,000 Coins , and 1,000 Jew"
+  },
+  {
+   "code": "FATESTAYNIGHT",
+   "reward": "20x Characteristic , 50x Release Capsule , 1,000 Fate Coins , 1,000 Co"
+  },
+  {
+   "code": "GILGAMESH",
+   "reward": "10x Characteristic , 1,000 Fate Coins , 1,000 Coins , and 1,000 Jewels"
+  },
+  {
+   "code": "THANKSFOR3MVISIT",
+   "reward": "1,000 Coins , 15x Trait , and 25x Release Capsule"
+  },
+  {
+   "code": "THANKSFOR20KMEMBERDISCORD",
+   "reward": "1,000 Coins , 10x Trait , and 40x Release Capsule"
+  },
+  {
+   "code": "THANKSFOR7000CCU",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "THANKSFOR6000CCU",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "THANKFORSUPPORT",
+   "reward": "Freebies"
+  },
+  {
+   "code": "500KVISIT",
+   "reward": "Freebies"
+  },
+  {
+   "code": "5KCCU",
+   "reward": "5 Traits and 1,000 Gems"
+  },
+  {
+   "code": "THANKSFOR1MVITS",
+   "reward": "15 Traits , 10 Release Capsules , 2,000 Coins , and 1,000 Gems"
+  },
+  {
+   "code": "THANKSFOR8000CCU",
+   "reward": "10 Traits , 10 Release Capsules , 1,000 Coins , and 1,000 Gems"
+  },
+  {
+   "code": "THANKSFOR10KCCU",
+   "reward": "50 Traits , 20 Release Capsules , 1,000 Coins , and 1,000 Gems"
+  },
+  {
+   "code": "THANKSFOR9000CCU",
+   "reward": "10 Traits , 10 Release Capsules , 1,000 Coins , and 1,000 Gems"
+  },
+  {
+   "code": "THANKSFOR2MVISIT",
+   "reward": "10 Traits , 10 Release Capsules , 1,000 Coins , and 1,000 Gems"
+  },
+  {
+   "code": "SRYFORRESTART2",
+   "reward": "15 Traits , 10 Release Capsules , 2,000 Coins , and 1,000 Gems"
+  }
+ ],
+ "updated": "2026-12-12T05:45:05.442Z",
  "source": "https://robloxden.com/game-codes/anime-mysterious"
 }

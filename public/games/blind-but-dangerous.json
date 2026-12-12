@@ -7,12 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "REWORKTIME",
-   "reward": "400 Tix"
-  },
-  {
    "code": "12KLIKES",
    "reward": "300 Coins"
+  },
+  {
+   "code": "2MVISITS",
+   "reward": "667 Coins"
   },
   {
    "code": "6500LIKES",
@@ -27,6 +27,6 @@
    "reward": "200 Coins"
   }
  ],
- "updated": "2026-12-09T03:33:49.974Z",
+ "updated": "2026-12-12T05:33:39.013Z",
  "source": "https://robloxden.com/game-codes/blind-but-dangerous"
 }

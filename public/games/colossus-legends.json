@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "BEASTBDAY",
+   "code": "NIGHTMARE",
    "reward": "Coins"
+  },
+  {
+   "code": "THANKSGIVING19",
+   "reward": "1 Turkey Helmet"
   },
   {
    "code": "10MVISITS",
    "reward": "1 Flame Staff"
   },
   {
-   "code": "15KLIKES",
-   "reward": "700 Gold"
+   "code": "LUCY",
+   "reward": "1 Lucy Disguise"
   },
   {
-   "code": "STRAWHAT",
-   "reward": "1 Straw-hat"
-  },
-  {
-   "code": "JULYBETA",
-   "reward": "500 Gold"
+   "code": "10KLIKES",
+   "reward": "20 Health Potions"
   }
  ],
- "updated": "2026-12-10T14:05:55.004Z",
+ "updated": "2026-12-13T12:48:14.308Z",
  "source": "https://robloxden.com/game-codes/colossus-legends"
 }

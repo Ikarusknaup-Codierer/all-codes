@@ -47,14 +47,14 @@
    "reward": "Flaming Pupkin Pet"
   },
   {
-   "code": "RELEASE",
-   "reward": "15-Minute Damage Booster"
-  },
-  {
    "code": "IsThatAFreePet",
    "reward": "Angry Marshmallow Pet"
+  },
+  {
+   "code": "Holy",
+   "reward": "Holy Cat Pet"
   }
  ],
- "updated": "2026-12-10T13:55:57.327Z",
+ "updated": "2026-12-13T12:39:36.366Z",
  "source": "https://robloxden.com/game-codes/weapon-crafting-simulator"
 }

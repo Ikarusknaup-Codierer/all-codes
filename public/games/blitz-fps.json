@@ -65,8 +65,16 @@
   {
    "code": "RDC",
    "reward": "30 Gems"
+  },
+  {
+   "code": "ONI",
+   "reward": "rewards"
+  },
+  {
+   "code": "NUKE",
+   "reward": "rewards"
   }
  ],
- "updated": "2026-12-10T14:02:48.297Z",
+ "updated": "2026-12-13T12:45:37.444Z",
  "source": "https://robloxden.com/game-codes/blitz-fps"
 }

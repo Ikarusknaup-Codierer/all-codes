@@ -1,7 +1,16 @@
 {
  "slug": "dressmakers-dream",
  "name": "Dressmaker's Dream",
- "codes": [],
- "updated": "2026-12-10T14:06:24.154Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SEAMSGOOD",
+   "reward": "1,000 Crowns"
+  }
+ ],
+ "updated": "2026-12-13T12:48:38.072Z",
  "source": "https://robloxden.com/game-codes/dressmakers-dream"
 }

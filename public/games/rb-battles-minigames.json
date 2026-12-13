@@ -1,7 +1,16 @@
 {
  "slug": "rb-battles-minigames",
  "name": "RB Battles Minigames",
- "codes": [],
- "updated": "2026-12-10T14:06:42.247Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "MTFBQYA77520",
+   "reward": "a reward"
+  }
+ ],
+ "updated": "2026-12-13T12:48:53.413Z",
  "source": "https://robloxden.com/game-codes/rb-battles-minigames"
 }

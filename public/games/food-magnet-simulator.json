@@ -15,18 +15,18 @@
    "reward": "a 5 Minute 2x Coins Boost"
   },
   {
+   "code": "500LIKES",
+   "reward": "a 10 Minute Auto Sell Boost"
+  },
+  {
    "code": "1000LIKES",
    "reward": "a 15 Minute Instant Hatch Boost"
   },
   {
-   "code": "1500LIKES",
-   "reward": "a 5 Minute Instant Hatch Boost"
-  },
-  {
-   "code": "FREEBOOST3",
-   "reward": "a 10 Minute 2x Gems Boost"
+   "code": "3000LIKES",
+   "reward": "a 15 Minute Instant Hatch Boost"
   }
  ],
- "updated": "2026-12-10T14:01:00.092Z",
+ "updated": "2026-12-13T12:44:02.938Z",
  "source": "https://robloxden.com/game-codes/food-magnet-simulator"
 }

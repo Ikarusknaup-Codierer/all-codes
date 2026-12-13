@@ -7,6 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "150KFAVS",
+   "reward": "a Lucky Throw"
+  },
+  {
+   "code": "200KFAVS",
+   "reward": "a Lucky Throw"
+  },
+  {
+   "code": "200KMEMBERS",
+   "reward": "a Lucky Throw"
+  },
+  {
+   "code": "300KMEMBERS",
+   "reward": "a Lucky Throw"
+  },
+  {
+   "code": "3MVISITS",
+   "reward": "a 2x Luck Boost (15 Minutes)"
+  },
+  {
    "code": "2MVISITS",
    "reward": "a 2x Luck Boost (15 Minutes)"
   },
@@ -39,14 +59,14 @@
    "reward": "x2 Luck (30 minutes)"
   },
   {
-   "code": "3000LIKES",
-   "reward": "400 Pirate Coins"
+   "code": "5000LIKES",
+   "reward": "100 Pirate Coins"
   },
   {
    "code": "1000LIKES",
    "reward": "100 Pirate Coins"
   }
  ],
- "updated": "2026-12-10T14:01:19.441Z",
+ "updated": "2026-12-13T12:44:20.844Z",
  "source": "https://robloxden.com/game-codes/throw-a-friend-for-monsters"
 }

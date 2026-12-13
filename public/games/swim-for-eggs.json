@@ -7,10 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "MONEYPOTION",
+   "reward": "the 2x Money Boost (30 Minutes)"
+  },
+  {
    "code": "SPOOKYHALLOWEEN",
    "reward": "a Halloween Chest , Speed Potion , and Halloween Egg"
   }
  ],
- "updated": "2026-12-10T13:58:09.422Z",
+ "updated": "2026-12-13T12:41:34.074Z",
  "source": "https://robloxden.com/game-codes/swim-for-eggs"
 }

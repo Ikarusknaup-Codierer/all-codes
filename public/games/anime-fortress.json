@@ -1,7 +1,24 @@
 {
  "slug": "anime-fortress",
  "name": "Anime Fortress",
- "codes": [],
- "updated": "2026-12-10T14:05:45.828Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Deku",
+   "reward": "5 Magic Stones"
+  },
+  {
+   "code": "NEWGAME",
+   "reward": "500 Gems"
+  },
+  {
+   "code": "FIXBUGUPDATE",
+   "reward": "300 Gems"
+  }
+ ],
+ "updated": "2026-12-13T12:48:06.327Z",
  "source": "https://robloxden.com/game-codes/anime-fortress"
 }

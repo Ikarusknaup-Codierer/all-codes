@@ -1,7 +1,36 @@
 {
  "slug": "dodge-or-die",
  "name": "Dodge or Die",
- "codes": [],
- "updated": "2026-12-10T14:06:13.100Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "20M",
+   "reward": "150 Cash"
+  },
+  {
+   "code": "10MILLION",
+   "reward": "250 Cash"
+  },
+  {
+   "code": "DODGE",
+   "reward": "150 Cash"
+  },
+  {
+   "code": "100KCOMMUNITY",
+   "reward": "300 Cash"
+  },
+  {
+   "code": "1KCCU",
+   "reward": "200 Cash"
+  },
+  {
+   "code": "250K",
+   "reward": "250 Cash"
+  }
+ ],
+ "updated": "2026-12-13T12:48:29.640Z",
  "source": "https://robloxden.com/game-codes/dodge-or-die"
 }

@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "BRAWLINTIME",
+   "reward": "1 Christmas Essence , 1 MHA Essence , 1 Valentine Essence , 1 Mysterio"
+  },
+  {
    "code": "NUMBERTWO",
    "reward": "1 Dark Soul , 5 D’Arby Spins , and 500,000 Untradeable Yen"
   },
@@ -123,10 +127,10 @@
    "reward": "the Rewards"
   },
   {
-   "code": "YUMYUMSAUCE",
-   "reward": "Yen and Stat Resets"
+   "code": "YUTANRIKA",
+   "reward": "Rewards Experience"
   }
  ],
- "updated": "2026-12-10T13:57:06.180Z",
+ "updated": "2026-12-13T12:40:35.727Z",
  "source": "https://robloxden.com/game-codes/project-baki-3"
 }

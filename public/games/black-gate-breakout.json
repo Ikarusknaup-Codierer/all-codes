@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "BREAKOUT05",
+   "reward": "the 10 Tokens , 5 Spins , and 5 Perk Points"
+  },
+  {
    "code": "SPINPERKS10",
    "reward": "10 Spins and 10 Perk Points"
   },
@@ -23,6 +27,6 @@
    "reward": "50 Tokens and 5 Spins"
   }
  ],
- "updated": "2026-12-10T14:05:12.037Z",
+ "updated": "2026-12-13T12:47:37.203Z",
  "source": "https://robloxden.com/game-codes/black-gate-breakout"
 }

@@ -11,6 +11,10 @@
    "reward": "3,000 Cash"
   },
   {
+   "code": "V3WHEN",
+   "reward": "3,000 Cash and 2x Exp Boost"
+  },
+  {
    "code": "COPEMAN",
    "reward": "3k Cash And A Double XP Boost"
   },
@@ -21,12 +25,8 @@
   {
    "code": "WINTERSOON",
    "reward": "10,000 Cash"
-  },
-  {
-   "code": "CROSSPLATFORM",
-   "reward": "1 Double XP Boost"
   }
  ],
- "updated": "2026-12-11T09:02:40.719Z",
+ "updated": "2026-12-13T12:50:46.325Z",
  "source": "https://robloxden.com/game-codes/criminality"
 }

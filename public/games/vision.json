@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "EXCITEDFORTOURNAMENT",
-   "reward": "2,000 UT"
-  },
-  {
    "code": "HALLOWEEN",
    "reward": "1,000 UT And Two Prod Spins"
   },
@@ -35,10 +31,14 @@
    "reward": "1,000 UT"
   },
   {
-   "code": "GOAFK",
-   "reward": "1,500 UT"
+   "code": "NAGICOUNTERTRAP",
+   "reward": "3,000 UT"
+  },
+  {
+   "code": "UPDATESOON",
+   "reward": "2 Prod Spins"
   }
  ],
- "updated": "2026-12-10T14:02:14.968Z",
+ "updated": "2026-12-13T12:45:08.540Z",
  "source": "https://robloxden.com/game-codes/vision"
 }

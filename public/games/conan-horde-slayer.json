@@ -1,32 +1,7 @@
 {
  "slug": "conan-horde-slayer",
  "name": "Conan Horde Slayer",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "TABLE",
-   "reward": "Table Leg Maul"
-  },
-  {
-   "code": "FREEGOLD",
-   "reward": "50 Gold"
-  },
-  {
-   "code": "GOLD30",
-   "reward": "30 Gold"
-  },
-  {
-   "code": "GUNDERLAND",
-   "reward": "250 Gold"
-  },
-  {
-   "code": "HARBINGER",
-   "reward": "70 Gold"
-  }
- ],
- "updated": "2026-12-11T09:02:47.203Z",
+ "codes": [],
+ "updated": "2026-12-13T12:50:52.222Z",
  "source": "https://robloxden.com/game-codes/conan-horde-slayer"
 }

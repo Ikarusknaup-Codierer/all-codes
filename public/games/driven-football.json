@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "HAPPYTHANKSGIVING",
+   "reward": "150 AP and Removes 2 Losses"
+  },
+  {
    "code": "THANKSGIVING",
    "reward": "2x Rep (3 hours)"
   },
@@ -55,6 +59,6 @@
    "reward": "Double Rep (2 hours)"
   }
  ],
- "updated": "2026-12-10T14:06:17.227Z",
+ "updated": "2026-12-13T12:48:32.866Z",
  "source": "https://robloxden.com/game-codes/driven-football"
 }

@@ -19,14 +19,14 @@
    "reward": "Reward"
   },
   {
-   "code": "XMASEVENT",
-   "reward": "3 2x Star Boost (30 minutes)"
-  },
-  {
    "code": "Gear",
    "reward": "2x Luck Boost (30 minutes)"
+  },
+  {
+   "code": "Perks",
+   "reward": "2x Gems Boost (30 minutes)"
   }
  ],
- "updated": "2026-12-10T13:57:17.733Z",
+ "updated": "2026-12-13T12:40:45.731Z",
  "source": "https://robloxden.com/game-codes/rank-simulator-x"
 }

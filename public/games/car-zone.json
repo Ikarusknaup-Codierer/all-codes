@@ -11,11 +11,7 @@
    "reward": "25,000 Cash"
   },
   {
-   "code": "UPDATE82",
-   "reward": "50K Cash"
-  },
-  {
-   "code": "HALLOWEEN2026",
+   "code": "UPDATE74",
    "reward": "25,000 Cash"
   },
   {
@@ -23,10 +19,14 @@
    "reward": "Cash"
   },
   {
+   "code": "FREEVEHICLES",
+   "reward": "30,000 Cash"
+  },
+  {
    "code": "200KVISITS",
    "reward": "Cash"
   }
  ],
- "updated": "2026-12-10T13:55:32.048Z",
+ "updated": "2026-12-13T12:39:13.479Z",
  "source": "https://robloxden.com/game-codes/car-zone"
 }

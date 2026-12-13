@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "tier100",
+   "reward": "x5 Cash Boost (10 minutes)"
+  },
+  {
    "code": "thankful",
    "reward": "a 5 Cash Boost (10 Minutes)"
   },
@@ -63,6 +67,6 @@
    "reward": "rewards"
   }
  ],
- "updated": "2026-12-10T14:02:35.161Z",
+ "updated": "2026-12-13T12:45:26.137Z",
  "source": "https://robloxden.com/game-codes/chicken-farm"
 }

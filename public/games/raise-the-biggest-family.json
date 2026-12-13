@@ -7,10 +7,18 @@
    "reward": "Description"
   },
   {
+   "code": "SUPERMARKET",
+   "reward": "200 Coins and 50 Diamonds"
+  },
+  {
+   "code": "PETS",
+   "reward": "200 Coins and 50 Diamonds"
+  },
+  {
    "code": "RELEASE",
    "reward": "150 Coins and 1 Diamonds"
   }
  ],
- "updated": "2026-12-10T14:04:50.092Z",
+ "updated": "2026-12-13T12:47:19.373Z",
  "source": "https://robloxden.com/game-codes/raise-the-biggest-family"
 }

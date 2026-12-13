@@ -7,15 +7,15 @@
    "reward": "Description"
   },
   {
-   "code": "EASTER",
-   "reward": "$750"
+   "code": "DREADBREAD",
+   "reward": "$1,000"
   },
   {
-   "code": "FLAME",
-   "reward": "$1,500"
+   "code": "AA13",
+   "reward": "$1,000"
   },
   {
-   "code": "ZOBIES",
+   "code": "JINGLEBELLS",
    "reward": "Unknown Reward"
   },
   {
@@ -23,10 +23,10 @@
    "reward": "1,500 Cash"
   },
   {
-   "code": "PRIVATESERVER",
-   "reward": "1,500 Cash"
+   "code": "NOMORECHRISTMAS",
+   "reward": "2,500 Cash"
   }
  ],
- "updated": "2026-12-10T13:57:43.527Z",
+ "updated": "2026-12-13T12:41:10.883Z",
  "source": "https://robloxden.com/game-codes/dread"
 }

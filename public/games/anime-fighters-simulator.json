@@ -91,18 +91,6 @@
    "reward": "20 Mega Boosts (all types) , 100 Heavenly Fruits , 100 Cursed Orbs , 2"
   },
   {
-   "code": "THANKSFORPATIENCE",
-   "reward": "150 Cursed Orb and 75 Heavenly Fruit"
-  },
-  {
-   "code": "JULY4TH",
-   "reward": "200 Heavenly Fruit and 200 Cursed Orbs"
-  },
-  {
-   "code": "FIREWORKS!",
-   "reward": "5 of every Mega Boost"
-  },
-  {
    "code": "FREEDOM",
    "reward": "250 Cursed Orbs"
   },
@@ -383,10 +371,22 @@
    "reward": "5 Mega Passive Luck Boost and 5 Mega Luck Boost"
   },
   {
+   "code": "THANKSFORPATIENCE",
+   "reward": "150 Cursed Orb and 75 Heavenly Fruit"
+  },
+  {
+   "code": "JULY4TH",
+   "reward": "200 Heavenly Fruit and 200 Cursed Orbs"
+  },
+  {
+   "code": "FIREWORKS!",
+   "reward": "5 of every Mega Boost"
+  },
+  {
    "code": "SorryForEarlyShutDown",
    "reward": "5 Mega Drop Boost , 5 Mega Time Boost , and 5 Mega Passive Lucky Boost"
   }
  ],
- "updated": "2026-12-10T13:57:48.001Z",
+ "updated": "2026-12-13T12:41:14.670Z",
  "source": "https://robloxden.com/game-codes/anime-fighters-simulator"
 }

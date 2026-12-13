@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "THANKSGIVING",
-   "reward": "50 Gems and 3 Cornucopia Eggs"
-  },
-  {
    "code": "ADVENTURE",
    "reward": "25 Gems"
   },
@@ -19,20 +15,8 @@
    "reward": "25 Gems"
   },
   {
-   "code": "10MILVISITS",
-   "reward": "50 Gems . You must reach stage 150 first to use this code"
-  },
-  {
    "code": "UPDATEULTIMATE",
    "reward": "Instant Rolls , 21 Potions , 6 Crates , 25 Card Tomes , 20 Trait Rerol"
-  },
-  {
-   "code": "GEMSFORDAYS",
-   "reward": "50 Gems . You must reach stage 100 first to use this code"
-  },
-  {
-   "code": "20LIKES",
-   "reward": "1,400 Instant Rolls , 9 Potions , 2 Crates , 12 Card Tomes , 8 Trait R"
   },
   {
    "code": "GRINDER",
@@ -51,11 +35,15 @@
    "reward": "720 Instant Rolls , 2 Luck Potions , 1 Haste Potion , 1 Crate , 5 Card"
   },
   {
+   "code": "THANKSGIVING",
+   "reward": "50 Gems and 3 Cornucopia Eggs"
+  },
+  {
    "code": "GRANDARENA",
    "reward": "19,000 Instant rolls , 6 Crates , 25 Card Tomes , 20 Trait Rerolls , 4"
   },
   {
-   "code": "PARAGONINCIDENT",
+   "code": "10MILVISITS",
    "reward": "50 Gems . You must reach stage 150 first to use this code"
   },
   {
@@ -77,6 +65,10 @@
   {
    "code": "HALLOWEEN",
    "reward": "5 Pumpkin Eggs . You must reach stage 100 first to use this code"
+  },
+  {
+   "code": "GEMSFORDAYS",
+   "reward": "50 Gems . You must reach stage 100 first to use this code"
   },
   {
    "code": "6KLIKES",
@@ -101,8 +93,12 @@
   {
    "code": "50LIKES",
    "reward": "2,300 Instant Rolls , 4 Luck Potions , 3 Haste Potions , 3 War Potions"
+  },
+  {
+   "code": "20LIKES",
+   "reward": "1,400 Instant Rolls , 9 Potions , 2 Crates , 12 Card Tomes , 8 Trait R"
   }
  ],
- "updated": "2026-12-10T13:57:27.879Z",
+ "updated": "2026-12-13T12:40:54.373Z",
  "source": "https://robloxden.com/game-codes/roll-a-stickman"
 }

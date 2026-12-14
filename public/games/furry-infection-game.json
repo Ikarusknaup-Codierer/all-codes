@@ -11,6 +11,10 @@
    "reward": "150 Cash"
   },
   {
+   "code": "38000LIKES",
+   "reward": ""
+  },
+  {
    "code": "25000LIKES",
    "reward": "200 Cash"
   },
@@ -19,14 +23,10 @@
    "reward": "Cash"
   },
   {
-   "code": "5000LIKES",
-   "reward": "Cash"
-  },
-  {
    "code": "15000LIKES",
    "reward": "$350"
   }
  ],
- "updated": "2026-12-11T09:11:22.421Z",
+ "updated": "2026-12-14T07:42:09.089Z",
  "source": "https://robloxden.com/game-codes/furry-infection-game"
 }

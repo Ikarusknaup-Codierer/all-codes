@@ -51,14 +51,14 @@
    "reward": "1 Player Boost"
   },
   {
-   "code": "EVENT",
-   "reward": "A Boost"
+   "code": "LikeTheGame",
+   "reward": "A Reward"
   },
   {
-   "code": "LikeTheGame",
+   "code": "LUCK",
    "reward": "A Reward"
   }
  ],
- "updated": "2026-12-11T09:10:47.730Z",
+ "updated": "2026-12-14T07:41:32.226Z",
  "source": "https://robloxden.com/game-codes/lifting-titans"
 }

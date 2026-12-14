@@ -11,8 +11,8 @@
    "reward": "25 Gems"
   },
   {
-   "code": "SCRAPTASTIC",
-   "reward": "50 Scraps"
+   "code": "SPOOKYSEASON",
+   "reward": "Bonus Scrap"
   },
   {
    "code": "GLADIEGGOR",
@@ -21,8 +21,12 @@
   {
    "code": "taiga",
    "reward": "30 Gems"
+  },
+  {
+   "code": "SEASON10",
+   "reward": "10 Gems and 10 Snowballs"
   }
  ],
- "updated": "2026-12-12T05:33:15.390Z",
+ "updated": "2026-12-14T07:48:07.426Z",
  "source": "https://robloxden.com/game-codes/deathrun"
 }

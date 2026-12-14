@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
+   "code": "FARMSTEAD",
+   "reward": "10 Minutes of Fertilizer"
+  },
+  {
    "code": "BUGFIXESAGAIN",
    "reward": "Rewards"
   },
   {
    "code": "BEES",
    "reward": "10.5K Cash"
-  },
-  {
-   "code": "FARMSTEAD",
-   "reward": "10 Minutes of Fertilizer"
   },
   {
    "code": "JAPAN",
@@ -35,6 +35,6 @@
    "reward": "750 Cash"
   }
  ],
- "updated": "2026-12-11T09:04:04.554Z",
+ "updated": "2026-12-14T07:33:59.090Z",
  "source": "https://robloxden.com/game-codes/run-your-own-farmstead"
 }

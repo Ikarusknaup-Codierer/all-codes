@@ -1,7 +1,32 @@
 {
  "slug": "thief-simulator",
  "name": "Thief Simulator",
- "codes": [],
- "updated": "2026-12-11T09:16:10.915Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "50MIL",
+   "reward": "15,000 Cash"
+  },
+  {
+   "code": "nighttime",
+   "reward": "Changes the Time of Day to 0:00 AM"
+  },
+  {
+   "code": "stealpickupold",
+   "reward": "May Have Spawned the Bolthorn 86 Classic"
+  },
+  {
+   "code": "almightysosta",
+   "reward": "10K Cash"
+  },
+  {
+   "code": "sostaheist",
+   "reward": "3.5K Cash"
+  }
+ ],
+ "updated": "2026-12-14T07:47:32.698Z",
  "source": "https://robloxden.com/game-codes/thief-simulator"
 }

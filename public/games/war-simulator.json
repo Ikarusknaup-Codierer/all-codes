@@ -1,7 +1,32 @@
 {
  "slug": "war-simulator",
  "name": "War Simulator",
- "codes": [],
- "updated": "2026-12-11T09:15:49.309Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "joineddiscord",
+   "reward": "80,000 Coins"
+  },
+  {
+   "code": "JOINDDISCORD",
+   "reward": "90,000 Coins"
+  },
+  {
+   "code": "SNUGLIFE",
+   "reward": "the Elsa Pet"
+  },
+  {
+   "code": "WINTERWARRIOR",
+   "reward": "50,000 Coins"
+  },
+  {
+   "code": "73M1LL1ON",
+   "reward": "100,000 Coins"
+  }
+ ],
+ "updated": "2026-12-14T07:47:08.959Z",
  "source": "https://robloxden.com/game-codes/war-simulator"
 }

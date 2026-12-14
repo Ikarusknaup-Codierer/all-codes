@@ -1,7 +1,32 @@
 {
  "slug": "ride-a-bull",
  "name": "Ride a Bull",
- "codes": [],
- "updated": "2026-12-11T09:16:18.623Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "1KLIKES",
+   "reward": "3 Luck Potions , 3 Skill Potions , and 3 Cash Potions"
+  },
+  {
+   "code": "500LIKES",
+   "reward": "3 Skill Potions and 3 Cash Potions"
+  },
+  {
+   "code": "NEW",
+   "reward": "2 Skill Potions"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "4 Cash Potions"
+  },
+  {
+   "code": "5KLIKES",
+   "reward": "2 Cash Potions"
+  }
+ ],
+ "updated": "2026-12-14T07:47:42.056Z",
  "source": "https://robloxden.com/game-codes/ride-a-bull"
 }

@@ -11,22 +11,22 @@
    "reward": "20 Potion Crates and 5 Rare Potion Chests"
   },
   {
+   "code": "RolledBack",
+   "reward": "the 1.2x Total Luck (24 hours)"
+  },
+  {
    "code": "ItsSpookyMonth",
    "reward": "20 Pumpkin Potion Box , 5 Rare Pumpkin Potion Box , and 1 Mega Pumpkin"
   },
   {
-   "code": "WEARESORRY",
-   "reward": "10 Rainbow Ices , 20 Potion Chests , and 5 Rare Potion Chests"
-  },
-  {
-   "code": "Patch20251224",
-   "reward": "3 Lucky Potions , 1 Santa Claus Potion , 1 Elf Potion and 1 Rudolph Po"
+   "code": "TH3L1MB0",
+   "reward": "Free Rewards"
   },
   {
    "code": "PIXELSKILL",
    "reward": "5 Popping Potions , 15 Raid Potions , and 5,000 Coins"
   }
  ],
- "updated": "2026-12-11T09:03:53.843Z",
+ "updated": "2026-12-14T07:33:46.710Z",
  "source": "https://robloxden.com/game-codes/sols-rng"
 }

@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "NEW",
-   "reward": "New"
+   "code": "STARTER",
+   "reward": "Starter"
   },
   {
-   "code": "CLOWN!",
-   "reward": "Clown!"
+   "code": "RELEASE!",
+   "reward": "2,500 Cash (when making an in-game Robux purchase for the next 24 hour"
   },
   {
-   "code": "JUNGLELIFE",
-   "reward": "50 Gems"
+   "code": "HORNS",
+   "reward": "1 Darkhorn Torch (VIP ONLY)"
   },
   {
    "code": "GIFT",
@@ -25,8 +25,12 @@
   {
    "code": "PAYCHECK",
    "reward": "1,500 Cash"
+  },
+  {
+   "code": "NEW",
+   "reward": "New"
   }
  ],
- "updated": "2026-12-11T09:13:03.667Z",
+ "updated": "2026-12-14T07:44:02.421Z",
  "source": "https://robloxden.com/game-codes/outlaster"
 }

@@ -1,7 +1,40 @@
 {
  "slug": "blood-of-punch",
  "name": "Blood of Punch",
- "codes": [],
- "updated": "2026-12-11T09:15:06.366Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Release",
+   "reward": "100 Gems"
+  },
+  {
+   "code": "25KLIKES",
+   "reward": "100 Gems"
+  },
+  {
+   "code": "NoExtGames",
+   "reward": "150 Gems"
+  },
+  {
+   "code": "100LIKES",
+   "reward": "100 Gems"
+  },
+  {
+   "code": "1KLikes",
+   "reward": "100 Gems"
+  },
+  {
+   "code": "5KLikEs",
+   "reward": "100 Gems"
+  },
+  {
+   "code": "12klikesS",
+   "reward": "100 Gems"
+  }
+ ],
+ "updated": "2026-12-14T07:46:20.158Z",
  "source": "https://robloxden.com/game-codes/blood-of-punch"
 }

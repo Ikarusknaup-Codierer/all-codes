@@ -11,15 +11,15 @@
    "reward": "50,000 Cash"
   },
   {
-   "code": "nuke",
+   "code": "cityzombies",
    "reward": "50k Free Cash"
   },
   {
-   "code": "cannon",
-   "reward": "50k Free Cash"
+   "code": "BUNKER",
+   "reward": "50k Cash"
   },
   {
-   "code": "Crash",
+   "code": "Artillery",
    "reward": "50k Cash"
   },
   {
@@ -27,6 +27,6 @@
    "reward": "50k Cash"
   }
  ],
- "updated": "2026-12-11T09:06:57.584Z",
+ "updated": "2026-12-14T07:37:09.985Z",
  "source": "https://robloxden.com/game-codes/zombie-battle-tycoon"
 }

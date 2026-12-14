@@ -7,30 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "3MILLZOMBIES",
-   "reward": "a 2x Experience Booster (3 Hours) , 2 Pure Arrows , and 5 Mastery Disc"
-  },
-  {
    "code": "1MILLZOMBIES",
    "reward": "Rewards"
   },
   {
+   "code": "3MILLZOMBIES",
+   "reward": "a 2x Experience Booster (3 Hours) , 2 Pure Arrows , and 5 Mastery Disc"
+  },
+  {
    "code": "HALLOWEEN26",
-   "reward": "5 Mastery Discs , 2 Pure Arrows , Experience Boost (3 Hrs) , and 700 S"
+   "reward": "5 Mastery Discs , 6 Pure Arrows , Experience Boost (3 Hrs) , and 700 S"
   },
   {
    "code": "RIUISUNBREAKABLE",
    "reward": "5 Mastery Discs , 4 Pure Arrows , and Experience Boost (24 Hrs)"
   },
   {
-   "code": "6MILLZOMBIES",
-   "reward": "an Experience Booster (24 Hours) , 4 Pure Arrows , and 8 Mastery Discs"
-  },
-  {
-   "code": "SkillIssue_2",
+   "code": "SKILL_ISSUE",
    "reward": "Rewards"
   }
  ],
- "updated": "2026-12-11T09:11:28.642Z",
+ "updated": "2026-12-14T07:42:16.198Z",
  "source": "https://robloxden.com/game-codes/roblox-is-unbreakable"
 }

@@ -1,7 +1,24 @@
 {
  "slug": "gun-flip-obby-escape",
  "name": "Gun Flip Obby Escape",
- "codes": [],
- "updated": "2026-12-11T09:14:35.322Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "500KVISITS",
+   "reward": "1 Spin"
+  },
+  {
+   "code": "DIAMND",
+   "reward": "1 Diamond Roll"
+  },
+  {
+   "code": "RACE10",
+   "reward": "10K Race Points"
+  }
+ ],
+ "updated": "2026-12-14T07:45:45.173Z",
  "source": "https://robloxden.com/game-codes/gun-flip-obby-escape"
 }

@@ -1,7 +1,52 @@
 {
  "slug": "anime-frontiers",
  "name": "Anime Frontiers",
- "codes": [],
- "updated": "2026-12-11T09:16:16.904Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "THANKS700CCU",
+   "reward": "1 Damage Potion , 1 Yen Potion , 1 Luck Potion , 1 EXP Potion , and 1 "
+  },
+  {
+   "code": "60KVISITS",
+   "reward": "3 Damage Potions , 3 Yen Potions , 3 Luck Potions , 3 EXP Potions , 3 "
+  },
+  {
+   "code": "THANKSFOR1KLIKES",
+   "reward": "1 Damage Potion , 1 Yen Potion , 1 Luck Potion , 1 EXP Potion , 1 Powe"
+  },
+  {
+   "code": "THANKSJAKEPUDDING",
+   "reward": "400 Pudding and 50 Gold"
+  },
+  {
+   "code": "PUDDING",
+   "reward": "1,000 Pudding"
+  },
+  {
+   "code": "MERRYCHRISTMAS",
+   "reward": "3 Damage Potions , 3 Yen Potions , 3 Luck Potions , 3 EXP Potions , 3 "
+  },
+  {
+   "code": "SORRYFORDELAYUPD2",
+   "reward": "3 Damage Potions , 3 Yen Potions , 3 Luck Potions , 3 EXP Potions , 3 "
+  },
+  {
+   "code": "100KVISITS",
+   "reward": "2 Damage Potions , 2 Yen Potions , 2 Luck Potions , 2 EXP Potions , 2 "
+  },
+  {
+   "code": "UPD3",
+   "reward": "Potions And Gold"
+  },
+  {
+   "code": "SORRYFORDAILYRESET",
+   "reward": "Potions And Gold"
+  }
+ ],
+ "updated": "2026-12-14T07:47:39.863Z",
  "source": "https://robloxden.com/game-codes/anime-frontiers"
 }

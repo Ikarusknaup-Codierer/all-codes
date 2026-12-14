@@ -23,14 +23,14 @@
    "reward": "1 Golden Apple"
   },
   {
-   "code": "BEETS",
-   "reward": "10 Beetroots"
-  },
-  {
    "code": "CARROT",
    "reward": "15 Carrots"
+  },
+  {
+   "code": "PUMPKINPATCH",
+   "reward": "Pumpkins"
   }
  ],
- "updated": "2026-12-11T09:08:51.084Z",
+ "updated": "2026-12-14T07:39:18.720Z",
  "source": "https://robloxden.com/game-codes/race-horses"
 }

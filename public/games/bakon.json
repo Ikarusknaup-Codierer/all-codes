@@ -1,7 +1,32 @@
 {
  "slug": "bakon",
  "name": "Bakon",
- "codes": [],
- "updated": "2026-12-11T09:15:42.249Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BlackFriday2020",
+   "reward": "Bacoins"
+  },
+  {
+   "code": "NewRecord45",
+   "reward": "Bacoins"
+  },
+  {
+   "code": "Sorry4Delay",
+   "reward": "Bacoins"
+  },
+  {
+   "code": "2onMe",
+   "reward": "2,000 Coins"
+  },
+  {
+   "code": "DelayApologies",
+   "reward": "500 Coins"
+  }
+ ],
+ "updated": "2026-12-14T07:47:00.848Z",
  "source": "https://robloxden.com/game-codes/bakon"
 }

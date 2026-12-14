@@ -1,7 +1,28 @@
 {
  "slug": "demonfall",
  "name": "Demonfall",
- "codes": [],
- "updated": "2026-12-11T09:15:54.043Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "UPDATE6",
+   "reward": "5 Muzan Blood , 5 Breath Indict , and 5 Wipe Potion"
+  },
+  {
+   "code": "WIPEPOTION",
+   "reward": "1 Wipe Potion"
+  },
+  {
+   "code": "RESETSTATS",
+   "reward": "1 Skill Tree Reset"
+  },
+  {
+   "code": "!MAINTENANCE",
+   "reward": "Unknown Reward"
+  }
+ ],
+ "updated": "2026-12-14T07:47:14.138Z",
  "source": "https://robloxden.com/game-codes/demonfall"
 }

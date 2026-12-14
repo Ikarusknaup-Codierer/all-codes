@@ -1,7 +1,28 @@
 {
  "slug": "project-delta",
  "name": "Project Delta",
- "codes": [],
- "updated": "2026-12-11T09:15:47.069Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FREE",
+   "reward": "200 Delta Bux"
+  },
+  {
+   "code": "plsfix",
+   "reward": "150 Delta Bux"
+  },
+  {
+   "code": "HALLOWEEN2026",
+   "reward": "rewards"
+  },
+  {
+   "code": "Summer2026",
+   "reward": "200 Delta Bux"
+  }
+ ],
+ "updated": "2026-12-14T07:47:06.481Z",
  "source": "https://robloxden.com/game-codes/project-delta"
 }

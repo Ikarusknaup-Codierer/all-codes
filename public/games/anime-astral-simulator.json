@@ -747,10 +747,14 @@
    "reward": "250 F2P Tickets and 12 Potions"
   },
   {
-   "code": "SORRYFORSHUTDOWN7",
-   "reward": "250 F2P Tickets and 1 Of Each Tier II Potion"
+   "code": "8MVISITS",
+   "reward": "150 F2P Tickets and 1 Of Each Tier II Potion"
+  },
+  {
+   "code": "500KVISITS",
+   "reward": "150 F2P Tickets"
   }
  ],
- "updated": "2026-12-11T09:15:28.743Z",
+ "updated": "2026-12-14T07:46:45.160Z",
  "source": "https://robloxden.com/game-codes/anime-astral-simulator"
 }

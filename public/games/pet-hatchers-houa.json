@@ -1,7 +1,32 @@
 {
  "slug": "pet-hatchers-houa",
  "name": "Pet Hatchers",
- "codes": [],
- "updated": "2026-12-11T09:16:19.123Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Update2",
+   "reward": "20 Gift Boxes"
+  },
+  {
+   "code": "Restart67",
+   "reward": "12 Gift Boxes"
+  },
+  {
+   "code": "Update1",
+   "reward": "5 Blueberries and 5 Oranges"
+  },
+  {
+   "code": "Release",
+   "reward": "2K Gems"
+  },
+  {
+   "code": "SorryForRestarts",
+   "reward": "20K Gems"
+  }
+ ],
+ "updated": "2026-12-14T07:47:42.762Z",
  "source": "https://robloxden.com/game-codes/pet-hatchers-houa"
 }

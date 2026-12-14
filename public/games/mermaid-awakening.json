@@ -1,7 +1,24 @@
 {
  "slug": "mermaid-awakening",
  "name": "Mermaid Awakening",
- "codes": [],
- "updated": "2026-12-11T09:15:25.552Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Kisses",
+   "reward": "2,000 Cash"
+  },
+  {
+   "code": "100k",
+   "reward": "4,000 Cash"
+  },
+  {
+   "code": "Release",
+   "reward": "10,000 Cash"
+  }
+ ],
+ "updated": "2026-12-14T07:46:41.709Z",
  "source": "https://robloxden.com/game-codes/mermaid-awakening"
 }

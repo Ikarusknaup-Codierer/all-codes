@@ -1,7 +1,28 @@
 {
  "slug": "house-builder-tycoon",
  "name": "House Builder Tycoon",
- "codes": [],
- "updated": "2026-12-11T09:15:46.066Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Update",
+   "reward": "5,000 Cash"
+  },
+  {
+   "code": "Release",
+   "reward": "5,000 Cash"
+  },
+  {
+   "code": "SPOOKY",
+   "reward": "10 Credits"
+  },
+  {
+   "code": "30KFAVORITES",
+   "reward": "25 Credits"
+  }
+ ],
+ "updated": "2026-12-14T07:47:05.311Z",
  "source": "https://robloxden.com/game-codes/house-builder-tycoon"
 }

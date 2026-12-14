@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "FREE208",
-   "reward": "3 Keys"
-  },
-  {
    "code": "COMMUNITY28",
    "reward": "1 Community Wrap"
   },
@@ -39,6 +35,10 @@
    "reward": "1 Key"
   },
   {
+   "code": "FREE208",
+   "reward": "3 Keys"
+  },
+  {
    "code": "FREE207",
    "reward": "3 Keys"
   },
@@ -63,6 +63,6 @@
    "reward": "3 Keys"
   }
  ],
- "updated": "2026-12-11T09:13:11.052Z",
+ "updated": "2026-12-14T07:44:10.427Z",
  "source": "https://robloxden.com/game-codes/rivals"
 }

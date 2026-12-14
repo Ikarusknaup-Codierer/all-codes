@@ -1,7 +1,32 @@
 {
  "slug": "emoto-cross",
  "name": "Emoto Cross",
- "codes": [],
- "updated": "2026-12-11T09:16:12.024Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FIVEKVISITS",
+   "reward": "Rewards"
+  },
+  {
+   "code": "YO200CCU",
+   "reward": "10,000 Cash"
+  },
+  {
+   "code": "YO100CCU",
+   "reward": "3,000 Cash"
+  },
+  {
+   "code": "WELCOME",
+   "reward": "Rewards"
+  },
+  {
+   "code": "BIKE",
+   "reward": "Rewards"
+  }
+ ],
+ "updated": "2026-12-14T07:47:33.959Z",
  "source": "https://robloxden.com/game-codes/emoto-cross"
 }

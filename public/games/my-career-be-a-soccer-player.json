@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
+   "code": "NEWUPDT",
+   "reward": "2,000 Coins and 3x Reveal Odds"
+  },
+  {
    "code": "5KLIKES",
    "reward": "2,500 Coins"
   },
   {
    "code": "4KLIKES",
-   "reward": "2,500 Coins"
-  },
-  {
-   "code": "NEWUPDT",
-   "reward": "2,000 Coins and 3x Reveal Odds"
+   "reward": "1,500 Coins"
   },
   {
    "code": "100KVISITS",
@@ -27,6 +27,6 @@
    "reward": "2x XP (20 minutes)"
   }
  ],
- "updated": "2026-12-11T09:13:56.580Z",
+ "updated": "2026-12-14T07:45:01.391Z",
  "source": "https://robloxden.com/game-codes/my-career-be-a-soccer-player"
 }

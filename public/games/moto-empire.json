@@ -7,12 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "SUPERMOTO",
-   "reward": "$100,000 and a 2x Money Boost (30 Minutes)"
-  },
-  {
    "code": "INSANEDYNO",
    "reward": "90,000 Cash"
+  },
+  {
+   "code": "AuctionTime",
+   "reward": "2x Money Boost (20 Minutes)"
   },
   {
    "code": "BigFixes",
@@ -27,6 +27,6 @@
    "reward": "100,000 Cash"
   }
  ],
- "updated": "2026-12-11T09:06:05.393Z",
+ "updated": "2026-12-14T07:36:10.386Z",
  "source": "https://robloxden.com/game-codes/moto-empire"
 }

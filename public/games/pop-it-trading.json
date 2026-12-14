@@ -487,14 +487,14 @@
    "reward": "the Rock Paper Scissors Item"
   },
   {
-   "code": "pizzatimepizzaria",
-   "reward": "Random New Item"
+   "code": "12345",
+   "reward": "Random Item"
   },
   {
-   "code": "topcrop",
-   "reward": "Peach"
+   "code": "knocknock",
+   "reward": "Wardrobe Item"
   }
  ],
- "updated": "2026-12-11T09:15:57.153Z",
+ "updated": "2026-12-14T07:47:17.319Z",
  "source": "https://robloxden.com/game-codes/pop-it-trading"
 }

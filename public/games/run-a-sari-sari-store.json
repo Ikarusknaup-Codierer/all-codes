@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "950KMEMBERS",
-   "reward": "2,500 Cash , 2x Cash (15 minutes) , 2x Luck (15 minutes)"
-  },
-  {
    "code": "CHRISTMAS2026",
    "reward": "3,000 Cash , 75 Candy Canes , and 2x Cash (15 minutes)"
   },
@@ -23,10 +19,14 @@
    "reward": "2,500 Cash and Double Luck (5 mins)"
   },
   {
+   "code": "MISTY",
+   "reward": "1,500 Pesos and 2 Cash (5 Minutes)"
+  },
+  {
    "code": "SOL",
    "reward": "1,000 Pesos and the Solly Cat Bed"
   }
  ],
- "updated": "2026-12-11T09:11:20.054Z",
+ "updated": "2026-12-14T07:42:06.640Z",
  "source": "https://robloxden.com/game-codes/run-a-sari-sari-store"
 }

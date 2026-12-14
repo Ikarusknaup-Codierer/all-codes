@@ -1,7 +1,20 @@
 {
  "slug": "tiny-snipers",
  "name": "Tiny Snipers",
- "codes": [],
- "updated": "2026-12-11T09:13:57.087Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "THANKYOU",
+   "reward": "rewards . You must be at least level 5 to redeem this code"
+  },
+  {
+   "code": "TINYSNIPERS",
+   "reward": "500 Coins and a Standard Case"
+  }
+ ],
+ "updated": "2026-12-14T07:45:01.958Z",
  "source": "https://robloxden.com/game-codes/tiny-snipers"
 }

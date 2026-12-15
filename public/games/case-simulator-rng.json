@@ -7,6 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "MoreBugFixes",
+   "reward": "10 Trait Rerolls"
+  },
+  {
+   "code": "skilltree",
+   "reward": "10 Trait Rerolls"
+  },
+  {
+   "code": "Crownwood",
+   "reward": "15 Trait Rerolls"
+  },
+  {
+   "code": "120kLikes",
+   "reward": "15 Rerolls"
+  },
+  {
    "code": "Thanksgiving",
    "reward": "5 Spins"
   },
@@ -27,27 +43,11 @@
    "reward": "5 Spins"
   },
   {
-   "code": "MoreBugFixes",
+   "code": "NewLeaderboards",
    "reward": "10 Trait Rerolls"
   },
   {
    "code": "2v2battle",
-   "reward": "10 Trait Rerolls"
-  },
-  {
-   "code": "skilltree",
-   "reward": "10 Trait Rerolls"
-  },
-  {
-   "code": "Crownwood",
-   "reward": "15 Trait Rerolls"
-  },
-  {
-   "code": "120kLikes",
-   "reward": "15 Rerolls"
-  },
-  {
-   "code": "NewLeaderboards",
    "reward": "10 Trait Rerolls"
   },
   {
@@ -56,7 +56,7 @@
   },
   {
    "code": "ALMOSTHALLOWEEN",
-   "reward": "12 Trait Rerolls"
+   "reward": "15 Trait Rerolls"
   },
   {
    "code": "CRASHMODE",
@@ -79,6 +79,6 @@
    "reward": "Free Rewards . You must reach Level 10 to use this code"
   }
  ],
- "updated": "2026-12-12T05:40:06.966Z",
+ "updated": "2026-12-15T09:59:20.505Z",
  "source": "https://robloxden.com/game-codes/case-simulator-rng"
 }

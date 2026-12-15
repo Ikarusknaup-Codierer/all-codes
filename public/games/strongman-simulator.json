@@ -11,18 +11,6 @@
    "reward": "2x Workout Speed (20 Minutes)"
   },
   {
-   "code": "LEARNTHE",
-   "reward": "a 2x Move Speed Buff"
-  },
-  {
-   "code": "SHAZAM!",
-   "reward": "a 2x Move Speed Buff"
-  },
-  {
-   "code": "STRONGMAN",
-   "reward": "1 Rubber Duck"
-  },
-  {
    "code": "10000",
    "reward": "a 20 Minute 2x Energy Boost"
   },
@@ -55,6 +43,6 @@
    "reward": "a 10 Minute 2x Workout Boost"
   }
  ],
- "updated": "2026-12-12T05:35:16.899Z",
+ "updated": "2026-12-15T09:52:36.429Z",
  "source": "https://robloxden.com/game-codes/strongman-simulator"
 }

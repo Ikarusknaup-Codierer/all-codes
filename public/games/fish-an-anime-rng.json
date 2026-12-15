@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "Materials",
-   "reward": "1,000 Gems and 3 Lucrative Shards"
-  },
-  {
    "code": "BetterSpinWheel",
    "reward": "a Spin"
   },
@@ -20,7 +16,7 @@
   },
   {
    "code": "MoreResearch",
-   "reward": "6,000 Gems and a Potion Pack I"
+   "reward": "7,500 Gems and a Potion Pack I"
   },
   {
    "code": "Amnesia",
@@ -31,8 +27,12 @@
    "reward": "5,000 Gems , an Amnetic Pack I , and a Mythical Box"
   },
   {
+   "code": "Materials",
+   "reward": "1,000 Gems and 3 Lucrative Shards"
+  },
+  {
    "code": "404",
-   "reward": "5,000 Gems and 10 Candy"
+   "reward": "8,000 Gems and 10 Candy"
   },
   {
    "code": "HALLOWEENPART2",
@@ -139,6 +139,6 @@
    "reward": "1 Double Power Potion"
   }
  ],
- "updated": "2026-12-12T05:46:26.345Z",
+ "updated": "2026-12-15T10:05:35.942Z",
  "source": "https://robloxden.com/game-codes/fish-an-anime-rng"
 }

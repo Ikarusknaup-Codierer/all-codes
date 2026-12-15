@@ -1,7 +1,32 @@
 {
  "slug": "jump-stars",
  "name": "Jump Stars",
- "codes": [],
- "updated": "2026-12-12T05:44:58.113Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "AyezanVsIchin",
+   "reward": "2,250 Gems , 2,500 Yen , 1,900 Power Points , and 1 Mythical Star Caps"
+  },
+  {
+   "code": "300klikesyay",
+   "reward": "2,000 Gems"
+  },
+  {
+   "code": "250klikesyay",
+   "reward": "2,500 Gems"
+  },
+  {
+   "code": "100kMembersThanks",
+   "reward": "3,000 Gems"
+  },
+  {
+   "code": "Release",
+   "reward": "900 Gems"
+  }
+ ],
+ "updated": "2026-12-15T10:04:07.530Z",
  "source": "https://robloxden.com/game-codes/jump-stars"
 }

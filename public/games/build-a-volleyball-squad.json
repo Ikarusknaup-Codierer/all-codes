@@ -15,18 +15,6 @@
    "reward": "6 Rank Spins , 7 Rerolls , 6 Refreshes , 1 Lucky Spin , and 150 Story "
   },
   {
-   "code": "INARIZAKI",
-   "reward": "7 Rerolls, 6 Refershes, 1 Lucky Spin and 6 Ranks"
-  },
-  {
-   "code": "STORY",
-   "reward": "8 Rerolls, 7 Refreshes, 1 Lucky Spins and 8 Ranks"
-  },
-  {
-   "code": "HALLOWEEN",
-   "reward": "7 Rerolls, 6 Refreshes, 1 Lucky Spins and 6 Ranks"
-  },
-  {
    "code": "Kuroo",
    "reward": "8 Rerolls , 7 Refreshes and a Lucky Spin"
   },
@@ -47,6 +35,6 @@
    "reward": "10x Rerolls and 3x Lucky Spins"
   }
  ],
- "updated": "2026-12-12T05:37:31.389Z",
+ "updated": "2026-12-15T09:56:50.018Z",
  "source": "https://robloxden.com/game-codes/build-a-volleyball-squad"
 }

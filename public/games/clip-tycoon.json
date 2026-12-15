@@ -15,14 +15,18 @@
    "reward": "a Money Boost Potion (5 Minutes)"
   },
   {
-   "code": "REMOTE",
+   "code": "1M",
    "reward": "Freebies"
   },
   {
    "code": "700K",
    "reward": "Money Boost Potion"
+  },
+  {
+   "code": "CARS",
+   "reward": "Money Boost Potion"
   }
  ],
- "updated": "2026-12-12T05:35:23.040Z",
+ "updated": "2026-12-15T09:52:43.459Z",
  "source": "https://robloxden.com/game-codes/clip-tycoon"
 }

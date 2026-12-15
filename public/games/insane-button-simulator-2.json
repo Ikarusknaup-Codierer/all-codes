@@ -7,12 +7,8 @@
    "reward": "Description"
   },
   {
-   "code": "UPDATE7",
-   "reward": "100 Gems"
-  },
-  {
-   "code": "UPD_8",
-   "reward": "a 2x Stats Boost"
+   "code": "450K_Visits",
+   "reward": "125 Gems"
   },
   {
    "code": "Halloween",
@@ -25,8 +21,12 @@
   {
    "code": "Halloween_Event",
    "reward": "250 Gems"
+  },
+  {
+   "code": "BoostsShop",
+   "reward": "a 2x Stats Boost"
   }
  ],
- "updated": "2026-12-12T05:46:59.997Z",
+ "updated": "2026-12-15T10:06:13.291Z",
  "source": "https://robloxden.com/game-codes/insane-button-simulator-2"
 }

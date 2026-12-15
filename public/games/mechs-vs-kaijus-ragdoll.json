@@ -7,30 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "KAIJUS",
-   "reward": "a Pack"
-  },
-  {
-   "code": "9KACTIVE",
-   "reward": "1,000 Scraps"
-  },
-  {
-   "code": "5MVISITS",
+   "code": "DRILL",
    "reward": "2 Packs"
   },
   {
-   "code": "SECRET",
+   "code": "500KVISITS",
+   "reward": "a Packs"
+  },
+  {
+   "code": "1KACTIVE",
+   "reward": "1,000 Scraps"
+  },
+  {
+   "code": "LUCKYPACKS",
+   "reward": "500 Scraps"
+  },
+  {
+   "code": "BUGS",
    "reward": "a Pack"
-  },
-  {
-   "code": "NEWMAP",
-   "reward": "750 Scraps"
-  },
-  {
-   "code": "JUNGLE",
-   "reward": "4 Packs"
   }
  ],
- "updated": "2026-12-12T05:36:17.881Z",
+ "updated": "2026-12-15T09:54:43.369Z",
  "source": "https://robloxden.com/game-codes/mechs-vs-kaijus-ragdoll"
 }

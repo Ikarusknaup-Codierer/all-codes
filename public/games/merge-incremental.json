@@ -1,7 +1,32 @@
 {
  "slug": "merge-incremental",
  "name": "Merge Incremental",
- "codes": [],
- "updated": "2026-12-12T05:45:44.154Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SORRY4DELAY",
+   "reward": "25 Tokens"
+  },
+  {
+   "code": "UPDATE1",
+   "reward": "10 Tokens"
+  },
+  {
+   "code": "Desert",
+   "reward": "10 Tokens"
+  },
+  {
+   "code": "Release",
+   "reward": "5 Tokens"
+  },
+  {
+   "code": "MiniUpdate",
+   "reward": "15 Tokens"
+  }
+ ],
+ "updated": "2026-12-15T10:04:49.907Z",
  "source": "https://robloxden.com/game-codes/merge-incremental"
 }

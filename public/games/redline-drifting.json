@@ -7,12 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "GOOSE",
-   "reward": "Reward"
+   "code": "TrickOrTreat",
+   "reward": "5K Goosebucks"
   },
   {
-   "code": "MAY",
-   "reward": "Reward"
+   "code": "Halloween",
+   "reward": "7K Goosebucks And The Halloween Special Car"
+  },
+  {
+   "code": "4JULY",
+   "reward": "4th Of July Car And 5K Goosebucks"
   },
   {
    "code": "1mvisits",
@@ -21,12 +25,8 @@
   {
    "code": "jdm",
    "reward": "Reward"
-  },
-  {
-   "code": "RD2021",
-   "reward": "6,000 Goosebucks"
   }
  ],
- "updated": "2026-12-12T05:35:32.722Z",
+ "updated": "2026-12-15T09:52:55.197Z",
  "source": "https://robloxden.com/game-codes/redline-drifting"
 }

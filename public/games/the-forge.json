@@ -11,10 +11,6 @@
    "reward": "10 Rerolls"
   },
   {
-   "code": "WAITFORHALLOWEEN",
-   "reward": "10x Rerolls"
-  },
-  {
    "code": "CRIMSONSAKURA",
    "reward": "15 Rerolls"
   },
@@ -23,10 +19,14 @@
    "reward": "10 Rerolls"
   },
   {
+   "code": "SORRYFORSHUTDOWN",
+   "reward": "Free Rerolls"
+  },
+  {
    "code": "MAZE",
    "reward": "5 Rerolls And 3 Fungi's Potions"
   }
  ],
- "updated": "2026-12-12T05:40:44.950Z",
+ "updated": "2026-12-15T09:59:56.032Z",
  "source": "https://robloxden.com/game-codes/the-forge"
 }

@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "Bee",
-   "reward": "5 Golden Apples , 5 Golden Bananas , 5 Golden Blueberries , 5 Golden K"
-  },
-  {
    "code": "DroverQ",
    "reward": "1 Coins Potion , 1 Luck Potion and 1 Rubies Potion"
   },
@@ -39,26 +35,14 @@
    "reward": "1 Ruby Potion and 1 Apple"
   },
   {
-   "code": "skeleton",
-   "reward": "Potions and Fruits"
-  },
-  {
-   "code": "Cursed",
-   "reward": "Potions and Fruits"
-  },
-  {
-   "code": "Howly",
-   "reward": "Potions"
+   "code": "Bee",
+   "reward": "5 Golden Apples , 5 Golden Bananas , 5 Golden Blueberries , 5 Golden K"
   },
   {
    "code": "update4",
    "reward": "a 1x Golden Apple , 1x Coins Potion I , 1x Critical Potion I , 1x Hatc"
-  },
-  {
-   "code": "Update2",
-   "reward": "2 Luck II Potions, 2 Coins II Potions, Hatch II Potion, 3 Mangoes, 3 K"
   }
  ],
- "updated": "2026-12-12T05:34:08.589Z",
+ "updated": "2026-12-15T09:51:26.343Z",
  "source": "https://robloxden.com/game-codes/pets-universe"
 }

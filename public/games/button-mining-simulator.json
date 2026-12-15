@@ -1,7 +1,16 @@
 {
  "slug": "button-mining-simulator",
  "name": "Button Mining Simulator",
- "codes": [],
- "updated": "2026-12-12T05:46:22.828Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Release",
+   "reward": "1 Gold"
+  }
+ ],
+ "updated": "2026-12-15T10:05:32.792Z",
  "source": "https://robloxden.com/game-codes/button-mining-simulator"
 }

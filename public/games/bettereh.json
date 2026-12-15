@@ -1,7 +1,20 @@
 {
  "slug": "bettereh",
  "name": "BetterEH",
- "codes": [],
- "updated": "2026-12-12T05:46:43.678Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BETTEREHGLACIER",
+   "reward": "3.5K Cash"
+  },
+  {
+   "code": "10MVISITS",
+   "reward": "3.5K Cash"
+  }
+ ],
+ "updated": "2026-12-15T10:05:54.016Z",
  "source": "https://robloxden.com/game-codes/bettereh"
 }

@@ -15,6 +15,10 @@
    "reward": "30,000 EXP Mastery and 15 Minutes of Double Mastery"
   },
   {
+   "code": "5kLikes",
+   "reward": "1h Of Double Mastery"
+  },
+  {
    "code": "400KVISITS",
    "reward": "Free Rewards"
   },
@@ -33,10 +37,6 @@
   {
    "code": "SrryForDelays!!",
    "reward": "A Set Of Dragonballs"
-  },
-  {
-   "code": "5kLikes",
-   "reward": "1h Of Double Mastery"
   },
   {
    "code": "Thanksfor500likes",
@@ -119,6 +119,6 @@
    "reward": "15 Minutes of Double Mastery"
   }
  ],
- "updated": "2026-12-12T05:39:20.977Z",
+ "updated": "2026-12-15T09:58:36.444Z",
  "source": "https://robloxden.com/game-codes/project-xl"
 }

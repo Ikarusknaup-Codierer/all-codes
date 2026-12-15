@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "FREESEED",
-   "reward": "3 Uncommon Seed Pack"
-  },
-  {
    "code": "RDCAward",
    "reward": "RDCAward Cosmetic"
   },
@@ -23,14 +19,14 @@
    "reward": "One Whispering Torii (Cosmetic)"
   },
   {
-   "code": "SUMMER25",
-   "reward": ""
+   "code": "FREESEED",
+   "reward": "3 Uncommon Seed Pack"
   },
   {
-   "code": "HARVEST10",
+   "code": "SUMMER25",
    "reward": ""
   }
  ],
- "updated": "2026-12-12T05:42:27.723Z",
+ "updated": "2026-12-15T10:01:37.020Z",
  "source": "https://robloxden.com/game-codes/grow-a-garden"
 }

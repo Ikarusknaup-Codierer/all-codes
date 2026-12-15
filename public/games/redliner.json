@@ -7,16 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "GOTCHA",
-   "reward": "600 Crimson"
+   "code": "Halloween",
+   "reward": "1,500 Crimson"
   },
   {
    "code": "RETURN",
    "reward": "Rewards"
-  },
-  {
-   "code": "BLACKHOLE",
-   "reward": "800 Crimson"
   },
   {
    "code": "SRY4DELAY",
@@ -25,8 +21,12 @@
   {
    "code": "SRY4DOWNTIME",
    "reward": "800 Crimson"
+  },
+  {
+   "code": "Spain1",
+   "reward": "500 Crimson"
   }
  ],
- "updated": "2026-12-12T05:40:21.233Z",
+ "updated": "2026-12-15T09:59:34.423Z",
  "source": "https://robloxden.com/game-codes/redliner"
 }

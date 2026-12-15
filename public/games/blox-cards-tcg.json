@@ -27,10 +27,6 @@
    "reward": "250 BB , the Peasant Title , and 10 Demon Wars: The Conquerors Tickets"
   },
   {
-   "code": "THECURSEDONES",
-   "reward": "750 BB"
-  },
-  {
    "code": "REDACTED",
    "reward": "4x Lunar Impact Packs"
   },
@@ -167,6 +163,10 @@
    "reward": "750 BB"
   },
   {
+   "code": "THECURSEDONES",
+   "reward": "750 BB"
+  },
+  {
    "code": "INITIATION",
    "reward": "1,200 BB and the +PARRY! Title"
   },
@@ -175,6 +175,6 @@
    "reward": "Freebies"
   }
  ],
- "updated": "2026-12-12T05:44:44.648Z",
+ "updated": "2026-12-15T10:03:54.310Z",
  "source": "https://robloxden.com/game-codes/blox-cards-tcg"
 }

@@ -7,26 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "Soulguard",
-   "reward": "1 Mythical Chest"
-  },
-  {
-   "code": "HALLOWEEN2",
-   "reward": "1 Pumpkin Egg"
-  },
-  {
-   "code": "lunaron",
-   "reward": "5 Halloween Chests"
-  },
-  {
-   "code": "HALLOWEEN",
-   "reward": "a Wizard Egg"
-  },
-  {
-   "code": "PVPFIX",
-   "reward": "12,000 Wanderer's Coins"
-  },
-  {
    "code": "CORSAIR",
    "reward": "1 Mythical Chest"
   },
@@ -67,12 +47,28 @@
    "reward": "1 Martial Bear Egg"
   },
   {
+   "code": "Soulguard",
+   "reward": "1 Mythical Chest"
+  },
+  {
+   "code": "HALLOWEEN2",
+   "reward": "1 Pumpkin Egg"
+  },
+  {
    "code": "Eventb",
    "reward": "2 Mythical Chests"
   },
   {
+   "code": "lunaron",
+   "reward": "5 Halloween Chests"
+  },
+  {
    "code": "Gravitas",
    "reward": "5,000 Pumpkin Candies"
+  },
+  {
+   "code": "HALLOWEEN",
+   "reward": "a Wizard Egg"
   },
   {
    "code": "Lumen",
@@ -111,6 +107,10 @@
    "reward": "5,000 Twirly Coins"
   },
   {
+   "code": "PVPFIX",
+   "reward": "12,000 Wanderer's Coins"
+  },
+  {
    "code": "BIGOPUS",
    "reward": "1 Nightmare Bloodcore Egg"
   },
@@ -139,6 +139,6 @@
    "reward": "2K Lamp Tokens and 2 Genesis Fruits"
   }
  ],
- "updated": "2026-12-12T05:43:26.377Z",
+ "updated": "2026-12-15T10:02:35.205Z",
  "source": "https://robloxden.com/game-codes/catch-a-monster"
 }

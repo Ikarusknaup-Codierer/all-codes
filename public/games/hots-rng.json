@@ -27,24 +27,8 @@
    "reward": "an 5 Eternal Potion II , 5 Shards of Terror , and 5 Soul's Fate"
   },
   {
-   "code": "19MVisits",
-   "reward": "75 Eternal Potion II , 10 Soft Serve Ice Cream , 10 Soul's Fate , and "
-  },
-  {
    "code": "hollow",
    "reward": "100 Eternal II , 10 Soft Cream , and 20 Soul's Fate"
-  },
-  {
-   "code": "iriwara",
-   "reward": "50 Eternal Potion II , 10 Soft Cream , and 5 Soul's Fate"
-  },
-  {
-   "code": "Steam",
-   "reward": "50x Eternal Potion II , 10x Soft Serve Ice Cream , and 5x Soul's Fate"
-  },
-  {
-   "code": "Stars",
-   "reward": "50 Eternal Potion II, 10 Soft Serve Ice Cream and 5 Soul's Fate"
   },
   {
    "code": "Velvet",
@@ -231,14 +215,30 @@
    "reward": "Eternal Potions"
   },
   {
+   "code": "19MVisits",
+   "reward": "75 Eternal Potion II , 10 Soft Serve Ice Cream , 10 Soul's Fate , and "
+  },
+  {
    "code": "Bullseye",
    "reward": "50 Eternal Potion II , 10 Soft Cream , and 5 Soul's Fate"
   },
   {
    "code": "durr",
    "reward": "50 Eternal Potion Ⅱ , 10 Soft Cream , 5 Soul's Fate , and 1 Durr"
+  },
+  {
+   "code": "iriwara",
+   "reward": "50 Eternal Potion II , 10 Soft Cream , and 5 Soul's Fate"
+  },
+  {
+   "code": "Steam",
+   "reward": "50x Eternal Potion II , 10x Soft Serve Ice Cream , and 5x Soul's Fate"
+  },
+  {
+   "code": "Stars",
+   "reward": "50 Eternal Potion II, 10 Soft Serve Ice Cream and 5 Soul's Fate"
   }
  ],
- "updated": "2026-12-12T05:39:16.874Z",
+ "updated": "2026-12-15T09:58:32.295Z",
  "source": "https://robloxden.com/game-codes/hots-rng"
 }

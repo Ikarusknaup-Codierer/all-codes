@@ -7,6 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "KaidoBossBug",
+   "reward": "2x Luck (15 Minutes)"
+  },
+  {
+   "code": "Buubles",
+   "reward": "2x Cash (15 Minutes)"
+  },
+  {
+   "code": "AdminAbuse2",
+   "reward": "2x Speed (15 Minutes)"
+  },
+  {
+   "code": "Sorry",
+   "reward": "2x Mutation (15 Minutes)"
+  },
+  {
    "code": "SAAPForever",
    "reward": "a 3x Speed Boost (30 Minutes)"
   },
@@ -33,32 +49,8 @@
   {
    "code": "ByeBuubles",
    "reward": "a 4x Luck Boost (10 Minutes)"
-  },
-  {
-   "code": "KaidoBossBug",
-   "reward": "2x Luck (15 Minutes)"
-  },
-  {
-   "code": "Buubles",
-   "reward": "2x Cash (15 Minutes)"
-  },
-  {
-   "code": "AdminAbuse2",
-   "reward": "2x Speed (15 Minutes)"
-  },
-  {
-   "code": "Sorry",
-   "reward": "2x Mutation (15 Minutes)"
-  },
-  {
-   "code": "DugeonLuck",
-   "reward": "2 Dungeon Drop Chances Potion (3 Hours)"
-  },
-  {
-   "code": "BuubWasHere",
-   "reward": "x2 Speed (10 mins)"
   }
  ],
- "updated": "2026-12-12T05:41:46.982Z",
+ "updated": "2026-12-15T10:00:58.833Z",
  "source": "https://robloxden.com/game-codes/steal-an-anime-pack"
 }

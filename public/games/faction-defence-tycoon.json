@@ -51,14 +51,14 @@
    "reward": "Flaming Shoulders and Prestige"
   },
   {
-   "code": "MOREXP",
-   "reward": "4,000 XP"
+   "code": "addprestige32",
+   "reward": "Free Prestige Level"
   },
   {
-   "code": "RIPZED",
-   "reward": "1,000,000 Cash"
+   "code": "giantzedbonus",
+   "reward": "Free Giant"
   }
  ],
- "updated": "2026-12-12T05:35:30.444Z",
+ "updated": "2026-12-15T09:52:52.494Z",
  "source": "https://robloxden.com/game-codes/faction-defence-tycoon"
 }

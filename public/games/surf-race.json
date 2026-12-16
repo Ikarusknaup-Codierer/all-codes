@@ -1,7 +1,32 @@
 {
  "slug": "surf-race",
  "name": "Surf Race",
- "codes": [],
- "updated": "2026-12-12T22:05:43.894Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SURFSTART",
+   "reward": "2x Acceleration Boost (30 minutes)"
+  },
+  {
+   "code": "1000Likes",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "SPACE",
+   "reward": "2x Power Boost (10 minutes)"
+  },
+  {
+   "code": "500LIKES",
+   "reward": "5000 Coins"
+  },
+  {
+   "code": "Release",
+   "reward": "500 Shells"
+  }
+ ],
+ "updated": "2026-12-16T05:57:40.462Z",
  "source": "https://robloxden.com/game-codes/surf-race"
 }

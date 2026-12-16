@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "GOBBLEGOBBLE",
-   "reward": "500 Feathers, 1 Cash Potion and 1 Mutation Gummy"
-  },
-  {
    "code": "THANKSGIVING",
    "reward": "1.5K Feathers and 1 Luck Potion"
   },
@@ -37,8 +33,12 @@
   {
    "code": "RELEASE",
    "reward": "5k Cash and 250 Speed"
+  },
+  {
+   "code": "GOBBLEGOBBLE",
+   "reward": "500 Feathers, 1 Cash Potion and 1 Mutation Gummy"
   }
  ],
- "updated": "2026-12-12T21:54:06.733Z",
+ "updated": "2026-12-16T05:47:23.757Z",
  "source": "https://robloxden.com/game-codes/shoot-to-steal-an-egg"
 }

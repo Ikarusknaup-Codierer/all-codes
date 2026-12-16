@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "LUH",
-   "reward": "5 Lucky Style Spins , 10,000 Cash , and 5 Lucky Zone Spins"
-  },
-  {
    "code": "15LUH",
    "reward": "10 Lucky Spins and 50,000 . Requires at least 10 minutes of playtime"
   },
@@ -21,6 +17,10 @@
   {
    "code": "FALL",
    "reward": "10,000 Cash , 5 Lucky Style Spins , and 5 Lucky Zone Spins"
+  },
+  {
+   "code": "LUH",
+   "reward": "5 Lucky Style Spins , 10,000 Cash , and 5 Lucky Zone Spins"
   },
   {
    "code": "HALLOWEEN",
@@ -79,6 +79,6 @@
    "reward": "20 Lucky Style Spins and 20 Lucky Zone Spins"
   }
  ],
- "updated": "2026-12-12T22:03:42.010Z",
+ "updated": "2026-12-16T05:56:03.093Z",
  "source": "https://robloxden.com/game-codes/basketball-zero"
 }

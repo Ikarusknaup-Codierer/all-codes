@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "800KVISITS",
-   "reward": "75 Kredits"
-  },
-  {
    "code": "VISITS6M",
    "reward": "75 Kredits"
   },
@@ -32,7 +28,7 @@
   },
   {
    "code": "8KLIKES",
-   "reward": "300 Copies and 150 Kredits"
+   "reward": "300 Copies and 50 Kredits"
   },
   {
    "code": "TANTO",
@@ -68,7 +64,7 @@
   },
   {
    "code": "3MILVISITS",
-   "reward": "75 Kredits"
+   "reward": "150 Kredits"
   },
   {
    "code": "VISITS2POINT5MIL",
@@ -97,8 +93,12 @@
   {
    "code": "900KVISITS",
    "reward": "85 Kredits"
+  },
+  {
+   "code": "800KVISITS",
+   "reward": "75 Kredits"
   }
  ],
- "updated": "2026-12-12T22:01:07.899Z",
+ "updated": "2026-12-16T05:53:51.102Z",
  "source": "https://robloxden.com/game-codes/kontra"
 }

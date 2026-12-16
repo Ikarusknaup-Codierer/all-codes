@@ -1,7 +1,32 @@
 {
  "slug": "halo-archives",
  "name": "Halo Archives",
- "codes": [],
- "updated": "2026-12-12T22:05:24.749Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Halloween2026",
+   "reward": "Rewards"
+  },
+  {
+   "code": "Sorry261107",
+   "reward": "Rewards"
+  },
+  {
+   "code": "10KMEMBERS",
+   "reward": "Rewards"
+  },
+  {
+   "code": "Constance",
+   "reward": "20 Friendly Essence and 5 Rare Loot"
+  },
+  {
+   "code": "BACKDOOR",
+   "reward": "1 Rare Loot and 4 Essence Crates"
+  }
+ ],
+ "updated": "2026-12-16T05:57:27.685Z",
  "source": "https://robloxden.com/game-codes/halo-archives"
 }

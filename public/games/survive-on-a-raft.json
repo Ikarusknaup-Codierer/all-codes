@@ -7,12 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "AccessoryBuff",
-   "reward": "75 Shells"
+   "code": "TridentCrossbow",
+   "reward": "200 Shells"
   },
   {
-   "code": "130klikes",
-   "reward": "Shells"
+   "code": "AccessoryBuff",
+   "reward": "75 Shells"
   },
   {
    "code": "WinterPart2",
@@ -27,6 +27,6 @@
    "reward": "25 Shells"
   }
  ],
- "updated": "2026-12-12T21:54:53.830Z",
+ "updated": "2026-12-16T05:48:05.692Z",
  "source": "https://robloxden.com/game-codes/survive-on-a-raft"
 }

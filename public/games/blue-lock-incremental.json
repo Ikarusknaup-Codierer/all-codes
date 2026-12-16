@@ -23,10 +23,14 @@
    "reward": "10 Playstyle Rolls , 10 Weapon Rolls , 10 Ego Rolls , and 10 Talent Ro"
   },
   {
-   "code": "Sorry!",
+   "code": "SorryForTheBugs!",
+   "reward": "5 Weapon Rolls"
+  },
+  {
+   "code": "BugFix!",
    "reward": "Reward"
   }
  ],
- "updated": "2026-12-12T21:57:49.400Z",
+ "updated": "2026-12-16T05:50:48.129Z",
  "source": "https://robloxden.com/game-codes/blue-lock-incremental"
 }

@@ -15,10 +15,6 @@
    "reward": "5,000 Gems and 500 Candies"
   },
   {
-   "code": "BUTTERFLY",
-   "reward": "1,000 Gems"
-  },
-  {
    "code": "END",
    "reward": "350,000"
   },
@@ -37,8 +33,12 @@
   {
    "code": "SUNGLASSES",
    "reward": "500,000 Stars"
+  },
+  {
+   "code": "BUTTERFLY",
+   "reward": "1,000 Gems"
   }
  ],
- "updated": "2026-12-12T21:58:37.536Z",
+ "updated": "2026-12-16T05:51:34.484Z",
  "source": "https://robloxden.com/game-codes/nft-battle"
 }

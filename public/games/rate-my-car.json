@@ -1,40 +1,7 @@
 {
  "slug": "rate-my-car",
  "name": "Rate My Car",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "DRIVINGSOON",
-   "reward": "100 Cash"
-  },
-  {
-   "code": "17KLIKES",
-   "reward": "250 Cash"
-  },
-  {
-   "code": "RELEASE",
-   "reward": "250 Cash"
-  },
-  {
-   "code": "400K",
-   "reward": "200 Cash"
-  },
-  {
-   "code": "SECRET",
-   "reward": "250 Cash"
-  },
-  {
-   "code": "RMC",
-   "reward": "250 Cash"
-  },
-  {
-   "code": "10MVISITS",
-   "reward": "150 Cash"
-  }
- ],
- "updated": "2026-12-12T22:06:48.365Z",
+ "codes": [],
+ "updated": "2026-12-16T05:58:31.129Z",
  "source": "https://robloxden.com/game-codes/rate-my-car"
 }

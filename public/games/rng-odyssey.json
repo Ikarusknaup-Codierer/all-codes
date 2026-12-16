@@ -11,22 +11,22 @@
    "reward": "1 of Every Potion"
   },
   {
-   "code": "OCTDAY7",
-   "reward": "Reward"
-  },
-  {
    "code": "OCTDAY3",
    "reward": "Reward"
   },
   {
-   "code": "BIRTHDAY",
-   "reward": "Free In-Game Rewards"
+   "code": "OCTDAY2",
+   "reward": "Reward"
   },
   {
-   "code": "SORRY",
-   "reward": "Free In-Game Rewards"
+   "code": "THANKYOU",
+   "reward": "500 Gems"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "200 Coins and 150 Gems"
   }
  ],
- "updated": "2026-12-12T22:02:31.587Z",
+ "updated": "2026-12-16T05:55:04.431Z",
  "source": "https://robloxden.com/game-codes/rng-odyssey"
 }

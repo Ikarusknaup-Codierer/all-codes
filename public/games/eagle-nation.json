@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "BEYONDHRZN",
-   "reward": "20,000 Cash"
-  },
-  {
    "code": "OFFROAD12",
    "reward": "15,000 cash"
   },
@@ -25,8 +21,12 @@
   {
    "code": "CUSTOM22",
    "reward": "15k Cash"
+  },
+  {
+   "code": "NEGATIVEMONEY",
+   "reward": "20,000 Cash"
   }
  ],
- "updated": "2026-12-12T21:53:23.540Z",
+ "updated": "2026-12-16T05:46:43.455Z",
  "source": "https://robloxden.com/game-codes/eagle-nation"
 }

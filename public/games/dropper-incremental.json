@@ -11,6 +11,10 @@
    "reward": "5 Gold"
   },
   {
+   "code": "galaxy",
+   "reward": "7 Gold"
+  },
+  {
    "code": "hunter",
    "reward": "5 Gold"
   },
@@ -81,12 +85,8 @@
   {
    "code": "thanksfor10k",
    "reward": "5 Gold"
-  },
-  {
-   "code": "galaxy",
-   "reward": "7 Gold"
   }
  ],
- "updated": "2026-12-12T21:54:22.537Z",
+ "updated": "2026-12-16T05:47:38.127Z",
  "source": "https://robloxden.com/game-codes/dropper-incremental"
 }

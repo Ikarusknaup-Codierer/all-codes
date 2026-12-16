@@ -51,10 +51,6 @@
    "reward": "5 of each potion , 1 Server Potion , and 1 Global Potion"
   },
   {
-   "code": "Free",
-   "reward": "10 Server Potions and 10 Global Potions"
-  },
-  {
    "code": "BigDaw",
    "reward": "5 of all potions"
   },
@@ -87,6 +83,6 @@
    "reward": "9 of each potion and 50 Tokens"
   }
  ],
- "updated": "2026-12-12T21:58:51.238Z",
+ "updated": "2026-12-16T05:51:47.083Z",
  "source": "https://robloxden.com/game-codes/reborn-incremental"
 }

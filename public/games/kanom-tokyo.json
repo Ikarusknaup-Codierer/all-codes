@@ -7,14 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "AuraFarmingHalloween",
-   "reward": "the 1 Pumpkin"
-  },
-  {
-   "code": "IXA",
-   "reward": "10 EventPoint , 1,000,000 Yen and X2 Yen/Exp (30 Minutes)"
-  },
-  {
    "code": "INeverGonnaYouUpNeverGonnaLetYouDown",
    "reward": "10 Clan Spins"
   },
@@ -75,14 +67,22 @@
    "reward": "1 Pumpkin Mask"
   },
   {
+   "code": "AuraFarmingHalloween",
+   "reward": "the 1 Pumpkin"
+  },
+  {
    "code": "IXAHASSOUNDYET!",
-   "reward": "X2 Yen and Exp (30 Minutes) and 9 Mythic Gacha"
+   "reward": "X2 Yen and Exp (30 Minutes) and 15 Mythic Gacha"
   },
   {
    "code": "BattlepassTicket",
    "reward": "a Battlepass Level-Up Ticket: IV"
+  },
+  {
+   "code": "IXA",
+   "reward": "10 EventPoint , 1,000,000 Yen and X2 Yen/Exp (30 Minutes)"
   }
  ],
- "updated": "2026-12-12T21:57:38.559Z",
+ "updated": "2026-12-16T05:50:38.709Z",
  "source": "https://robloxden.com/game-codes/kanom-tokyo"
 }

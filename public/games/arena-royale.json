@@ -7,19 +7,19 @@
    "reward": "Description"
   },
   {
-   "code": "Princess",
-   "reward": "Rewards"
+   "code": "Peak",
+   "reward": "1 Firecracker Shard"
+  },
+  {
+   "code": "Plzcode",
+   "reward": "250 Gems"
+  },
+  {
+   "code": "EvolutionWizardBalanced",
+   "reward": "6 Evo Wizard Shards"
   },
   {
    "code": "LarryWillComeBack!",
-   "reward": "200 Gems"
-  },
-  {
-   "code": "NerfEvoKnight",
-   "reward": "300 Gems"
-  },
-  {
-   "code": "okki3",
    "reward": "200 Gems"
   },
   {
@@ -27,6 +27,6 @@
    "reward": "600 Gems"
   }
  ],
- "updated": "2026-12-12T21:53:49.018Z",
+ "updated": "2026-12-16T05:47:07.297Z",
  "source": "https://robloxden.com/game-codes/arena-royale"
 }

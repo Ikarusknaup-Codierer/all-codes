@@ -15,10 +15,6 @@
    "reward": "200 Magic Spins , 200 Race Spins , and 200 Trait Spins"
   },
   {
-   "code": "!imbackfromthetrip",
-   "reward": "200 Spins . You need to be at least Level 40 to use this code"
-  },
-  {
    "code": "!keepthisuntillevel600",
    "reward": "8 Spins of all types"
   },
@@ -35,8 +31,8 @@
    "reward": "an Elixir to reset the skill tree once. You must be in the First Kingd"
   },
   {
-   "code": "!fixedqolissues",
-   "reward": "100 Race Spins , 100 Magic Spins , and 100 Trait Spins"
+   "code": "!imbackfromthetrip",
+   "reward": "200 Spins . You need to be at least Level 40 to use this code"
   },
   {
    "code": "!bosshunter350",
@@ -59,6 +55,6 @@
    "reward": "Rewards . You must be at least level 40 to redeem this code"
   }
  ],
- "updated": "2026-12-12T22:01:36.245Z",
+ "updated": "2026-12-16T05:54:16.334Z",
  "source": "https://robloxden.com/game-codes/clover-retribution"
 }

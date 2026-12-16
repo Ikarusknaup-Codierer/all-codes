@@ -15,11 +15,11 @@
    "reward": "7,000 Crash Points"
   },
   {
-   "code": "HELICOPTER85",
-   "reward": "7,000 Crash Points"
+   "code": "TAKEOFF55",
+   "reward": "5,000 Crash Points"
   },
   {
-   "code": "TAKEOFF55",
+   "code": "CRASH22",
    "reward": "5,000 Crash Points"
   },
   {
@@ -27,6 +27,6 @@
    "reward": "5,000 Crash Points"
   }
  ],
- "updated": "2026-12-12T21:52:47.347Z",
+ "updated": "2026-12-16T05:46:15.634Z",
  "source": "https://robloxden.com/game-codes/plane-crash-simulator"
 }

@@ -1,7 +1,36 @@
 {
  "slug": "beaks",
  "name": "Beaks",
- "codes": [],
- "updated": "2026-12-12T22:05:00.819Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "smartbirds",
+   "reward": "Smarter Birds"
+  },
+  {
+   "code": "wintersky",
+   "reward": "Freebies"
+  },
+  {
+   "code": "easter2026",
+   "reward": "$5,000"
+  },
+  {
+   "code": "dead",
+   "reward": "Sandstorm Event"
+  },
+  {
+   "code": "champions",
+   "reward": "Freebies"
+  },
+  {
+   "code": "balloons",
+   "reward": "500 Bucks"
+  }
+ ],
+ "updated": "2026-12-16T05:57:08.760Z",
  "source": "https://robloxden.com/game-codes/beaks"
 }

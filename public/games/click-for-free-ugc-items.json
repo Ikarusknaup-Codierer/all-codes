@@ -7,11 +7,15 @@
    "reward": "Description"
   },
   {
-   "code": "SAMMY",
+   "code": "HAIRS",
+   "reward": "Clicks"
+  },
+  {
+   "code": "DEER",
    "reward": "Clicks And UGC Rewards"
   },
   {
-   "code": "POTIONS",
+   "code": "100KVISITS",
    "reward": "Clicks And Potions"
   },
   {
@@ -19,14 +23,10 @@
    "reward": "Clicks And Potions"
   },
   {
-   "code": "UPDATE",
-   "reward": "Extra Boosts"
-  },
-  {
-   "code": "8KLIKES",
+   "code": "15KLIKES",
    "reward": "Extra Boosts"
   }
  ],
- "updated": "2026-12-12T22:03:23.488Z",
+ "updated": "2026-12-16T05:55:47.879Z",
  "source": "https://robloxden.com/game-codes/click-for-free-ugc-items"
 }

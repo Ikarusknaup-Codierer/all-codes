@@ -7,14 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "800KVISITS",
-   "reward": "10 Race Rerolls"
-  },
-  {
-   "code": "M4GICS",
-   "reward": "10 Race Rerolls"
-  },
-  {
    "code": "HwEvent",
    "reward": "10 Race Rerolls"
   },
@@ -27,18 +19,14 @@
    "reward": "10 Race Rerolls"
   },
   {
-   "code": "750KVISITS",
-   "reward": "20 Race Rerolls"
-  },
-  {
-   "code": "R1GEL",
+   "code": "M4GICS",
    "reward": "10 Race Rerolls"
   },
   {
-   "code": "W1TCH",
-   "reward": "10 Race Rerolls"
+   "code": "600KVISITS",
+   "reward": "20 Race Rolls"
   }
  ],
- "updated": "2026-12-12T22:06:38.978Z",
+ "updated": "2026-12-16T05:58:24.111Z",
  "source": "https://robloxden.com/game-codes/retrials"
 }

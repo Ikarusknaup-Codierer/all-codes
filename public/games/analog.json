@@ -7,12 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "10MVISITS",
-   "reward": "5,000 Cash and 2 Lucky Rolls"
-  },
-  {
    "code": "COMMUNITY",
    "reward": "3 Lucky Rolls"
+  },
+  {
+   "code": "10MVISITS",
+   "reward": "5,000 Cash and 2 Lucky Rolls"
   },
   {
    "code": "DOESMIMICLIKEMONEY",
@@ -27,6 +27,6 @@
    "reward": "6 Lucky Rolls"
   }
  ],
- "updated": "2026-12-12T21:56:20.904Z",
+ "updated": "2026-12-16T05:49:27.038Z",
  "source": "https://robloxden.com/game-codes/analog"
 }

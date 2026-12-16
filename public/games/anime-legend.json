@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "AURAS",
+   "reward": "Coins And Gems"
+  },
+  {
    "code": "FREEPET",
    "reward": "Coins And Gems"
   },
@@ -15,18 +19,14 @@
    "reward": "Coins And Gems"
   },
   {
-   "code": "10KLIK3",
-   "reward": "Coins And Gems"
+   "code": "kobuzo",
+   "reward": "Gift"
   },
   {
    "code": "chavez",
    "reward": "Gift"
-  },
-  {
-   "code": "bugsfix",
-   "reward": "Gift"
   }
  ],
- "updated": "2026-12-12T21:55:40.485Z",
+ "updated": "2026-12-16T05:48:49.602Z",
  "source": "https://robloxden.com/game-codes/anime-legend"
 }

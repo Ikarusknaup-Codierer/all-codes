@@ -23,24 +23,12 @@
    "reward": "1 x3 Luck Potion"
   },
   {
-   "code": "SKULLGRIND",
-   "reward": "a Skull King Potion"
-  },
-  {
-   "code": "GRAVESHIFT",
-   "reward": "a Spin"
-  },
-  {
    "code": "CROWNDOWN",
    "reward": "rewards"
   },
   {
    "code": "CRATERUSH",
    "reward": "rewards"
-  },
-  {
-   "code": "DreamRaceCar",
-   "reward": "1 Automatic Spin"
   },
   {
    "code": "KingComing",
@@ -57,16 +45,8 @@
   {
    "code": "INSTAGROW01",
    "reward": "the Max Crate Growth for (1 Hour)"
-  },
-  {
-   "code": "S3C3TC0D3",
-   "reward": "rewards"
-  },
-  {
-   "code": "IMSORRY",
-   "reward": "3,000 Gems"
   }
  ],
- "updated": "2026-12-12T22:00:49.616Z",
+ "updated": "2026-12-16T05:53:35.026Z",
  "source": "https://robloxden.com/game-codes/dream-car-collection"
 }

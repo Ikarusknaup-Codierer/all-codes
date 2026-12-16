@@ -1,7 +1,32 @@
 {
  "slug": "anime-ball",
  "name": "Anime Ball",
- "codes": [],
- "updated": "2026-12-12T22:05:56.040Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "celesti4l",
+   "reward": "Yen"
+  },
+  {
+   "code": "bugf1xe5",
+   "reward": "Yen"
+  },
+  {
+   "code": "moontrip",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "halloween2024p1",
+   "reward": "150 Souls"
+  },
+  {
+   "code": "50M-OMG",
+   "reward": "2 Spins"
+  }
+ ],
+ "updated": "2026-12-16T05:57:50.918Z",
  "source": "https://robloxden.com/game-codes/anime-ball"
 }

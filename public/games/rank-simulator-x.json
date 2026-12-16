@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "Release",
+   "reward": "Double Gems Boost"
+  },
+  {
    "code": "3000Likes",
    "reward": "Reward"
   },
@@ -19,14 +23,10 @@
    "reward": "Reward"
   },
   {
-   "code": "Gear",
-   "reward": "2x Luck Boost (30 minutes)"
-  },
-  {
    "code": "Perks",
    "reward": "2x Gems Boost (30 minutes)"
   }
  ],
- "updated": "2026-12-13T12:40:45.731Z",
+ "updated": "2026-12-16T16:58:23.725Z",
  "source": "https://robloxden.com/game-codes/rank-simulator-x"
 }

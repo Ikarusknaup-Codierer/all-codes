@@ -39,14 +39,6 @@
    "reward": "750 Yen"
   },
   {
-   "code": "HOUR",
-   "reward": "750 Yen"
-  },
-  {
-   "code": "ORTREAT",
-   "reward": "750 Yen"
-  },
-  {
    "code": "HALLOWEEN",
    "reward": "750 Yen"
   },
@@ -57,10 +49,6 @@
   {
    "code": "APOLOGY",
    "reward": "1500 Yen"
-  },
-  {
-   "code": "IZUMA",
-   "reward": "750 Yen"
   },
   {
    "code": "AFK",
@@ -79,6 +67,6 @@
    "reward": "1,500 Season Pass XP"
   }
  ],
- "updated": "2026-12-13T12:46:37.609Z",
+ "updated": "2026-12-16T17:04:57.979Z",
  "source": "https://robloxden.com/game-codes/racket-rivals"
 }

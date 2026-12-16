@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "DECAYSICK",
+   "reward": "35 Spins"
+  },
+  {
    "code": "DECAYGIFT",
    "reward": "1 Clear Negative Nen Orb , 1 Reset Orb , and 10 Spins"
   },
@@ -27,10 +31,6 @@
    "reward": "10 Spins and 2 Reset Orbs"
   },
   {
-   "code": "DECAYSICK",
-   "reward": "35 Spins"
-  },
-  {
    "code": "50KLIKES",
    "reward": "20 Spins and a Nen Color Reroll Orb . You must redeem this code in the"
   },
@@ -44,11 +44,11 @@
   },
   {
    "code": "PATCH3!",
-   "reward": "12 Spins , 2 Reset Orbs , and 1 Nen Color Orb . You must redeem this c"
+   "reward": "5 Spins , 2 Reset Orbs , and 1 Nen Color Orb . You must redeem this co"
   },
   {
    "code": "RANKED!",
-   "reward": "15 Spins and the Reset Orb . You must redeem this code in the shop"
+   "reward": "9 Spins and the Reset Orb . You must redeem this code in the shop"
   },
   {
    "code": "1MVISITS",
@@ -59,6 +59,6 @@
    "reward": "15 Spins"
   }
  ],
- "updated": "2026-12-13T12:41:38.799Z",
+ "updated": "2026-12-16T16:59:17.604Z",
  "source": "https://robloxden.com/game-codes/beyond-nen"
 }

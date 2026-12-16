@@ -11,11 +11,7 @@
    "reward": "25 Stand Arrows and 50 Clan Rolls"
   },
   {
-   "code": "7KLIKES",
-   "reward": "5 Stand Arrows and 50 Clan Rolls"
-  },
-  {
-   "code": "3KLIKES",
+   "code": "8KLIKES",
    "reward": "5 Stand Arrows and 50 Clan Rolls"
   },
   {
@@ -25,8 +21,12 @@
   {
    "code": "D4CUPD",
    "reward": "20 Arrows and 100 Rerolls"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "15 Stand Arrows and 100 Rolls"
   }
  ],
- "updated": "2026-12-13T12:47:44.527Z",
+ "updated": "2026-12-16T17:06:20.407Z",
  "source": "https://robloxden.com/game-codes/the-bizarre-journey"
 }

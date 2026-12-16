@@ -1,7 +1,16 @@
 {
  "slug": "doe",
  "name": "Doe",
- "codes": [],
- "updated": "2026-12-13T12:50:20.516Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Knife",
+   "reward": "50 Coins"
+  }
+ ],
+ "updated": "2026-12-16T17:09:04.677Z",
  "source": "https://robloxden.com/game-codes/doe"
 }

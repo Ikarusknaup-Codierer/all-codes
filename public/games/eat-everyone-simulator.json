@@ -1,7 +1,20 @@
 {
  "slug": "eat-everyone-simulator",
  "name": "Eat Everyone Simulator",
- "codes": [],
- "updated": "2026-12-13T12:51:02.912Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "100LIKES",
+   "reward": "Shortsword"
+  },
+  {
+   "code": "WELCOME",
+   "reward": "50 Gems and Short Swords"
+  }
+ ],
+ "updated": "2026-12-16T17:09:49.709Z",
  "source": "https://robloxden.com/game-codes/eat-everyone-simulator"
 }

@@ -1,7 +1,32 @@
 {
  "slug": "drive-thru-tycoon",
  "name": "Drive-Thru Tycoon",
- "codes": [],
- "updated": "2026-12-13T12:51:15.599Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "25milwow",
+   "reward": "$1,000"
+  },
+  {
+   "code": "CHRISTMAS2025",
+   "reward": "1,000 Cash"
+  },
+  {
+   "code": "Toxicfox",
+   "reward": "500 Cash"
+  },
+  {
+   "code": "Fall2022",
+   "reward": "400 Cash"
+  },
+  {
+   "code": "18milwow",
+   "reward": "1,000 Cash"
+  }
+ ],
+ "updated": "2026-12-16T17:10:03.112Z",
  "source": "https://robloxden.com/game-codes/drive-thru-tycoon"
 }

@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "GIRLS",
-   "reward": "1 Chest and 30 Grade Tokens"
-  },
-  {
    "code": "GROUPGIFT",
    "reward": "1 Shiny Comic Gem . To use this code, you must first join the Collect "
   },
   {
    "code": "WELCOME",
    "reward": "50K Cash and 10 Grade Tokens"
+  },
+  {
+   "code": "GIRLS",
+   "reward": "1 Chest and 30 Grade Tokens"
   },
   {
    "code": "HUNTBEGINS",
@@ -27,6 +27,6 @@
    "reward": "1 Foil Holo Gem and 12 Grade Tokens"
   }
  ],
- "updated": "2026-12-13T12:47:18.295Z",
+ "updated": "2026-12-16T17:05:49.879Z",
  "source": "https://robloxden.com/game-codes/steal-an-anime-girl-card"
 }

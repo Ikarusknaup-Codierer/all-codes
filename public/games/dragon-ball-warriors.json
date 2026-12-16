@@ -1,7 +1,32 @@
 {
  "slug": "dragon-ball-warriors",
  "name": "Dragon Ball Warriors",
- "codes": [],
- "updated": "2026-12-13T12:50:05.803Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "vastolorde",
+   "reward": "5x Stats (2 hrs and 30 mins) , 15,000 Zeni , and 2 Crystals"
+  },
+  {
+   "code": "ZENKAI",
+   "reward": "20,000 Zeni , 1 Crystal , 3x 2.5x Stats for 1 hour , and 10% of all St"
+  },
+  {
+   "code": "SK1LLZ",
+   "reward": "2.5x Stats (1 Hour)"
+  },
+  {
+   "code": "MEMORIES",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "CELL",
+   "reward": "+4% of All Stats"
+  }
+ ],
+ "updated": "2026-12-16T17:08:49.655Z",
  "source": "https://robloxden.com/game-codes/dragon-ball-warriors"
 }

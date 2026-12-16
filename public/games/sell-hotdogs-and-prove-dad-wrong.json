@@ -1,7 +1,20 @@
 {
  "slug": "sell-hotdogs-and-prove-dad-wrong",
  "name": "SELL HOTDOGS AND PROVE DAD WRONG",
- "codes": [],
- "updated": "2026-12-13T12:50:30.878Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "OPTIMIZATION",
+   "reward": "50 Hotdogs Sold"
+  },
+  {
+   "code": "JOINED",
+   "reward": "150 Cash"
+  }
+ ],
+ "updated": "2026-12-16T17:09:15.568Z",
  "source": "https://robloxden.com/game-codes/sell-hotdogs-and-prove-dad-wrong"
 }

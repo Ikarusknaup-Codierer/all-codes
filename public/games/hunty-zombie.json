@@ -23,10 +23,6 @@
    "reward": "5M Coins , 100 Lucky Weapon Spins , 1 Tier 1 Rupture , 3 Tier 1 Cataly"
   },
   {
-   "code": "DevSkins!",
-   "reward": "50 Lucky Spins and 25 Traits and 50 Lucky Perk Spins"
-  },
-  {
    "code": "SorryForBadCode",
    "reward": "25 Lucky Weapon Spins , 25 Lucky Perk Spins , 50 Raid Tickets , 100 Tr"
   },
@@ -197,6 +193,10 @@
   {
    "code": "MunSavedUs",
    "reward": "50 Lucky Spins and 50 Traits"
+  },
+  {
+   "code": "DevSkins!",
+   "reward": "50 Lucky Spins and 25 Traits and 50 Lucky Perk Spins"
   },
   {
    "code": "10KCCU!!!!",
@@ -419,6 +419,6 @@
    "reward": "30 Lucky Weapon Spins and 30 Lucky Perk Spins"
   }
  ],
- "updated": "2026-12-13T12:39:55.702Z",
+ "updated": "2026-12-16T16:57:29.917Z",
  "source": "https://robloxden.com/game-codes/hunty-zombie"
 }

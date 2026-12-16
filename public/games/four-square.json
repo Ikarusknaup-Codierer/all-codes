@@ -1,7 +1,24 @@
 {
  "slug": "four-square",
  "name": "Four Square",
- "codes": [],
- "updated": "2026-12-13T12:50:40.330Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "GLOVES500",
+   "reward": "500 Cash"
+  },
+  {
+   "code": "RELEASE500",
+   "reward": "400 Cash"
+  },
+  {
+   "code": "BIG100",
+   "reward": "100 Cash"
+  }
+ ],
+ "updated": "2026-12-16T17:09:25.455Z",
  "source": "https://robloxden.com/game-codes/four-square"
 }

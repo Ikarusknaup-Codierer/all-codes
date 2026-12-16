@@ -1,7 +1,20 @@
 {
  "slug": "dog-adventure",
  "name": "Dog Adventure",
- "codes": [],
- "updated": "2026-12-13T12:49:39.794Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Dog4KDisMember",
+   "reward": "100 Gems"
+  },
+  {
+   "code": "Dog1MVisits",
+   "reward": "75 Gems"
+  }
+ ],
+ "updated": "2026-12-16T17:08:21.408Z",
  "source": "https://robloxden.com/game-codes/dog-adventure"
 }

@@ -7,14 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "THEDARKNESS",
-   "reward": "70 Element Rolls and 2x Luck (2 hours)"
-  },
-  {
-   "code": "300MEMBERS!",
-   "reward": "25 Element Rerolls and 30 Minutes of 2x Luck"
-  },
-  {
    "code": "200MEMBERS!",
    "reward": "50 Element Rerolls"
   },
@@ -27,10 +19,18 @@
    "reward": "25 Element Rerolls , 1 Hour of 2x Mastery , and 2x EXP"
   },
   {
-   "code": "HALLOWEEN",
-   "reward": "25 Element Rerolls and the The Hunted title"
+   "code": "THEDARKNESS",
+   "reward": "70 Element Rolls and 2x Luck (2 hours)"
+  },
+  {
+   "code": "LEVIATHAN",
+   "reward": "30 Element Rerolls and the Abyssal Hunter Title"
+  },
+  {
+   "code": "300MEMBERS!",
+   "reward": "25 Element Rerolls and 30 Minutes of 2x Luck"
   }
  ],
- "updated": "2026-12-13T12:38:04.212Z",
+ "updated": "2026-12-16T16:55:31.159Z",
  "source": "https://robloxden.com/game-codes/everveil"
 }

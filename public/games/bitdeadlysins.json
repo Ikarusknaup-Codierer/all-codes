@@ -1,7 +1,60 @@
 {
  "slug": "bitdeadlysins",
  "name": "BitDeadlySins",
- "codes": [],
- "updated": "2026-12-13T12:50:00.398Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "DELAYUPDATE",
+   "reward": "10 Universal Spins"
+  },
+  {
+   "code": "FAIRYKING",
+   "reward": "10 Universal Spins"
+  },
+  {
+   "code": "GIANTSOONTO",
+   "reward": "10 Universal Spins"
+  },
+  {
+   "code": "HALLOWEENSOON",
+   "reward": "10 Universal Spins"
+  },
+  {
+   "code": "MAJORFIXS",
+   "reward": "10 Universal Spins"
+  },
+  {
+   "code": "PURGATORY",
+   "reward": "10 Universal Spins"
+  },
+  {
+   "code": "LOVEFIX",
+   "reward": "10 Universal Spins"
+  },
+  {
+   "code": "MUSICUPDATE",
+   "reward": "10 Universal Spins"
+  },
+  {
+   "code": "MAGICREWORK",
+   "reward": "15 Universal Spins"
+  },
+  {
+   "code": "BITDEADLYSINS",
+   "reward": "10 Universal Spins"
+  },
+  {
+   "code": "BITSINSRELEASE",
+   "reward": "500 Gold , 50 Gems , and 5 Universal Spins"
+  },
+  {
+   "code": "10SPINS",
+   "reward": "500 Gold , 50 Gems , and 10 Universal Spins"
+  }
+ ],
+ "updated": "2026-12-16T17:08:44.016Z",
  "source": "https://robloxden.com/game-codes/bitdeadlysins"
 }

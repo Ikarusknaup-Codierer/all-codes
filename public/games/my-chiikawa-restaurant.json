@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "WELCOME",
+   "reward": "1,500 Cash"
+  },
+  {
    "code": "Unicorn",
    "reward": "Rewards . Requires a 4-star restaurant and 2,000 dishes served"
   },
@@ -17,16 +21,8 @@
   {
    "code": "TURKEYDAY",
    "reward": "12 Harvest Packs . Requires a 4-star restaurant and 2,000 dishes serve"
-  },
-  {
-   "code": "WELCOME",
-   "reward": "1,500 Cash"
-  },
-  {
-   "code": "SRYFORSHUTDOWNS",
-   "reward": "2 Traning Tickets"
   }
  ],
- "updated": "2026-12-13T12:49:43.105Z",
+ "updated": "2026-12-16T17:08:25.204Z",
  "source": "https://robloxden.com/game-codes/my-chiikawa-restaurant"
 }

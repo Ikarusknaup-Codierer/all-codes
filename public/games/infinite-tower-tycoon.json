@@ -43,6 +43,10 @@
    "reward": "Cash"
   },
   {
+   "code": "INSANE",
+   "reward": "Cash"
+  },
+  {
    "code": "25klikes",
    "reward": "Free Cash"
   },
@@ -139,14 +143,10 @@
    "reward": "Cash"
   },
   {
-   "code": "INSANE",
-   "reward": "Cash"
-  },
-  {
    "code": "RELEASE",
    "reward": "10,000 Cash"
   }
  ],
- "updated": "2026-12-13T12:41:31.487Z",
+ "updated": "2026-12-16T16:59:09.106Z",
  "source": "https://robloxden.com/game-codes/infinite-tower-tycoon"
 }

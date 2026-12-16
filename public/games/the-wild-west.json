@@ -1,7 +1,28 @@
 {
  "slug": "the-wild-west",
  "name": "The Wild West",
- "codes": [],
- "updated": "2026-12-13T12:49:41.464Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "deadmentellnotales",
+   "reward": "the Colonel's Approval"
+  },
+  {
+   "code": "300M",
+   "reward": "Merwin Snub Revolver"
+  },
+  {
+   "code": "TOOTHYFOOTBALL",
+   "reward": "Gerald Holster"
+  },
+  {
+   "code": "SCORCHEDOBSIDIANSTARBLOCKERS",
+   "reward": "Bounty Hunter Shades"
+  }
+ ],
+ "updated": "2026-12-16T17:08:23.376Z",
  "source": "https://robloxden.com/game-codes/the-wild-west"
 }

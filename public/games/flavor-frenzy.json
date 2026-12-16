@@ -1,7 +1,32 @@
 {
  "slug": "flavor-frenzy",
  "name": "Flavor Frenzy",
- "codes": [],
- "updated": "2026-12-13T12:50:51.734Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FREE",
+   "reward": "50 Sugar Cube"
+  },
+  {
+   "code": "RESHUFFLE2",
+   "reward": "Quest Reshuffle"
+  },
+  {
+   "code": "RESHUFFLE",
+   "reward": "Quest Reshuffle"
+  },
+  {
+   "code": "TENMILLION",
+   "reward": "60 Sugar Cubes And 30 XP"
+  },
+  {
+   "code": "TRICKORTREAT",
+   "reward": "A Reward"
+  }
+ ],
+ "updated": "2026-12-16T17:09:38.075Z",
  "source": "https://robloxden.com/game-codes/flavor-frenzy"
 }

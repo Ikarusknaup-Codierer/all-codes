@@ -1,7 +1,20 @@
 {
  "slug": "destroy-it-simulator",
  "name": "Destroy It Simulator",
- "codes": [],
- "updated": "2026-12-13T12:51:07.237Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "5kLikes",
+   "reward": "500 Gems"
+  },
+  {
+   "code": "GROUPBLING",
+   "reward": "600 Gems"
+  }
+ ],
+ "updated": "2026-12-16T17:09:54.406Z",
  "source": "https://robloxden.com/game-codes/destroy-it-simulator"
 }

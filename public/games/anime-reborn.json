@@ -11,10 +11,6 @@
    "reward": "250 Trait Rerolls , 25 of Each Star , 10 Rainbow Stars , 5 Demon Blood"
   },
   {
-   "code": "!Gohun",
-   "reward": ""
-  },
-  {
    "code": "BannerCostFix",
    "reward": "10,000 Gems And 10 Trait Crystals"
   },
@@ -23,10 +19,14 @@
    "reward": "1,500 Gems, 5 Trait Crystals, 2 Legend Potions, And 1 EXP Potion"
   },
   {
+   "code": "Delayborn2",
+   "reward": "5,000 Gems, 30 Trait Crystals, 10,000 Candy Canes, And 3 Enchanted Key"
+  },
+  {
    "code": "Crystals",
    "reward": "10 Concentrated Crystals for Each Element"
   }
  ],
- "updated": "2026-12-13T12:43:55.468Z",
+ "updated": "2026-12-16T17:01:54.485Z",
  "source": "https://robloxden.com/game-codes/anime-reborn"
 }

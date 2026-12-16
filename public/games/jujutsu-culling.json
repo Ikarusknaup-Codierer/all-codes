@@ -7,12 +7,8 @@
    "reward": "Description"
   },
   {
-   "code": "DeadlySentencingComplete200P",
-   "reward": "200 Points"
-  },
-  {
    "code": "Likes10000_200Points",
-   "reward": "70 Points"
+   "reward": "200 Points"
   },
   {
    "code": "Visits500k_300Points",
@@ -51,14 +47,14 @@
    "reward": "a Fabric and 2 Stones"
   },
   {
-   "code": "Likes2500_100Points",
-   "reward": "Free Rewards"
+   "code": "DeadlySentencingComplete200P",
+   "reward": "200 Points"
   },
   {
-   "code": "Oops_I_Missspelled_Glass",
+   "code": "Likes2500_100Points",
    "reward": "Free Rewards"
   }
  ],
- "updated": "2026-12-13T12:46:59.101Z",
+ "updated": "2026-12-16T17:05:24.314Z",
  "source": "https://robloxden.com/game-codes/jujutsu-culling"
 }

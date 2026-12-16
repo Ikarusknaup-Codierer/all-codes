@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "GEMSTONE_SWORD",
-   "reward": "50 Spins"
-  },
-  {
    "code": "CRIMSON_SHIELD",
    "reward": "50 Spins"
   },
@@ -71,10 +67,14 @@
    "reward": "1 2x Luck Boost (1 hour)"
   },
   {
+   "code": "GEMSTONE_SWORD",
+   "reward": "50 Spins"
+  },
+  {
    "code": "CHRISTMAS25SPINS",
    "reward": "65 Spins"
   }
  ],
- "updated": "2026-12-13T12:42:59.900Z",
+ "updated": "2026-12-16T17:00:49.122Z",
  "source": "https://robloxden.com/game-codes/spin-4-free-ugc"
 }

@@ -1,7 +1,20 @@
 {
  "slug": "gucci-town",
  "name": "Gucci Town",
- "codes": [],
- "updated": "2026-12-13T12:50:50.267Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "GUCCITOWN10",
+   "reward": "100 Gems"
+  },
+  {
+   "code": "GUCCITOWN40",
+   "reward": "150 Gems"
+  }
+ ],
+ "updated": "2026-12-16T17:09:36.245Z",
  "source": "https://robloxden.com/game-codes/gucci-town"
 }

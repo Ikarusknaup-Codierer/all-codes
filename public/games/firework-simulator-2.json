@@ -7,22 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "T-GAMES",
+   "reward": "100 Cash"
+  },
+  {
    "code": "CANDY",
    "reward": "500 Cash"
   },
   {
    "code": "RELEASE",
-   "reward": "250 Cash"
-  },
-  {
-   "code": "ROCKET!",
    "reward": "400 Cash"
   },
   {
-   "code": "T-GAMES",
-   "reward": "100 Cash"
+   "code": "ROCKET!",
+   "reward": "500 Cash"
   }
  ],
- "updated": "2026-12-13T12:46:16.791Z",
+ "updated": "2026-12-16T17:04:35.956Z",
  "source": "https://robloxden.com/game-codes/firework-simulator-2"
 }

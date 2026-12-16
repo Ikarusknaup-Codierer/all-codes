@@ -7,6 +7,14 @@
    "reward": "Description"
   },
   {
+   "code": "RELEASE",
+   "reward": "This code credits your account wtih 250 Credits"
+  },
+  {
+   "code": "BUGS",
+   "reward": "This code credits your account wtih 150 Credits and 3 Rolls"
+  },
+  {
    "code": "GTA",
    "reward": "250 Credits and XP Boost (10 Minutes)"
   },
@@ -15,18 +23,10 @@
    "reward": "3 Rolls and XP Boost (30 Minutes) . You must join the YS: Backroom Rob"
   },
   {
-   "code": "RELEASE",
-   "reward": "This code credits your account wtih 150 Credits"
-  },
-  {
-   "code": "BUGS",
-   "reward": "This code credits your account wtih 250 Credits and 3 Rolls"
-  },
-  {
    "code": "UPDATE1",
    "reward": "This code credits your account wtih 250 Credits"
   }
  ],
- "updated": "2026-12-13T12:44:43.765Z",
+ "updated": "2026-12-16T17:02:52.699Z",
  "source": "https://robloxden.com/game-codes/unfound"
 }

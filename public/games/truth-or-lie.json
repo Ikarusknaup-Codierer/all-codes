@@ -1,7 +1,24 @@
 {
  "slug": "truth-or-lie",
  "name": "Truth or Lie",
- "codes": [],
- "updated": "2026-12-16T05:58:07.185Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "freer0ll",
+   "reward": "1 Lucky Roll"
+  },
+  {
+   "code": "LIE",
+   "reward": "2x Money (15 mins)"
+  },
+  {
+   "code": "ha11ow33n",
+   "reward": "a Trick or Treat Roll"
+  }
+ ],
+ "updated": "2026-12-17T12:56:01.060Z",
  "source": "https://robloxden.com/game-codes/truth-or-lie"
 }

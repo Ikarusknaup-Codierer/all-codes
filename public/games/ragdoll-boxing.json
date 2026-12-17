@@ -1,7 +1,36 @@
 {
  "slug": "ragdoll-boxing",
  "name": "Ragdoll Boxing",
- "codes": [],
- "updated": "2026-12-16T05:58:44.401Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "1000LIKES",
+   "reward": "1 Reset Token , 1 Build Edit , and 2 Crates"
+  },
+  {
+   "code": "2000LIKES",
+   "reward": "1 Reset Token , 1 Build Edit , and 2 Crates"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "3,000 Cash and 1 Crate"
+  },
+  {
+   "code": "FAVORITES1K",
+   "reward": "2,000 Cash and 1 Reset Token"
+  },
+  {
+   "code": "UPD1!",
+   "reward": "Rewards"
+  },
+  {
+   "code": "RELEASE!",
+   "reward": "Rewards"
+  }
+ ],
+ "updated": "2026-12-17T12:56:43.154Z",
  "source": "https://robloxden.com/game-codes/ragdoll-boxing"
 }

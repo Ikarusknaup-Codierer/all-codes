@@ -1,7 +1,24 @@
 {
  "slug": "unga-bunga-caveman-tycoon",
  "name": "Unga Bunga Caveman Tycoon",
- "codes": [],
- "updated": "2026-12-16T05:58:52.441Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RichCaveman",
+   "reward": "1,000 Shards"
+  },
+  {
+   "code": "500LikesYO",
+   "reward": "a 3rd Upgrader on the First Floor"
+  },
+  {
+   "code": "NewCaveless",
+   "reward": "3,000 Shards"
+  }
+ ],
+ "updated": "2026-12-17T12:56:52.370Z",
  "source": "https://robloxden.com/game-codes/unga-bunga-caveman-tycoon"
 }

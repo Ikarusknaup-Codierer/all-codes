@@ -19,14 +19,14 @@
    "reward": "1 Spin"
   },
   {
-   "code": "CASHMONEY",
-   "reward": "Reward"
+   "code": "LEGACY",
+   "reward": "1 Spin"
   },
   {
-   "code": "WAR",
+   "code": "CASHMONEY",
    "reward": "Reward"
   }
  ],
- "updated": "2026-12-16T05:52:44.631Z",
+ "updated": "2026-12-17T12:50:07.591Z",
  "source": "https://robloxden.com/game-codes/navy-tycoon"
 }

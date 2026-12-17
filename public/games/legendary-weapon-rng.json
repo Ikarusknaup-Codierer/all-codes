@@ -1,7 +1,28 @@
 {
  "slug": "legendary-weapon-rng",
  "name": "Legendary Weapon RNG",
- "codes": [],
- "updated": "2026-12-16T05:58:15.934Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "1000likes",
+   "reward": "1,000 Gems and 10 Gacha Tickets"
+  },
+  {
+   "code": "500LIKES",
+   "reward": "500 Gems and 6 Gacha Tickets"
+  },
+  {
+   "code": "CHRONOERA",
+   "reward": "1K Gems and 10 Gacha Tickets"
+  },
+  {
+   "code": "LEGENDARY",
+   "reward": "1 Gacha Ticket"
+  }
+ ],
+ "updated": "2026-12-17T12:56:11.481Z",
  "source": "https://robloxden.com/game-codes/legendary-weapon-rng"
 }

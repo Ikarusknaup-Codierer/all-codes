@@ -23,14 +23,14 @@
    "reward": "1 Roll of each type"
   },
   {
-   "code": "LIKES500",
-   "reward": "3 Rolls of each type"
+   "code": "UPDATE",
+   "reward": "2 Rolls of each type"
   },
   {
-   "code": "FASTLIKES",
-   "reward": "Rolls for each type"
+   "code": "LIKES500",
+   "reward": "3 Rolls of each type"
   }
  ],
- "updated": "2026-12-16T05:49:13.909Z",
+ "updated": "2026-12-17T12:46:21.104Z",
  "source": "https://robloxden.com/game-codes/ghoul-incremental"
 }

@@ -1,7 +1,16 @@
 {
  "slug": "laser-tag",
  "name": "Laser Tag",
- "codes": [],
- "updated": "2026-12-16T05:58:11.442Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "fallout",
+   "reward": "the Blaster Fallout Skin"
+  }
+ ],
+ "updated": "2026-12-17T12:56:05.684Z",
  "source": "https://robloxden.com/game-codes/laser-tag"
 }

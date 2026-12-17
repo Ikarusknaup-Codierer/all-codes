@@ -11,7 +11,7 @@
    "reward": "Free Rewards"
   },
   {
-   "code": "UpdateIn41MinsAfterThisPost",
+   "code": "Release",
    "reward": "Free Rewards"
   },
   {
@@ -19,14 +19,14 @@
    "reward": "100 Tokens"
   },
   {
-   "code": "SorryForNoUpdate",
-   "reward": "50 Tokens"
-  },
-  {
    "code": "GiftFromCic",
    "reward": "45 Tokens"
+  },
+  {
+   "code": "ATipForArtifacts",
+   "reward": "41 Tokens"
   }
  ],
- "updated": "2026-12-16T05:48:12.377Z",
+ "updated": "2026-12-17T12:45:13.945Z",
  "source": "https://robloxden.com/game-codes/money-simulator-ultimate"
 }

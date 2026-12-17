@@ -15,10 +15,6 @@
    "reward": "an Imprint Luck Medium and 2,500 Gems"
   },
   {
-   "code": "LIKES500",
-   "reward": "2,000 Gems"
-  },
-  {
    "code": "MAREE",
    "reward": "4,000 Gems"
   },
@@ -31,10 +27,14 @@
    "reward": "an Amulet Growth Medium"
   },
   {
+   "code": "LIKES500",
+   "reward": "2,000 Gems"
+  },
+  {
    "code": "LIKES250",
    "reward": "5,000 Gems"
   }
  ],
- "updated": "2026-12-16T05:52:46.444Z",
+ "updated": "2026-12-17T12:50:09.704Z",
  "source": "https://robloxden.com/game-codes/be-sea-dino-marine-dinosaur-simulator"
 }

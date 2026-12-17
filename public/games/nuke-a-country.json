@@ -1,7 +1,28 @@
 {
  "slug": "nuke-a-country",
  "name": "Nuke A Country",
- "codes": [],
- "updated": "2026-12-16T05:58:44.904Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "LATEUPDSORRY",
+   "reward": "330,000 Cash , and Missiles"
+  },
+  {
+   "code": "PUMPKINS",
+   "reward": "12,000 Cash , 2 Missiles , and 1 Building"
+  },
+  {
+   "code": "NUKE",
+   "reward": "6,000 Cash and 1 Missile"
+  },
+  {
+   "code": "BLACKTIDE",
+   "reward": "Rewards"
+  }
+ ],
+ "updated": "2026-12-17T12:56:43.829Z",
  "source": "https://robloxden.com/game-codes/nuke-a-country"
 }

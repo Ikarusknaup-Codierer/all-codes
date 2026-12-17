@@ -27,14 +27,14 @@
    "reward": "300 Vectors"
   },
   {
-   "code": "UPDATE",
+   "code": "1KMEMBERS",
    "reward": "Free Rewards"
   },
   {
-   "code": "AFK",
-   "reward": "Vectors"
+   "code": "CRAFTING",
+   "reward": "500 Vectors"
   }
  ],
- "updated": "2026-12-16T05:47:31.668Z",
+ "updated": "2026-12-17T12:44:27.663Z",
  "source": "https://robloxden.com/game-codes/triangulate"
 }

@@ -103,10 +103,6 @@
    "reward": "a Gold Wolf Egg , 100,000 Cash , and 100 kg of Loot"
   },
   {
-   "code": "LIKES100",
-   "reward": "90,000 Cash and 50 kg of Loot"
-  },
-  {
    "code": "NEWPET",
    "reward": "a Pet Egg"
   },
@@ -143,10 +139,14 @@
    "reward": "a Demon Chest and 2,000,000 Cash"
   },
   {
+   "code": "LIKES100",
+   "reward": "90,000 Cash and 50 kg of Loot"
+  },
+  {
    "code": "SWORD",
    "reward": "a Valor Sword"
   }
  ],
- "updated": "2026-12-16T05:56:26.741Z",
+ "updated": "2026-12-17T12:54:10.006Z",
  "source": "https://robloxden.com/game-codes/sword-hunter"
 }

@@ -1,7 +1,40 @@
 {
  "slug": "pet-race",
  "name": "Pet Race",
- "codes": [],
- "updated": "2026-12-16T05:58:57.709Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "release",
+   "reward": "Win Boost"
+  },
+  {
+   "code": "20KMEMBERS",
+   "reward": "Reward"
+  },
+  {
+   "code": "5K",
+   "reward": "9,000 Speed"
+  },
+  {
+   "code": "100KFavorite",
+   "reward": "3 Triple Win Boosts"
+  },
+  {
+   "code": "10KLikes",
+   "reward": "2 Auto Click Boosts"
+  },
+  {
+   "code": "2MVISITS",
+   "reward": "Free Boosts"
+  },
+  {
+   "code": "3klikes",
+   "reward": "Free Boosts"
+  }
+ ],
+ "updated": "2026-12-17T12:56:58.803Z",
  "source": "https://robloxden.com/game-codes/pet-race"
 }

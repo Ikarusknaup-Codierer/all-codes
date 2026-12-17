@@ -1,7 +1,36 @@
 {
  "slug": "build-it",
  "name": "Build It",
- "codes": [],
- "updated": "2026-12-16T05:58:50.221Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "2MIL",
+   "reward": "200 Credits"
+  },
+  {
+   "code": "AUTUMN",
+   "reward": "400 Credits"
+  },
+  {
+   "code": "DAY1",
+   "reward": "250 Credits"
+  },
+  {
+   "code": "SP3CIAL",
+   "reward": "250 Credits"
+  },
+  {
+   "code": "WINTER",
+   "reward": "250 Credits"
+  },
+  {
+   "code": "ELITE",
+   "reward": "150 Credits"
+  }
+ ],
+ "updated": "2026-12-17T12:56:50.179Z",
  "source": "https://robloxden.com/game-codes/build-it"
 }

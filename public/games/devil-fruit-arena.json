@@ -1,7 +1,20 @@
 {
  "slug": "devil-fruit-arena",
  "name": "Devil Fruit Arena",
- "codes": [],
- "updated": "2026-12-16T05:58:18.122Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "CREWMATE",
+   "reward": "the Loyal Title"
+  },
+  {
+   "code": "SAF",
+   "reward": "250 Yen"
+  }
+ ],
+ "updated": "2026-12-17T12:56:13.765Z",
  "source": "https://robloxden.com/game-codes/devil-fruit-arena"
 }

@@ -7,14 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "Sub2Demonathre",
-   "reward": "100 Experience"
-  },
-  {
-   "code": "Sub2PufferReal",
-   "reward": "100 Experience"
-  },
-  {
    "code": "Sub2Swordguy300",
    "reward": "100 Experience"
   },
@@ -41,8 +33,16 @@
   {
    "code": "Sub2LOGAGENT7",
    "reward": "100 Experience"
+  },
+  {
+   "code": "Sub2Demonathre",
+   "reward": "100 Experience"
+  },
+  {
+   "code": "Sub2PufferReal",
+   "reward": "100 Experience"
   }
  ],
- "updated": "2026-12-16T05:55:42.209Z",
+ "updated": "2026-12-17T12:53:21.884Z",
  "source": "https://robloxden.com/game-codes/sans-aus-fighter-2"
 }

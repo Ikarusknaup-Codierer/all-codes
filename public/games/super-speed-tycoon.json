@@ -11,10 +11,6 @@
    "reward": "Rabbit Pet"
   },
   {
-   "code": "TOPSPEED",
-   "reward": "Free Rewards"
-  },
-  {
    "code": "TOFUU",
    "reward": "Free Rewards"
   },
@@ -25,8 +21,12 @@
   {
    "code": "IMPOSTER",
    "reward": "Free Rewards"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "Free Rewards"
   }
  ],
- "updated": "2026-12-16T05:56:13.765Z",
+ "updated": "2026-12-17T12:53:55.784Z",
  "source": "https://robloxden.com/game-codes/super-speed-tycoon"
 }

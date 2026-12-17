@@ -1,7 +1,32 @@
 {
  "slug": "survive-your-ideas",
  "name": "Survive Your Ideas",
- "codes": [],
- "updated": "2026-12-16T05:58:46.469Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "100KLIKES",
+   "reward": "the Big Like"
+  },
+  {
+   "code": "CHRISTMASSOON",
+   "reward": "5 Lucky Spins"
+  },
+  {
+   "code": "100KCCU",
+   "reward": "9 Lucky Spins"
+  },
+  {
+   "code": "SATURDAYISTHEDAY",
+   "reward": "10 Lucky Spins"
+  },
+  {
+   "code": "NEWMAPSCOMING",
+   "reward": "30 Spins"
+  }
+ ],
+ "updated": "2026-12-17T12:56:45.990Z",
  "source": "https://robloxden.com/game-codes/survive-your-ideas"
 }

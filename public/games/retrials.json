@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "HwEvent",
-   "reward": "10 Race Rerolls"
-  },
-  {
    "code": "SubToP",
    "reward": "10 Race Rerolls"
   },
@@ -19,14 +15,18 @@
    "reward": "10 Race Rerolls"
   },
   {
-   "code": "M4GICS",
+   "code": "800KVISITS",
    "reward": "10 Race Rerolls"
   },
   {
-   "code": "600KVISITS",
-   "reward": "20 Race Rolls"
+   "code": "MidUpdate",
+   "reward": "20 Race Rerolls"
+  },
+  {
+   "code": "Wrath",
+   "reward": "12 Race Rerolls"
   }
  ],
- "updated": "2026-12-16T05:58:24.111Z",
+ "updated": "2026-12-17T12:56:20.255Z",
  "source": "https://robloxden.com/game-codes/retrials"
 }

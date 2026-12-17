@@ -7,14 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "AURAS",
-   "reward": "Coins And Gems"
-  },
-  {
-   "code": "FREEPET",
-   "reward": "Coins And Gems"
-  },
-  {
    "code": "ANIM3PLAYTIM3",
    "reward": "Coins And Gems"
   },
@@ -25,8 +17,16 @@
   {
    "code": "chavez",
    "reward": "Gift"
+  },
+  {
+   "code": "antiafk",
+   "reward": "Gift"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "2,000 Coins and 2,000 Gems"
   }
  ],
- "updated": "2026-12-16T05:48:49.602Z",
+ "updated": "2026-12-17T12:45:55.296Z",
  "source": "https://robloxden.com/game-codes/anime-legend"
 }

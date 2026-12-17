@@ -35,10 +35,14 @@
    "reward": "100 Gems and 2 Super Luck Potions"
   },
   {
-   "code": "Gate",
-   "reward": "100 Gems and 2 Super Energy Potions"
+   "code": "Easter",
+   "reward": "100 Gems , 1 Super Luck Potion , and 1 Super Coin Potion"
+  },
+  {
+   "code": "bugfix",
+   "reward": "250 Gems , 1 Energy Potion , and 1 Drop Potion"
   }
  ],
- "updated": "2026-12-16T05:46:47.167Z",
+ "updated": "2026-12-17T12:43:34.297Z",
  "source": "https://robloxden.com/game-codes/anime-leveling"
 }

@@ -1,7 +1,28 @@
 {
  "slug": "anime-climb-and-jump",
  "name": "Anime Climb and Jump",
- "codes": [],
- "updated": "2026-12-16T05:58:35.929Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "THANKS",
+   "reward": "1 Reward"
+  },
+  {
+   "code": "ANIME",
+   "reward": "200 Coins"
+  },
+  {
+   "code": "CLIMB",
+   "reward": "150 Coins"
+  },
+  {
+   "code": "LAUNCH",
+   "reward": "150 Coins"
+  }
+ ],
+ "updated": "2026-12-17T12:56:33.251Z",
  "source": "https://robloxden.com/game-codes/anime-climb-and-jump"
 }

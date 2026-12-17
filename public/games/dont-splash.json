@@ -1,7 +1,20 @@
 {
  "slug": "dont-splash",
  "name": "DONT SPLASH",
- "codes": [],
- "updated": "2026-12-16T05:59:08.985Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "PIT",
+   "reward": "100 Coins"
+  },
+  {
+   "code": "Bathhouse",
+   "reward": "150 Coins"
+  }
+ ],
+ "updated": "2026-12-17T21:56:23.212Z",
  "source": "https://robloxden.com/game-codes/dont-splash"
 }

@@ -1,7 +1,28 @@
 {
  "slug": "slayer-arena",
  "name": "Slayer Arena",
- "codes": [],
- "updated": "2026-12-16T17:08:26.324Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "tik100",
+   "reward": "Freebies"
+  },
+  {
+   "code": "stik100",
+   "reward": "Freebies"
+  },
+  {
+   "code": "slayer1k",
+   "reward": "450 Gold"
+  },
+  {
+   "code": "slayer5k",
+   "reward": "Free Rewards"
+  }
+ ],
+ "updated": "2026-12-17T22:08:52.564Z",
  "source": "https://robloxden.com/game-codes/slayer-arena"
 }

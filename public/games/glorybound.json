@@ -1,7 +1,32 @@
 {
  "slug": "glorybound",
  "name": "GloryBound",
- "codes": [],
- "updated": "2026-12-16T05:59:06.040Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "ASCENSION",
+   "reward": "5 Lucky Spins"
+  },
+  {
+   "code": "IGNIS",
+   "reward": "a Legendary Chest"
+  },
+  {
+   "code": "UPDATE_4",
+   "reward": "5 Lucky Spins"
+  },
+  {
+   "code": "CURSED",
+   "reward": "a Legendary Chest"
+  },
+  {
+   "code": "ABILITY",
+   "reward": "5 Lucky Spins"
+  }
+ ],
+ "updated": "2026-12-17T21:56:18.159Z",
  "source": "https://robloxden.com/game-codes/glorybound"
 }

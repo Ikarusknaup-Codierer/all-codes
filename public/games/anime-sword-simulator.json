@@ -11,18 +11,22 @@
    "reward": "Giyuu Pet"
   },
   {
-   "code": "5kLikes",
-   "reward": "10 Minute Damage Potion, 10 Minute Lucky Potion"
+   "code": "UPDATE9",
+   "reward": "10 Minute Energy Potion, 10 Minute Gems Potion, 10 Minute Damage Potio"
   },
   {
-   "code": "RELEASE",
-   "reward": "250 Energy"
+   "code": "GUTOSHI",
+   "reward": "10 Minute Energy Potion, 10 Minute Gems Potion, 10 Minute Damage Potio"
+  },
+  {
+   "code": "SOLOBLACK",
+   "reward": "10 Minute Lucky Potion, 10 Minute Damage Potion"
   },
   {
    "code": "SAMUZERA",
    "reward": "10 Minute Lucky Potion, 10 Minute Damage Potion"
   }
  ],
- "updated": "2026-12-16T17:02:43.634Z",
+ "updated": "2026-12-17T22:03:26.402Z",
  "source": "https://robloxden.com/game-codes/anime-sword-simulator"
 }

@@ -1,32 +1,7 @@
 {
  "slug": "criminality",
  "name": "Criminality",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "BAYONET",
-   "reward": "3,000 Cash"
-  },
-  {
-   "code": "V3WHEN",
-   "reward": "3,000 Cash and 2x Exp Boost"
-  },
-  {
-   "code": "COPEMAN",
-   "reward": "3k Cash And A Double XP Boost"
-  },
-  {
-   "code": "GAMEMODES",
-   "reward": "A Free Reward"
-  },
-  {
-   "code": "WINTERSOON",
-   "reward": "10,000 Cash"
-  }
- ],
- "updated": "2026-12-16T17:09:32.065Z",
+ "codes": [],
+ "updated": "2026-12-17T22:09:55.067Z",
  "source": "https://robloxden.com/game-codes/criminality"
 }

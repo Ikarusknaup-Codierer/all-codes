@@ -1,7 +1,24 @@
 {
  "slug": "steal-a-plane",
  "name": "Steal A Plane",
- "codes": [],
- "updated": "2026-12-16T05:59:03.870Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "GOODBYE",
+   "reward": "250 Cloud Coins"
+  },
+  {
+   "code": "ADMIN",
+   "reward": "a Radar Owl"
+  },
+  {
+   "code": "MONEY",
+   "reward": "2x Cash (15 mins)"
+  }
+ ],
+ "updated": "2026-12-17T21:56:15.051Z",
  "source": "https://robloxden.com/game-codes/steal-a-plane"
 }

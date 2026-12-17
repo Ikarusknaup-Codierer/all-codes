@@ -1,7 +1,32 @@
 {
  "slug": "fust-survival",
  "name": "Fust Survival",
- "codes": [],
- "updated": "2026-12-16T05:59:05.532Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FUSTFOREVER",
+   "reward": "5 Weapon Crates"
+  },
+  {
+   "code": "LOOTGOBLIN",
+   "reward": "3 Weapon Crates"
+  },
+  {
+   "code": "RAIDNIGHT",
+   "reward": "5 Weapon Crates"
+  },
+  {
+   "code": "SKINDROP",
+   "reward": "5 Weapon Crates"
+  },
+  {
+   "code": "FUSTFAM",
+   "reward": "5 Weapon Crates"
+  }
+ ],
+ "updated": "2026-12-17T21:56:17.506Z",
  "source": "https://robloxden.com/game-codes/fust-survival"
 }

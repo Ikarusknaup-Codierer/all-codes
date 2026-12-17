@@ -1,7 +1,36 @@
 {
  "slug": "poppy-tower-defense-old",
  "name": "Poppy Tower Defense",
- "codes": [],
- "updated": "2026-12-16T17:08:33.886Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "LUCKY",
+   "reward": "Luck Potion III"
+  },
+  {
+   "code": "UPDATE3",
+   "reward": "250 Coins"
+  },
+  {
+   "code": "NEWUPDATE",
+   "reward": "200 Coins and 20 Gems"
+  },
+  {
+   "code": "1KLIKE",
+   "reward": "300 Coins and 50 Gems"
+  },
+  {
+   "code": "UPD1",
+   "reward": "Extra Coins"
+  },
+  {
+   "code": "UPDATEONE",
+   "reward": "200 Coins"
+  }
+ ],
+ "updated": "2026-12-17T22:08:59.519Z",
  "source": "https://robloxden.com/game-codes/poppy-tower-defense-old"
 }

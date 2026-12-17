@@ -11,10 +11,6 @@
    "reward": "Resurrect Scroll, 2000 Essence Tokens, and Cooking Mastery Flash"
   },
   {
-   "code": "FollowDevasDiscord",
-   "reward": "Essential Swift Meat Omelette, 3500 Essence Tokens, Escape Scroll, and"
-  },
-  {
    "code": "DOC95KLikess",
    "reward": "1 Resurrect Scroll, 1 Blessed Escape Scroll, 2 Powerful Healing Potion"
   },
@@ -25,8 +21,12 @@
   {
    "code": "DOC120KLikes",
    "reward": "Free Rewards"
+  },
+  {
+   "code": "DOCFortuneCode",
+   "reward": "Free Rewards"
   }
  ],
- "updated": "2026-12-16T17:01:27.302Z",
+ "updated": "2026-12-17T22:02:19.845Z",
  "source": "https://robloxden.com/game-codes/devas-of-creation"
 }

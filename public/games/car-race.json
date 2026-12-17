@@ -1,48 +1,7 @@
 {
  "slug": "car-race",
  "name": "Car Race",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "Update2",
-   "reward": "1,500 Gas"
-  },
-  {
-   "code": "FreeGas",
-   "reward": "500 Gas"
-  },
-  {
-   "code": "Update3",
-   "reward": "1,500 Gas"
-  },
-  {
-   "code": "Update4",
-   "reward": "750 Gas"
-  },
-  {
-   "code": "Update5",
-   "reward": "1,500 Gas"
-  },
-  {
-   "code": "FreePet",
-   "reward": "Monster Pet"
-  },
-  {
-   "code": "GasBoost",
-   "reward": "2,000 Gas"
-  },
-  {
-   "code": "Release",
-   "reward": "Universal Varan Pet"
-  },
-  {
-   "code": "Update1",
-   "reward": "800 Gas"
-  }
- ],
- "updated": "2026-12-16T17:08:58.044Z",
+ "codes": [],
+ "updated": "2026-12-17T22:09:23.011Z",
  "source": "https://robloxden.com/game-codes/car-race"
 }

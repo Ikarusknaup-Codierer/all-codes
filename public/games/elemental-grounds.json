@@ -1,7 +1,32 @@
 {
  "slug": "elemental-grounds",
  "name": "Elemental Grounds",
- "codes": [],
- "updated": "2026-12-16T17:08:45.047Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "welcome",
+   "reward": "30 Spins , 2 Spin Crystals , and 1.5x Exp (20 Minutes)"
+  },
+  {
+   "code": "starterspins2",
+   "reward": "Freebies"
+  },
+  {
+   "code": "deservedit",
+   "reward": "50 Spins . In order to redeem this code, you must have a minimum chara"
+  },
+  {
+   "code": "1000likes!",
+   "reward": "5 Spins"
+  },
+  {
+   "code": "ihateshogun",
+   "reward": "1 Resonated Spin . In order to redeem this code, you must have a minim"
+  }
+ ],
+ "updated": "2026-12-17T22:09:10.165Z",
  "source": "https://robloxden.com/game-codes/elemental-grounds"
 }

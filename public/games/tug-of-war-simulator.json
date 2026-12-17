@@ -11,22 +11,22 @@
    "reward": "500 Strength"
   },
   {
-   "code": "Dark",
-   "reward": "the Training Potion"
+   "code": "Void",
+   "reward": "7 Spins"
   },
   {
-   "code": "777",
-   "reward": "7 Spins"
+   "code": "light",
+   "reward": "3 Lantern Eggs"
   },
   {
    "code": "WOW",
    "reward": "1 Lantern Egg"
   },
   {
-   "code": "cosmoblox",
-   "reward": "2 Spins"
+   "code": "delayed",
+   "reward": "4 Spins"
   }
  ],
- "updated": "2026-12-16T17:00:51.641Z",
+ "updated": "2026-12-17T22:01:46.227Z",
  "source": "https://robloxden.com/game-codes/tug-of-war-simulator"
 }

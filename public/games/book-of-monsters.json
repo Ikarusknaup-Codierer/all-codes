@@ -67,14 +67,14 @@
    "reward": "1,000 Coins and 500 Experience"
   },
   {
-   "code": "NEWCODE",
-   "reward": "100 Candy"
-  },
-  {
    "code": "75Million",
    "reward": "150 Candy, 750 Coins, And 75 Dux"
+  },
+  {
+   "code": "BugFixShutdown",
+   "reward": "A Reward"
   }
  ],
- "updated": "2026-12-16T17:02:01.157Z",
+ "updated": "2026-12-17T22:02:48.850Z",
  "source": "https://robloxden.com/game-codes/book-of-monsters"
 }

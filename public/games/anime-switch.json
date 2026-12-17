@@ -31,10 +31,6 @@
    "reward": "Trait Tokens"
   },
   {
-   "code": "BATTLEPASS2",
-   "reward": "Trait Tokens"
-  },
-  {
    "code": "COMEBACK",
    "reward": "Free Rewards"
   },
@@ -51,14 +47,14 @@
    "reward": "1,000 Diamonds"
   },
   {
-   "code": "2KLIKES",
+   "code": "BPFIX",
    "reward": "Reward"
   },
   {
-   "code": "70KLIKES",
+   "code": "20KLIKES",
    "reward": "Reward"
   }
  ],
- "updated": "2026-12-16T17:07:28.436Z",
+ "updated": "2026-12-17T22:07:56.072Z",
  "source": "https://robloxden.com/game-codes/anime-switch"
 }

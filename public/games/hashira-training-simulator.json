@@ -1,7 +1,20 @@
 {
  "slug": "hashira-training-simulator",
  "name": "Hashira Training Simulator",
- "codes": [],
- "updated": "2026-12-16T17:08:30.349Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "release",
+   "reward": "250 Gems"
+  },
+  {
+   "code": "1000likes",
+   "reward": "200 Gems"
+  }
+ ],
+ "updated": "2026-12-17T22:08:55.961Z",
  "source": "https://robloxden.com/game-codes/hashira-training-simulator"
 }

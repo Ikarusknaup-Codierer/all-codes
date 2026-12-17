@@ -1,7 +1,44 @@
 {
  "slug": "stack-a-butter-squishy",
  "name": "Stack A Butter Squishy",
- "codes": [],
- "updated": "2026-12-16T05:59:06.991Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "STACK150",
+   "reward": "3,200 Cash and a Giraffe"
+  },
+  {
+   "code": "MATCHA",
+   "reward": "900 Cash"
+  },
+  {
+   "code": "WAX",
+   "reward": "a Finish Wax"
+  },
+  {
+   "code": "STACK",
+   "reward": "500 Cash"
+  },
+  {
+   "code": "BUTTER",
+   "reward": "500 Cash"
+  },
+  {
+   "code": "SQUISHY",
+   "reward": "the Kangaroo Pet"
+  },
+  {
+   "code": "TURKEY",
+   "reward": "500 Cash"
+  },
+  {
+   "code": "THANKSGIVING",
+   "reward": "2 x99 Luck Rolls"
+  }
+ ],
+ "updated": "2026-12-17T21:56:20.206Z",
  "source": "https://robloxden.com/game-codes/stack-a-butter-squishy"
 }

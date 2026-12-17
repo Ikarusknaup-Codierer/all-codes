@@ -43,14 +43,14 @@
    "reward": "4 Potions"
   },
   {
-   "code": "Release",
-   "reward": "Unknown Reward"
-  },
-  {
    "code": "GIVEMELUCK",
    "reward": "1 Potion"
+  },
+  {
+   "code": "DUNGEONS",
+   "reward": "50 Crystals"
   }
  ],
- "updated": "2026-12-16T17:08:35.626Z",
+ "updated": "2026-12-17T22:09:01.194Z",
  "source": "https://robloxden.com/game-codes/anime-attackers-simulator"
 }

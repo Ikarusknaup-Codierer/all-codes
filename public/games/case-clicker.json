@@ -11,18 +11,18 @@
    "reward": "Gems"
   },
   {
-   "code": "HALLOWEEN2023",
-   "reward": "Free Rewards"
-  },
-  {
-   "code": "GIFT",
-   "reward": "50 Gems"
+   "code": "JACKPOT",
+   "reward": "250 Gems"
   },
   {
    "code": "CHRISTMAS2022",
    "reward": "100 Gems"
+  },
+  {
+   "code": "FIRST2022UPDATE",
+   "reward": "90 Gems"
   }
  ],
- "updated": "2026-12-15T09:53:54.835Z",
+ "updated": "2026-12-17T05:19:50.496Z",
  "source": "https://robloxden.com/game-codes/case-clicker"
 }

@@ -11,10 +11,6 @@
    "reward": "rewards"
   },
   {
-   "code": "PRANK",
-   "reward": "rewards"
-  },
-  {
    "code": "RELEASE",
    "reward": "rewards"
   },
@@ -25,8 +21,12 @@
   {
    "code": "40KVISITS",
    "reward": "rewards"
+  },
+  {
+   "code": "WINGKIT",
+   "reward": "rewards"
   }
  ],
- "updated": "2026-12-15T09:57:15.370Z",
+ "updated": "2026-12-17T05:21:46.584Z",
  "source": "https://robloxden.com/game-codes/growblox"
 }

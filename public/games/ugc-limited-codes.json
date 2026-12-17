@@ -99,10 +99,6 @@
    "reward": "the Black Horn"
   },
   {
-   "code": "Sofa0",
-   "reward": "the Black Soga . To use this code, you must first be following trexown"
-  },
-  {
    "code": "BUNNYEARS",
    "reward": "the Bunny Ears"
   },
@@ -171,6 +167,10 @@
    "reward": "the Chicken Hat"
   },
   {
+   "code": "Sofa0",
+   "reward": "the Black Soga . To use this code, you must first be following trexown"
+  },
+  {
    "code": "TOD",
    "reward": "the Health Bar"
   },
@@ -179,6 +179,6 @@
    "reward": "the Green Sword"
   }
  ],
- "updated": "2026-12-15T09:59:26.339Z",
+ "updated": "2026-12-17T05:24:17.030Z",
  "source": "https://robloxden.com/game-codes/ugc-limited-codes"
 }

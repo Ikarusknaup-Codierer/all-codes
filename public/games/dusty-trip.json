@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "S7GONESOON",
-   "reward": "800 Dusty Coins"
-  },
-  {
    "code": "DustyCoins1",
    "reward": "800 Dusty Coins"
   },
   {
    "code": "BROKEN-CARS28",
    "reward": "700 Dusty Coins"
+  },
+  {
+   "code": "S7GONESOON",
+   "reward": "800 Dusty Coins"
   },
   {
    "code": "20EASTER25",
@@ -27,6 +27,6 @@
    "reward": "200 Bottle Caps and 250 Highland Tokens"
   }
  ],
- "updated": "2026-12-15T10:01:05.149Z",
+ "updated": "2026-12-17T05:27:33.613Z",
  "source": "https://robloxden.com/game-codes/dusty-trip"
 }

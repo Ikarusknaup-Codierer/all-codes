@@ -7,16 +7,8 @@
    "reward": "Description"
   },
   {
-   "code": "2YEARS",
-   "reward": "250 Coins"
-  },
-  {
    "code": "OBJECTIFIED",
    "reward": "50 Coins"
-  },
-  {
-   "code": "BFDIA25",
-   "reward": "70 Coins"
   },
   {
    "code": "PRIDE",
@@ -24,9 +16,17 @@
   },
   {
    "code": "4MIL",
-   "reward": "400 Coins"
+   "reward": "150 Coins"
+  },
+  {
+   "code": "2YEARS",
+   "reward": "250 Coins"
+  },
+  {
+   "code": "BFDIA25",
+   "reward": "25 Coins"
   }
  ],
- "updated": "2026-12-15T09:51:28.151Z",
+ "updated": "2026-12-17T05:17:53.983Z",
  "source": "https://robloxden.com/game-codes/object-show-elevator"
 }

@@ -19,10 +19,6 @@
    "reward": "the \"Incredibly Obscure\" Title and 400 BB"
   },
   {
-   "code": "BOOTH",
-   "reward": "400 BB and Wating At My Stand Title"
-  },
-  {
    "code": "THECONQUERORS",
    "reward": "250 BB , the Peasant Title , and 10 Demon Wars: The Conquerors Tickets"
   },
@@ -155,6 +151,10 @@
    "reward": "600 BB and the Bowler Title"
   },
   {
+   "code": "BOOTH",
+   "reward": "400 BB and Wating At My Stand Title"
+  },
+  {
    "code": "PRELUDETOWAR",
    "reward": "750 BB"
   },
@@ -175,6 +175,6 @@
    "reward": "Freebies"
   }
  ],
- "updated": "2026-12-15T10:03:54.310Z",
+ "updated": "2026-12-17T05:30:35.063Z",
  "source": "https://robloxden.com/game-codes/blox-cards-tcg"
 }

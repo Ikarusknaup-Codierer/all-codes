@@ -15,18 +15,18 @@
    "reward": "the JeffBlox Zombie"
   },
   {
-   "code": "1KFAVS",
+   "code": "40KFAVS",
    "reward": "1 Luck Potion"
+  },
+  {
+   "code": "500KLIKES",
+   "reward": "2 Skull Potions"
   },
   {
    "code": "2000LIKES",
    "reward": "1 Luck Potion"
-  },
-  {
-   "code": "1M",
-   "reward": "1 Luck Potion"
   }
  ],
- "updated": "2026-12-15T09:58:08.671Z",
+ "updated": "2026-12-17T05:22:41.576Z",
  "source": "https://robloxden.com/game-codes/zombie-army-simulator"
 }

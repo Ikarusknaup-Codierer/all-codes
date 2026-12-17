@@ -7,14 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "WEAPONREVAMPS",
-   "reward": "5,000 Gold"
-  },
-  {
-   "code": "LASTBREATH!",
-   "reward": "5 Weapon Loaders and 5 Soul Loaders"
-  },
-  {
    "code": "LUCKMAXER",
    "reward": "10 Lucky Spins"
   },
@@ -24,15 +16,19 @@
   },
   {
    "code": "REWARDZ",
-   "reward": "5 Weapon Capsules , 5 Soul Capsules , and 5 Load Fragments"
-  },
-  {
-   "code": "7000LIKES",
-   "reward": "1 Item Roller and 15 Lucky Spins"
+   "reward": "5 Weapon Capsules , 9 Soul Capsules , and 5 Load Fragments"
   },
   {
    "code": "GIFTING",
    "reward": "10 Weapon Capsules and 10 Soul Capsules"
+  },
+  {
+   "code": "WEAPONREVAMPS",
+   "reward": "5,000 Gold"
+  },
+  {
+   "code": "LASTBREATH!",
+   "reward": "5 Weapon Loaders and 5 Soul Loaders"
   },
   {
    "code": "ERRORRIFTS",
@@ -51,6 +47,6 @@
    "reward": "10 Dungeon Keys"
   }
  ],
- "updated": "2026-12-15T09:58:29.286Z",
+ "updated": "2026-12-17T05:23:03.608Z",
  "source": "https://robloxden.com/game-codes/undertale-fractured-time"
 }

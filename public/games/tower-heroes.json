@@ -27,10 +27,6 @@
    "reward": "Tix Skin"
   },
   {
-   "code": "TAMAGOTCHI",
-   "reward": "a Kuchipatchi Follower and a Sticker"
-  },
-  {
    "code": "JUNIPERPLUSH",
    "reward": "the Juniper Global Skin and Juniper Plush Sticker"
   },
@@ -119,14 +115,14 @@
    "reward": "the Team-Up Sticker"
   },
   {
-   "code": "FastFood",
-   "reward": "the Orange Soda Global Skin"
+   "code": "TAMAGOTCHI",
+   "reward": "a Kuchipatchi Follower and a Sticker"
   },
   {
    "code": "CartoonyWizard",
    "reward": "Cartoony Wizard Tower"
   }
  ],
- "updated": "2026-12-15T09:59:46.138Z",
+ "updated": "2026-12-17T05:24:55.197Z",
  "source": "https://robloxden.com/game-codes/tower-heroes"
 }

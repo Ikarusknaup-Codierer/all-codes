@@ -55,10 +55,6 @@
    "reward": "10,000 Style Coins and 15,000 Cash"
   },
   {
-   "code": "HITBOXESFIXED",
-   "reward": "10,000 Style Coins and 15,000 Cash"
-  },
-  {
    "code": "KAISERISNEXTWEEKNOWORRIES",
    "reward": "10K Cash"
   },
@@ -77,6 +73,10 @@
   {
    "code": "REALLY_SMALL_UPDATE_SORRY",
    "reward": "2,500 Candy"
+  },
+  {
+   "code": "HITBOXESFIXED",
+   "reward": "10,000 Style Coins and 15,000 Cash"
   },
   {
    "code": "NEWHITBOXES",
@@ -231,6 +231,6 @@
    "reward": "X Emote"
   }
  ],
- "updated": "2026-12-15T10:01:15.582Z",
+ "updated": "2026-12-17T05:27:45.255Z",
  "source": "https://robloxden.com/game-codes/azure-latch"
 }

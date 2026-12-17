@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "BLACKFRIDAY26",
-   "reward": "a Black Friday Disguise: Sloane's Disguise"
-  },
-  {
    "code": "ACODE",
    "reward": "169 Credits"
   },
   {
    "code": "MONEYFACE",
    "reward": "200 Credits"
+  },
+  {
+   "code": "BLACKFRIDAY26",
+   "reward": "a Black Friday Disguise: Sloane's Disguise"
   },
   {
    "code": "eclipses",
@@ -27,6 +27,6 @@
    "reward": "Credits , Tokens , and XP"
   }
  ],
- "updated": "2026-12-15T10:04:10.491Z",
+ "updated": "2026-12-17T05:30:53.229Z",
  "source": "https://robloxden.com/game-codes/mafia"
 }

@@ -35,10 +35,6 @@
    "reward": "35,000 , a Quantum Sprinkler and an Epic Egg"
   },
   {
-   "code": "SPIDER",
-   "reward": "45,000 Cash , a Banana Seed , and a Quantum Sprinkler"
-  },
-  {
    "code": "HYDRA",
    "reward": "45K Cash , 1 Epic Egg and 1 Quantum Sprinkler"
   },
@@ -71,6 +67,10 @@
    "reward": "45,000 Cash , 1 Epic Egg , and 1 Quantum Sprinkler"
   },
   {
+   "code": "SPIDER",
+   "reward": "45,000 Cash , a Banana Seed , and a Quantum Sprinkler"
+  },
+  {
    "code": "BUGS",
    "reward": "45K Cash, 1 Starfruit Seed and 1 Quantum Sprinkler"
   },
@@ -87,6 +87,6 @@
    "reward": "45,000 Cash , a Starfruit Seed , and a Quantum Sprinkler"
   }
  ],
- "updated": "2026-12-15T09:53:50.381Z",
+ "updated": "2026-12-17T05:19:48.529Z",
  "source": "https://robloxden.com/game-codes/snatch-a-seed"
 }

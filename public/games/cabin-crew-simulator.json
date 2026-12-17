@@ -15,10 +15,6 @@
    "reward": "$3,000"
   },
   {
-   "code": "halloween",
-   "reward": "$3,000"
-  },
-  {
    "code": "5years",
    "reward": "$5,000"
   },
@@ -79,14 +75,14 @@
    "reward": "2,000 Skybux"
   },
   {
-   "code": "paris",
-   "reward": "2,000 Skybux"
+   "code": "halloween",
+   "reward": "$3,000"
   },
   {
-   "code": "snow",
-   "reward": "750 SkyBux"
+   "code": "paris",
+   "reward": "2,000 Skybux"
   }
  ],
- "updated": "2026-12-14T07:44:05.050Z",
+ "updated": "2026-12-17T00:04:23.356Z",
  "source": "https://robloxden.com/game-codes/cabin-crew-simulator"
 }

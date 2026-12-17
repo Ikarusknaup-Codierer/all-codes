@@ -123,14 +123,14 @@
    "reward": "a 1 Hour XP Boost"
   },
   {
-   "code": "skillpointreset",
+   "code": "ResetSkillPoints2",
    "reward": "1 Skill Points Reset"
   },
   {
-   "code": "DropBoost1",
-   "reward": "a 15 Minute Drop Boost"
+   "code": "FreeResReroll",
+   "reward": "1 Resurrection Reroll"
   }
  ],
- "updated": "2026-12-14T07:45:43.483Z",
+ "updated": "2026-12-17T00:05:57.619Z",
  "source": "https://robloxden.com/game-codes/bleach-era"
 }

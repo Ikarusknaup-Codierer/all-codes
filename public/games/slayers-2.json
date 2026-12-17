@@ -7,18 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "THANKSGIVING",
-   "reward": "75 Spins"
-  },
-  {
-   "code": "TURKEYBREATHING",
-   "reward": "the Free Breathing Reset"
-  },
-  {
-   "code": "TURKEYBDA",
-   "reward": "the Free Evil Art Reset"
-  },
-  {
    "code": "Update1RaceReset",
    "reward": "a Free Race Reset"
   },
@@ -87,6 +75,18 @@
    "reward": "2x Mastery (30 Minutes)"
   },
   {
+   "code": "THANKSGIVING",
+   "reward": "75 Spins"
+  },
+  {
+   "code": "TURKEYBREATHING",
+   "reward": "the Free Breathing Reset"
+  },
+  {
+   "code": "TURKEYBDA",
+   "reward": "the Free Evil Art Reset"
+  },
+  {
    "code": "Update1Spins",
    "reward": "80 Spins"
   },
@@ -123,6 +123,6 @@
    "reward": "35 Spins"
   }
  ],
- "updated": "2026-12-14T07:46:51.948Z",
+ "updated": "2026-12-17T00:06:57.883Z",
  "source": "https://robloxden.com/game-codes/slayers-2"
 }

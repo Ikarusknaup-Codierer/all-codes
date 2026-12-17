@@ -15,10 +15,6 @@
    "reward": "the Speedy Shades"
   },
   {
-   "code": "STRIKEAPOSE",
-   "reward": "the Hustle Hat"
-  },
-  {
    "code": "SETTINGTHESTAGE",
    "reward": "the Build it Backpack"
   },
@@ -35,10 +31,14 @@
    "reward": "Build It Backpack"
   },
   {
+   "code": "ISLANDCHAMP",
+   "reward": "Champion’s Crown Accessory"
+  },
+  {
    "code": "HIGHSCORE",
    "reward": "Winner’s Wave Emote"
   }
  ],
- "updated": "2026-12-14T07:46:28.139Z",
+ "updated": "2026-12-17T00:06:37.155Z",
  "source": "https://robloxden.com/game-codes/island-of-move"
 }

@@ -11,10 +11,6 @@
    "reward": "100,000 Cash"
   },
   {
-   "code": "MiniUpdateRelease!",
-   "reward": "75K Cash"
-  },
-  {
    "code": "3MIL!",
    "reward": "100K Cash and 1K Bounty"
   },
@@ -23,14 +19,18 @@
    "reward": "50K Cash and 1,5K Bounty"
   },
   {
-   "code": "StyleExpansionRelease!",
-   "reward": "50,000 Cash"
+   "code": "MiniUpdateRelease!",
+   "reward": "75K Cash"
   },
   {
    "code": "1KLIKES!",
    "reward": "150,000 Cash and 1,500 Bounty"
+  },
+  {
+   "code": "StyleExpansionRelease!",
+   "reward": "50,000 Cash"
   }
  ],
- "updated": "2026-12-14T07:35:35.697Z",
+ "updated": "2026-12-16T23:56:29.623Z",
  "source": "https://robloxden.com/game-codes/madness-project-nevada-remastered"
 }

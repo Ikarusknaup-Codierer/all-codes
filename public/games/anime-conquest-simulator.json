@@ -71,14 +71,14 @@
    "reward": "a Hoverboard , 15 Trait Crystals , 250 Gems , and 10,000 Yen"
   },
   {
-   "code": "Conquest",
-   "reward": "Free rewards"
-  },
-  {
    "code": "Shadow",
    "reward": "50 Gems , 20,000 Yen , and Potions"
+  },
+  {
+   "code": "PublicTest",
+   "reward": "free rewards"
   }
  ],
- "updated": "2026-12-14T07:47:02.295Z",
+ "updated": "2026-12-17T00:07:06.782Z",
  "source": "https://robloxden.com/game-codes/anime-conquest-simulator"
 }

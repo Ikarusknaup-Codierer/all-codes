@@ -23,14 +23,6 @@
    "reward": "3,000 Credz"
   },
   {
-   "code": "SPOOKY",
-   "reward": "2,222 Credz"
-  },
-  {
-   "code": "BOO",
-   "reward": "3,333 Credz"
-  },
-  {
    "code": "RECVEH",
    "reward": "a Sawed-Off"
   },
@@ -41,8 +33,16 @@
   {
    "code": "SUPERCAT",
    "reward": "a Light Pistol"
+  },
+  {
+   "code": "SPOOKY",
+   "reward": "2,222 Credz"
+  },
+  {
+   "code": "BOO",
+   "reward": "3,333 Credz"
   }
  ],
- "updated": "2026-12-14T07:42:29.558Z",
+ "updated": "2026-12-17T00:02:53.610Z",
  "source": "https://robloxden.com/game-codes/runaways"
 }

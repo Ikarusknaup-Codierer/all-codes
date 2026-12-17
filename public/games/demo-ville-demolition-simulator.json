@@ -11,8 +11,12 @@
    "reward": "350 Cash"
   },
   {
-   "code": "Money",
+   "code": "thanks4thelikes",
    "reward": "350 Coins"
+  },
+  {
+   "code": "Crash",
+   "reward": "300 Coins"
   },
   {
    "code": "HAMMER",
@@ -21,12 +25,8 @@
   {
    "code": "thanks4playing",
    "reward": "1000 Coins"
-  },
-  {
-   "code": "WORKER",
-   "reward": "300 Coins"
   }
  ],
- "updated": "2026-12-14T07:44:56.300Z",
+ "updated": "2026-12-17T00:05:07.691Z",
  "source": "https://robloxden.com/game-codes/demo-ville-demolition-simulator"
 }

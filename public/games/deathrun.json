@@ -7,16 +7,8 @@
    "reward": "Description"
   },
   {
-   "code": "woah",
-   "reward": "25 Gems"
-  },
-  {
    "code": "SPOOKYSEASON",
    "reward": "Bonus Scrap"
-  },
-  {
-   "code": "GLADIEGGOR",
-   "reward": "Coins And Gems"
   },
   {
    "code": "taiga",
@@ -25,8 +17,12 @@
   {
    "code": "SEASON10",
    "reward": "10 Gems and 10 Snowballs"
+  },
+  {
+   "code": "TOMATOES",
+   "reward": "10 tomatoes"
   }
  ],
- "updated": "2026-12-14T07:48:07.426Z",
+ "updated": "2026-12-17T00:08:04.186Z",
  "source": "https://robloxden.com/game-codes/deathrun"
 }

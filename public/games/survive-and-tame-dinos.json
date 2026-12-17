@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "HALLOWEENPART2",
-   "reward": "15 Diamonds"
-  },
-  {
    "code": "TrickOrDead2026",
    "reward": "100 Zombie Candy and 5 Diamonds"
   },
@@ -25,8 +21,12 @@
   {
    "code": "HALLOWEENENDING",
    "reward": "Rewards"
+  },
+  {
+   "code": "HALLOWEENPART2",
+   "reward": "15 Diamonds"
   }
  ],
- "updated": "2026-12-14T07:41:57.335Z",
+ "updated": "2026-12-17T00:02:20.332Z",
  "source": "https://robloxden.com/game-codes/survive-and-tame-dinos"
 }

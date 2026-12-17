@@ -1,7 +1,64 @@
 {
  "slug": "hollow",
  "name": "HOLLOW",
- "codes": [],
- "updated": "2026-12-14T07:46:23.398Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BANKAIMAINTENANCE",
+   "reward": "4 Hogyoku Fragments"
+  },
+  {
+   "code": "COMMUNITYGOALS",
+   "reward": "1 Stat Reset"
+  },
+  {
+   "code": "TIMECHAMBER",
+   "reward": "5 Body Rerolls"
+  },
+  {
+   "code": "SORRY4DELAY",
+   "reward": "15 Ability Rerolls"
+  },
+  {
+   "code": "8000LIKES",
+   "reward": "10 Ability Rerolls"
+  },
+  {
+   "code": "7000LIKES",
+   "reward": "10 Clan Rerolls"
+  },
+  {
+   "code": "STARKK",
+   "reward": "5 Body Type Rerolls"
+  },
+  {
+   "code": "NEWUI",
+   "reward": "10 Ability Rerolls"
+  },
+  {
+   "code": "Ability5Reroll",
+   "reward": "5 Ability Rerolls"
+  },
+  {
+   "code": "FREESLOT1",
+   "reward": "1 Free Character Slot"
+  },
+  {
+   "code": "6000Likes",
+   "reward": "7 Ability Rerolls"
+  },
+  {
+   "code": "3000LIKES",
+   "reward": "6 Ability Rerolls"
+  },
+  {
+   "code": "1KINTERESTED",
+   "reward": "10 Ability Rerolls"
+  }
+ ],
+ "updated": "2026-12-17T00:06:33.471Z",
  "source": "https://robloxden.com/game-codes/hollow"
 }

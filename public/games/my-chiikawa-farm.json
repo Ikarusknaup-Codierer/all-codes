@@ -1,7 +1,28 @@
 {
  "slug": "my-chiikawa-farm",
  "name": "My Chiikawa Farm",
- "codes": [],
- "updated": "2026-12-14T07:45:12.781Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "S1XB0W0WZA",
+   "reward": "750 Gems and an Ultra II Potion"
+  },
+  {
+   "code": "POT1ONLUVR",
+   "reward": "2 Coins II Potions , 2 Luck II Potions , 2 Sakura II Potions , and 4 U"
+  },
+  {
+   "code": "M1N30CO1NZ",
+   "reward": "30 Minutes of Coin Income"
+  },
+  {
+   "code": "LIKES3000",
+   "reward": "a Coin , 500 Gems , and 2 Ultra II Potions"
+  }
+ ],
+ "updated": "2026-12-17T00:05:27.013Z",
  "source": "https://robloxden.com/game-codes/my-chiikawa-farm"
 }

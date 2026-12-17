@@ -1,7 +1,36 @@
 {
  "slug": "bead-by-bead",
  "name": "Bead by Bead",
- "codes": [],
- "updated": "2026-12-14T07:45:18.291Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "welcome",
+   "reward": "10 Gems"
+  },
+  {
+   "code": "thanku",
+   "reward": "a Super Iron"
+  },
+  {
+   "code": "love",
+   "reward": "a Paint Bucket"
+  },
+  {
+   "code": "bead",
+   "reward": "a 150% Coin Potion (15 Minutes)"
+  },
+  {
+   "code": "likeus",
+   "reward": "a Speed Potion (15 Minutes)"
+  },
+  {
+   "code": "favorite",
+   "reward": "7 Gems and 10 Coins"
+  }
+ ],
+ "updated": "2026-12-17T00:05:31.465Z",
  "source": "https://robloxden.com/game-codes/bead-by-bead"
 }

@@ -1,36 +1,7 @@
 {
  "slug": "dodgeball",
  "name": "Dodgeball!",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "UPDATE1",
-   "reward": "Free Rewards"
-  },
-  {
-   "code": "SHUTDOWN",
-   "reward": "Free Rewards"
-  },
-  {
-   "code": "CAPE",
-   "reward": "the Dodgeball Cape"
-  },
-  {
-   "code": "SCARF",
-   "reward": "the Scarf Hat"
-  },
-  {
-   "code": "DOGE",
-   "reward": "the Doge Hat"
-  },
-  {
-   "code": "DODGE",
-   "reward": "the Dodgeball Hat"
-  }
- ],
- "updated": "2026-12-14T07:47:35.087Z",
+ "codes": [],
+ "updated": "2026-12-17T00:07:35.004Z",
  "source": "https://robloxden.com/game-codes/dodgeball"
 }

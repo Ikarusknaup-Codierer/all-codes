@@ -8,6 +8,14 @@
   },
   {
    "code": "EMDENROCKS1",
+   "reward": "2,500 Cash"
+  },
+  {
+   "code": "CASERELEASE",
+   "reward": "1 Iron Enigma Case"
+  },
+  {
+   "code": "EMDENROCKS",
    "reward": "6,000 Cash"
   },
   {
@@ -17,16 +25,8 @@
   {
    "code": "SHADOW24",
    "reward": "1 Skin Crate"
-  },
-  {
-   "code": "CASERELEASE",
-   "reward": "1 Skin Crate"
-  },
-  {
-   "code": "EMDENROCKS",
-   "reward": "12,500 Cash"
   }
  ],
- "updated": "2026-12-14T07:35:41.153Z",
+ "updated": "2026-12-16T23:56:34.206Z",
  "source": "https://robloxden.com/game-codes/emergency-emden"
 }

@@ -11,22 +11,22 @@
    "reward": "a 2x Coins Boost"
   },
   {
-   "code": "Cannon",
-   "reward": "1 Double Coins Boost"
-  },
-  {
-   "code": "Dream",
-   "reward": "1 Double Gems Boost"
+   "code": "Attacker",
+   "reward": "150 Coins"
   },
   {
    "code": "Flash",
    "reward": "1 Faster Attack Boost"
   },
   {
-   "code": "Release",
-   "reward": "90 Coins"
+   "code": "King",
+   "reward": "450 Coins"
+  },
+  {
+   "code": "20KLIKES",
+   "reward": "a 2x Damage Boost"
   }
  ],
- "updated": "2026-12-14T07:37:05.893Z",
+ "updated": "2026-12-16T23:57:46.068Z",
  "source": "https://robloxden.com/game-codes/cannon-simulator"
 }

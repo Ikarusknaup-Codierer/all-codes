@@ -15,18 +15,6 @@
    "reward": "5,000 Gems , 250 Trait Crystals , and 2 Perfect Atoms"
   },
   {
-   "code": "BLACKCLOVER",
-   "reward": "5,000 Gems , 500 Trait Crystals , 50 Stat Tokens , 25 Stat Locks , and"
-  },
-  {
-   "code": "WIZARDKING",
-   "reward": "2,500 Gems , 500 Trait Crystals , 500,000 Coins , and 1 Trait Changer "
-  },
-  {
-   "code": "THANKU",
-   "reward": "300 Trait Crystals . You must be at least level 100 to redeem this cod"
-  },
-  {
    "code": "SorryForDelay",
    "reward": "2,500 Gems , 100 Trait Crystals , and 15 Stat Tokens . You must be at "
   },
@@ -103,10 +91,22 @@
    "reward": "2,500 Gems , 100 Trait Crystals , and 20 Stat Tokens"
   },
   {
+   "code": "BLACKCLOVER",
+   "reward": "5,000 Gems , 500 Trait Crystals , 50 Stat Tokens , 25 Stat Locks , and"
+  },
+  {
+   "code": "WIZARDKING",
+   "reward": "2,500 Gems , 500 Trait Crystals , 500,000 Coins , and 1 Trait Changer "
+  },
+  {
+   "code": "THANKU",
+   "reward": "300 Trait Crystals . You must be at least level 100 to redeem this cod"
+  },
+  {
    "code": "STARSHOWER",
    "reward": "500 Rainbow Stars and 10 Event Capsules"
   }
  ],
- "updated": "2026-12-14T07:40:55.299Z",
+ "updated": "2026-12-17T00:01:19.243Z",
  "source": "https://robloxden.com/game-codes/anime-galaxies"
 }

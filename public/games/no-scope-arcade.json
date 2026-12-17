@@ -7,7 +7,11 @@
    "reward": "Description"
   },
   {
-   "code": "thanksgiving",
+   "code": "turkey",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "poodros",
    "reward": "Free Rewards"
   },
   {
@@ -15,18 +19,14 @@
    "reward": "Free Rewards"
   },
   {
-   "code": "beaglebullet",
-   "reward": "Free Rewards"
-  },
-  {
    "code": "piday",
    "reward": "Free Rewards"
   },
   {
-   "code": "RoBeats",
-   "reward": "Disco Ball Skin"
+   "code": "media",
+   "reward": "Free Rewards"
   }
  ],
- "updated": "2026-12-14T07:34:28.943Z",
+ "updated": "2026-12-16T23:55:32.608Z",
  "source": "https://robloxden.com/game-codes/no-scope-arcade"
 }

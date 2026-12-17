@@ -11,8 +11,12 @@
    "reward": "35 Coins"
   },
   {
-   "code": "1Mil",
-   "reward": "Pop It Pack As Well As 50 Coins"
+   "code": "Imposter",
+   "reward": "Pop It Pack"
+  },
+  {
+   "code": "Release",
+   "reward": "50 Coins"
   },
   {
    "code": "icouldreallyuseawish",
@@ -21,12 +25,8 @@
   {
    "code": "PopPopsicle",
    "reward": "150 Coins"
-  },
-  {
-   "code": "Christmas",
-   "reward": "250 Coins"
   }
  ],
- "updated": "2026-12-14T07:42:22.435Z",
+ "updated": "2026-12-17T00:02:46.670Z",
  "source": "https://robloxden.com/game-codes/fidget-world"
 }

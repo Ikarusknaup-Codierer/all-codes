@@ -11,22 +11,22 @@
    "reward": "50,000 Cash"
   },
   {
-   "code": "cityzombies",
+   "code": "plane",
    "reward": "50k Free Cash"
   },
   {
-   "code": "BUNKER",
-   "reward": "50k Cash"
+   "code": "carrier",
+   "reward": "50k Free Cash"
   },
   {
-   "code": "Artillery",
-   "reward": "50k Cash"
+   "code": "cargo",
+   "reward": "50k Free Cash"
   },
   {
-   "code": "Soldier",
+   "code": "hardcore",
    "reward": "50k Cash"
   }
  ],
- "updated": "2026-12-14T07:37:09.985Z",
+ "updated": "2026-12-16T23:57:49.847Z",
  "source": "https://robloxden.com/game-codes/zombie-battle-tycoon"
 }

@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "AUTUMN",
-   "reward": "a Golden Woolly Pony"
-  },
-  {
    "code": "GOLDEN",
    "reward": "a Golden Carrot Skin"
   },
@@ -23,10 +19,14 @@
    "reward": "an Arcade Skin"
   },
   {
+   "code": "AUTUMN",
+   "reward": "a Golden Woolly Pony"
+  },
+  {
    "code": "HALLOWEEN",
    "reward": "rewards"
   }
  ],
- "updated": "2026-12-14T07:38:31.246Z",
+ "updated": "2026-12-16T23:59:05.822Z",
  "source": "https://robloxden.com/game-codes/steal-a-wild-horse"
 }

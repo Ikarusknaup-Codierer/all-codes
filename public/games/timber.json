@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
+   "code": "BUSYBEES",
+   "reward": "Cash"
+  },
+  {
    "code": "RUINS",
    "reward": "Cash"
   },
   {
    "code": "REBIRTHTOKENS",
    "reward": "a Prize"
-  },
-  {
-   "code": "VOLCANIC",
-   "reward": "12.5K Cash"
   },
   {
    "code": "100KLIKES",
@@ -27,6 +27,6 @@
    "reward": "Free Coins"
   }
  ],
- "updated": "2026-12-14T07:46:40.572Z",
+ "updated": "2026-12-17T00:06:47.927Z",
  "source": "https://robloxden.com/game-codes/timber"
 }

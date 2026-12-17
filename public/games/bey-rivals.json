@@ -83,18 +83,6 @@
    "reward": "25 Bey Points and 10 Spin Tickets"
   },
   {
-   "code": "CLASHCOUNTS",
-   "reward": "20 Spin Tickets and 25 Trait Tokens . For level 10+ only"
-  },
-  {
-   "code": "FAIRPLAY",
-   "reward": "50,000 Bey Points and 8 Lucky Spins . For level 10+ only"
-  },
-  {
-   "code": "CRIMSONEYE",
-   "reward": "30,000 Bey Points and 6 Lucky Spins"
-  },
-  {
    "code": "BOSSBALANCE",
    "reward": "25,000 Bey Points and 10 Trait Tokens"
   },
@@ -137,6 +125,18 @@
   {
    "code": "CONTROLLERFIX",
    "reward": "15 Spin Tickets and 5 Lucky Spins"
+  },
+  {
+   "code": "CLASHCOUNTS",
+   "reward": "20 Spin Tickets and 25 Trait Tokens . For level 10+ only"
+  },
+  {
+   "code": "FAIRPLAY",
+   "reward": "50,000 Bey Points and 8 Lucky Spins . For level 10+ only"
+  },
+  {
+   "code": "CRIMSONEYE",
+   "reward": "30,000 Bey Points and 6 Lucky Spins"
   },
   {
    "code": "ULTIMATEHIT",
@@ -239,6 +239,6 @@
    "reward": "5 Spin Tickets and 4 Lucky Spins"
   }
  ],
- "updated": "2026-12-14T07:44:05.870Z",
+ "updated": "2026-12-17T00:04:23.941Z",
  "source": "https://robloxden.com/game-codes/bey-rivals"
 }

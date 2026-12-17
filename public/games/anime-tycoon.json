@@ -1,7 +1,40 @@
 {
  "slug": "anime-tycoon",
  "name": "Anime Tycoon",
- "codes": [],
- "updated": "2026-12-14T07:46:29.290Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "IAmHere",
+   "reward": "500 Cash"
+  },
+  {
+   "code": "NotCartoons",
+   "reward": "500 Cash"
+  },
+  {
+   "code": "BestTycoon",
+   "reward": "500 Cash"
+  },
+  {
+   "code": "AnimeIsLove",
+   "reward": "250 Cash"
+  },
+  {
+   "code": "AnimeIsLife",
+   "reward": "500 Cash"
+  },
+  {
+   "code": "Spooky",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "CandyCorn",
+   "reward": "Free Rewards"
+  }
+ ],
+ "updated": "2026-12-17T00:06:38.114Z",
  "source": "https://robloxden.com/game-codes/anime-tycoon"
 }

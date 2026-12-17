@@ -11,22 +11,22 @@
    "reward": "1 Coin"
   },
   {
-   "code": "beammeup",
-   "reward": "1 Roll"
+   "code": "bigboss",
+   "reward": "a Big Dice"
+  },
+  {
+   "code": "WHEELIE",
+   "reward": "Big Dice and Currency Boost"
   },
   {
    "code": "goingBananas",
    "reward": "Ultra Lock Boost and Roll Speed Boost"
   },
   {
-   "code": "craftAway",
-   "reward": "1 Ultra Luck Boost, 1 Roll Speed Boost, and 4 Apples"
-  },
-  {
-   "code": "GOFAST",
-   "reward": "Free Rewards"
+   "code": "test",
+   "reward": "100 Coins"
   }
  ],
- "updated": "2026-12-14T07:33:58.350Z",
+ "updated": "2026-12-16T23:55:05.243Z",
  "source": "https://robloxden.com/game-codes/slime-rng"
 }

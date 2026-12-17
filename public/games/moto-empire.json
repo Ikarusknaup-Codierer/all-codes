@@ -11,10 +11,6 @@
    "reward": "90,000 Cash"
   },
   {
-   "code": "AuctionTime",
-   "reward": "2x Money Boost (20 Minutes)"
-  },
-  {
    "code": "BigFixes",
    "reward": "200,000 Cash"
   },
@@ -25,8 +21,12 @@
   {
    "code": "BigImprovement",
    "reward": "100,000 Cash"
+  },
+  {
+   "code": "SmallFixes",
+   "reward": "100,000 Cash"
   }
  ],
- "updated": "2026-12-14T07:36:10.386Z",
+ "updated": "2026-12-16T23:56:58.833Z",
  "source": "https://robloxden.com/game-codes/moto-empire"
 }

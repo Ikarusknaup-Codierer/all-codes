@@ -1,7 +1,24 @@
 {
  "slug": "shampoo-simulator",
  "name": "Shampoo Simulator",
- "codes": [],
- "updated": "2026-12-14T07:46:10.655Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "tdemon",
+   "reward": "Pet"
+  },
+  {
+   "code": "dw",
+   "reward": "Boost"
+  },
+  {
+   "code": "PETSAREHERE",
+   "reward": "1 Kitty Knight Pet"
+  }
+ ],
+ "updated": "2026-12-17T00:06:21.705Z",
  "source": "https://robloxden.com/game-codes/shampoo-simulator"
 }

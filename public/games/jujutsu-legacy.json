@@ -27,10 +27,6 @@
    "reward": "40 Technique Spins"
   },
   {
-   "code": "Krampus",
-   "reward": "500 Candy"
-  },
-  {
    "code": "Dessert",
    "reward": "Free Technique Spins"
   },
@@ -67,10 +63,6 @@
    "reward": "3 Technique Spins"
   },
   {
-   "code": "13KLIKES",
-   "reward": "In-Game Rewards"
-  },
-  {
    "code": "Meguna",
    "reward": "Free Rewards"
   },
@@ -85,8 +77,16 @@
   {
    "code": "IdleTransfiguration",
    "reward": "rewards"
+  },
+  {
+   "code": "Krampus",
+   "reward": "500 Candy"
+  },
+  {
+   "code": "13KLIKES",
+   "reward": "In-Game Rewards"
   }
  ],
- "updated": "2026-12-14T07:44:03.169Z",
+ "updated": "2026-12-17T00:04:21.538Z",
  "source": "https://robloxden.com/game-codes/jujutsu-legacy"
 }

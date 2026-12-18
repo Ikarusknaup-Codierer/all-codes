@@ -1,7 +1,36 @@
 {
  "slug": "army-commander-tycoon",
  "name": "Army Commander Tycoon",
- "codes": [],
- "updated": "2026-12-17T00:07:47.503Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BRITANNIA",
+   "reward": "25 Gold"
+  },
+  {
+   "code": "FRONTLINE",
+   "reward": "25 Gold"
+  },
+  {
+   "code": "REDTIDE",
+   "reward": "25 Gold"
+  },
+  {
+   "code": "COMMANDER",
+   "reward": "25 Gold"
+  },
+  {
+   "code": "SEAPOWER",
+   "reward": "25 Gold"
+  },
+  {
+   "code": "INVASION",
+   "reward": "50 Gold"
+  }
+ ],
+ "updated": "2026-12-18T05:00:18.181Z",
  "source": "https://robloxden.com/game-codes/army-commander-tycoon"
 }

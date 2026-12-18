@@ -1,7 +1,40 @@
 {
  "slug": "max-speed",
  "name": "Max Speed",
- "codes": [],
- "updated": "2026-12-17T00:06:34.990Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FastNFurious",
+   "reward": "a 30 Minute 2x Trophy Boost"
+  },
+  {
+   "code": "BigDay",
+   "reward": "a 15 Minute 2x Trophy Boost"
+  },
+  {
+   "code": "Doubledown",
+   "reward": "a 15 Minute Luck Boost"
+  },
+  {
+   "code": "BeFamous",
+   "reward": "a 15 Minute 3x Trophy Boost"
+  },
+  {
+   "code": "RunForrestRun",
+   "reward": "a 15 Minute 2x Acceleration Boost"
+  },
+  {
+   "code": "RoundyRunner",
+   "reward": "Vehicle Section Reward"
+  },
+  {
+   "code": "Headlight",
+   "reward": "Unique Headlight"
+  }
+ ],
+ "updated": "2026-12-18T04:58:53.157Z",
  "source": "https://robloxden.com/game-codes/max-speed"
 }

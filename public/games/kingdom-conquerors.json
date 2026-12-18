@@ -1,7 +1,32 @@
 {
  "slug": "kingdom-conquerors",
  "name": "Kingdom Conquerors",
- "codes": [],
- "updated": "2026-12-17T00:06:42.922Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "ManTheseCratesAreSoExpensive",
+   "reward": "In-Game Rewards"
+  },
+  {
+   "code": "25K",
+   "reward": "350 Diamonds"
+  },
+  {
+   "code": "ShinyRocks",
+   "reward": "300 Diamonds"
+  },
+  {
+   "code": "ILoveCrates",
+   "reward": "8 Rare Citizen Crates"
+  },
+  {
+   "code": "Books",
+   "reward": "250 Diamonds"
+  }
+ ],
+ "updated": "2026-12-18T04:59:02.774Z",
  "source": "https://robloxden.com/game-codes/kingdom-conquerors"
 }

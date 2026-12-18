@@ -1,7 +1,32 @@
 {
  "slug": "gull-lake-minnesota",
  "name": "Gull Lake, Minnesota",
- "codes": [],
- "updated": "2026-12-17T00:07:30.129Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "DELAY",
+   "reward": "5,000 Cash"
+  },
+  {
+   "code": "MAILMAN",
+   "reward": "20,000 Cash"
+  },
+  {
+   "code": "release",
+   "reward": "8,000 Cash"
+  },
+  {
+   "code": "20KMEMBERS",
+   "reward": "Watersports , Police , and Customization"
+  },
+  {
+   "code": "4TH",
+   "reward": "20,000 Cash"
+  }
+ ],
+ "updated": "2026-12-18T04:59:56.826Z",
  "source": "https://robloxden.com/game-codes/gull-lake-minnesota"
 }

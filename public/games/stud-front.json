@@ -1,7 +1,20 @@
 {
  "slug": "stud-front",
  "name": "Stud Front",
- "codes": [],
- "updated": "2026-12-17T00:06:48.443Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FLAG200",
+   "reward": "500 Coins"
+  },
+  {
+   "code": "SECRET",
+   "reward": "600 Coins"
+  }
+ ],
+ "updated": "2026-12-18T04:59:08.864Z",
  "source": "https://robloxden.com/game-codes/stud-front"
 }

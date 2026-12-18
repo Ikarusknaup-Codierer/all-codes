@@ -215,10 +215,14 @@
    "reward": "the Mythic Lava Elemental Pet"
   },
   {
-   "code": "UPDATE17",
-   "reward": "10 Minutes Of Triple Hatch"
+   "code": "200KMEMBERS",
+   "reward": "10 Minutes Of 2x Damage"
+  },
+  {
+   "code": "FREESERVERS",
+   "reward": "Free Boost"
   }
  ],
- "updated": "2026-12-16T23:59:04.789Z",
+ "updated": "2026-12-18T04:50:36.381Z",
  "source": "https://robloxden.com/game-codes/clicking-havoc"
 }

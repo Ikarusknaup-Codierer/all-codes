@@ -1,7 +1,20 @@
 {
  "slug": "1-strength-per-punch",
  "name": "+1 Strength Per Punch",
- "codes": [],
- "updated": "2026-12-17T00:07:06.190Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "PETUPDATE!",
+   "reward": "500 Coins"
+  },
+  {
+   "code": "!CARN3VALUPDT!",
+   "reward": "40,000 Coins"
+  }
+ ],
+ "updated": "2026-12-18T04:59:28.869Z",
  "source": "https://robloxden.com/game-codes/1-strength-per-punch"
 }

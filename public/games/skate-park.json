@@ -7,16 +7,12 @@
    "reward": "Description"
   },
   {
+   "code": "nohacking",
+   "reward": "A Free Orange Sparkle Board & A Trail"
+  },
+  {
    "code": "starsub",
    "reward": "2,000 Credits"
-  },
-  {
-   "code": "skateboarding",
-   "reward": "Free Credits"
-  },
-  {
-   "code": "NEWPARK",
-   "reward": "Free Credits"
   },
   {
    "code": "retromada",
@@ -25,8 +21,12 @@
   {
    "code": "SORRY",
    "reward": "1,000 Credits"
+  },
+  {
+   "code": "7K",
+   "reward": "1,000 Credits"
   }
  ],
- "updated": "2026-12-16T23:54:44.596Z",
+ "updated": "2026-12-18T04:45:28.990Z",
  "source": "https://robloxden.com/game-codes/skate-park"
 }

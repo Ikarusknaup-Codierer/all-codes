@@ -1,7 +1,68 @@
 {
  "slug": "adventure-guild-battles",
  "name": "Adventure Guild Battles",
- "codes": [],
- "updated": "2026-12-17T00:06:55.556Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "1100likes",
+   "reward": "a Legendary Spin"
+  },
+  {
+   "code": "600likes",
+   "reward": "Freebies"
+  },
+  {
+   "code": "500likes",
+   "reward": "5 Revivers"
+  },
+  {
+   "code": "400likes",
+   "reward": "Gems"
+  },
+  {
+   "code": "300likes",
+   "reward": "a Legendary Summon"
+  },
+  {
+   "code": "200likes",
+   "reward": "2 Epic Summons"
+  },
+  {
+   "code": "100likes",
+   "reward": "Gold and Gems"
+  },
+  {
+   "code": "50likes",
+   "reward": "Gems"
+  },
+  {
+   "code": "1000likes",
+   "reward": "Freebies"
+  },
+  {
+   "code": "900likes",
+   "reward": "Freebies"
+  },
+  {
+   "code": "reign",
+   "reward": "an Epic Summon Spin"
+  },
+  {
+   "code": "release",
+   "reward": "750 Coins"
+  },
+  {
+   "code": "exp2",
+   "reward": "Minor EXP Potions"
+  },
+  {
+   "code": "reviveme",
+   "reward": "a Reviver"
+  }
+ ],
+ "updated": "2026-12-18T04:59:16.902Z",
  "source": "https://robloxden.com/game-codes/adventure-guild-battles"
 }

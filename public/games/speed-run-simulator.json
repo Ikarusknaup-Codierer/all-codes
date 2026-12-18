@@ -1,7 +1,28 @@
 {
  "slug": "speed-run-simulator",
  "name": "Speed Run Simulator",
- "codes": [],
- "updated": "2026-12-17T00:06:39.185Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "10KLIKES",
+   "reward": "x2 Speed (10 Minutes)"
+  },
+  {
+   "code": "125KLIKES",
+   "reward": "Yeti Pet From The Frost Egg"
+  },
+  {
+   "code": "185KLikes",
+   "reward": "a 15 Minute 10x Boost"
+  },
+  {
+   "code": "FREE",
+   "reward": "1 Chicken Pet"
+  }
+ ],
+ "updated": "2026-12-18T04:58:58.289Z",
  "source": "https://robloxden.com/game-codes/speed-run-simulator"
 }

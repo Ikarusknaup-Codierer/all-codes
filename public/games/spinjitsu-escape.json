@@ -1,7 +1,44 @@
 {
  "slug": "spinjitsu-escape",
  "name": "Spinjitsu Escape",
- "codes": [],
- "updated": "2026-12-17T00:06:41.329Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "WORLD5",
+   "reward": "the Rewards"
+  },
+  {
+   "code": "GALAXY",
+   "reward": "the Free Potions"
+  },
+  {
+   "code": "ANIME",
+   "reward": "the Free Potions"
+  },
+  {
+   "code": "BUNDLES",
+   "reward": "the Rewards"
+  },
+  {
+   "code": "FUSE",
+   "reward": "Rewards"
+  },
+  {
+   "code": "WORLD4",
+   "reward": "Freebies"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "Freebies"
+  },
+  {
+   "code": "POTION",
+   "reward": "2x Jitsu Potion and 2x Wins Potion"
+  }
+ ],
+ "updated": "2026-12-18T04:59:00.909Z",
  "source": "https://robloxden.com/game-codes/spinjitsu-escape"
 }

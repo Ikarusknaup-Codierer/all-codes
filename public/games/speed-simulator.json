@@ -7,11 +7,7 @@
    "reward": "Description"
   },
   {
-   "code": "BlueFlame",
-   "reward": "Freebies"
-  },
-  {
-   "code": "13klikes",
+   "code": "14klikes",
    "reward": "Freebies"
   },
   {
@@ -19,14 +15,18 @@
    "reward": "Freebies"
   },
   {
-   "code": "90MARATHON",
-   "reward": "100 Gems and 500 Steps"
+   "code": "5KSTEPS",
+   "reward": "140 Gems and 300 Steps"
   },
   {
    "code": "FAST860",
    "reward": "140 Gems and 300 Steps"
+  },
+  {
+   "code": "SPEED880",
+   "reward": "150 Gems and 600 Steps"
   }
  ],
- "updated": "2026-12-17T00:07:11.680Z",
+ "updated": "2026-12-18T04:59:35.060Z",
  "source": "https://robloxden.com/game-codes/speed-simulator"
 }

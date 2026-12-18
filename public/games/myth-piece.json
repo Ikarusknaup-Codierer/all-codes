@@ -11,10 +11,6 @@
    "reward": "100 Gems"
   },
   {
-   "code": "2MVisits",
-   "reward": "60 Gems"
-  },
-  {
    "code": "1KPlayers",
    "reward": "50 Gems"
   },
@@ -25,8 +21,12 @@
   {
    "code": "SorryForDataReset",
    "reward": "50 Gems"
+  },
+  {
+   "code": "RACES",
+   "reward": "50 Gems"
   }
  ],
- "updated": "2026-12-16T23:59:47.549Z",
+ "updated": "2026-12-18T04:51:24.231Z",
  "source": "https://robloxden.com/game-codes/myth-piece"
 }

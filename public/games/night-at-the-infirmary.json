@@ -1,7 +1,32 @@
 {
  "slug": "night-at-the-infirmary",
  "name": "Night At The Infirmary",
- "codes": [],
- "updated": "2026-12-17T00:06:17.621Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "UPD5",
+   "reward": "150 Shards"
+  },
+  {
+   "code": "UPD4",
+   "reward": "250 Shards"
+  },
+  {
+   "code": "UPD3",
+   "reward": "250 Shards"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "250 Shards"
+  },
+  {
+   "code": "UPD1",
+   "reward": "275 Shards"
+  }
+ ],
+ "updated": "2026-12-18T04:58:32.446Z",
  "source": "https://robloxden.com/game-codes/night-at-the-infirmary"
 }

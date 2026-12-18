@@ -1,7 +1,28 @@
 {
  "slug": "unlimited-battlegrounds",
  "name": "Unlimited Battlegrounds",
- "codes": [],
- "updated": "2026-12-17T00:06:11.224Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SUPERSECRETEMOTE",
+   "reward": "a This is Called Emote"
+  },
+  {
+   "code": "SPOOKY",
+   "reward": "a That's a nice hat Emote"
+  },
+  {
+   "code": "NEWTITLESYSTEM",
+   "reward": "New Title and Aizo Emote"
+  },
+  {
+   "code": "HELLOVERITY",
+   "reward": "Six-Seven Emote"
+  }
+ ],
+ "updated": "2026-12-18T04:58:23.833Z",
  "source": "https://robloxden.com/game-codes/unlimited-battlegrounds"
 }

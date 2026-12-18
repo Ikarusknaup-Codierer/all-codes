@@ -11,12 +11,12 @@
    "reward": "New"
   },
   {
-   "code": "JUNGLELIFE",
-   "reward": "50 Gems"
+   "code": "STARTER",
+   "reward": "Starter"
   },
   {
-   "code": "HEART",
-   "reward": "1 Valentine Torch"
+   "code": "HORNS",
+   "reward": "1 Darkhorn Torch (VIP ONLY)"
   },
   {
    "code": "GIFT",
@@ -27,6 +27,6 @@
    "reward": "1,500 Cash"
   }
  ],
- "updated": "2026-12-17T00:04:20.533Z",
+ "updated": "2026-12-18T04:56:21.347Z",
  "source": "https://robloxden.com/game-codes/outlaster"
 }

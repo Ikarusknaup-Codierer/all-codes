@@ -1,7 +1,32 @@
 {
  "slug": "shred",
  "name": "Shred",
- "codes": [],
- "updated": "2026-12-17T00:07:25.244Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "40KWOW",
+   "reward": "500 Coins"
+  },
+  {
+   "code": "SnowboardSeason",
+   "reward": "the Halloween Jacket"
+  },
+  {
+   "code": "WinterIsComing",
+   "reward": "500 Coins"
+  },
+  {
+   "code": "TheBig50K",
+   "reward": "500 Coins"
+  },
+  {
+   "code": "LevelUpTime",
+   "reward": "900 Coins"
+  }
+ ],
+ "updated": "2026-12-18T04:59:50.605Z",
  "source": "https://robloxden.com/game-codes/shred"
 }

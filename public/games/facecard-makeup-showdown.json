@@ -1,7 +1,48 @@
 {
  "slug": "facecard-makeup-showdown",
  "name": "Facecard: Makeup Showdown",
- "codes": [],
- "updated": "2026-12-17T00:07:28.488Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "THANKSGIVING26",
+   "reward": "the Turkey Hat"
+  },
+  {
+   "code": "FirstTo50M",
+   "reward": "$1,000 Cashback and 3 of Every Reaction"
+  },
+  {
+   "code": "TWITCHCON26",
+   "reward": "the Kitty Headset"
+  },
+  {
+   "code": "1MFACES",
+   "reward": "$1,000 Cash and 3 of Every Reaction"
+  },
+  {
+   "code": "10M",
+   "reward": "the Dramatic Doll Lashes"
+  },
+  {
+   "code": "DidItBetter",
+   "reward": "the Homeless Smile Pose and Holding It Pose"
+  },
+  {
+   "code": "1MVisits",
+   "reward": "1,000 Cash"
+  },
+  {
+   "code": "CLIPIT",
+   "reward": "3 Streamer Reactions"
+  },
+  {
+   "code": "Release",
+   "reward": "500 Cash"
+  }
+ ],
+ "updated": "2026-12-18T04:59:54.734Z",
  "source": "https://robloxden.com/game-codes/facecard-makeup-showdown"
 }

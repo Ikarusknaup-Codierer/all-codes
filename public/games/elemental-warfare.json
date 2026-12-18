@@ -1,7 +1,44 @@
 {
  "slug": "elemental-warfare",
  "name": "Elemental Warfare",
- "codes": [],
- "updated": "2026-12-17T00:07:29.592Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "HOTMAGMA",
+   "reward": "10 Spins"
+  },
+  {
+   "code": "FUSIONELEMENTSSOON",
+   "reward": "9 Spins"
+  },
+  {
+   "code": "POISON",
+   "reward": "10 Spins"
+  },
+  {
+   "code": "NOVERIFY",
+   "reward": "5 Spins"
+  },
+  {
+   "code": "SPINSAREWINS",
+   "reward": "10 Spins"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "5 Spins"
+  },
+  {
+   "code": "Mygame43",
+   "reward": "Unknown Reward"
+  },
+  {
+   "code": "FREEDIAMOND20",
+   "reward": "50 Diamonds"
+  }
+ ],
+ "updated": "2026-12-18T04:59:56.038Z",
  "source": "https://robloxden.com/game-codes/elemental-warfare"
 }

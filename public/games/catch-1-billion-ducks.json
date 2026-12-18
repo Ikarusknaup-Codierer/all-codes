@@ -1,7 +1,28 @@
 {
  "slug": "catch-1-billion-ducks",
  "name": "Catch 1 Billion Ducks",
- "codes": [],
- "updated": "2026-12-17T00:07:36.670Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SORRY",
+   "reward": "300 Alien Feathers and 1K Feathers"
+  },
+  {
+   "code": "ALIENS",
+   "reward": "50 Alien Feathers and 100 Feathers"
+  },
+  {
+   "code": "TROPHIES",
+   "reward": "150 Feathers"
+  },
+  {
+   "code": "DUCKS",
+   "reward": "60 Feathers"
+  }
+ ],
+ "updated": "2026-12-18T05:00:04.996Z",
  "source": "https://robloxden.com/game-codes/catch-1-billion-ducks"
 }

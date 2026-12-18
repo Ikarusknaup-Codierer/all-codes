@@ -1,7 +1,32 @@
 {
  "slug": "sell-fries",
  "name": "Sell Fries",
- "codes": [],
- "updated": "2026-12-17T00:06:54.393Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "PutTheFriesInTheBag",
+   "reward": "1.25x Gems (1 Hour)"
+  },
+  {
+   "code": "Chapter2",
+   "reward": "3 Spins"
+  },
+  {
+   "code": "7000Members",
+   "reward": "3 Class Spins"
+  },
+  {
+   "code": "PlsCode",
+   "reward": "100 Gems and 100 Candies"
+  },
+  {
+   "code": "Golden",
+   "reward": "a Golden Vacuum (next game)"
+  }
+ ],
+ "updated": "2026-12-18T04:59:15.565Z",
  "source": "https://robloxden.com/game-codes/sell-fries"
 }

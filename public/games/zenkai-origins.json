@@ -1,7 +1,24 @@
 {
  "slug": "zenkai-origins",
  "name": "Zenkai Origins",
- "codes": [],
- "updated": "2026-12-17T00:07:32.379Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FREEMONEY",
+   "reward": "5,000 Zeni"
+  },
+  {
+   "code": "GETDAGRIND",
+   "reward": "a 15 Minute 2x XP Boost"
+  },
+  {
+   "code": "ZeklarTestCode",
+   "reward": ""
+  }
+ ],
+ "updated": "2026-12-18T04:59:59.611Z",
  "source": "https://robloxden.com/game-codes/zenkai-origins"
 }

@@ -1,7 +1,36 @@
 {
  "slug": "dog-piece",
  "name": "Dog Piece",
- "codes": [],
- "updated": "2026-12-17T00:06:51.467Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FixData",
+   "reward": "500 Gems"
+  },
+  {
+   "code": "DogGemNew",
+   "reward": "500 Gems"
+  },
+  {
+   "code": "Dog100KVisits",
+   "reward": "500 Gems"
+  },
+  {
+   "code": "DogHalloween",
+   "reward": "500 Gems"
+  },
+  {
+   "code": "Dog2000DisMember",
+   "reward": "500 Gems"
+  },
+  {
+   "code": "Dog2000K",
+   "reward": "400 Gems"
+  }
+ ],
+ "updated": "2026-12-18T04:59:12.127Z",
  "source": "https://robloxden.com/game-codes/dog-piece"
 }

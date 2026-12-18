@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "NUCLEAR",
+   "code": "luckboost",
+   "reward": "Luck Boost"
+  },
+  {
+   "code": "SATURN",
    "reward": "2 Ultra Lucky Boosts"
   },
   {
-   "code": "SANTA",
-   "reward": "3 Lucky Boosts"
+   "code": "THANKS20K",
+   "reward": "2 Ultra Lucky Boosts"
   },
   {
-   "code": "STEAMPUNK",
+   "code": "5KTHANKS",
    "reward": "2 2x Damage Boosts"
   },
   {
-   "code": "RELEASE",
-   "reward": "1 2x Coins Boost"
-  },
-  {
-   "code": "15M",
-   "reward": "2 Ultra Lucky Boosts"
+   "code": "SUN",
+   "reward": "4 Ultra Lucky Boosts"
   }
  ],
- "updated": "2026-12-16T23:54:56.355Z",
+ "updated": "2026-12-18T04:45:42.933Z",
  "source": "https://robloxden.com/game-codes/timber-champions"
 }

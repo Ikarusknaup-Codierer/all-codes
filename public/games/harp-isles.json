@@ -1,7 +1,16 @@
 {
  "slug": "harp-isles",
  "name": "Harp Isles",
- "codes": [],
- "updated": "2026-12-17T12:55:03.700Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "LATEPOTATO",
+   "reward": "Rewards"
+  }
+ ],
+ "updated": "2026-12-18T21:57:25.121Z",
  "source": "https://robloxden.com/game-codes/harp-isles"
 }

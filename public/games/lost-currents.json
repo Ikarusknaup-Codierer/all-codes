@@ -15,11 +15,11 @@
    "reward": "15 Gold"
   },
   {
-   "code": "SAWFISH",
-   "reward": "5 Gold"
+   "code": "DELAY",
+   "reward": "10 Gold"
   },
   {
-   "code": "DELAY",
+   "code": "ISLANDS",
    "reward": "10 Gold"
   },
   {
@@ -27,6 +27,6 @@
    "reward": "15 Gold"
   }
  ],
- "updated": "2026-12-17T12:50:30.190Z",
+ "updated": "2026-12-18T21:53:07.015Z",
  "source": "https://robloxden.com/game-codes/lost-currents"
 }

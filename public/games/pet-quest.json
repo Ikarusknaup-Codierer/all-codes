@@ -11,22 +11,22 @@
    "reward": "25 of each Tier VI Potions"
   },
   {
-   "code": "update18",
-   "reward": "Boost Potions"
+   "code": "100kvisits",
+   "reward": "Misc. Rewards"
   },
   {
-   "code": "4mvisits",
+   "code": "oldcode1",
+   "reward": "Misc. Rewards"
+  },
+  {
+   "code": "Update16",
    "reward": "Freebies"
   },
   {
    "code": "Update9",
    "reward": "Level VI Boost Potions"
-  },
-  {
-   "code": "Season1",
-   "reward": "Free Rewards"
   }
  ],
- "updated": "2026-12-17T12:47:22.546Z",
+ "updated": "2026-12-18T21:50:03.363Z",
  "source": "https://robloxden.com/game-codes/pet-quest"
 }

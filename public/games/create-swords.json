@@ -1,7 +1,12 @@
 {
  "slug": "create-swords",
  "name": "Create Swords!",
- "codes": [],
- "updated": "2026-12-17T12:50:03.538Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  }
+ ],
+ "updated": "2026-12-18T21:52:40.445Z",
  "source": "https://robloxden.com/game-codes/create-swords"
 }

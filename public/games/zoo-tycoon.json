@@ -11,10 +11,6 @@
    "reward": "2,000 Cash"
   },
   {
-   "code": "WEEKEND",
-   "reward": "1,000 Cash"
-  },
-  {
    "code": "EASTER",
    "reward": "6,000 Cash"
   },
@@ -25,8 +21,12 @@
   {
    "code": "THANKYOU",
    "reward": "1,000 Cash"
+  },
+  {
+   "code": "UPVOTEFORUPDATES",
+   "reward": "1,000 Cash"
   }
  ],
- "updated": "2026-12-17T05:17:25.719Z",
+ "updated": "2026-12-18T12:18:50.078Z",
  "source": "https://robloxden.com/game-codes/zoo-tycoon"
 }

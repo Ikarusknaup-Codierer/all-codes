@@ -11,10 +11,6 @@
    "reward": "Free Souls"
   },
   {
-   "code": "EMERALDSSS",
-   "reward": "15 Tier Five Keys"
-  },
-  {
    "code": "NEWEVENT",
    "reward": "6,000 Souls"
   },
@@ -25,8 +21,12 @@
   {
    "code": "NEWUPDATE",
    "reward": "200 Dust"
+  },
+  {
+   "code": "FreeStuff",
+   "reward": "900 Souls"
   }
  ],
- "updated": "2026-12-17T05:29:01.933Z",
+ "updated": "2026-12-18T12:28:18.002Z",
  "source": "https://robloxden.com/game-codes/undertale-timeline-reset"
 }

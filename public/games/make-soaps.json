@@ -11,10 +11,6 @@
    "reward": "25 Scent Capsules and a Lather Lane Local Title"
   },
   {
-   "code": "1MONTH",
-   "reward": "50 Candles and 15 Scent Capsules"
-  },
-  {
    "code": "CARAMEL",
    "reward": "50 Scent Capsules, 1.5K Coins and 100 Acorns"
   },
@@ -25,8 +21,12 @@
   {
    "code": "SEB",
    "reward": "50 Scent Capsules , 1,500 Coins , and 150 Acorns"
+  },
+  {
+   "code": "SPECIALDELIVERY",
+   "reward": "50 Acorns and 10 Scent Capsules"
   }
  ],
- "updated": "2026-12-17T05:28:48.124Z",
+ "updated": "2026-12-18T12:28:05.690Z",
  "source": "https://robloxden.com/game-codes/make-soaps"
 }

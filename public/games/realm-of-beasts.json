@@ -7,12 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "Dragonweek",
-   "reward": "2K Gold"
-  },
-  {
    "code": "HOLLOW_MASK",
    "reward": "1,500 Gold"
+  },
+  {
+   "code": "HEADLESS_DRAGONMAN",
+   "reward": "2,000 Gold"
   },
   {
    "code": "THEREDANDGOLD",
@@ -27,6 +27,6 @@
    "reward": "5,000 Gold"
   }
  ],
- "updated": "2026-12-17T05:31:30.652Z",
+ "updated": "2026-12-18T12:30:38.711Z",
  "source": "https://robloxden.com/game-codes/realm-of-beasts"
 }

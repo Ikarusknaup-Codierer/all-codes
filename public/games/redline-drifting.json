@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "Halloween",
-   "reward": "7K Goosebucks And The Halloween Special Car"
-  },
-  {
    "code": "4JULY",
    "reward": "4th Of July Car And 5K Goosebucks"
   },
@@ -19,7 +15,11 @@
    "reward": "Reward"
   },
   {
-   "code": "update2",
+   "code": "30kfavs",
+   "reward": "Reward"
+  },
+  {
+   "code": "jdm",
    "reward": "Reward"
   },
   {
@@ -27,6 +27,6 @@
    "reward": "Reward"
   }
  ],
- "updated": "2026-12-17T05:19:19.962Z",
+ "updated": "2026-12-18T12:20:38.428Z",
  "source": "https://robloxden.com/game-codes/redline-drifting"
 }

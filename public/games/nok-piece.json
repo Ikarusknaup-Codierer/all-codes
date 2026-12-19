@@ -23,14 +23,14 @@
    "reward": "1 Stat Reset"
   },
   {
-   "code": "!200k",
-   "reward": "Stat Reset"
+   "code": "!BeliRestore2",
+   "reward": "A Reward"
   },
   {
-   "code": "!ShutdownPiece",
-   "reward": "1 Stat Reset"
+   "code": "!200k",
+   "reward": "Stat Reset"
   }
  ],
- "updated": "2026-12-18T04:53:20.009Z",
+ "updated": "2026-12-19T11:52:53.505Z",
  "source": "https://robloxden.com/game-codes/nok-piece"
 }

@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "NEW",
-   "reward": "New"
+   "code": "CRYS",
+   "reward": "Crys"
   },
   {
-   "code": "STARTER",
-   "reward": "Starter"
+   "code": "JUNGLELIFE",
+   "reward": "50 Gems"
   },
   {
-   "code": "HORNS",
-   "reward": "1 Darkhorn Torch (VIP ONLY)"
+   "code": "HOLIDAY",
+   "reward": "2,000 Cash"
   },
   {
    "code": "GIFT",
@@ -25,8 +25,12 @@
   {
    "code": "PAYCHECK",
    "reward": "1,500 Cash"
+  },
+  {
+   "code": "NEW",
+   "reward": "New"
   }
  ],
- "updated": "2026-12-18T04:56:21.347Z",
+ "updated": "2026-12-19T11:55:46.180Z",
  "source": "https://robloxden.com/game-codes/outlaster"
 }

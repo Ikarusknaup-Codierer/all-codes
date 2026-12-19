@@ -11,11 +11,7 @@
    "reward": "15,000 Muscle"
   },
   {
-   "code": "HAUNTED",
-   "reward": ""
-  },
-  {
-   "code": "BOSS",
+   "code": "SECRET",
    "reward": ""
   },
   {
@@ -25,8 +21,12 @@
   {
    "code": "SUMM3RR",
    "reward": "20 Crowns"
+  },
+  {
+   "code": "TOY",
+   "reward": "10,000 Muscle and 2,000 Gems"
   }
  ],
- "updated": "2026-12-18T04:47:00.153Z",
+ "updated": "2026-12-19T11:46:47.716Z",
  "source": "https://robloxden.com/game-codes/strong-muscle-simulator"
 }

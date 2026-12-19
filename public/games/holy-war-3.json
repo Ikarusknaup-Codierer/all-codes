@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "10MILLYOURWELCOME",
+   "code": "SACREDTREASURE",
+   "reward": "Spins"
+  },
+  {
+   "code": "YOUWANTGOLD",
+   "reward": "Gold"
+  },
+  {
+   "code": "STATRESET10",
+   "reward": "a Stat Reset"
+  },
+  {
+   "code": "SKILLRACE",
+   "reward": "Race Spins"
+  },
+  {
+   "code": "DEMONMAGIC",
    "reward": "Magic Spins"
-  },
-  {
-   "code": "100FORGANG",
-   "reward": "Magic Spins"
-  },
-  {
-   "code": "100K",
-   "reward": ""
-  },
-  {
-   "code": "WERSORRYROBLOXSUX",
-   "reward": "100,000 XP"
-  },
-  {
-   "code": "HBDBANDWIN2",
-   "reward": "150 Magic Spins"
   }
  ],
- "updated": "2026-12-18T04:54:15.066Z",
+ "updated": "2026-12-19T11:53:46.881Z",
  "source": "https://robloxden.com/game-codes/holy-war-3"
 }

@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "100LIKES",
-   "reward": "Expired Reward"
-  },
-  {
    "code": "500LIKES",
    "reward": "Free Rewards"
   },
   {
-   "code": "250LIKES",
-   "reward": "Free Rewards"
+   "code": "5KLIKES",
+   "reward": "2x Fear Boost"
+  },
+  {
+   "code": "SHINY",
+   "reward": "3x Workout Boost"
   },
   {
    "code": "2000LIKES",
@@ -27,6 +27,6 @@
    "reward": "a 2x Fear Boost (15 Minutes)"
   }
  ],
- "updated": "2026-12-18T04:52:51.491Z",
+ "updated": "2026-12-19T11:52:27.522Z",
  "source": "https://robloxden.com/game-codes/horror-simulator"
 }

@@ -11,10 +11,6 @@
    "reward": "300 Shrek Coins"
   },
   {
-   "code": "200million",
-   "reward": "200 Coins"
-  },
-  {
    "code": "SNOW",
    "reward": "100 Coins"
   },
@@ -23,10 +19,14 @@
    "reward": "100 Coins"
   },
   {
+   "code": "booster400",
+   "reward": "275 Coins"
+  },
+  {
    "code": "300million!",
    "reward": "300 Coins"
   }
  ],
- "updated": "2026-12-18T04:47:03.164Z",
+ "updated": "2026-12-19T11:46:50.582Z",
  "source": "https://robloxden.com/game-codes/shrek-in-the-backrooms"
 }

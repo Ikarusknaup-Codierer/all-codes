@@ -11,8 +11,8 @@
    "reward": "15 Minutes Cog And Battery Boost"
   },
   {
-   "code": "62MPlayers",
-   "reward": "some boosts"
+   "code": "LoveYourSelf",
+   "reward": "5,000 Hearts"
   },
   {
    "code": "RUSSO",
@@ -21,8 +21,12 @@
   {
    "code": "FREEGEMS",
    "reward": "5,000 Gems"
+  },
+  {
+   "code": "XMASUPDATE",
+   "reward": "500 Coins"
   }
  ],
- "updated": "2026-12-18T04:50:18.723Z",
+ "updated": "2026-12-19T11:49:56.456Z",
  "source": "https://robloxden.com/game-codes/champion-simulator"
 }

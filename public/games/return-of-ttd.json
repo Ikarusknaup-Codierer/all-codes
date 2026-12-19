@@ -15,18 +15,18 @@
    "reward": "rewards"
   },
   {
-   "code": "Merchant",
-   "reward": "Coins"
-  },
-  {
-   "code": "Spider",
+   "code": "Free",
    "reward": "Coins"
   },
   {
    "code": "Release",
    "reward": "Coins"
+  },
+  {
+   "code": "Coins",
+   "reward": "Coins"
   }
  ],
- "updated": "2026-12-18T04:51:25.695Z",
+ "updated": "2026-12-19T11:51:03.508Z",
  "source": "https://robloxden.com/game-codes/return-of-ttd"
 }

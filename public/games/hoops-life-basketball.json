@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "Spooky",
-   "reward": "100 Halloween Coins"
+   "code": "Season3",
+   "reward": "150 Coins"
   },
   {
-   "code": "Chance",
+   "code": "Champion",
    "reward": "10 Chance Crates"
   },
   {
-   "code": "GoldRush",
-   "reward": "50 Gold"
+   "code": "TrophyEvent",
+   "reward": "Free Rewards"
   },
   {
-   "code": "Snatchback",
-   "reward": "100 Coins"
+   "code": "Mascots",
+   "reward": "250 Coins"
   },
   {
-   "code": "GreenVFX",
+   "code": "RevampedDribbles",
    "reward": "250 Coins"
   }
  ],
- "updated": "2026-12-18T04:49:47.122Z",
+ "updated": "2026-12-19T11:49:25.837Z",
  "source": "https://robloxden.com/game-codes/hoops-life-basketball"
 }

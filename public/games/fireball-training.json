@@ -1,7 +1,60 @@
 {
  "slug": "fireball-training",
  "name": "Fireball Training",
- "codes": [],
- "updated": "2026-12-18T21:58:20.931Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "NewUpdate",
+   "reward": "5,000 Punch Power"
+  },
+  {
+   "code": "SorryForTheBugs",
+   "reward": "a 5 Minutes Power Boost"
+  },
+  {
+   "code": "Release",
+   "reward": "a 5 Minutes Power Boost"
+  },
+  {
+   "code": "NewInviteRewards",
+   "reward": "a 5 Minutes Power Boost"
+  },
+  {
+   "code": "SubToRusso",
+   "reward": "1,000 Punch Power"
+  },
+  {
+   "code": "SubToBaxtrix",
+   "reward": "1,000 Punch Power"
+  },
+  {
+   "code": "ItsMeBelowZero",
+   "reward": "1,000 Punch Power"
+  },
+  {
+   "code": "SubToFreekid26",
+   "reward": "1,000 Punch Power"
+  },
+  {
+   "code": "SubToSnickers",
+   "reward": "3,000 Punch Power"
+  },
+  {
+   "code": "SecretCode",
+   "reward": "5 Strength"
+  },
+  {
+   "code": "LikeForUpdates",
+   "reward": "5 Strength"
+  },
+  {
+   "code": "Play30MinsForPet",
+   "reward": "10 Strength"
+  }
+ ],
+ "updated": "2026-12-19T21:17:16.294Z",
  "source": "https://robloxden.com/game-codes/fireball-training"
 }

@@ -1,7 +1,36 @@
 {
  "slug": "wimble-world-tennis",
  "name": "WimbleWorld Tennis",
- "codes": [],
- "updated": "2026-12-18T21:57:08.925Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SuperWimbleTrail",
+   "reward": "Free Trail"
+  },
+  {
+   "code": "STAR",
+   "reward": "30 WimbleBux"
+  },
+  {
+   "code": "SuperWimbleEffect",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "SuperWimbleBux",
+   "reward": "80 WimbleBux"
+  },
+  {
+   "code": "30MILVISITS",
+   "reward": "50,000 Yen"
+  },
+  {
+   "code": "SUNCHILD",
+   "reward": "20 Lucky Style Spins & 20 Lucky Flow Spins"
+  }
+ ],
+ "updated": "2026-12-19T21:15:54.773Z",
  "source": "https://robloxden.com/game-codes/wimble-world-tennis"
 }

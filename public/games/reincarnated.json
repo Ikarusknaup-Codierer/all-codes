@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "REIGNITED",
-   "reward": "50 Cosmite and 5 Solar Box"
+   "code": "welcomeBackReddit",
+   "reward": "25 Cosmite , 3 Solar Boxes , and a Dropper"
   },
   {
-   "code": "Lucky_Blocks",
-   "reward": "12 Lucky Blocks"
-  },
-  {
-   "code": "PatchinStuff",
-   "reward": "25 Cosmite"
-  },
-  {
-   "code": "Pointer",
+   "code": "Crafting",
    "reward": "Reward"
   },
   {
    "code": "Blueprints",
    "reward": "Reward"
+  },
+  {
+   "code": "SpookyPop",
+   "reward": "the Spooky Pop"
+  },
+  {
+   "code": "WelcomeBack",
+   "reward": "1 Nature’s Grasp , 1 Giant Diamond Mine , and 5 Solar Boxes"
   }
  ],
- "updated": "2026-12-18T21:53:45.727Z",
+ "updated": "2026-12-19T21:12:06.481Z",
  "source": "https://robloxden.com/game-codes/reincarnated"
 }

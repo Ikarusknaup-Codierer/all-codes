@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "POTIONS",
+   "code": "SAMMY",
+   "reward": "Clicks And UGC Rewards"
+  },
+  {
+   "code": "JANDEL",
+   "reward": "Clicks And UGC Rewards"
+  },
+  {
+   "code": "2025",
    "reward": "Clicks And Potions"
   },
   {
-   "code": "3MVISITS",
+   "code": "15KLIKES",
    "reward": "Extra Boosts"
   },
   {
-   "code": "UPDATE",
-   "reward": "Extra Boosts"
-  },
-  {
-   "code": "99NIGHT",
-   "reward": "30,000 Clicks"
-  },
-  {
-   "code": "OWL",
-   "reward": "20,000 Clicks"
+   "code": "NEWUGC",
+   "reward": "50,000 Clicks"
   }
  ],
- "updated": "2026-12-18T21:55:54.363Z",
+ "updated": "2026-12-19T21:14:30.674Z",
  "source": "https://robloxden.com/game-codes/click-for-free-ugc-items"
 }

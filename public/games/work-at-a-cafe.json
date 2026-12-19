@@ -1,7 +1,32 @@
 {
  "slug": "work-at-a-cafe",
  "name": "Work at a Cafe",
- "codes": [],
- "updated": "2026-12-18T21:57:05.867Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SPRINGMAP",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "APRIL",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "PrideCrate",
+   "reward": "Crate"
+  },
+  {
+   "code": "PRIDE",
+   "reward": "Pride Counter"
+  },
+  {
+   "code": "FourthOfJuly",
+   "reward": "Free Rewards"
+  }
+ ],
+ "updated": "2026-12-19T21:15:51.179Z",
  "source": "https://robloxden.com/game-codes/work-at-a-cafe"
 }

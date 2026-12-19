@@ -19,10 +19,14 @@
    "reward": "Race Reset"
   },
   {
-   "code": "UZENGOAT",
-   "reward": "25 Spins"
+   "code": "UPDATE1",
+   "reward": "35 Clan Spins"
+  },
+  {
+   "code": "morespins",
+   "reward": "20 Spins"
   }
  ],
- "updated": "2026-12-18T21:49:12.023Z",
+ "updated": "2026-12-19T21:07:09.770Z",
  "source": "https://robloxden.com/game-codes/slayerbound"
 }

@@ -1,7 +1,32 @@
 {
  "slug": "solve-the-cube",
  "name": "Solve The Cube",
- "codes": [],
- "updated": "2026-12-18T21:57:09.421Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SAKURA",
+   "reward": "Sakura Title"
+  },
+  {
+   "code": "PYRAMINX",
+   "reward": "Pastel Pyraminx Skin"
+  },
+  {
+   "code": "Hallow",
+   "reward": "2,000 Coins"
+  },
+  {
+   "code": "Welcome",
+   "reward": "500 Coins"
+  },
+  {
+   "code": "Supinator",
+   "reward": "30 Coins"
+  }
+ ],
+ "updated": "2026-12-19T21:15:55.343Z",
  "source": "https://robloxden.com/game-codes/solve-the-cube"
 }

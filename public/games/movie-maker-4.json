@@ -1,7 +1,20 @@
 {
  "slug": "movie-maker-4",
  "name": "Movie Maker 4",
- "codes": [],
- "updated": "2026-12-18T21:58:22.516Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "YTSUBTHANKS",
+   "reward": "1 Neon Block"
+  },
+  {
+   "code": "BONICNEEDSTOTESTTHINGSMORE",
+   "reward": "50 Hype"
+  }
+ ],
+ "updated": "2026-12-19T21:17:18.301Z",
  "source": "https://robloxden.com/game-codes/movie-maker-4"
 }

@@ -7,8 +7,8 @@
    "reward": "Description"
   },
   {
-   "code": "ApologiesForDelay",
-   "reward": "Reawakening Token"
+   "code": "DeathAuras",
+   "reward": "2,500 Universal Coins"
   },
   {
    "code": "Advent24",
@@ -21,8 +21,12 @@
   {
    "code": "NEWMAP",
    "reward": "250 Universal"
+  },
+  {
+   "code": "TYFORSUPPORT",
+   "reward": "1,500 Universal"
   }
  ],
- "updated": "2026-12-18T21:54:57.713Z",
+ "updated": "2026-12-19T21:13:28.345Z",
  "source": "https://robloxden.com/game-codes/spts-return-of-the-reaper"
 }

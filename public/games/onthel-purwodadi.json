@@ -1,7 +1,32 @@
 {
  "slug": "onthel-purwodadi",
  "name": "Onthel Purwodadi",
- "codes": [],
- "updated": "2026-12-18T21:58:06.940Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "ACEBAUKETEK",
+   "reward": "Rp 100M"
+  },
+  {
+   "code": "DELAYROBLOXNYANGAJAKBERANTEM",
+   "reward": "122M Rp"
+  },
+  {
+   "code": "GAGALUPDATE",
+   "reward": "Rp 100M"
+  },
+  {
+   "code": "Hirez",
+   "reward": "100M RP"
+  },
+  {
+   "code": "massiveupdate",
+   "reward": "Rp 100M"
+  }
+ ],
+ "updated": "2026-12-19T21:17:00.381Z",
  "source": "https://robloxden.com/game-codes/onthel-purwodadi"
 }

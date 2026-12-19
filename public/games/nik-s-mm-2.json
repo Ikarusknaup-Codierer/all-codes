@@ -1,7 +1,16 @@
 {
  "slug": "nik-s-mm-2",
  "name": "Nik's MM2",
- "codes": [],
- "updated": "2026-12-18T21:58:00.900Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RANDOM",
+   "reward": "50 Random Knives"
+  }
+ ],
+ "updated": "2026-12-19T21:16:53.511Z",
  "source": "https://robloxden.com/game-codes/nik-s-mm-2"
 }

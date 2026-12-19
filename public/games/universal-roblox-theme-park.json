@@ -1,7 +1,24 @@
 {
  "slug": "universal-roblox-theme-park",
  "name": "Universal Roblox Theme Park",
- "codes": [],
- "updated": "2026-12-18T21:57:54.843Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Spring2026",
+   "reward": "100 UniBux"
+  },
+  {
+   "code": "Winter2026",
+   "reward": "200 unibux"
+  },
+  {
+   "code": "Holidays2025",
+   "reward": "250 UniBux"
+  }
+ ],
+ "updated": "2026-12-19T21:16:46.273Z",
  "source": "https://robloxden.com/game-codes/universal-roblox-theme-park"
 }

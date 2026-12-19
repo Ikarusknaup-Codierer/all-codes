@@ -1,7 +1,40 @@
 {
  "slug": "arise-shadows",
  "name": "Arise a Shadow",
- "codes": [],
- "updated": "2026-12-18T21:58:08.357Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "NewUpdateComingSoon",
+   "reward": "1 Strength Potion and 1 Wins Potion"
+  },
+  {
+   "code": "SixEyesBoss",
+   "reward": "100 Six Eyes"
+  },
+  {
+   "code": "Fixes",
+   "reward": "2 Strength Potions and 4 Wins Potions"
+  },
+  {
+   "code": "AdminAbuseComingSoon",
+   "reward": "2 Strength Potions and 2 Wins Potions"
+  },
+  {
+   "code": "RageBoss",
+   "reward": "500 Boss Tokens"
+  },
+  {
+   "code": "NewLimitedDragonGate",
+   "reward": "1 Eclipse Core Relic"
+  },
+  {
+   "code": "NewGates",
+   "reward": "300 Gate Tokens"
+  }
+ ],
+ "updated": "2026-12-19T21:17:02.070Z",
  "source": "https://robloxden.com/game-codes/arise-shadows"
 }

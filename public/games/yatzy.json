@@ -1,7 +1,24 @@
 {
  "slug": "yatzy",
  "name": "Yatzy",
- "codes": [],
- "updated": "2026-12-18T21:58:13.718Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "1Million",
+   "reward": "1K Gold and 10 Crowns"
+  },
+  {
+   "code": "LUCKYFIND",
+   "reward": "2 Season 2 Basic Crates **"
+  },
+  {
+   "code": "HEROES",
+   "reward": "2.5K Gold"
+  }
+ ],
+ "updated": "2026-12-19T21:17:08.141Z",
  "source": "https://robloxden.com/game-codes/yatzy"
 }

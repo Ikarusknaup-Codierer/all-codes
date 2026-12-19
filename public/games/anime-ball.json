@@ -1,7 +1,32 @@
 {
  "slug": "anime-ball",
  "name": "Anime Ball",
- "codes": [],
- "updated": "2026-12-18T21:58:00.403Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "bugf1xe5",
+   "reward": "Yen"
+  },
+  {
+   "code": "spinsword",
+   "reward": "5 Wheel Spins"
+  },
+  {
+   "code": "easterbunnyhop",
+   "reward": "20,000 Yen, 1,000 Gold, And 1 Luck Boost"
+  },
+  {
+   "code": "SECRETCODE",
+   "reward": "200 Yen"
+  },
+  {
+   "code": "YOURETHEBEST",
+   "reward": "750 Yen"
+  }
+ ],
+ "updated": "2026-12-19T21:16:52.931Z",
  "source": "https://robloxden.com/game-codes/anime-ball"
 }

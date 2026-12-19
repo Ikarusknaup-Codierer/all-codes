@@ -1,7 +1,32 @@
 {
  "slug": "retrials",
  "name": "Re:Trials",
- "codes": [],
- "updated": "2026-12-18T21:58:32.671Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "800KVISITS",
+   "reward": "10 Race Rerolls"
+  },
+  {
+   "code": "MidUpdate",
+   "reward": "20 Race Rerolls"
+  },
+  {
+   "code": "675KVISITS",
+   "reward": "30 Race Rerolls"
+  },
+  {
+   "code": "600KVISITS",
+   "reward": "20 Race Rolls"
+  },
+  {
+   "code": "R1GEL",
+   "reward": "10 Race Rerolls"
+  }
+ ],
+ "updated": "2026-12-19T21:17:30.358Z",
  "source": "https://robloxden.com/game-codes/retrials"
 }

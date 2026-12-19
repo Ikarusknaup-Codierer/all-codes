@@ -1,7 +1,16 @@
 {
  "slug": "troll-pinning-tower",
  "name": "Troll Pinning Tower",
- "codes": [],
- "updated": "2026-12-18T21:57:53.249Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "WeHateTrolls12345Pizza",
+   "reward": "Free Admin (60 Minutes)"
+  }
+ ],
+ "updated": "2026-12-19T21:16:44.549Z",
  "source": "https://robloxden.com/game-codes/troll-pinning-tower"
 }

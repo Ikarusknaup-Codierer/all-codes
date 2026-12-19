@@ -1,7 +1,52 @@
 {
  "slug": "airline-manager-flight-lanes",
  "name": "Airline Manager: Flight Lanes",
- "codes": [],
- "updated": "2026-12-18T21:58:07.467Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Stonks",
+   "reward": "an Exclusive Snowfall Livery Paint Design"
+  },
+  {
+   "code": "PLAME",
+   "reward": "380K Cash"
+  },
+  {
+   "code": "1M",
+   "reward": "Boeing E-4B Nightwatch and Golden Livery"
+  },
+  {
+   "code": "Spin",
+   "reward": "3 Lucky Spins"
+  },
+  {
+   "code": "QOL",
+   "reward": "50,000,000 Cash"
+  },
+  {
+   "code": "Bingus",
+   "reward": "50M Cash"
+  },
+  {
+   "code": "FALL",
+   "reward": "800 Miles"
+  },
+  {
+   "code": "MOBILEFIX",
+   "reward": "1,000 Miles"
+  },
+  {
+   "code": "FREEBIE",
+   "reward": "10 Butter Bars"
+  },
+  {
+   "code": "BELUGA",
+   "reward": "the Airbus Beluga and 500,000 Cash"
+  }
+ ],
+ "updated": "2026-12-19T21:17:00.957Z",
  "source": "https://robloxden.com/game-codes/airline-manager-flight-lanes"
 }

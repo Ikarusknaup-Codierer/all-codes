@@ -1,7 +1,28 @@
 {
  "slug": "effortless-tower",
  "name": "Effortless Tower",
- "codes": [],
- "updated": "2026-12-18T21:58:27.357Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BYEMILITARY",
+   "reward": "1 Free Skip"
+  },
+  {
+   "code": "SAVESKIP",
+   "reward": "1 Free Skip"
+  },
+  {
+   "code": "SUMMER",
+   "reward": "1 Free Skip"
+  },
+  {
+   "code": "THANKYOU",
+   "reward": "1 Free Skip"
+  }
+ ],
+ "updated": "2026-12-19T21:17:24.062Z",
  "source": "https://robloxden.com/game-codes/effortless-tower"
 }

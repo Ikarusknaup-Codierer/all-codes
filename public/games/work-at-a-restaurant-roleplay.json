@@ -1,7 +1,24 @@
 {
  "slug": "work-at-a-restaurant-roleplay",
  "name": "Work at a Restaurant Roleplay",
- "codes": [],
- "updated": "2026-12-18T21:57:07.451Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "welcome",
+   "reward": "90 Coins"
+  },
+  {
+   "code": "fries",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "halloween2025",
+   "reward": "Pumpkin Launcher"
+  }
+ ],
+ "updated": "2026-12-19T21:15:52.969Z",
  "source": "https://robloxden.com/game-codes/work-at-a-restaurant-roleplay"
 }

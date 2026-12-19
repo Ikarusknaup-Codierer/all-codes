@@ -1,7 +1,24 @@
 {
  "slug": "spider-rising-spider-man",
  "name": "Spider Rising: Spider-Man",
- "codes": [],
- "updated": "2026-12-18T21:58:25.860Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "1kccu",
+   "reward": "10 SC"
+  },
+  {
+   "code": "NEWUPDATE",
+   "reward": "25 SC"
+  },
+  {
+   "code": "BIGGESTSPIDERMANGAME",
+   "reward": "30 SC"
+  }
+ ],
+ "updated": "2026-12-19T21:17:22.349Z",
  "source": "https://robloxden.com/game-codes/spider-rising-spider-man"
 }

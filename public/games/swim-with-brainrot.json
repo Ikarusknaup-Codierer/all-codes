@@ -1,7 +1,32 @@
 {
  "slug": "swim-with-brainrot",
  "name": "Swim with Brainrot",
- "codes": [],
- "updated": "2026-12-18T21:57:23.485Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Season",
+   "reward": "1 Sprint"
+  },
+  {
+   "code": "UpData",
+   "reward": "1 Luck Potion"
+  },
+  {
+   "code": "Welcome",
+   "reward": "10 Wins"
+  },
+  {
+   "code": "Trade",
+   "reward": "1 Win Potion"
+  },
+  {
+   "code": "ANIME",
+   "reward": "1 Win Potion"
+  }
+ ],
+ "updated": "2026-12-19T21:16:10.975Z",
  "source": "https://robloxden.com/game-codes/swim-with-brainrot"
 }

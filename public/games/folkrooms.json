@@ -1,7 +1,16 @@
 {
  "slug": "folkrooms",
  "name": "FOLKROOMS",
- "codes": [],
- "updated": "2026-12-18T21:57:13.137Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "VERITYVERITYVERITY",
+   "reward": "1,000 Coins"
+  }
+ ],
+ "updated": "2026-12-19T21:15:59.618Z",
  "source": "https://robloxden.com/game-codes/folkrooms"
 }

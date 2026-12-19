@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "100KFAVORITES",
+   "reward": "2,500 Cash"
+  },
+  {
    "code": "LIONSANDTIGERS",
    "reward": "2,000 Cash"
   },
@@ -21,12 +25,8 @@
   {
    "code": "THANKYOU",
    "reward": "1,000 Cash"
-  },
-  {
-   "code": "UPVOTEFORUPDATES",
-   "reward": "1,000 Cash"
   }
  ],
- "updated": "2026-12-18T12:18:50.078Z",
+ "updated": "2026-12-19T16:48:51.048Z",
  "source": "https://robloxden.com/game-codes/zoo-tycoon"
 }

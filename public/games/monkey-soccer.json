@@ -1,7 +1,32 @@
 {
  "slug": "monkey-soccer",
  "name": "Monkey Soccer",
- "codes": [],
- "updated": "2026-12-18T12:31:32.942Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "luckytime",
+   "reward": "2 Lucky Spins"
+  },
+  {
+   "code": "Vamos",
+   "reward": "1,000 Bananas"
+  },
+  {
+   "code": "Buzz",
+   "reward": "1 Lucky Spin"
+  },
+  {
+   "code": "Kusanagi",
+   "reward": "1 Lucky Spin"
+  },
+  {
+   "code": "Betilo",
+   "reward": "300 Bananas and 1 Lucky Spin"
+  }
+ ],
+ "updated": "2026-12-19T17:00:58.700Z",
  "source": "https://robloxden.com/game-codes/monkey-soccer"
 }

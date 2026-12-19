@@ -1,7 +1,20 @@
 {
  "slug": "escape-poop-for-brainrots",
  "name": "Escape poop for brainrots",
- "codes": [],
- "updated": "2026-12-18T12:32:04.686Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "HAPPY",
+   "reward": "5 Gems"
+  },
+  {
+   "code": "666",
+   "reward": "5,000 Cash"
+  }
+ ],
+ "updated": "2026-12-19T17:01:28.334Z",
  "source": "https://robloxden.com/game-codes/escape-poop-for-brainrots"
 }

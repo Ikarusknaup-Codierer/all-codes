@@ -1,7 +1,16 @@
 {
  "slug": "the-witches-fate",
  "name": "The Witches Fate",
- "codes": [],
- "updated": "2026-12-18T12:31:31.791Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "JEANGREY",
+   "reward": "25,000 Coins"
+  }
+ ],
+ "updated": "2026-12-19T17:00:55.903Z",
  "source": "https://robloxden.com/game-codes/the-witches-fate"
 }

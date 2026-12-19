@@ -11,16 +11,8 @@
    "reward": "Rewards . You must rebirth 2x to redeem this code"
   },
   {
-   "code": "OWL-PLASMA",
-   "reward": "2x Packs and 3x Extra Spins"
-  },
-  {
    "code": "PLASMA-STRIKER",
    "reward": "Rewards . This code requires 2x Rebirth to redeem"
-  },
-  {
-   "code": "METEOR-PLASMA",
-   "reward": "2 of Each Pack and 3 Spins"
   },
   {
    "code": "DIVINE-CHAMP",
@@ -31,8 +23,16 @@
    "reward": "100 Tournament Tokens , 150 Gems , 1 Wiish Ticket , and 2 Spins"
   },
   {
+   "code": "OWL-PLASMA",
+   "reward": "2x Packs and 3x Extra Spins"
+  },
+  {
    "code": "WEAREBACK",
    "reward": "2 Packs (At Rebirth Level) and 3 Extra Spins"
+  },
+  {
+   "code": "METEOR-PLASMA",
+   "reward": "2 of Each Pack and 3 Spins"
   },
   {
    "code": "EPIC-FALCON",
@@ -83,6 +83,6 @@
    "reward": "2 Wish Tickets , 30 Tournament Tokens , 4 Spins , and 100 Gems"
   }
  ],
- "updated": "2026-12-18T12:20:04.045Z",
+ "updated": "2026-12-19T16:50:00.834Z",
  "source": "https://robloxden.com/game-codes/spin-a-soccer-card"
 }

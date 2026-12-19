@@ -11,22 +11,22 @@
    "reward": "200 Gems"
   },
   {
-   "code": "doubleDOUBLE",
+   "code": "fakeCode",
+   "reward": "1 Mythic Crate And 150 Gems"
+  },
+  {
+   "code": "tradinTime",
+   "reward": "75 Gems"
+  },
+  {
+   "code": "5hot4un",
    "reward": "200 Gems"
   },
   {
-   "code": "LEGUP",
-   "reward": "Freebies"
-  },
-  {
-   "code": "KABOOM",
-   "reward": "Freebies"
-  },
-  {
-   "code": "GOGOGO",
+   "code": "BEQUICK",
    "reward": "Freebies"
   }
  ],
- "updated": "2026-12-18T12:27:54.396Z",
+ "updated": "2026-12-19T16:57:28.728Z",
  "source": "https://robloxden.com/game-codes/crash-bots"
 }

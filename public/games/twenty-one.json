@@ -1,7 +1,32 @@
 {
  "slug": "twenty-one",
  "name": "Twenty One",
- "codes": [],
- "updated": "2026-12-17T22:09:14.140Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "WEAREBACK4MORE",
+   "reward": "$1 Cash and an ALPHA Pack"
+  },
+  {
+   "code": "FAST3R",
+   "reward": "3,010 Cash"
+  },
+  {
+   "code": "TWENTY_ONE_1999",
+   "reward": "$5,500 Cash"
+  },
+  {
+   "code": "TH3F00L",
+   "reward": "freebies"
+  },
+  {
+   "code": "IREWROTETHEGAMEANDWANTTODIE",
+   "reward": "Free Rewards"
+  }
+ ],
+ "updated": "2026-12-19T04:48:53.851Z",
  "source": "https://robloxden.com/game-codes/twenty-one"
 }

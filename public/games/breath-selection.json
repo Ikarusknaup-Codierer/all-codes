@@ -1,7 +1,24 @@
 {
  "slug": "breath-selection",
  "name": "Breath Selection",
- "codes": [],
- "updated": "2026-12-17T22:08:45.231Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "slayerbg",
+   "reward": "50 Gold"
+  },
+  {
+   "code": "uk83l43",
+   "reward": "60 Gold"
+  },
+  {
+   "code": "5hp52b4",
+   "reward": "100 Gold"
+  }
+ ],
+ "updated": "2026-12-19T04:48:25.454Z",
  "source": "https://robloxden.com/game-codes/breath-selection"
 }

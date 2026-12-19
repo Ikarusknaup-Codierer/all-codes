@@ -1,7 +1,28 @@
 {
  "slug": "don-t-make-the-rock-angry",
  "name": "Don't Make The Rock Angry",
- "codes": [],
- "updated": "2026-12-17T22:09:26.863Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "therock",
+   "reward": "150 Coins"
+  },
+  {
+   "code": "angry",
+   "reward": "150 Coins"
+  },
+  {
+   "code": "release",
+   "reward": "300 Coins"
+  },
+  {
+   "code": "70kmembers",
+   "reward": "500 Coins"
+  }
+ ],
+ "updated": "2026-12-19T04:49:06.364Z",
  "source": "https://robloxden.com/game-codes/don-t-make-the-rock-angry"
 }

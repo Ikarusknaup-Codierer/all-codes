@@ -1,7 +1,20 @@
 {
  "slug": "be-a-seed",
  "name": "Be A Seed?",
- "codes": [],
- "updated": "2026-12-17T22:09:54.568Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "UPDATE",
+   "reward": "5-hour 2x Cash Boost"
+  },
+  {
+   "code": "WORLD2",
+   "reward": "5-hour 2x Speed Boost"
+  }
+ ],
+ "updated": "2026-12-19T04:49:34.209Z",
  "source": "https://robloxden.com/game-codes/be-a-seed"
 }

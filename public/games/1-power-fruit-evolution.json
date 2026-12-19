@@ -7,36 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "SEATRIALS",
-   "reward": "3,000 Gold , 2,000 Power , 1 Berry Seed , 1 Clover Seed , 1 Bamboo See"
-  },
-  {
-   "code": "ENDLESS",
-   "reward": "5 Summoning Scroll"
-  },
-  {
    "code": "AWAKENING",
    "reward": "900 Gold , 1 Nut Seed , 2 Bean Seeds , 2 Wheat Seeds , and 1 Basic See"
   },
   {
-   "code": "WORLD6",
-   "reward": "3,000 Gold , 2,000 Power , 1 Cotton Seed , 1 Onion Seed , 1 Melon Seed"
-  },
-  {
-   "code": "WORLD4",
-   "reward": "3,000 Gold , 2,000 Power , 2 Acorn Seeds , 1 Nut Seed , and 1 Wheat Se"
-  },
-  {
    "code": "WORLD5",
    "reward": "the 1,500 Gold , 1 Melon Seed , 1 Leaf Seed , 1 Sprout Seed , 2 Bean S"
-  },
-  {
-   "code": "GRANDLADY",
-   "reward": "the 5 Summoning Scroll"
-  },
-  {
-   "code": "WORLD3",
-   "reward": "3,000 Gold , 2,000 Power , 1 Cactus Seed , 1 Melon Seed , 1 Leaf Seed "
   },
   {
    "code": "SCROLLS",
@@ -49,24 +25,8 @@
   {
    "code": "WORLD2",
    "reward": "5,000 Gold , 10,000 Power , 1 Mushroom Seed , 1 Maple Seed , 2 Cotton "
-  },
-  {
-   "code": "SUMMON",
-   "reward": "1 Summoning Scroll"
-  },
-  {
-   "code": "SECRETCODE",
-   "reward": "750 Gold , 1 Clover Seed , 1 Sprout Seed , and 1 Wheat Seed"
-  },
-  {
-   "code": "WELCOME5000",
-   "reward": "5,000 Gold"
-  },
-  {
-   "code": "POWER",
-   "reward": "7,500 Power"
   }
  ],
- "updated": "2026-12-17T21:56:19.570Z",
+ "updated": "2026-12-19T04:36:16.138Z",
  "source": "https://robloxden.com/game-codes/1-power-fruit-evolution"
 }

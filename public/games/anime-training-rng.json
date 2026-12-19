@@ -227,10 +227,14 @@
    "reward": "5 Item Lootboxes"
   },
   {
+   "code": "easter",
+   "reward": "3 Item Lootboxes And 34 Easter Eggs"
+  },
+  {
    "code": "new",
    "reward": "2 Super Roll"
   }
  ],
- "updated": "2026-12-17T22:00:22.432Z",
+ "updated": "2026-12-19T04:40:04.219Z",
  "source": "https://robloxden.com/game-codes/anime-training-rng"
 }

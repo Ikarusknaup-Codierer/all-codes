@@ -11,18 +11,22 @@
    "reward": "1 Random Scroll And 1 Epic Chest"
   },
   {
+   "code": "MOEBloodthirsty",
+   "reward": "1 Net"
+  },
+  {
    "code": "MOEOperatorFangbam",
    "reward": "1 Net"
   },
   {
-   "code": "MOEJoe",
-   "reward": "3 Rare Chests"
-  },
-  {
    "code": "talent",
    "reward": "4 Stat Refunds"
+  },
+  {
+   "code": "Ninjitsu",
+   "reward": "2 Stat Refunds"
   }
  ],
- "updated": "2026-12-17T22:02:50.100Z",
+ "updated": "2026-12-19T04:42:41.458Z",
  "source": "https://robloxden.com/game-codes/ninjitsu-master-of-elements"
 }

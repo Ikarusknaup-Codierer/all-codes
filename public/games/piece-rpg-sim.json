@@ -1,7 +1,56 @@
 {
  "slug": "piece-rpg-sim",
  "name": "PIECE RPG SIM",
- "codes": [],
- "updated": "2026-12-17T22:09:49.355Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "50KLIKES",
+   "reward": "4 Reset Stats Potions , 4 Fast Spin Potions , 4 Race Change Potions , "
+  },
+  {
+   "code": "BATTLEPASS",
+   "reward": "3 Reset Stats Potions , 3 Fast Spin Potions , 5 Race Change Potions , "
+  },
+  {
+   "code": "AWAKENS",
+   "reward": "3 Reset Stats Potions , 3 Fast Spin Potions , 5 Race Change Potions , "
+  },
+  {
+   "code": "47KLIKES",
+   "reward": "4 Reset Stats Potions , 4 Fast Spin Potions , 4 Race Change Potions , "
+  },
+  {
+   "code": "MAZTER",
+   "reward": "3 Reset Stat Potions , 3 Fast Spin Potions , 5 Race Change Potions , 2"
+  },
+  {
+   "code": "QOLUPDATES",
+   "reward": "3 Reset Stats Potions , 3 Fast Spin Potions , 5 Race Change Potions , "
+  },
+  {
+   "code": "43KLIKES",
+   "reward": "4 Reset Stats Potions , 4 Fast Spin Potions , 4 Race Change Potions , "
+  },
+  {
+   "code": "LEO",
+   "reward": "3 Reset Stats Potions , 3 Fast Spin Potions , 5 Race Change Potions , "
+  },
+  {
+   "code": "40KLIKES",
+   "reward": "4 Reset Stats Potions , 4 Fast Spin Potions , 4 Race Change Potions , "
+  },
+  {
+   "code": "35KLIKES",
+   "reward": "4 Hyper Lucky Potions , 4 Reset Stats Potions , 4 Race Change Potions "
+  },
+  {
+   "code": "RELEASE",
+   "reward": "3 XP Potions , 3 Reset Stats Potion , 3 Fast Spins Potions , 3 Auto Qu"
+  }
+ ],
+ "updated": "2026-12-19T04:49:29.212Z",
  "source": "https://robloxden.com/game-codes/piece-rpg-sim"
 }

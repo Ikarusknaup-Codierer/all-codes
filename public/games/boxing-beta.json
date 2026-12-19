@@ -1,7 +1,40 @@
 {
  "slug": "boxing-beta",
  "name": "Boxing Beta!",
- "codes": [],
- "updated": "2026-12-17T22:08:40.275Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SPOOKY",
+   "reward": "150 Cash"
+  },
+  {
+   "code": "365k",
+   "reward": "370 Cash"
+  },
+  {
+   "code": "JOHNMACKLEBERRY",
+   "reward": "100 Cash"
+  },
+  {
+   "code": "340K",
+   "reward": "$340 Cash"
+  },
+  {
+   "code": "sunschi4",
+   "reward": "75 Cash"
+  },
+  {
+   "code": "335K",
+   "reward": "200 Cash"
+  },
+  {
+   "code": "SUMMER45",
+   "reward": "100 Cash"
+  }
+ ],
+ "updated": "2026-12-19T04:48:20.508Z",
  "source": "https://robloxden.com/game-codes/boxing-beta"
 }

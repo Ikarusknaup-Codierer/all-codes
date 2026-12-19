@@ -1,7 +1,28 @@
 {
  "slug": "paint-or-die",
  "name": "PAINT or DIE",
- "codes": [],
- "updated": "2026-12-17T22:09:52.857Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "EASEL",
+   "reward": "$2,000"
+  },
+  {
+   "code": "BRUSHMASTER",
+   "reward": "$2,000"
+  },
+  {
+   "code": "CANVAS",
+   "reward": "$2,000"
+  },
+  {
+   "code": "SPLATTER",
+   "reward": "$2,000"
+  }
+ ],
+ "updated": "2026-12-19T04:49:32.486Z",
  "source": "https://robloxden.com/game-codes/paint-or-die"
 }

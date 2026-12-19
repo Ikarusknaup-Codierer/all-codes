@@ -1,7 +1,24 @@
 {
  "slug": "raise-a-rainbocorn",
  "name": "Raise a Rainbocorn",
- "codes": [],
- "updated": "2026-12-17T22:09:35.810Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Update!",
+   "reward": "Lucky Event Ball"
+  },
+  {
+   "code": "Rainbocorns",
+   "reward": "250 Berries"
+  },
+  {
+   "code": "Release",
+   "reward": "Reward"
+  }
+ ],
+ "updated": "2026-12-19T04:49:16.112Z",
  "source": "https://robloxden.com/game-codes/raise-a-rainbocorn"
 }

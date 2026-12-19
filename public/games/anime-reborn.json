@@ -11,6 +11,10 @@
    "reward": "250 Trait Rerolls , 25 of Each Star , 10 Rainbow Stars , 5 Demon Blood"
   },
   {
+   "code": "Merrychristmas",
+   "reward": "10,000 Candy Canes"
+  },
+  {
    "code": "BannerCostFix",
    "reward": "10,000 Gems And 10 Trait Crystals"
   },
@@ -21,12 +25,8 @@
   {
    "code": "Crystals",
    "reward": "10 Concentrated Crystals for Each Element"
-  },
-  {
-   "code": "VastoLorde",
-   "reward": "5 Trait Crystals and 500 Gems"
   }
  ],
- "updated": "2026-12-17T22:02:43.627Z",
+ "updated": "2026-12-19T04:42:35.227Z",
  "source": "https://robloxden.com/game-codes/anime-reborn"
 }

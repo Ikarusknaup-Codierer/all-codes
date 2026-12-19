@@ -31,10 +31,14 @@
    "reward": "+10 Walk Speed"
   },
   {
-   "code": "MWTRelease",
+   "code": "Speed",
    "reward": ""
+  },
+  {
+   "code": "Meltdown",
+   "reward": "600 Crystals"
   }
  ],
- "updated": "2026-12-17T21:58:56.602Z",
+ "updated": "2026-12-19T04:38:44.335Z",
  "source": "https://robloxden.com/game-codes/mineral-war-tycoon"
 }

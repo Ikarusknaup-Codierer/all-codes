@@ -15,10 +15,6 @@
    "reward": "3 Stats Reset"
   },
   {
-   "code": "7KLIKES",
-   "reward": "5 Grimoire Spins"
-  },
-  {
    "code": "400KVisits",
    "reward": "30 Grimoire Spins"
   },
@@ -113,8 +109,12 @@
   {
    "code": "9KFAVS",
    "reward": "5 Grimoire Spins"
+  },
+  {
+   "code": "7KLIKES",
+   "reward": "5 Grimoire Spins"
   }
  ],
- "updated": "2026-12-17T22:06:23.984Z",
+ "updated": "2026-12-19T04:46:04.194Z",
  "source": "https://robloxden.com/game-codes/grimoires-era-62y4"
 }

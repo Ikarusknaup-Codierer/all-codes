@@ -1,7 +1,32 @@
 {
  "slug": "rocket-riders",
  "name": "Rocket Riders",
- "codes": [],
- "updated": "2026-12-17T22:09:57.183Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "release",
+   "reward": "500 Gems"
+  },
+  {
+   "code": "fish",
+   "reward": "1 2x Gems Boost"
+  },
+  {
+   "code": "1klikes",
+   "reward": "1 2x Gems Boost"
+  },
+  {
+   "code": "desert",
+   "reward": "1 2x Luck Boost"
+  },
+  {
+   "code": "100k",
+   "reward": "Freebies"
+  }
+ ],
+ "updated": "2026-12-19T04:49:36.954Z",
  "source": "https://robloxden.com/game-codes/rocket-riders"
 }

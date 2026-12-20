@@ -1,7 +1,20 @@
 {
  "slug": "bodycam",
  "name": "BODYCAM",
- "codes": [],
- "updated": "2026-12-19T04:48:09.421Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "THXFORWAITING",
+   "reward": "250 Cash"
+  },
+  {
+   "code": "FreeCash",
+   "reward": "150 Cash"
+  }
+ ],
+ "updated": "2026-12-20T04:36:26.306Z",
  "source": "https://robloxden.com/game-codes/bodycam"
 }

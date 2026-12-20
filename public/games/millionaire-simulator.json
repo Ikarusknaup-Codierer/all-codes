@@ -1,7 +1,52 @@
 {
  "slug": "millionaire-simulator",
  "name": "Millionaire Simulator",
- "codes": [],
- "updated": "2026-12-18T21:58:50.185Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Vault",
+   "reward": "2 Money Potions"
+  },
+  {
+   "code": "Profit",
+   "reward": "1 Crown Potion"
+  },
+  {
+   "code": "Builder",
+   "reward": "1 Godly Potion"
+  },
+  {
+   "code": "Crates",
+   "reward": "1 Faster Crate Open"
+  },
+  {
+   "code": "Manager",
+   "reward": "2 Luck Potions"
+  },
+  {
+   "code": "Cashout",
+   "reward": "1 Godly Potion"
+  },
+  {
+   "code": "Investor",
+   "reward": "1 Rebirth Potion"
+  },
+  {
+   "code": "Stacks",
+   "reward": "50k Cash"
+  },
+  {
+   "code": "King",
+   "reward": "an unspecified reward"
+  },
+  {
+   "code": "3663420789",
+   "reward": "50 Credits and 2 Godly Potions"
+  }
+ ],
+ "updated": "2026-12-20T04:23:36.885Z",
  "source": "https://robloxden.com/game-codes/millionaire-simulator"
 }

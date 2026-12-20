@@ -1,7 +1,16 @@
 {
  "slug": "prota-simulator",
  "name": "Prota Simulator",
- "codes": [],
- "updated": "2026-12-19T04:49:13.441Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Alpha01",
+   "reward": "100 Diamonds"
+  }
+ ],
+ "updated": "2026-12-20T04:37:32.495Z",
  "source": "https://robloxden.com/game-codes/prota-simulator"
 }

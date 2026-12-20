@@ -1,7 +1,32 @@
 {
  "slug": "billionaire-simulator-x",
  "name": "Billionaire Simulator X",
- "codes": [],
- "updated": "2026-12-19T04:48:01.889Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Release",
+   "reward": "5 Gems"
+  },
+  {
+   "code": "FreeCash",
+   "reward": "1,000 Cash"
+  },
+  {
+   "code": "100KVisits",
+   "reward": "3 Money Potions , 3 Crown Potions and 2 Gem Potions"
+  },
+  {
+   "code": "10KVisits",
+   "reward": "Unknown Reward"
+  },
+  {
+   "code": "10KVisits!",
+   "reward": "Unknown Reward"
+  }
+ ],
+ "updated": "2026-12-20T04:36:18.816Z",
  "source": "https://robloxden.com/game-codes/billionaire-simulator-x"
 }

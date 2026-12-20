@@ -1,7 +1,20 @@
 {
  "slug": "sandbox-tycoon",
  "name": "Sandbox Tycoon",
- "codes": [],
- "updated": "2026-12-19T04:48:46.920Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "WelcomeSBT",
+   "reward": "300 Cash"
+  },
+  {
+   "code": "SBT_Update",
+   "reward": "400 Cash"
+  }
+ ],
+ "updated": "2026-12-20T04:37:05.150Z",
  "source": "https://robloxden.com/game-codes/sandbox-tycoon"
 }

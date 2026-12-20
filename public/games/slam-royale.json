@@ -1,7 +1,20 @@
 {
  "slug": "slam-royale",
  "name": "Slam Royale",
- "codes": [],
- "updated": "2026-12-19T04:47:05.368Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "250GEMS",
+   "reward": "250 Gems"
+  },
+  {
+   "code": "GIANTGEMS",
+   "reward": "300 Gems"
+  }
+ ],
+ "updated": "2026-12-20T04:35:20.265Z",
  "source": "https://robloxden.com/game-codes/slam-royale"
 }

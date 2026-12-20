@@ -1,7 +1,24 @@
 {
  "slug": "be-a-strongman",
  "name": "Be a Strongman",
- "codes": [],
- "updated": "2026-12-19T04:48:16.213Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "halloween",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "1000likes",
+   "reward": "3,000 Cash"
+  },
+  {
+   "code": "release",
+   "reward": "Free Rewards"
+  }
+ ],
+ "updated": "2026-12-20T04:36:33.641Z",
  "source": "https://robloxden.com/game-codes/be-a-strongman"
 }

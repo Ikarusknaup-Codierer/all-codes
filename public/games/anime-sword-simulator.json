@@ -11,22 +11,22 @@
    "reward": "Giyuu Pet"
   },
   {
-   "code": "23KLIKES",
-   "reward": "Double Gems"
-  },
-  {
    "code": "500KVISITS",
    "reward": "Double Damage"
   },
   {
-   "code": "FlashInLive",
-   "reward": "Free Rewards"
+   "code": "LEVELUP",
+   "reward": "One Super Lucky Boost"
   },
   {
-   "code": "RELEASE",
-   "reward": "250 Energy"
+   "code": "SORRYFORDELAY2",
+   "reward": "10 Minute Lucky Potion, 10 Minute Damage Energy"
+  },
+  {
+   "code": "SOLOBLACK",
+   "reward": "10 Minute Lucky Potion, 10 Minute Damage Potion"
   }
  ],
- "updated": "2026-12-19T04:43:16.926Z",
+ "updated": "2026-12-20T04:31:21.914Z",
  "source": "https://robloxden.com/game-codes/anime-sword-simulator"
 }

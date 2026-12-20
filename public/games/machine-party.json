@@ -1,7 +1,52 @@
 {
  "slug": "machine-party",
  "name": "Machine Party",
- "codes": [],
- "updated": "2026-12-19T04:48:30.931Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "COLDCURRENT",
+   "reward": "1,000 Salvage"
+  },
+  {
+   "code": "ICEPARTY",
+   "reward": "900 Salvage"
+  },
+  {
+   "code": "WELCOME",
+   "reward": "500 Salvage"
+  },
+  {
+   "code": "HALLOWEENTIME",
+   "reward": "2x Salvage (1 Hour)"
+  },
+  {
+   "code": "PENGUIN",
+   "reward": "1.5x Salvage (1 Hour)"
+  },
+  {
+   "code": "PARTYPOWER",
+   "reward": "1.5x Salvage (1 Hour)"
+  },
+  {
+   "code": "EXTRASHIFT",
+   "reward": "1.5x Salvage (1 Hour)"
+  },
+  {
+   "code": "PARTYCRATE",
+   "reward": "a Pet Crate"
+  },
+  {
+   "code": "DRONES",
+   "reward": "a Pet Crate"
+  },
+  {
+   "code": "MACHINECREW",
+   "reward": "the Rare Uniform"
+  }
+ ],
+ "updated": "2026-12-20T04:36:48.824Z",
  "source": "https://robloxden.com/game-codes/machine-party"
 }

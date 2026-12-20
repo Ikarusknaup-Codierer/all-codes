@@ -1,7 +1,84 @@
 {
  "slug": "a-bizarre-run",
  "name": "A Bizarre Run",
- "codes": [],
- "updated": "2026-12-18T21:58:56.017Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "100KINTERESTED",
+   "reward": "2 Arrow and 2 Roka"
+  },
+  {
+   "code": "STAGE3FIX",
+   "reward": "2 Arrow and 2 Roka"
+  },
+  {
+   "code": "350KLIKES",
+   "reward": "2 Arrows and 2 Rokas"
+  },
+  {
+   "code": "QOLUPD",
+   "reward": "1 Shiny Arrow and 1 Roka"
+  },
+  {
+   "code": "10MINDELAY",
+   "reward": "2,000 Cash"
+  },
+  {
+   "code": "300KLIKES",
+   "reward": "1 Shiny Arrow and 7,000 Cash"
+  },
+  {
+   "code": "250KLIKES",
+   "reward": "3 Arrows and 2 Rokakaka Fruit"
+  },
+  {
+   "code": "SHUTDOWNSORRY2",
+   "reward": "1 Spin Ticket , 2 Arrows and 2 Rokakaka"
+  },
+  {
+   "code": "CONSOLEFIX",
+   "reward": "a Shiny Arrow"
+  },
+  {
+   "code": "SHUTDOWNSORRY",
+   "reward": "an Arrow and a Rokakaka Fruit"
+  },
+  {
+   "code": "SCARYMONSTERS",
+   "reward": "2 Arrows and 2 Rokakaka Fruits"
+  },
+  {
+   "code": "WIRED",
+   "reward": "2 Arrows and 2 Rokakaka Fruits"
+  },
+  {
+   "code": "200KLIKES",
+   "reward": "1 Spin"
+  },
+  {
+   "code": "150KLIKES",
+   "reward": "2 Rokas , 2 Arrows , and 1 Spin Ticket"
+  },
+  {
+   "code": "100KLIKES",
+   "reward": "1 Spin Ticket , 2 Stand Arrows and 2 Rokakaka Fruits"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "8,000 Cash"
+  },
+  {
+   "code": "D4C",
+   "reward": "a Rokaka Fruit , 8,000 Cash , and an Arrow"
+  },
+  {
+   "code": "FIXEDANTITEAM",
+   "reward": "a Rokaka Fruit and an Arrow"
+  }
+ ],
+ "updated": "2026-12-20T04:23:43.594Z",
  "source": "https://robloxden.com/game-codes/a-bizarre-run"
 }

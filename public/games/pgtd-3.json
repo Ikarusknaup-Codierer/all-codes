@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "tokens",
-   "reward": "150 Upgrade Tokens"
+   "code": "17000LIKES",
+   "reward": "750 Weapon Ultimator Rerolls"
   },
   {
-   "code": "WEAREBACK",
-   "reward": "250 Cash"
+   "code": "2500Likes",
+   "reward": "2,000 Money"
   },
   {
-   "code": "UpgradeTokens",
-   "reward": "10 Upgrade Token"
+   "code": "GoldRushMillion",
+   "reward": "1,000,000 of 2x Money Boost"
+  },
+  {
+   "code": "LevelsAreUseless",
+   "reward": "50,000 XP"
   },
   {
    "code": "275Likes",
    "reward": "750 MoneyBoost"
-  },
-  {
-   "code": "750Likes",
-   "reward": "5 Levels"
   }
  ],
- "updated": "2026-12-19T04:41:57.519Z",
+ "updated": "2026-12-20T04:29:53.763Z",
  "source": "https://robloxden.com/game-codes/pgtd-3"
 }

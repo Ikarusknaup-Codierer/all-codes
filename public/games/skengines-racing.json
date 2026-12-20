@@ -11,10 +11,6 @@
    "reward": "Some In-Game Freebies"
   },
   {
-   "code": "FRESHSALAD",
-   "reward": "A Free Face And 75 Brownies"
-  },
-  {
    "code": "LUCKYME",
    "reward": "A Free Pot Of Gold Accessory"
   },
@@ -23,10 +19,14 @@
    "reward": "10 Blondie Points"
   },
   {
+   "code": "SKEGGHUNT",
+   "reward": "Easter Basket Accessory"
+  },
+  {
    "code": "WHIP",
    "reward": "320 Brownies"
   }
  ],
- "updated": "2026-12-19T04:37:48.566Z",
+ "updated": "2026-12-20T04:25:40.390Z",
  "source": "https://robloxden.com/game-codes/skengines-racing"
 }

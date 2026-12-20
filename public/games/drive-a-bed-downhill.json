@@ -1,7 +1,16 @@
 {
  "slug": "drive-a-bed-downhill",
  "name": "Drive a Bed Downhill",
- "codes": [],
- "updated": "2026-12-19T04:46:42.151Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "375 Cash"
+  }
+ ],
+ "updated": "2026-12-20T04:34:55.647Z",
  "source": "https://robloxden.com/game-codes/drive-a-bed-downhill"
 }

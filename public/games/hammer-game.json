@@ -1,7 +1,20 @@
 {
  "slug": "hammer-game",
  "name": "Hammer Game",
- "codes": [],
- "updated": "2026-12-19T04:48:28.703Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Halloween26",
+   "reward": "1,000 Cash"
+  },
+  {
+   "code": "supersecretcode",
+   "reward": "15 Cash"
+  }
+ ],
+ "updated": "2026-12-20T04:36:46.624Z",
  "source": "https://robloxden.com/game-codes/hammer-game"
 }

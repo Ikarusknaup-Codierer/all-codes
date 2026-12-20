@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "DOC100KLike",
-   "reward": ""
-  },
-  {
    "code": "JoinedDOCGroup",
    "reward": "Resurrect Scroll, 2000 Essence Tokens, and Cooking Mastery Flash"
   },
@@ -23,10 +19,14 @@
    "reward": "1 Resurrect Scroll, 1 Blessed Escape Scroll, 2 Powerful Healing Potion"
   },
   {
+   "code": "DocBugComp",
+   "reward": "Free Rewards"
+  },
+  {
    "code": "DOC120KLikes",
    "reward": "Free Rewards"
   }
  ],
- "updated": "2026-12-19T04:42:12.644Z",
+ "updated": "2026-12-20T04:30:10.229Z",
  "source": "https://robloxden.com/game-codes/devas-of-creation"
 }

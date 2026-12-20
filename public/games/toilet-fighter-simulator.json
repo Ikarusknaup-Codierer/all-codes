@@ -1,7 +1,32 @@
 {
  "slug": "toilet-fighter-simulator",
  "name": "Toilet Fighter Simulator",
- "codes": [],
- "updated": "2026-12-18T21:58:44.618Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "TRAIT",
+   "reward": "50 Killnum"
+  },
+  {
+   "code": "WELCOME",
+   "reward": "5,000 Money and 2,000 Gems"
+  },
+  {
+   "code": "UPDSOON",
+   "reward": "Reward"
+  },
+  {
+   "code": "Thanksfor1klikes",
+   "reward": "Reward"
+  },
+  {
+   "code": "HALLOWEENPART3",
+   "reward": "5 Passive Tokens And 2 Coin Boosters"
+  }
+ ],
+ "updated": "2026-12-20T04:23:30.661Z",
  "source": "https://robloxden.com/game-codes/toilet-fighter-simulator"
 }

@@ -1,7 +1,72 @@
 {
  "slug": "dragon-ball-evolution",
  "name": "Dragon Ball Evolution",
- "codes": [],
- "updated": "2026-12-19T04:47:00.049Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "MAJINFIXED",
+   "reward": "Rewards"
+  },
+  {
+   "code": "CUMBERSREVENGE",
+   "reward": "Rewards"
+  },
+  {
+   "code": "PRIDEHALLOWEEN",
+   "reward": "Rewards"
+  },
+  {
+   "code": "ITSOVER9000",
+   "reward": "x2 XP (20 mins)"
+  },
+  {
+   "code": "Divinity",
+   "reward": "x2 EVO (2 hrs)"
+  },
+  {
+   "code": "Scouters",
+   "reward": "10,000 Zeni"
+  },
+  {
+   "code": "EVOARTS",
+   "reward": "2x Exp Boost (1 hour)"
+  },
+  {
+   "code": "QATESTERDBE",
+   "reward": "2x Exp Boost (1 hour)"
+  },
+  {
+   "code": "AtlasZero",
+   "reward": "10,000 Zeni , 2x Exp Boost (20 minutes) and 2x Evo Boost (20 minutes)"
+  },
+  {
+   "code": "mso",
+   "reward": "10,000 Zeni , 2x Exp Boost (20 minutes) and 2x Evo Boost (20 minutes)"
+  },
+  {
+   "code": "GrindTime!",
+   "reward": "25,000 Zeni , 2x Exp Boost (1 hour) and 2x Evo Boost (1 hour)"
+  },
+  {
+   "code": "Kaioken!",
+   "reward": "2x Evo Boost (1 hour)"
+  },
+  {
+   "code": "FinalAwakening!",
+   "reward": "10,000 Zeni , 2x Exp Boost (20 minutes) and 2x Evo Boost (20 minutes)"
+  },
+  {
+   "code": "CRASHOUT",
+   "reward": "3 Potion Capsules"
+  },
+  {
+   "code": "Update1",
+   "reward": "3 Super Rolls And 2 Potion Capsules"
+  }
+ ],
+ "updated": "2026-12-20T04:35:14.533Z",
  "source": "https://robloxden.com/game-codes/dragon-ball-evolution"
 }

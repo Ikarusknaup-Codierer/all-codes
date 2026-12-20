@@ -7,18 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "THANKSGIVING2024",
-   "reward": "5,000 B-Bucks"
-  },
-  {
-   "code": "SORRYFORDELAYONCEAGAIN",
-   "reward": "8,000 B-Bucks"
-  },
-  {
-   "code": "100KMOREWOOD",
-   "reward": "100,000 Wood"
-  },
-  {
    "code": "100KBRICK",
    "reward": "100,000 Brick"
   },
@@ -27,24 +15,16 @@
    "reward": "100,000 Metal"
   },
   {
-   "code": "RIPFORTBLOX",
-   "reward": "Free Rewards"
-  },
-  {
-   "code": "WEARESORRY",
-   "reward": "10,000 Wood"
-  },
-  {
    "code": "RAMIREZ",
    "reward": "a Free Default Skin"
   },
   {
-   "code": "100KFAVORITES",
-   "reward": "1,500 B-Bucks"
+   "code": "100KMOREWOOD",
+   "reward": "100,000 Wood"
   },
   {
-   "code": "63KLIKES",
-   "reward": "1,000 B-Bucks"
+   "code": "100KFAVORITES",
+   "reward": "1,500 B-Bucks"
   },
   {
    "code": "NEWYEARS2024",
@@ -107,10 +87,6 @@
    "reward": "1,000 B-Bucks"
   },
   {
-   "code": "INFINITEBBUCKS",
-   "reward": "Free Rewards"
-  },
-  {
    "code": "VALENTINES2025",
    "reward": "3,000 B-Bucks"
   },
@@ -119,6 +95,6 @@
    "reward": "3,000 B-Bucks"
   }
  ],
- "updated": "2026-12-19T04:37:48.061Z",
+ "updated": "2026-12-20T04:25:39.780Z",
  "source": "https://robloxden.com/game-codes/fortblox"
 }

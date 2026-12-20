@@ -1,7 +1,28 @@
 {
  "slug": "hush",
  "name": "HUSH",
- "codes": [],
- "updated": "2026-12-19T04:49:03.582Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "ANVI",
+   "reward": "3 Antiviral Capsules"
+  },
+  {
+   "code": "pvpve",
+   "reward": "25,000 Cash and Antiviral Capsules"
+  },
+  {
+   "code": "HUSH4K",
+   "reward": "4,000 Cash and 2 Antiviral Capsules"
+  },
+  {
+   "code": "SORRY20K",
+   "reward": "7,000 Cash"
+  }
+ ],
+ "updated": "2026-12-20T04:37:22.716Z",
  "source": "https://robloxden.com/game-codes/hush"
 }

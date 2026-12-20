@@ -1,7 +1,16 @@
 {
  "slug": "math-tower-race",
  "name": "Math Tower Race",
- "codes": [],
- "updated": "2026-12-19T04:47:09.718Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "joinedtheserver",
+   "reward": "100 Gems"
+  }
+ ],
+ "updated": "2026-12-20T04:35:24.711Z",
  "source": "https://robloxden.com/game-codes/math-tower-race"
 }

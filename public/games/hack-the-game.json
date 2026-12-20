@@ -1,7 +1,40 @@
 {
  "slug": "hack-the-game",
  "name": "Hack the Game",
- "codes": [],
- "updated": "2026-12-19T04:47:23.061Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Pointy",
+   "reward": "20,000 Cash"
+  },
+  {
+   "code": "TYFOR300KVISITS",
+   "reward": "50,000 Cash , 2x Cash (60 mins) , and 2x Luck (60 mins)"
+  },
+  {
+   "code": "Release",
+   "reward": "10,000 Cash"
+  },
+  {
+   "code": "Supporter",
+   "reward": "10,000 Cash"
+  },
+  {
+   "code": "Headstart",
+   "reward": "40,000 Cash"
+  },
+  {
+   "code": "Glitch",
+   "reward": "15,000 Cash"
+  },
+  {
+   "code": "Sorry",
+   "reward": "20,000 Cash"
+  }
+ ],
+ "updated": "2026-12-20T04:35:38.730Z",
  "source": "https://robloxden.com/game-codes/hack-the-game"
 }

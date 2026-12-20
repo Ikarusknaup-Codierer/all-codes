@@ -1,7 +1,20 @@
 {
  "slug": "waterpark-tycoon",
  "name": "Waterpark Tycoon",
- "codes": [],
- "updated": "2026-12-19T04:49:27.492Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "explosion!",
+   "reward": "2x Cash Boost (30 minutes)"
+  },
+  {
+   "code": "grandopening!",
+   "reward": "2x Cash Boost (30 minutes)"
+  }
+ ],
+ "updated": "2026-12-20T04:37:46.879Z",
  "source": "https://robloxden.com/game-codes/waterpark-tycoon"
 }

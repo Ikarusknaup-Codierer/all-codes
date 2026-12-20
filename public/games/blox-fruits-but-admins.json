@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "SUBGAMERROBOT_RESET",
-   "reward": "a free Stat Reset"
-  },
-  {
-   "code": "GAMER_ROBOT_1M",
-   "reward": "30 Minutes of 2x Experience Boost"
+   "code": "TantaiGaming",
+   "reward": "15 Minutes of 2x Experience"
   },
   {
    "code": "Axiore",
    "reward": "20 Minutes of 2x Experience"
   },
   {
-   "code": "BIGNEWS",
-   "reward": "a Title"
+   "code": "StrawHatMaine",
+   "reward": "a 2x EXP Boost"
   },
   {
    "code": "FUDD10",
    "reward": "$1"
+  },
+  {
+   "code": "10klikes",
+   "reward": "50,000 Cash"
   }
  ],
- "updated": "2026-12-19T04:41:06.601Z",
+ "updated": "2026-12-20T04:29:17.348Z",
  "source": "https://robloxden.com/game-codes/blox-fruits-but-admins"
 }

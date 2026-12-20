@@ -1,7 +1,32 @@
 {
  "slug": "loomian-legacy",
  "name": "Loomian Legacy",
- "codes": [],
- "updated": "2026-12-19T04:49:24.274Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "5Storage",
+   "reward": "5 Loomian Care Groups"
+  },
+  {
+   "code": "20Feathers",
+   "reward": "20 Doro Feathers"
+  },
+  {
+   "code": "Meant2Bee",
+   "reward": "10 Boost Tokens , the Valentine Card Profile Background , 20 Heart Dis"
+  },
+  {
+   "code": "JollySendoff",
+   "reward": "10 Boost Tokens"
+  },
+  {
+   "code": "Sw1mWithMe",
+   "reward": "Vari Reskin And Mount"
+  }
+ ],
+ "updated": "2026-12-20T04:37:44.092Z",
  "source": "https://robloxden.com/game-codes/loomian-legacy"
 }

@@ -1,7 +1,28 @@
 {
  "slug": "clean-a-crime-scene",
  "name": "Clean A Crime Scene",
- "codes": [],
- "updated": "2026-12-18T21:58:59.491Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Bank",
+   "reward": "105 Blood Money"
+  },
+  {
+   "code": "uptechstudio3",
+   "reward": "90 Blood Money"
+  },
+  {
+   "code": "1MILLION",
+   "reward": "30 Blood Money"
+  },
+  {
+   "code": "djk2k10",
+   "reward": "30 Blood Money"
+  }
+ ],
+ "updated": "2026-12-20T04:23:47.336Z",
  "source": "https://robloxden.com/game-codes/clean-a-crime-scene"
 }

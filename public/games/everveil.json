@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "200MEMBERS!",
-   "reward": "50 Element Rerolls"
-  },
-  {
    "code": "100MEMBERS!",
    "reward": "10 Element Rerolls and 30 Minutes of 2x Luck"
   },
@@ -29,8 +25,12 @@
   {
    "code": "300MEMBERS!",
    "reward": "25 Element Rerolls and 30 Minutes of 2x Luck"
+  },
+  {
+   "code": "200MEMBERS!",
+   "reward": "50 Element Rerolls"
   }
  ],
- "updated": "2026-12-19T04:36:29.225Z",
+ "updated": "2026-12-20T04:24:17.912Z",
  "source": "https://robloxden.com/game-codes/everveil"
 }

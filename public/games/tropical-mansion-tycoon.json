@@ -1,7 +1,24 @@
 {
  "slug": "tropical-mansion-tycoon",
  "name": "Tropical Mansion Tycoon",
- "codes": [],
- "updated": "2026-12-19T04:49:12.320Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "1klikes",
+   "reward": "5,000 Cash"
+  },
+  {
+   "code": "money",
+   "reward": "4,000 Cash"
+  },
+  {
+   "code": "like",
+   "reward": "2x Cash Boost (20 minutes)"
+  }
+ ],
+ "updated": "2026-12-20T04:37:31.321Z",
  "source": "https://robloxden.com/game-codes/tropical-mansion-tycoon"
 }

@@ -1,7 +1,20 @@
 {
  "slug": "dragon-evolution",
  "name": "Dragon Evolution",
- "codes": [],
- "updated": "2026-12-18T21:58:49.670Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Lair",
+   "reward": "a 2x Dragon Power (30 Minutes) , 240 Essence and 500 Lair Wins"
+  },
+  {
+   "code": "Launch",
+   "reward": "a 2x Dragon Power (15 Minutes) and 150 Essence"
+  }
+ ],
+ "updated": "2026-12-20T04:23:36.272Z",
  "source": "https://robloxden.com/game-codes/dragon-evolution"
 }

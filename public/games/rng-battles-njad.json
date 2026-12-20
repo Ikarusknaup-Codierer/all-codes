@@ -1,7 +1,20 @@
 {
  "slug": "rng-battles-njad",
  "name": "RNG Battles",
- "codes": [],
- "updated": "2026-12-18T21:58:42.358Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Gojo",
+   "reward": "75 Gems"
+  },
+  {
+   "code": "BUGFIXES",
+   "reward": "70 Gems"
+  }
+ ],
+ "updated": "2026-12-20T04:23:28.280Z",
  "source": "https://robloxden.com/game-codes/rng-battles-njad"
 }

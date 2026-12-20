@@ -1,7 +1,32 @@
 {
  "slug": "arcane101",
  "name": "Arcane101",
- "codes": [],
- "updated": "2026-12-19T04:46:33.754Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "10 Race Rerolls"
+  },
+  {
+   "code": "THANKS2500LIKES",
+   "reward": "20 Race Rerolls"
+  },
+  {
+   "code": "SORRY4RESTARTS",
+   "reward": "Rewards"
+  },
+  {
+   "code": "1000MEMBERS",
+   "reward": "Rewards"
+  },
+  {
+   "code": "1000LIKESWOWIE",
+   "reward": "25 Race Rerolls"
+  }
+ ],
+ "updated": "2026-12-20T04:34:46.636Z",
  "source": "https://robloxden.com/game-codes/arcane101"
 }

@@ -1,7 +1,76 @@
 {
  "slug": "oaklands",
  "name": "Oaklands",
- "codes": [],
- "updated": "2026-12-19T04:48:22.693Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "MANNEQUIN",
+   "reward": "the Property Sign"
+  },
+  {
+   "code": "SPROUTS",
+   "reward": "100 Sprouts"
+  },
+  {
+   "code": "I_LOVE_FIREWORKS",
+   "reward": "15 Unboxed Ruby Rocket and 10 Unboxed Cascade of Chaos"
+  },
+  {
+   "code": "COMMUNITY",
+   "reward": "the Community Property Sign"
+  },
+  {
+   "code": "CHEESE",
+   "reward": "the Cheese Property Sign"
+  },
+  {
+   "code": "CHEESY",
+   "reward": "Cheese"
+  },
+  {
+   "code": "DALIB",
+   "reward": "Property Sign"
+  },
+  {
+   "code": "CODEPRIME8",
+   "reward": "Propery Sign"
+  },
+  {
+   "code": "PLUSHSIGN",
+   "reward": "Propery Sign"
+  },
+  {
+   "code": "BUNNYFILMS",
+   "reward": "BunnyFilms Property Sign"
+  },
+  {
+   "code": "N8TE",
+   "reward": "N8te Property Sign"
+  },
+  {
+   "code": "BRICK",
+   "reward": "Theofficialbrick Property Sign"
+  },
+  {
+   "code": "TEAM",
+   "reward": "Team View Property Sign"
+  },
+  {
+   "code": "LOST",
+   "reward": "Lostvorce Property Sign"
+  },
+  {
+   "code": "NewPlayers!",
+   "reward": "Rewards"
+  },
+  {
+   "code": "GRABMONEY",
+   "reward": "10,001 Cash"
+  }
+ ],
+ "updated": "2026-12-20T04:36:40.541Z",
  "source": "https://robloxden.com/game-codes/oaklands"
 }

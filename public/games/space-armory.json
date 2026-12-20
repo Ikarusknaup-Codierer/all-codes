@@ -1,7 +1,20 @@
 {
  "slug": "space-armory",
  "name": "Space Armory",
- "codes": [],
- "updated": "2026-12-19T17:00:13.919Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FREECASH",
+   "reward": "900 Cash"
+  },
+  {
+   "code": "WINTER!",
+   "reward": "1500 Cash"
+  }
+ ],
+ "updated": "2026-12-20T17:18:32.120Z",
  "source": "https://robloxden.com/game-codes/space-armory"
 }

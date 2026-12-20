@@ -23,10 +23,6 @@
    "reward": "Stats Reset"
   },
   {
-   "code": "StatRespec",
-   "reward": "the Stat Reset"
-  },
-  {
    "code": "StoryRestart",
    "reward": "the Slot Reset"
   },
@@ -43,6 +39,6 @@
    "reward": "a Story Reset . Code will take effect immediately"
   }
  ],
- "updated": "2026-12-19T16:57:13.038Z",
+ "updated": "2026-12-20T17:15:09.444Z",
  "source": "https://robloxden.com/game-codes/gohan"
 }

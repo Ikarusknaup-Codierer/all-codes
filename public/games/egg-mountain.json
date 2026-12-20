@@ -1,7 +1,16 @@
 {
  "slug": "egg-mountain",
  "name": "Egg Mountain",
- "codes": [],
- "updated": "2026-12-19T17:00:33.545Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "EGGCORD",
+   "reward": "2,500 Cash"
+  }
+ ],
+ "updated": "2026-12-20T17:18:54.686Z",
  "source": "https://robloxden.com/game-codes/egg-mountain"
 }

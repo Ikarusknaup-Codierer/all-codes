@@ -1,7 +1,12 @@
 {
  "slug": "guess-my-brand",
  "name": "Guess My Brand",
- "codes": [],
- "updated": "2026-12-19T17:01:20.329Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  }
+ ],
+ "updated": "2026-12-20T17:19:46.490Z",
  "source": "https://robloxden.com/game-codes/guess-my-brand"
 }

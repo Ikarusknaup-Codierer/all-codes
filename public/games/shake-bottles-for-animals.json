@@ -1,7 +1,32 @@
 {
  "slug": "shake-bottles-for-animals",
  "name": "Shake Bottles For Animals",
- "codes": [],
- "updated": "2026-12-19T17:01:13.204Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FIXPROG",
+   "reward": "1 Super Lucky Throw"
+  },
+  {
+   "code": "SHAKE",
+   "reward": "21K Cash"
+  },
+  {
+   "code": "1KFAV",
+   "reward": "1 Super Lucky Throw"
+  },
+  {
+   "code": "1KCCU",
+   "reward": "1 Super Lucky Throw"
+  },
+  {
+   "code": "100LIKES",
+   "reward": "3 Super Lucky Throw"
+  }
+ ],
+ "updated": "2026-12-20T17:19:38.438Z",
  "source": "https://robloxden.com/game-codes/shake-bottles-for-animals"
 }

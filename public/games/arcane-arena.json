@@ -1,7 +1,16 @@
 {
  "slug": "arcane-arena",
  "name": "Arcane Arena",
- "codes": [],
- "updated": "2026-12-19T17:00:01.101Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "3KLIKES",
+   "reward": "Rewards"
+  }
+ ],
+ "updated": "2026-12-20T17:18:18.785Z",
  "source": "https://robloxden.com/game-codes/arcane-arena"
 }

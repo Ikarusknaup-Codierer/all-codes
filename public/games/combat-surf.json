@@ -1,7 +1,24 @@
 {
  "slug": "combat-surf",
  "name": "Combat Surf",
- "codes": [],
- "updated": "2026-12-19T17:00:21.170Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FREECASE",
+   "reward": "1 Combat Case"
+  },
+  {
+   "code": "1KLIKES",
+   "reward": "a free weapon case"
+  },
+  {
+   "code": "100KVISITS",
+   "reward": "a free reward"
+  }
+ ],
+ "updated": "2026-12-20T17:18:40.513Z",
  "source": "https://robloxden.com/game-codes/combat-surf"
 }

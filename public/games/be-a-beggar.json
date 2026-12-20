@@ -1,7 +1,16 @@
 {
  "slug": "be-a-beggar",
  "name": "Be a Beggar",
- "codes": [],
- "updated": "2026-12-19T16:59:44.368Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "ROBBER",
+   "reward": "50,000 Cash"
+  }
+ ],
+ "updated": "2026-12-20T17:17:59.977Z",
  "source": "https://robloxden.com/game-codes/be-a-beggar"
 }

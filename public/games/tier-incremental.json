@@ -1,7 +1,16 @@
 {
  "slug": "tier-incremental",
  "name": "Tier Incremental",
- "codes": [],
- "updated": "2026-12-19T17:00:52.794Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "release",
+   "reward": "3 Potions"
+  }
+ ],
+ "updated": "2026-12-20T17:19:17.324Z",
  "source": "https://robloxden.com/game-codes/tier-incremental"
 }

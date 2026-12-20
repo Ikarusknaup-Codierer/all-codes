@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "1000LIKES",
+   "code": "100CCU",
    "reward": "Rewards"
   },
   {
-   "code": "UPDATE1",
+   "code": "250CCU",
+   "reward": "Rewards"
+  },
+  {
+   "code": "500LIKES",
+   "reward": "Rewards"
+  },
+  {
+   "code": "1000LIKES",
    "reward": "Rewards"
   },
   {
    "code": "PERFORMANCE",
    "reward": "Rewards"
-  },
-  {
-   "code": "25KMEMBERS",
-   "reward": "Rewards"
-  },
-  {
-   "code": "BOOSTER",
-   "reward": "Rewards"
   }
  ],
- "updated": "2026-12-19T16:56:55.157Z",
+ "updated": "2026-12-20T17:14:48.072Z",
  "source": "https://robloxden.com/game-codes/desert-oil-tycoon-scarlet-wells"
 }

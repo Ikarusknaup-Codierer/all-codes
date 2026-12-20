@@ -1,7 +1,32 @@
 {
  "slug": "zero-to-hero",
  "name": "Zero to Hero",
- "codes": [],
- "updated": "2026-12-19T17:00:47.303Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BETA",
+   "reward": "Freebies"
+  },
+  {
+   "code": "GOODENDING",
+   "reward": "2 Luck Potions"
+  },
+  {
+   "code": "UPDATE2!!!",
+   "reward": "2 Power Potions"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "1 2x Damage Potion , 1 1.5x XP Hero Potion , 1 2x Pet XP Potion , 1 2x"
+  },
+  {
+   "code": "WELCOME",
+   "reward": "1 2x Luck Potion"
+  }
+ ],
+ "updated": "2026-12-20T17:19:10.450Z",
  "source": "https://robloxden.com/game-codes/zero-to-hero"
 }

@@ -27,10 +27,14 @@
    "reward": "600 Confetti"
   },
   {
-   "code": "1000ACTIVE",
+   "code": "900LIKES",
+   "reward": "Free rewards"
+  },
+  {
+   "code": "200LIKES",
    "reward": "Free rewards"
   }
  ],
- "updated": "2026-12-19T16:52:13.555Z",
+ "updated": "2026-12-20T17:09:35.978Z",
  "source": "https://robloxden.com/game-codes/partybox"
 }

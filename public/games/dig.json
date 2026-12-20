@@ -11,6 +11,10 @@
    "reward": "the Disappointment Title"
   },
   {
+   "code": "secretsakuracode",
+   "reward": "a reroll"
+  },
+  {
    "code": "sakura",
    "reward": "24 Basic Crates and 1,400 Cash"
   },
@@ -21,12 +25,8 @@
   {
    "code": "isurvived",
    "reward": "rewards"
-  },
-  {
-   "code": "release",
-   "reward": "8 Basic Crates"
   }
  ],
- "updated": "2026-12-19T16:50:19.246Z",
+ "updated": "2026-12-20T17:07:27.893Z",
  "source": "https://robloxden.com/game-codes/dig"
 }

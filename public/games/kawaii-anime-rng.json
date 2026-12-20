@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "100KMEMBERS",
+   "reward": "rewards"
+  },
+  {
+   "code": "4KCommunity",
+   "reward": "rewards"
+  },
+  {
    "code": "WeLoveUpdates",
    "reward": "1,000 Rubies, 1 Luck III Potion and 1 Mutation II Potion"
   },
   {
-   "code": "50KGROUPMEMBERS",
-   "reward": "5,000 Rubies , 50 Steak Food and 2 Rainbow Godly Potions"
+   "code": "5KCommunity",
+   "reward": "1,000 Rubies and 45 Steak Food"
   },
   {
-   "code": "1KCommunityMembers",
-   "reward": "Rewards"
-  },
-  {
-   "code": "100KVisits",
-   "reward": "750,234 Cash , 350 Rubies , and 3 Godly Cash Potions"
-  },
-  {
-   "code": "500Likes",
-   "reward": "309,375 Cash , 200 Rubies , 5 Emerald Dice , and 2 Godly Cash Potions"
+   "code": "1MVISITS",
+   "reward": "50 Fishes and 50 Steaks"
   }
  ],
- "updated": "2026-12-19T16:53:33.626Z",
+ "updated": "2026-12-20T17:11:03.225Z",
  "source": "https://robloxden.com/game-codes/kawaii-anime-rng"
 }

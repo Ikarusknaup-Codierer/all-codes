@@ -1,7 +1,16 @@
 {
  "slug": "my-brainrots-tycoon",
  "name": "My Brainrots Tycoon",
- "codes": [],
- "updated": "2026-12-19T17:01:26.139Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "JOINED",
+   "reward": "a 50% Cash Boost . You must join the official group to claim codes"
+  }
+ ],
+ "updated": "2026-12-20T17:19:53.979Z",
  "source": "https://robloxden.com/game-codes/my-brainrots-tycoon"
 }

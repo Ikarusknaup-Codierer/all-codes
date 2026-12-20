@@ -1,7 +1,32 @@
 {
  "slug": "scale-slimy-fish",
  "name": "Scale Slimy Fish",
- "codes": [],
- "updated": "2026-12-19T17:00:44.649Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "season",
+   "reward": "30,000 Cash"
+  },
+  {
+   "code": "turtle",
+   "reward": "a Rare Egg"
+  },
+  {
+   "code": "weather",
+   "reward": "1,000 Starlight"
+  },
+  {
+   "code": "10kccu",
+   "reward": "1 Lucky Totem"
+  },
+  {
+   "code": "scalescalescale",
+   "reward": "2 Luck II Potions"
+  }
+ ],
+ "updated": "2026-12-20T17:19:07.459Z",
  "source": "https://robloxden.com/game-codes/scale-slimy-fish"
 }

@@ -1,7 +1,28 @@
 {
  "slug": "luxury-mansion-tycoon",
  "name": "Luxury Mansion Tycoon",
- "codes": [],
- "updated": "2026-12-19T17:01:23.415Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "10klikes",
+   "reward": "10,000 Cash"
+  },
+  {
+   "code": "5klikes",
+   "reward": "6,000 Cash"
+  },
+  {
+   "code": "homes",
+   "reward": "Free Cash"
+  },
+  {
+   "code": "update1",
+   "reward": "Free Cash"
+  }
+ ],
+ "updated": "2026-12-20T17:19:50.805Z",
  "source": "https://robloxden.com/game-codes/luxury-mansion-tycoon"
 }

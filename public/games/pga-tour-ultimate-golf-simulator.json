@@ -1,7 +1,32 @@
 {
  "slug": "pga-tour-ultimate-golf-simulator",
  "name": "PGA TOUR Ultimate Golf Simulator",
- "codes": [],
- "updated": "2026-12-19T17:00:53.761Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "CoinBoost",
+   "reward": "a 2x Coin Boost"
+  },
+  {
+   "code": "PuttingPower",
+   "reward": "100 Coins"
+  },
+  {
+   "code": "SandWedge",
+   "reward": "100 Coins"
+  },
+  {
+   "code": "ROADTHETOAD",
+   "reward": "25 Spins"
+  },
+  {
+   "code": "UPDATEISREAL",
+   "reward": "75 Spins"
+  }
+ ],
+ "updated": "2026-12-20T17:19:18.727Z",
  "source": "https://robloxden.com/game-codes/pga-tour-ultimate-golf-simulator"
 }

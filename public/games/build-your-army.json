@@ -1,7 +1,24 @@
 {
  "slug": "build-your-army",
  "name": "Build your Army!",
- "codes": [],
- "updated": "2026-12-19T17:00:07.377Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SCORCHUPDATE",
+   "reward": "50,000 cash"
+  },
+  {
+   "code": "NEWBANNER",
+   "reward": "500 diamonds"
+  },
+  {
+   "code": "SORRYFORNOUPDATE",
+   "reward": "70,000 cash"
+  }
+ ],
+ "updated": "2026-12-20T17:18:24.213Z",
  "source": "https://robloxden.com/game-codes/build-your-army"
 }

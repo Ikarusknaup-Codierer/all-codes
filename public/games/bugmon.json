@@ -1,7 +1,32 @@
 {
  "slug": "bugmon",
  "name": "Bugmon",
- "codes": [],
- "updated": "2026-12-19T17:00:49.976Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "1 Omega Box and 1 Mystery Box"
+  },
+  {
+   "code": "TY30K",
+   "reward": "a Thunder Egg"
+  },
+  {
+   "code": "BM10KLIKES",
+   "reward": "a Shiny Egg"
+  },
+  {
+   "code": "BMTY5K",
+   "reward": "1 Legendary Egg"
+  },
+  {
+   "code": "BM1KLIKES",
+   "reward": "a Rare Treasure Chest"
+  }
+ ],
+ "updated": "2026-12-20T17:19:13.525Z",
  "source": "https://robloxden.com/game-codes/bugmon"
 }

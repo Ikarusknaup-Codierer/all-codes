@@ -1,7 +1,20 @@
 {
  "slug": "drop-a-fruit",
  "name": "Drop a Fruit",
- "codes": [],
- "updated": "2026-12-19T17:00:49.471Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "HALLOWEEN",
+   "reward": "900 Coins and 100% Luck Boost (15 mins)"
+  },
+  {
+   "code": "update1",
+   "reward": "500 Coins and a 100% Luck Boost (10 Minutes)"
+  }
+ ],
+ "updated": "2026-12-20T17:19:12.916Z",
  "source": "https://robloxden.com/game-codes/drop-a-fruit"
 }

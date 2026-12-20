@@ -1,7 +1,20 @@
 {
  "slug": "the-adventures-of-mansour",
  "name": "The Adventures of Mansour",
- "codes": [],
- "updated": "2026-12-19T17:01:21.326Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "mansour750",
+   "reward": "the Red Skateboard"
+  },
+  {
+   "code": "mansour1500",
+   "reward": "the Red Gravity Boots"
+  }
+ ],
+ "updated": "2026-12-20T17:19:47.912Z",
  "source": "https://robloxden.com/game-codes/the-adventures-of-mansour"
 }

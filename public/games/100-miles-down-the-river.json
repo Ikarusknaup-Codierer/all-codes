@@ -1,7 +1,20 @@
 {
  "slug": "100-miles-down-the-river",
  "name": "100 Miles Down the River",
- "codes": [],
- "updated": "2026-12-19T21:15:32.388Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RIVER100",
+   "reward": "100 Embers"
+  },
+  {
+   "code": "STARLIGHT",
+   "reward": "the Starlight Otter Pet"
+  }
+ ],
+ "updated": "2026-12-20T21:34:20.088Z",
  "source": "https://robloxden.com/game-codes/100-miles-down-the-river"
 }

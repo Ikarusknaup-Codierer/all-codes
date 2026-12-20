@@ -1,7 +1,32 @@
 {
  "slug": "warehouse-manager-tycoon",
  "name": "Warehouse Manager Tycoon",
- "codes": [],
- "updated": "2026-12-19T17:01:33.651Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "15KLIKES",
+   "reward": "15,000 Cash"
+  },
+  {
+   "code": "4Mvisits",
+   "reward": "3.5K Cash"
+  },
+  {
+   "code": "MULTIPLAYER",
+   "reward": "5,000 Cash"
+  },
+  {
+   "code": "SORRY",
+   "reward": "3,000 Cash"
+  },
+  {
+   "code": "IMPOOR",
+   "reward": "100 Cash"
+  }
+ ],
+ "updated": "2026-12-20T21:19:23.415Z",
  "source": "https://robloxden.com/game-codes/warehouse-manager-tycoon"
 }

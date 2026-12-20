@@ -7,11 +7,15 @@
    "reward": "Description"
   },
   {
-   "code": "welcomeBackReddit",
-   "reward": "25 Cosmite , 3 Solar Boxes , and a Dropper"
+   "code": "Lucky_Blocks",
+   "reward": "12 Lucky Blocks"
   },
   {
    "code": "Crafting",
+   "reward": "Reward"
+  },
+  {
+   "code": "Winter",
    "reward": "Reward"
   },
   {
@@ -19,14 +23,10 @@
    "reward": "Reward"
   },
   {
-   "code": "SpookyPop",
-   "reward": "the Spooky Pop"
-  },
-  {
    "code": "WelcomeBack",
    "reward": "1 Nature’s Grasp , 1 Giant Diamond Mine , and 5 Solar Boxes"
   }
  ],
- "updated": "2026-12-19T21:12:06.481Z",
+ "updated": "2026-12-20T21:30:46.163Z",
  "source": "https://robloxden.com/game-codes/reincarnated"
 }

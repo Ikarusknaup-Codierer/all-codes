@@ -1,7 +1,32 @@
 {
  "slug": "jetpack-training",
  "name": "Jetpack Training",
- "codes": [],
- "updated": "2026-12-19T17:01:37.711Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "release",
+   "reward": "1 Power Potion"
+  },
+  {
+   "code": "thankyou",
+   "reward": "25 Wins"
+  },
+  {
+   "code": "jetpack",
+   "reward": "1 Starting Potion"
+  },
+  {
+   "code": "update1",
+   "reward": "20 Wins"
+  },
+  {
+   "code": "crazysupport",
+   "reward": "100 Power"
+  }
+ ],
+ "updated": "2026-12-20T21:19:27.334Z",
  "source": "https://robloxden.com/game-codes/jetpack-training"
 }

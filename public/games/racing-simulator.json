@@ -15,18 +15,18 @@
    "reward": "2x 10m Luck Potions"
   },
   {
-   "code": "scorpio",
-   "reward": "the Scorpion Pet"
-  },
-  {
-   "code": "BOOSTPRO2",
-   "reward": "2 Speed Potions For 10 Minutes"
-  },
-  {
    "code": "RELEASE1",
    "reward": "1 Speed Potion For 10 Minutes"
+  },
+  {
+   "code": "BOOSTPRO",
+   "reward": "2x 10m Speed Potions"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "1x 10m Speed Potion"
   }
  ],
- "updated": "2026-12-19T21:14:41.701Z",
+ "updated": "2026-12-20T21:33:28.169Z",
  "source": "https://robloxden.com/game-codes/racing-simulator"
 }

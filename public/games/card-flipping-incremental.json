@@ -1,7 +1,56 @@
 {
  "slug": "card-flipping-incremental",
  "name": "Card Flipping Incremental",
- "codes": [],
- "updated": "2026-12-19T17:01:34.164Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "GildedLaunch",
+   "reward": "50 Purple Coins"
+  },
+  {
+   "code": "SleeveLaunch",
+   "reward": "50 Purple Coins"
+  },
+  {
+   "code": "CheckUnderTheCascade",
+   "reward": "20 Purple Coins"
+  },
+  {
+   "code": "OrangeYouGlad",
+   "reward": "20 Purple Coins"
+  },
+  {
+   "code": "CAPCOMMUNITY",
+   "reward": "10 Purple Coins"
+  },
+  {
+   "code": "DiscordCommunity",
+   "reward": "the Discord Cardback"
+  },
+  {
+   "code": "ONEMIL",
+   "reward": "1 Cardback And 75 Purple Coins"
+  },
+  {
+   "code": "halfawhat",
+   "reward": "30 Purple Coins"
+  },
+  {
+   "code": "anotherone",
+   "reward": "15 Purple Coins"
+  },
+  {
+   "code": "thanksforsupporting",
+   "reward": "15 Purple Coins"
+  },
+  {
+   "code": "lookatme",
+   "reward": "10 Purple Coins"
+  }
+ ],
+ "updated": "2026-12-20T21:19:24.141Z",
  "source": "https://robloxden.com/game-codes/card-flipping-incremental"
 }

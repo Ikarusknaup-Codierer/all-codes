@@ -1,7 +1,48 @@
 {
  "slug": "epic-cars",
  "name": "Epic Cars",
- "codes": [],
- "updated": "2026-12-19T17:01:29.338Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "1500Likes",
+   "reward": "5,000 Coins"
+  },
+  {
+   "code": "5MILLION",
+   "reward": "5 Spins"
+  },
+  {
+   "code": "1KLikes",
+   "reward": "5,000 Coins"
+  },
+  {
+   "code": "1MillionVisits",
+   "reward": "5,000 Coins"
+  },
+  {
+   "code": "500Likes",
+   "reward": "5,000 Coins"
+  },
+  {
+   "code": "500Kvisits",
+   "reward": "5,000 Coins"
+  },
+  {
+   "code": "750Likes",
+   "reward": "5,000 Coins"
+  },
+  {
+   "code": "250Likes",
+   "reward": ""
+  },
+  {
+   "code": "KINGOFCOINS",
+   "reward": ""
+  }
+ ],
+ "updated": "2026-12-20T21:19:18.062Z",
  "source": "https://robloxden.com/game-codes/epic-cars"
 }

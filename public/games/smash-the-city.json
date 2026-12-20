@@ -1,7 +1,16 @@
 {
  "slug": "smash-the-city",
  "name": "Smash the City",
- "codes": [],
- "updated": "2026-12-19T17:01:27.821Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SMASH",
+   "reward": "5,000 Coins"
+  }
+ ],
+ "updated": "2026-12-20T21:19:15.880Z",
  "source": "https://robloxden.com/game-codes/smash-the-city"
 }

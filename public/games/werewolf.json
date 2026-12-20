@@ -1,7 +1,24 @@
 {
  "slug": "werewolf",
  "name": "Werewolf",
- "codes": [],
- "updated": "2026-12-19T17:01:44.763Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "HALLOWOLF",
+   "reward": "20 Lunars"
+  },
+  {
+   "code": "TRICKORTREAT",
+   "reward": "12 Lunars"
+  },
+  {
+   "code": "SPOOKYSKELETON",
+   "reward": "600 Coins"
+  }
+ ],
+ "updated": "2026-12-20T21:19:35.843Z",
  "source": "https://robloxden.com/game-codes/werewolf"
 }

@@ -1,7 +1,60 @@
 {
  "slug": "delve",
  "name": "Delve",
- "codes": [],
- "updated": "2026-12-19T11:57:13.075Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "6500LIKES",
+   "reward": "75 Rerolls , 3 Reforge Stone , 1 Arena Key , 3 Honing Stone , and All "
+  },
+  {
+   "code": "TYROBLOX",
+   "reward": "50 Rerolls , 1 Arena Key , and All 4 Potions"
+  },
+  {
+   "code": "ARENALOOT",
+   "reward": "40 Rerolls , 1 Reforge Stone , 1 Honing Stone , and 1 Luck Potion"
+  },
+  {
+   "code": "ABYSS",
+   "reward": "60 Rerolls and All 4 Potions"
+  },
+  {
+   "code": "FIXES",
+   "reward": "20 Rerolls and a Luck Potion"
+  },
+  {
+   "code": "VESPER",
+   "reward": "50 Rerolls , 5 Strange Orbs , and 1 Luck Potion"
+  },
+  {
+   "code": "ARENA",
+   "reward": "20 Rerolls , 3 Warden's Seal , and a Luck Potion"
+  },
+  {
+   "code": "2000LIKES",
+   "reward": "35 Rerolls and a Luck Potion"
+  },
+  {
+   "code": "3500LIKES",
+   "reward": "50 Rerolls , 30 Candy , and 1 Luck Potion"
+  },
+  {
+   "code": "2500LIKES",
+   "reward": "50 Rerolls , 25 Candies , and All 4 Potions"
+  },
+  {
+   "code": "1500LIKES",
+   "reward": "20 Candy and a Luck Potion"
+  },
+  {
+   "code": "HALLOWEEN",
+   "reward": "30 Rerolls , 25 Candy , and a Luck Potion"
+  }
+ ],
+ "updated": "2026-12-20T12:04:47.091Z",
  "source": "https://robloxden.com/game-codes/delve"
 }

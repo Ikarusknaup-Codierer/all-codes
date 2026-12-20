@@ -11,10 +11,6 @@
    "reward": "25K Cash"
   },
   {
-   "code": "STICKERS",
-   "reward": "25,000 Cash"
-  },
-  {
    "code": "CAMERA",
    "reward": "25,000 Cash"
   },
@@ -23,10 +19,14 @@
    "reward": "25,000 Cash"
   },
   {
-   "code": "GTSPEED",
+   "code": "DRIVINGOVERHAUL",
+   "reward": "25,000 Cash"
+  },
+  {
+   "code": "5K",
    "reward": "25,000 Cash"
   }
  ],
- "updated": "2026-12-19T11:54:32.697Z",
+ "updated": "2026-12-20T12:02:13.521Z",
  "source": "https://robloxden.com/game-codes/corsa-legends"
 }

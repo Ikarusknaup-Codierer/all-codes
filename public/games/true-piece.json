@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "NEWSERVERCODES",
-   "reward": "3 Perk Spins"
-  },
-  {
    "code": "40KLIKES",
    "reward": "2 Perk Spins, 30 Gems, And 1 Hour Drop Boost"
   },
   {
-   "code": "30KLIKES",
-   "reward": "2 Perk Spins And 1 Hour Drop Boost"
+   "code": "TRUESPINS",
+   "reward": "4 Perk Spins"
   },
   {
-   "code": "2KTRUELIKES",
-   "reward": "30 Gems And An XP Boost"
+   "code": "GIMMIEFRUIT",
+   "reward": "30 Gems"
   },
   {
-   "code": "1KTRUELIKES",
-   "reward": "30 Gems And A Double Drop Boost"
+   "code": "5KTRUELIKES",
+   "reward": "30 Gems, 5 Perk Spins, And An XP Boost"
+  },
+  {
+   "code": "PERKSHOWNOW",
+   "reward": "Free Spins"
   }
  ],
- "updated": "2026-12-19T11:47:50.740Z",
+ "updated": "2026-12-20T11:55:43.864Z",
  "source": "https://robloxden.com/game-codes/true-piece"
 }

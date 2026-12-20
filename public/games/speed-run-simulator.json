@@ -7,12 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "run940",
-   "reward": "a Free Chicken Pet"
+   "code": "100KLIKES",
+   "reward": "x2 Speed (10 Minutes)"
   },
   {
-   "code": "70KLIKES",
-   "reward": "+1 Pet Slot"
+   "code": "speed940",
+   "reward": "300 Speed"
   },
   {
    "code": "185KLikes",
@@ -23,6 +23,6 @@
    "reward": "1 Chicken Pet"
   }
  ],
- "updated": "2026-12-19T11:58:14.603Z",
+ "updated": "2026-12-20T12:05:46.220Z",
  "source": "https://robloxden.com/game-codes/speed-run-simulator"
 }

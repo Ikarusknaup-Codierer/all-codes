@@ -7,11 +7,15 @@
    "reward": "Description"
   },
   {
+   "code": "RELEASE",
+   "reward": "Reward"
+  },
+  {
    "code": "2400LIKES",
    "reward": "20,000 Cash"
   },
   {
-   "code": "SP00KY",
+   "code": "4000LIK3S",
    "reward": "20,000 Cash"
   },
   {
@@ -19,14 +23,10 @@
    "reward": "100,000 Cash"
   },
   {
-   "code": "1200LIKES",
-   "reward": "20,000 Cash"
-  },
-  {
    "code": "REMASTER1",
    "reward": "30,000 Cash"
   }
  ],
- "updated": "2026-12-19T11:57:25.762Z",
+ "updated": "2026-12-20T12:04:58.409Z",
  "source": "https://robloxden.com/game-codes/zombie-defense-tycoon"
 }

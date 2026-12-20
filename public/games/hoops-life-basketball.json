@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "Season3",
-   "reward": "150 Coins"
+   "code": "SpookySeason",
+   "reward": "50 Coins"
   },
   {
-   "code": "Champion",
+   "code": "Chance",
    "reward": "10 Chance Crates"
   },
   {
-   "code": "TrophyEvent",
-   "reward": "Free Rewards"
+   "code": "GoldRush",
+   "reward": "50 Gold"
   },
   {
-   "code": "Mascots",
-   "reward": "250 Coins"
+   "code": "NewPlaza",
+   "reward": "100 Coins"
   },
   {
-   "code": "RevampedDribbles",
-   "reward": "250 Coins"
+   "code": "SpinTheWheel",
+   "reward": "2 Spins"
   }
  ],
- "updated": "2026-12-19T11:49:25.837Z",
+ "updated": "2026-12-20T11:57:19.239Z",
  "source": "https://robloxden.com/game-codes/hoops-life-basketball"
 }

@@ -1,7 +1,32 @@
 {
  "slug": "skate-tree",
  "name": "Skate Tree",
- "codes": [],
- "updated": "2026-12-19T11:57:53.060Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "HALLOFMEAT",
+   "reward": "5 Crate Keys"
+  },
+  {
+   "code": "GTA6",
+   "reward": "4 Crate Keys"
+  },
+  {
+   "code": "MESSI",
+   "reward": "10,000 Points"
+  },
+  {
+   "code": "1MILLIONVISITS",
+   "reward": "the Million Board"
+  },
+  {
+   "code": "100KMEMBERS",
+   "reward": "10,000 Points"
+  }
+ ],
+ "updated": "2026-12-20T12:05:25.600Z",
  "source": "https://robloxden.com/game-codes/skate-tree"
 }

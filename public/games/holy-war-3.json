@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "SACREDTREASURE",
-   "reward": "Spins"
-  },
-  {
-   "code": "YOUWANTGOLD",
-   "reward": "Gold"
-  },
-  {
-   "code": "STATRESET10",
-   "reward": "a Stat Reset"
-  },
-  {
-   "code": "SKILLRACE",
-   "reward": "Race Spins"
-  },
-  {
-   "code": "DEMONMAGIC",
+   "code": "10MILLYOURWELCOME",
    "reward": "Magic Spins"
+  },
+  {
+   "code": "CLOUDBANG",
+   "reward": "a reward"
+  },
+  {
+   "code": "EXPFIXED",
+   "reward": "some free spins"
+  },
+  {
+   "code": "SPINFIX",
+   "reward": "3 Race Spins"
+  },
+  {
+   "code": "HAVESOMEMORE",
+   "reward": "40 Magic Spins"
   }
  ],
- "updated": "2026-12-19T11:53:46.881Z",
+ "updated": "2026-12-20T12:01:29.840Z",
  "source": "https://robloxden.com/game-codes/holy-war-3"
 }

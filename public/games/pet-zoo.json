@@ -1,7 +1,32 @@
 {
  "slug": "pet-zoo",
  "name": "Pet Zoo",
- "codes": [],
- "updated": "2026-12-19T04:49:30.794Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "POCKETTACTICS",
+   "reward": ""
+  },
+  {
+   "code": "50KCODE",
+   "reward": "100 Gems"
+  },
+  {
+   "code": "1MIL",
+   "reward": "1,000 Coins"
+  },
+  {
+   "code": "ZOO",
+   "reward": "1,000 Coins"
+  },
+  {
+   "code": "SLY",
+   "reward": "50 Gems"
+  }
+ ],
+ "updated": "2026-12-20T11:52:02.169Z",
  "source": "https://robloxden.com/game-codes/pet-zoo"
 }

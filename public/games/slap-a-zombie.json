@@ -1,7 +1,32 @@
 {
  "slug": "slap-a-zombie",
  "name": "Slap a Zombie",
- "codes": [],
- "updated": "2026-12-19T11:57:20.043Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "ItsBeenReal",
+   "reward": "15 Gold"
+  },
+  {
+   "code": "10MVisits!",
+   "reward": "10 Gold"
+  },
+  {
+   "code": "Terminus",
+   "reward": "12 Gold"
+  },
+  {
+   "code": "WoohooCodes!",
+   "reward": "5 Gold"
+  },
+  {
+   "code": "2MVisits!!",
+   "reward": "2,000 Cash"
+  }
+ ],
+ "updated": "2026-12-20T12:04:53.667Z",
  "source": "https://robloxden.com/game-codes/slap-a-zombie"
 }

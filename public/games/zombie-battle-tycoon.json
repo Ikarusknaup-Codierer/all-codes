@@ -11,7 +11,7 @@
    "reward": "50,000 Cash"
   },
   {
-   "code": "nuke",
+   "code": "plane",
    "reward": "50k Free Cash"
   },
   {
@@ -19,14 +19,14 @@
    "reward": "50k Free Cash"
   },
   {
-   "code": "cargo",
+   "code": "engineer",
    "reward": "50k Free Cash"
   },
   {
-   "code": "Artillery",
-   "reward": "50k Cash"
+   "code": "apc",
+   "reward": "50k Free Cash"
   }
  ],
- "updated": "2026-12-19T11:48:52.360Z",
+ "updated": "2026-12-20T11:56:45.531Z",
  "source": "https://robloxden.com/game-codes/zombie-battle-tycoon"
 }

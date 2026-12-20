@@ -1,7 +1,80 @@
 {
  "slug": "stick-wars",
  "name": "Stick Wars",
- "codes": [],
- "updated": "2026-12-19T11:57:28.534Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "CLASSIC",
+   "reward": "2 Super Crates and 3 Basic Crates"
+  },
+  {
+   "code": "COMEBACK",
+   "reward": "2,500 Coins and 100 Gems"
+  },
+  {
+   "code": "LOYAL",
+   "reward": "300 Gems"
+  },
+  {
+   "code": "WELCOME",
+   "reward": "500 Coins and a Super Crate"
+  },
+  {
+   "code": "MASTERY",
+   "reward": "200 Gems and 2 Diamond Crates"
+  },
+  {
+   "code": "SUPERCRATE",
+   "reward": "2 Diamond Crates"
+  },
+  {
+   "code": "BRAWL",
+   "reward": "2.5K Coins and 5 Coin Crates"
+  },
+  {
+   "code": "GEMRUSH",
+   "reward": "250 Gems"
+  },
+  {
+   "code": "STICKWARS",
+   "reward": "25 Gems"
+  },
+  {
+   "code": "SEASON1",
+   "reward": "35 Coins and 40 Gems"
+  },
+  {
+   "code": "DISCORD",
+   "reward": "50 Gems"
+  },
+  {
+   "code": "KASH",
+   "reward": "100 Gems"
+  },
+  {
+   "code": "1KLIKES",
+   "reward": "115 Coins and 50 Gems"
+  },
+  {
+   "code": "HALLOWEEN",
+   "reward": "100 Gems"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "288 Coins and 50 Gems"
+  },
+  {
+   "code": "CRATES",
+   "reward": "Rewards"
+  },
+  {
+   "code": "THANKYOU",
+   "reward": "Rewards"
+  }
+ ],
+ "updated": "2026-12-20T12:05:00.806Z",
  "source": "https://robloxden.com/game-codes/stick-wars"
 }

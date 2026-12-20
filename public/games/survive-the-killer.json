@@ -15,8 +15,12 @@
    "reward": "Charcoal Slycer"
   },
   {
-   "code": "5MILLION",
-   "reward": "100 Coins And 50 XP"
+   "code": "Gift",
+   "reward": "Gashly Gift Knife"
+  },
+  {
+   "code": "DEESYNNC",
+   "reward": "Unknown Reward"
   },
   {
    "code": "STK2YEARS",
@@ -27,6 +31,6 @@
    "reward": "Holiday Splinter"
   }
  ],
- "updated": "2026-12-19T11:48:14.391Z",
+ "updated": "2026-12-20T11:56:08.201Z",
  "source": "https://robloxden.com/game-codes/survive-the-killer"
 }

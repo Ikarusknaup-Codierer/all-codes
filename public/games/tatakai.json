@@ -1,7 +1,12 @@
 {
  "slug": "tatakai",
  "name": "Tatakai",
- "codes": [],
- "updated": "2026-12-19T11:57:22.513Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  }
+ ],
+ "updated": "2026-12-20T12:04:56.026Z",
  "source": "https://robloxden.com/game-codes/tatakai"
 }

@@ -23,10 +23,6 @@
    "reward": "Free Rewards"
   },
   {
-   "code": "duck",
-   "reward": "2 Heavens"
-  },
-  {
    "code": "whatstopsign",
    "reward": "Rewards"
   },
@@ -41,6 +37,10 @@
   {
    "code": "countingcode",
    "reward": "15 Heavens"
+  },
+  {
+   "code": "duck",
+   "reward": "2 Heavens"
   },
   {
    "code": "milestone2026",
@@ -71,6 +71,6 @@
    "reward": "4,000 DarkDollars , 500 Ducks , and 2 Spider Ciders"
   }
  ],
- "updated": "2026-12-19T11:52:30.563Z",
+ "updated": "2026-12-20T12:00:16.724Z",
  "source": "https://robloxden.com/game-codes/undertale-rng"
 }

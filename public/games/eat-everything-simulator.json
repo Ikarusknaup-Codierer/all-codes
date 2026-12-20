@@ -1,7 +1,32 @@
 {
  "slug": "eat-everything-simulator",
  "name": "Eat Everything Simulator",
- "codes": [],
- "updated": "2026-12-19T04:49:39.611Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "newdate",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "dcndat",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "like200",
+   "reward": "3 Treat, 3 Missile, 3 Bomb, And 3 Shield"
+  },
+  {
+   "code": "dcamazing",
+   "reward": "10 Treat, 10 Missile, 10 Bomb, And 10 Shield"
+  },
+  {
+   "code": "amazing",
+   "reward": "5 Treat, 5 Missile, 5 Bomb, 5 Shield, 1 Jumping Potion, 1 Damage Potio"
+  }
+ ],
+ "updated": "2026-12-20T11:52:12.263Z",
  "source": "https://robloxden.com/game-codes/eat-everything-simulator"
 }

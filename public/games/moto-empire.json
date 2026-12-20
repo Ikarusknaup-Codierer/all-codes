@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "INSANEDYNO",
-   "reward": "90,000 Cash"
-  },
-  {
-   "code": "BigFixes",
-   "reward": "200,000 Cash"
+   "code": "STICKERS",
+   "reward": "100,000 Cash and a Boost"
   },
   {
    "code": "NewBikes7",
    "reward": "30K Cash and 1.5 Cash Boost (30 Minutes)"
   },
   {
-   "code": "BigImprovement",
+   "code": "800Likes",
    "reward": "100,000 Cash"
   },
   {
    "code": "ReRelease",
    "reward": "50,000 Cash"
+  },
+  {
+   "code": "SmallFixes",
+   "reward": "100,000 Cash"
   }
  ],
- "updated": "2026-12-19T11:47:55.735Z",
+ "updated": "2026-12-20T11:55:48.828Z",
  "source": "https://robloxden.com/game-codes/moto-empire"
 }

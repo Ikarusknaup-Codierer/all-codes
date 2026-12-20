@@ -43,18 +43,14 @@
    "reward": "250 Coins"
   },
   {
-   "code": "RELEASE",
-   "reward": "500 Coins"
-  },
-  {
-   "code": "GEMSHOP",
-   "reward": "500 Gems"
-  },
-  {
    "code": "NEW",
    "reward": "1,000 Coins"
+  },
+  {
+   "code": "HOLIDAY",
+   "reward": "500 Coins"
   }
  ],
- "updated": "2026-12-19T11:59:14.200Z",
+ "updated": "2026-12-20T12:06:54.448Z",
  "source": "https://robloxden.com/game-codes/ufo-simulator"
 }

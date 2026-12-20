@@ -11,6 +11,10 @@
    "reward": "4 Luck Potions II, 4 Coin Potions II, 3 Gem Potions II, 1 Level Potion"
   },
   {
+   "code": "World2",
+   "reward": "1 Level Potion , 1 Totem of Coins , and 1 Totem of Hatch Speed"
+  },
+  {
    "code": "30MVISITS",
    "reward": "a Totem of Luck and 500 Candy Corn"
   },
@@ -19,14 +23,10 @@
    "reward": "a Level Potion and 500 Candy Corn"
   },
   {
-   "code": "BOO!",
-   "reward": "1 Luck Potion I and 100 Candy Corn"
-  },
-  {
    "code": "spooky",
    "reward": "1 Luck Potion II , 1 Coins Potion II , 1 Gems Potion I , and 250 Candy"
   }
  ],
- "updated": "2026-12-19T11:58:43.130Z",
+ "updated": "2026-12-20T12:06:25.264Z",
  "source": "https://robloxden.com/game-codes/tap-simulator-reborn"
 }

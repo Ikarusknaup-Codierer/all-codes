@@ -1,7 +1,20 @@
 {
  "slug": "fnaf-pizza-party",
  "name": "FNAF: Pizza Party",
- "codes": [],
- "updated": "2026-12-20T04:36:25.687Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FNAFMOVIE",
+   "reward": "1,000 Coins"
+  },
+  {
+   "code": "100LIKES",
+   "reward": "700 Coins"
+  }
+ ],
+ "updated": "2026-12-21T05:05:22.839Z",
  "source": "https://robloxden.com/game-codes/fnaf-pizza-party"
 }

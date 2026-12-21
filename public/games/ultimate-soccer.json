@@ -1,7 +1,32 @@
 {
  "slug": "ultimate-soccer",
  "name": "Ultimate Soccer",
- "codes": [],
- "updated": "2026-12-20T04:35:57.768Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "STATRESET",
+   "reward": "a Reset"
+  },
+  {
+   "code": "XMAS",
+   "reward": "5,000 Money and a Reset"
+  },
+  {
+   "code": "IAmSorry",
+   "reward": "9,000 Money and a Stat Point"
+  },
+  {
+   "code": "UPDATE",
+   "reward": "5,000 Cash And A Reset"
+  },
+  {
+   "code": "60KGROUP",
+   "reward": "Free Pack"
+  }
+ ],
+ "updated": "2026-12-21T05:04:51.101Z",
  "source": "https://robloxden.com/game-codes/ultimate-soccer"
 }

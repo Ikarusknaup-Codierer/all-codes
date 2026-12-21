@@ -1,7 +1,32 @@
 {
  "slug": "clean-the-moon",
  "name": "Clean the Moon!",
- "codes": [],
- "updated": "2026-12-20T04:35:41.828Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "5MVISITS",
+   "reward": "20 Gems"
+  },
+  {
+   "code": "15KLIKES",
+   "reward": "15 Gems"
+  },
+  {
+   "code": "MARSUPDATE",
+   "reward": "40 Gems"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "50 Gems"
+  },
+  {
+   "code": "HALLOWEEN",
+   "reward": "25 Gems and 35 Candy"
+  }
+ ],
+ "updated": "2026-12-21T05:04:33.295Z",
  "source": "https://robloxden.com/game-codes/clean-the-moon"
 }

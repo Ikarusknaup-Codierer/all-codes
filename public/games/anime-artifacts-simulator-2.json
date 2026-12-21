@@ -7,15 +7,11 @@
    "reward": "Description"
   },
   {
-   "code": "Fate",
-   "reward": "2x Crystal Boost"
-  },
-  {
    "code": "1000Likes",
    "reward": "2x Gold Boost"
   },
   {
-   "code": "Halloween",
+   "code": "Christmas",
    "reward": "Free Boosts"
   },
   {
@@ -25,8 +21,12 @@
   {
    "code": "Bleach",
    "reward": "2x Crystal Boost"
+  },
+  {
+   "code": "10KLikes",
+   "reward": "2 10 Minute 2x Gold Boosts"
   }
  ],
- "updated": "2026-12-20T04:29:51.274Z",
+ "updated": "2026-12-21T04:58:26.645Z",
  "source": "https://robloxden.com/game-codes/anime-artifacts-simulator-2"
 }

@@ -39,14 +39,14 @@
    "reward": "2x Gem Boost (15 Minutes) , +100 Gems and a random emote (e.g. E Dance"
   },
   {
-   "code": "BOSSISHERE!",
-   "reward": "1 Ghost Key and 500 Candy Corn"
-  },
-  {
    "code": "GhostKey",
    "reward": "1 Ghost Key and 250 Candy Corn"
+  },
+  {
+   "code": "TRICKORTREAT",
+   "reward": "150 Candy Corn"
   }
  ],
- "updated": "2026-12-20T04:31:26.806Z",
+ "updated": "2026-12-21T05:00:00.302Z",
  "source": "https://robloxden.com/game-codes/huss-valley-3v9n"
 }

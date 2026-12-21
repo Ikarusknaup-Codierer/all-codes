@@ -1,7 +1,28 @@
 {
  "slug": "fight-fire-simulator",
  "name": "Fight Fire Simulator",
- "codes": [],
- "updated": "2026-12-20T04:36:58.333Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "1MILLION",
+   "reward": "5,000 Coins"
+  },
+  {
+   "code": "100KLIKES",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "MyFirstCode",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "WORLD4",
+   "reward": "Free Rewards"
+  }
+ ],
+ "updated": "2026-12-21T05:06:02.831Z",
  "source": "https://robloxden.com/game-codes/fight-fire-simulator"
 }

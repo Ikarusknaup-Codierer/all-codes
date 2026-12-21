@@ -79,10 +79,6 @@
    "reward": "1 Antifreeze"
   },
   {
-   "code": "TexycsBirthday",
-   "reward": "50,000 Gems and 1 Exotic Potion . You must have rolled 50,000 times to"
-  },
-  {
    "code": "SorryForIssues",
    "reward": "Free Rewards"
   },
@@ -97,10 +93,6 @@
   {
    "code": "PHASE",
    "reward": "1,000,000 Gems , 5 Swift Potions , 1 Feather Potion , 1 Symbolic Potio"
-  },
-  {
-   "code": "agua",
-   "reward": "50 Speed Potions , 15 Agility Potions , and 100,000 Gems"
   },
   {
    "code": "GEN7",
@@ -123,6 +115,6 @@
    "reward": "100,000 Gems , 70 Luck Essence , and 2 Ace Potions"
   }
  ],
- "updated": "2026-12-20T04:25:21.383Z",
+ "updated": "2026-12-21T04:53:52.116Z",
  "source": "https://robloxden.com/game-codes/jule-s-rng"
 }

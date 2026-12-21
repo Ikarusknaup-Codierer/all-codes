@@ -1,7 +1,32 @@
 {
  "slug": "horse-life",
  "name": "Horse Life",
- "codes": [],
- "updated": "2026-12-20T04:37:04.599Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Uranium",
+   "reward": "5 Green Apples"
+  },
+  {
+   "code": "RIA2026",
+   "reward": "the Twin Atlas-themed Flower Hat and Lantern Accessories"
+  },
+  {
+   "code": "Wish",
+   "reward": "the Goldfish Wish Palette"
+  },
+  {
+   "code": "RedVelvet",
+   "reward": ""
+  },
+  {
+   "code": "QNACODEPLSWORK",
+   "reward": "1 Long Honse (Exclusive Themed)"
+  }
+ ],
+ "updated": "2026-12-21T05:06:10.063Z",
  "source": "https://robloxden.com/game-codes/horse-life"
 }

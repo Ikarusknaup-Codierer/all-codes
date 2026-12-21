@@ -1,7 +1,32 @@
 {
  "slug": "multiverse-battlegrounds",
  "name": "Multiverse Battlegrounds",
- "codes": [],
- "updated": "2026-12-20T04:36:56.624Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "UPDATERELEASE",
+   "reward": "50 Coins"
+  },
+  {
+   "code": "1KLIKES",
+   "reward": "Rewards"
+  },
+  {
+   "code": "UPDATE",
+   "reward": "Rewards"
+  },
+  {
+   "code": "55KLIKES",
+   "reward": "200 Coins"
+  },
+  {
+   "code": "42KLIKES",
+   "reward": "200 Coins"
+  }
+ ],
+ "updated": "2026-12-21T05:05:59.224Z",
  "source": "https://robloxden.com/game-codes/multiverse-battlegrounds"
 }

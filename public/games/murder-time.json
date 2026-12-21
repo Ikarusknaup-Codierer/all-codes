@@ -1,7 +1,32 @@
 {
  "slug": "murder-time",
  "name": "Murder Time",
- "codes": [],
- "updated": "2026-12-20T04:36:06.916Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "thumbsup",
+   "reward": "Like Knife"
+  },
+  {
+   "code": "thebest",
+   "reward": "Special Title"
+  },
+  {
+   "code": "murdermayhem",
+   "reward": "1 Emote Crate"
+  },
+  {
+   "code": "FIRSTCODE",
+   "reward": "Unknown Reward"
+  },
+  {
+   "code": "80KLIKES",
+   "reward": "Unknown Reward"
+  }
+ ],
+ "updated": "2026-12-21T05:05:00.678Z",
  "source": "https://robloxden.com/game-codes/murder-time"
 }

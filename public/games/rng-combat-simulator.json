@@ -1,7 +1,36 @@
 {
  "slug": "rng-combat-simulator",
  "name": "RNG Combat Simulator",
- "codes": [],
- "updated": "2026-12-20T04:37:04.071Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "halloween",
+   "reward": "5,000 Candies"
+  },
+  {
+   "code": "omggems",
+   "reward": "150 Gems"
+  },
+  {
+   "code": "summeregg",
+   "reward": "50 Gems"
+  },
+  {
+   "code": "rngcombatsim",
+   "reward": "750 Stars"
+  },
+  {
+   "code": "ghaztguystudios",
+   "reward": "500 Stars"
+  },
+  {
+   "code": "starterstars",
+   "reward": "1,500 Stars"
+  }
+ ],
+ "updated": "2026-12-21T05:06:09.336Z",
  "source": "https://robloxden.com/game-codes/rng-combat-simulator"
 }

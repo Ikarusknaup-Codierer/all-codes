@@ -1,7 +1,20 @@
 {
  "slug": "spin-4-lims",
  "name": "Spin 4 Lims",
- "codes": [],
- "updated": "2026-12-20T04:37:17.052Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Dragonslayer",
+   "reward": "10 Spin Tokens"
+  },
+  {
+   "code": "Code123",
+   "reward": "123 Coins"
+  }
+ ],
+ "updated": "2026-12-21T05:06:24.238Z",
  "source": "https://robloxden.com/game-codes/spin-4-lims"
 }

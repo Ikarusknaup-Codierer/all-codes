@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "250KLIKES",
-   "reward": "Spins and Yen"
-  },
-  {
-   "code": "SORRYFORSHUTDOWN",
+   "code": "RELEASE",
    "reward": ""
   },
   {
-   "code": "NEWFLOW",
-   "reward": "25,000 Yen"
+   "code": "SORRYFORSHUTDOWN3",
+   "reward": "Spins And Yen"
   },
   {
-   "code": "UPDATE5",
-   "reward": "25,000 Yen and a Toxic Emotes Pack"
+   "code": "CURSE",
+   "reward": "100,000 Yen"
   },
   {
-   "code": "UPDATE2",
-   "reward": "12 Lucky Spins , 2,500 Yen , and a Toxic Meme"
+   "code": "SLAYERHYPE",
+   "reward": "5,000 Yen , 5 Style Lucky Spins , and 5 Flow Lucky Spins"
+  },
+  {
+   "code": "FIRSTUPD",
+   "reward": "500 Yen , 2 Lucky Style Spins and 2 Zone Spins"
   }
  ],
- "updated": "2026-12-20T04:25:49.778Z",
+ "updated": "2026-12-21T04:54:20.337Z",
  "source": "https://robloxden.com/game-codes/tennis-zero"
 }

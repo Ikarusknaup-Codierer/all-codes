@@ -1,7 +1,32 @@
 {
  "slug": "jailbreak",
  "name": "Jailbreak",
- "codes": [],
- "updated": "2026-12-20T04:36:41.565Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "YoutubeNoobFreak",
+   "reward": "NoobFreak Tire Sticker"
+  },
+  {
+   "code": "YoutubeHelloItsVG",
+   "reward": "HelloItsVG Tire Sticker"
+  },
+  {
+   "code": "BigMac8241",
+   "reward": "555 Cash"
+  },
+  {
+   "code": "takeback",
+   "reward": "20,000 Cash"
+  },
+  {
+   "code": "THANKSFORWAITING",
+   "reward": "10,000 Cash"
+  }
+ ],
+ "updated": "2026-12-21T05:05:40.429Z",
  "source": "https://robloxden.com/game-codes/jailbreak"
 }

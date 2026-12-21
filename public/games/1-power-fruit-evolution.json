@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "ENDLESS",
-   "reward": "5 Summoning Scroll"
-  },
-  {
    "code": "AWAKENING",
    "reward": "900 Gold , 1 Nut Seed , 2 Bean Seeds , 2 Wheat Seeds , and 1 Basic See"
   },
   {
-   "code": "WORLD4",
-   "reward": "3,000 Gold , 2,000 Power , 2 Acorn Seeds , 1 Nut Seed , and 1 Wheat Se"
+   "code": "WORLD6",
+   "reward": "3,000 Gold , 2,000 Power , 1 Cotton Seed , 1 Onion Seed , 1 Melon Seed"
+  },
+  {
+   "code": "GRANDLADY",
+   "reward": "the 5 Summoning Scroll"
   },
   {
    "code": "SCROLLS",
@@ -27,6 +27,6 @@
    "reward": "5,000 Gold , 10,000 Power , 1 Mushroom Seed , 1 Maple Seed , 2 Cotton "
   }
  ],
- "updated": "2026-12-20T04:24:04.824Z",
+ "updated": "2026-12-21T04:52:30.619Z",
  "source": "https://robloxden.com/game-codes/1-power-fruit-evolution"
 }

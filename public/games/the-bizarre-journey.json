@@ -11,12 +11,8 @@
    "reward": "25 Stand Arrows and 50 Clan Rolls"
   },
   {
-   "code": "2KLIKES",
+   "code": "1KLIKES",
    "reward": "5 Stand Arrows and 50 Clan Rolls"
-  },
-  {
-   "code": "BUGGEDAUTOSORRY",
-   "reward": "15 Rolls"
   },
   {
    "code": "ONETHOUSANDCCU",
@@ -25,8 +21,12 @@
   {
    "code": "D4CUPD",
    "reward": "20 Arrows and 100 Rerolls"
+  },
+  {
+   "code": "10KFAVS",
+   "reward": "15 Stand Arrows and 50 Clan Rolls"
   }
  ],
- "updated": "2026-12-20T04:34:45.351Z",
+ "updated": "2026-12-21T05:03:36.077Z",
  "source": "https://robloxden.com/game-codes/the-bizarre-journey"
 }

@@ -1,7 +1,48 @@
 {
  "slug": "nightmare-defense",
  "name": "Nightmare Defense",
- "codes": [],
- "updated": "2026-12-20T04:36:52.005Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "ALPHATESTER1",
+   "reward": "100 Gems . In order to redeem this code, you must first have the Alpha"
+  },
+  {
+   "code": "ALPHATESTER2",
+   "reward": "100 Gems . In order to redeem this code, you must first have the Alpha"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "500 Gems , 2 Dice and 2 Souls"
+  },
+  {
+   "code": "WELCOMENM",
+   "reward": "150 Gems"
+  },
+  {
+   "code": "PLAYNMCLASH",
+   "reward": "150 Gems"
+  },
+  {
+   "code": "UPDATE666",
+   "reward": "300 Gems"
+  },
+  {
+   "code": "SPRING",
+   "reward": "500 Gems"
+  },
+  {
+   "code": "happnewyear",
+   "reward": "Two Dices, Two Souls, And 300 Gems"
+  },
+  {
+   "code": "sorryforrestart",
+   "reward": "200 Gems"
+  }
+ ],
+ "updated": "2026-12-21T05:05:53.440Z",
  "source": "https://robloxden.com/game-codes/nightmare-defense"
 }

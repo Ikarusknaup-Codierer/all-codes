@@ -1,7 +1,56 @@
 {
  "slug": "anime-attackers-simulator",
  "name": "Anime Attackers Simulator",
- "codes": [],
- "updated": "2026-12-20T04:36:58.858Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "INeedMoreEnergy",
+   "reward": "One Energy Potion"
+  },
+  {
+   "code": "IWANNATRYACHEST",
+   "reward": "1 Wooden Chest and 5 Wooden Keys"
+  },
+  {
+   "code": "RESETME",
+   "reward": "Reset"
+  },
+  {
+   "code": "COINRUNEPLS",
+   "reward": "Coin Rune"
+  },
+  {
+   "code": "LUCKRUNEPLS",
+   "reward": "Luck Rune"
+  },
+  {
+   "code": "ENERGYRUNEPLS",
+   "reward": "Energy Rune"
+  },
+  {
+   "code": "STRENGTHRUNEPLS",
+   "reward": "Strength Rune"
+  },
+  {
+   "code": "UPDATE1",
+   "reward": "2 Potions"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "4 Potions"
+  },
+  {
+   "code": "GIVEMELUCK",
+   "reward": "1 Potion"
+  },
+  {
+   "code": "DUNGEONS",
+   "reward": "50 Crystals"
+  }
+ ],
+ "updated": "2026-12-21T05:06:03.542Z",
  "source": "https://robloxden.com/game-codes/anime-attackers-simulator"
 }

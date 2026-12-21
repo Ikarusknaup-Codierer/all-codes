@@ -11,10 +11,6 @@
    "reward": "3,500 Event Tokens"
   },
   {
-   "code": "8KCCU",
-   "reward": "8 Lucky Spins"
-  },
-  {
    "code": "5KCCU",
    "reward": "9 Lucky Spins"
   },
@@ -23,10 +19,14 @@
    "reward": "rewards"
   },
   {
+   "code": "LUCKY",
+   "reward": "rewards"
+  },
+  {
    "code": "1000MEMBERS!",
    "reward": "rewards"
   }
  ],
- "updated": "2026-12-20T04:31:02.349Z",
+ "updated": "2026-12-21T04:59:34.219Z",
  "source": "https://robloxden.com/game-codes/volleyball-spike-evolved"
 }

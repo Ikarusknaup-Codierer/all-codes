@@ -15,18 +15,18 @@
    "reward": "2,000 Cash"
   },
   {
-   "code": "400LIKE",
-   "reward": "Unknown Reward"
-  },
-  {
-   "code": "YOUCANROLL",
-   "reward": "Unknown Reward"
-  },
-  {
    "code": "SORRYBUFF",
    "reward": "Luck 100% For 300 Seconds"
+  },
+  {
+   "code": "UPDATEBUFF",
+   "reward": "Luck 100% For 300 Seconds"
+  },
+  {
+   "code": "JUSTROLL",
+   "reward": "1,000 Cash"
   }
  ],
- "updated": "2026-12-20T04:37:20.016Z",
+ "updated": "2026-12-21T05:06:27.300Z",
  "source": "https://robloxden.com/game-codes/project-rng"
 }

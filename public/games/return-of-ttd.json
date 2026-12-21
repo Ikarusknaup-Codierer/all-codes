@@ -15,11 +15,11 @@
    "reward": "rewards"
   },
   {
-   "code": "Merchant",
-   "reward": "Coins"
+   "code": "Summon10",
+   "reward": "rewards"
   },
   {
-   "code": "Spider",
+   "code": "Merchant",
    "reward": "Coins"
   },
   {
@@ -27,6 +27,6 @@
    "reward": "Coins"
   }
  ],
- "updated": "2026-12-20T11:58:50.890Z",
+ "updated": "2026-12-21T14:50:08.242Z",
  "source": "https://robloxden.com/game-codes/return-of-ttd"
 }

@@ -11,6 +11,10 @@
    "reward": "a 1 Hour 2x Health Boost and a **1 Hour 2x Money Boost"
   },
   {
+   "code": "MOLLYSBOWL",
+   "reward": "a 1 Hour 2x Money Boost"
+  },
+  {
    "code": "10KVISITS",
    "reward": "1,000 Money"
   },
@@ -51,14 +55,10 @@
    "reward": "1 Clover"
   },
   {
-   "code": "MOLLYSBOWL",
-   "reward": "a 1 Hour 2x Money Boost"
-  },
-  {
    "code": "BACKTOBASICS",
    "reward": "1 Cosmetic Base"
   }
  ],
- "updated": "2026-12-20T11:59:06.174Z",
+ "updated": "2026-12-21T14:50:25.017Z",
  "source": "https://robloxden.com/game-codes/sled-simulator"
 }

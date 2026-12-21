@@ -1,7 +1,20 @@
 {
  "slug": "shampoo-simulator",
  "name": "Shampoo Simulator",
- "codes": [],
- "updated": "2026-12-20T12:05:27.166Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "update3",
+   "reward": "400 Coins"
+  },
+  {
+   "code": "4k",
+   "reward": "Pet"
+  }
+ ],
+ "updated": "2026-12-21T14:57:29.087Z",
  "source": "https://robloxden.com/game-codes/shampoo-simulator"
 }

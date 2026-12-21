@@ -43,10 +43,14 @@
    "reward": "a 60 Minute 1.5x Coin Boost"
   },
   {
-   "code": "BlameTip",
+   "code": "Update4",
    "reward": "25 Minutes of Each Boost"
+  },
+  {
+   "code": "ILLUMINATE",
+   "reward": "the Glow Effect"
   }
  ],
- "updated": "2026-12-20T11:58:59.765Z",
+ "updated": "2026-12-21T14:50:18.084Z",
  "source": "https://robloxden.com/game-codes/slime-tower-tycoon"
 }

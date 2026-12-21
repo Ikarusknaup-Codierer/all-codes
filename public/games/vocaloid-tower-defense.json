@@ -11,10 +11,6 @@
    "reward": "1,000 Fans and 20 Crests"
   },
   {
-   "code": "STICKERFRIDGE",
-   "reward": "the No Fridge Teto Sticker"
-  },
-  {
    "code": "EXCUSEME",
    "reward": "the Miku Excuse Me Sticker"
   },
@@ -23,10 +19,14 @@
    "reward": "2 Universal Shards"
   },
   {
+   "code": "1MVISITS",
+   "reward": "30 Crests , 50 Euphony Waves , and 2 Universal Shards"
+  },
+  {
    "code": "FREETOWER",
    "reward": "a Level 6+ Free Tower"
   }
  ],
- "updated": "2026-12-20T11:55:06.515Z",
+ "updated": "2026-12-21T14:46:05.008Z",
  "source": "https://robloxden.com/game-codes/vocaloid-tower-defense"
 }

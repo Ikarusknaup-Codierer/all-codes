@@ -1,7 +1,32 @@
 {
  "slug": "blow-a-bubble",
  "name": "Blow a Bubble",
- "codes": [],
- "updated": "2026-12-20T12:05:26.124Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Release!",
+   "reward": "5 Minutes of All Boost"
+  },
+  {
+   "code": "2mvisits!",
+   "reward": "Luck Potion (6 minutes) , Bubble Potion (6 minutes) and Coin Potion (6"
+  },
+  {
+   "code": "orangecove",
+   "reward": "Bubble Potion (2 minutes)"
+  },
+  {
+   "code": "trades!",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "ssundee",
+   "reward": "Ssundee Pet"
+  }
+ ],
+ "updated": "2026-12-21T14:57:27.756Z",
  "source": "https://robloxden.com/game-codes/blow-a-bubble"
 }

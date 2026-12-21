@@ -7,15 +7,15 @@
    "reward": "Description"
   },
   {
+   "code": "FEAST",
+   "reward": "500 Cores"
+  },
+  {
    "code": "POORPEOPLE",
    "reward": "Rewards"
   },
   {
    "code": "SOULPRISON",
-   "reward": "500 Cores"
-  },
-  {
-   "code": "TRICKORTREAT",
    "reward": "500 Cores"
   },
   {
@@ -27,6 +27,6 @@
    "reward": "500 Cores"
   }
  ],
- "updated": "2026-12-20T11:56:12.812Z",
+ "updated": "2026-12-21T14:47:17.878Z",
  "source": "https://robloxden.com/game-codes/drill-to-earths-core"
 }

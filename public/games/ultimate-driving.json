@@ -63,14 +63,14 @@
    "reward": "40 Transit Skill Points"
   },
   {
-   "code": "PLAY",
-   "reward": "10,000 Currency"
+   "code": "NOTTRUCKING",
+   "reward": "15,000 Currency"
   },
   {
-   "code": "VIVELAREVOLUTION",
-   "reward": "10,000 Credits"
+   "code": "CARBOOM",
+   "reward": "10,000 Cash"
   }
  ],
- "updated": "2026-12-20T12:04:47.791Z",
+ "updated": "2026-12-21T14:56:46.039Z",
  "source": "https://robloxden.com/game-codes/ultimate-driving"
 }

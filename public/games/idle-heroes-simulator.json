@@ -1,7 +1,32 @@
 {
  "slug": "idle-heroes-simulator",
  "name": "Idle Heroes Simulator",
- "codes": [],
- "updated": "2026-12-20T12:05:05.527Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "PORTAL50",
+   "reward": "Free Boosts And Rewards"
+  },
+  {
+   "code": "SLIME100",
+   "reward": "1 2x Rewards Boost"
+  },
+  {
+   "code": "FAVORITES100",
+   "reward": "500 Coins"
+  },
+  {
+   "code": "SHINYUPDATE",
+   "reward": "All Boosts"
+  },
+  {
+   "code": "BOOST200",
+   "reward": "All Boosts"
+  }
+ ],
+ "updated": "2026-12-21T14:57:04.872Z",
  "source": "https://robloxden.com/game-codes/idle-heroes-simulator"
 }

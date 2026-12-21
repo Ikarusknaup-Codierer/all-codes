@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "SpookySeason",
-   "reward": "50 Coins"
-  },
-  {
-   "code": "Chance",
-   "reward": "10 Chance Crates"
-  },
-  {
-   "code": "GoldRush",
-   "reward": "50 Gold"
-  },
-  {
-   "code": "NewPlaza",
+   "code": "BugFix",
    "reward": "100 Coins"
+  },
+  {
+   "code": "TrophyEvent",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "HLFutureSoon",
+   "reward": "500 Coins"
   },
   {
    "code": "SpinTheWheel",
    "reward": "2 Spins"
+  },
+  {
+   "code": "NewMascot",
+   "reward": "80 Coins"
   }
  ],
- "updated": "2026-12-20T11:57:19.239Z",
+ "updated": "2026-12-21T14:48:28.170Z",
  "source": "https://robloxden.com/game-codes/hoops-life-basketball"
 }

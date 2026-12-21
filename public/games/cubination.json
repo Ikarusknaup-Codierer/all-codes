@@ -35,14 +35,6 @@
    "reward": "15 Gems and a Green Cube"
   },
   {
-   "code": "christmasispointless",
-   "reward": "an Enrichment Cube"
-  },
-  {
-   "code": "Coolish",
-   "reward": "a Dirt Cube"
-  },
-  {
    "code": "theghostofschmooey",
    "reward": "an Air Cube"
   },
@@ -53,6 +45,14 @@
   {
    "code": "Ash",
    "reward": "an Ash Cube"
+  },
+  {
+   "code": "christmasispointless",
+   "reward": "an Enrichment Cube"
+  },
+  {
+   "code": "Coolish",
+   "reward": "a Dirt Cube"
   },
   {
    "code": "discord",
@@ -107,6 +107,6 @@
    "reward": "a Certificate of Excellence"
   }
  ],
- "updated": "2026-12-20T12:02:50.598Z",
+ "updated": "2026-12-21T14:54:33.516Z",
  "source": "https://robloxden.com/game-codes/cubination"
 }

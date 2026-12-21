@@ -123,14 +123,14 @@
    "reward": "a 1 Hour XP Boost"
   },
   {
-   "code": "RerollRes3",
-   "reward": "1 Resurrection Reroll"
+   "code": "2mvisits",
+   "reward": "an XP Boost"
   },
   {
-   "code": "FreeResReroll",
+   "code": "RerollRes2",
    "reward": "1 Resurrection Reroll"
   }
  ],
- "updated": "2026-12-20T12:04:59.585Z",
+ "updated": "2026-12-21T14:56:59.746Z",
  "source": "https://robloxden.com/game-codes/bleach-era"
 }

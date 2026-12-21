@@ -1,7 +1,20 @@
 {
  "slug": "wrestle",
  "name": "WRESTLE!",
- "codes": [],
- "updated": "2026-12-20T12:05:20.075Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "titlefix",
+   "reward": "V$50 Coins"
+  },
+  {
+   "code": "CASHCASE",
+   "reward": "V$100 Coins"
+  }
+ ],
+ "updated": "2026-12-21T14:57:21.493Z",
  "source": "https://robloxden.com/game-codes/wrestle"
 }

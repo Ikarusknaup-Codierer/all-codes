@@ -7,24 +7,8 @@
    "reward": "Description"
   },
   {
-   "code": "BugFixes101",
-   "reward": "12 Trait Rerolls , 5 Fruit Rolls , 2 Clover Giftboxes , 2 Trick-or-Tre"
-  },
-  {
    "code": "SSJGOD",
    "reward": "2,000 Chikara , 6,000 Tensei Shards , 1,500 Candy , 4 Stat Boosts , 5 "
-  },
-  {
-   "code": "500KMEMBERS",
-   "reward": "6,000 Tensei Shards , 3 Server Boosts , 10 Training Speed Boosts , and"
-  },
-  {
-   "code": "THANKYOU100K",
-   "reward": "5,000 Tensei Shards , 2 Server Boosts , and 8 Speed Training Boosts"
-  },
-  {
-   "code": "500KFAVS",
-   "reward": "2,500 Tensei Shards , 4 Training Boosts , and 8 Fruit Rolls"
   },
   {
    "code": "100KCOMMUNITYMEMBERS",
@@ -63,6 +47,22 @@
    "reward": "1 Temporary Server Boost , 4 Stat Boosts , 4 Chikara Boosts , and 2 Te"
   },
   {
+   "code": "BugFixes101",
+   "reward": "12 Trait Rerolls , 5 Fruit Rolls , 2 Clover Giftboxes , 2 Trick-or-Tre"
+  },
+  {
+   "code": "500KMEMBERS",
+   "reward": "6,000 Tensei Shards , 3 Server Boosts , 10 Training Speed Boosts , and"
+  },
+  {
+   "code": "THANKYOU100K",
+   "reward": "5,000 Tensei Shards , 2 Server Boosts , and 8 Speed Training Boosts"
+  },
+  {
+   "code": "500KFAVS",
+   "reward": "2,500 Tensei Shards , 4 Training Boosts , and 8 Fruit Rolls"
+  },
+  {
    "code": "UPD12RELEASE",
    "reward": "2,500 Candy , 5,000 Tensei Shards , and 4 Tensei Shard Boosts"
   },
@@ -73,6 +73,10 @@
   {
    "code": "SORRY4RESTART",
    "reward": "6 Temporary Server Boosts"
+  },
+  {
+   "code": "BLEACHEXPANSION",
+   "reward": "1,000 Tensei Shards , 2,000 Chikara , and 5 Limbo Keys"
   },
   {
    "code": "MAINTENANCE",
@@ -107,6 +111,6 @@
    "reward": "5,000 Chikara , 3,000 Tensei Shards , 12 Trait Rerolls , 4 Stat Boosts"
   }
  ],
- "updated": "2026-12-20T11:55:15.301Z",
+ "updated": "2026-12-21T14:46:14.397Z",
  "source": "https://robloxden.com/game-codes/anime-fighting-simulator-kdmf"
 }

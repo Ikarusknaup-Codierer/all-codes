@@ -1,7 +1,16 @@
 {
  "slug": "slime-incremental-revived",
  "name": "Slime Incremental: Revived",
- "codes": [],
- "updated": "2026-12-20T12:05:26.654Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "AFKBOOST",
+   "reward": "a Rainbow Potion"
+  }
+ ],
+ "updated": "2026-12-21T14:57:28.337Z",
  "source": "https://robloxden.com/game-codes/slime-incremental-revived"
 }

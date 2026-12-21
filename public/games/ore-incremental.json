@@ -1,7 +1,20 @@
 {
  "slug": "ore-incremental",
  "name": "Ore Incremental",
- "codes": [],
- "updated": "2026-12-20T12:05:24.974Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RainbowCrystal",
+   "reward": "5 Rainbow Crystals"
+  },
+  {
+   "code": "SkillTree",
+   "reward": "4 Rainbow Crystals"
+  }
+ ],
+ "updated": "2026-12-21T14:57:26.442Z",
  "source": "https://robloxden.com/game-codes/ore-incremental"
 }

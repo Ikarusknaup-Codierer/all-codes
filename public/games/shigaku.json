@@ -87,10 +87,6 @@
    "reward": "25 Rerolls"
   },
   {
-   "code": "1KLIKESANDDELAYSORRY",
-   "reward": "25 Rerolls"
-  },
-  {
    "code": "RELEASETHANKYOU",
    "reward": "25 Rerolls"
   },
@@ -105,8 +101,12 @@
   {
    "code": "25kMEMBERS",
    "reward": "100 Rerolls and 500 Cash"
+  },
+  {
+   "code": "1KLIKESANDDELAYSORRY",
+   "reward": "25 Rerolls"
   }
  ],
- "updated": "2026-12-21T05:05:54.730Z",
+ "updated": "2026-12-22T23:08:21.066Z",
  "source": "https://robloxden.com/game-codes/shigaku"
 }

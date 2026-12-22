@@ -19,10 +19,6 @@
    "reward": "500 Salvage"
   },
   {
-   "code": "HALLOWEENTIME",
-   "reward": "2x Salvage (1 Hour)"
-  },
-  {
    "code": "PENGUIN",
    "reward": "1.5x Salvage (1 Hour)"
   },
@@ -45,8 +41,12 @@
   {
    "code": "MACHINECREW",
    "reward": "the Rare Uniform"
+  },
+  {
+   "code": "HALLOWEENTIME",
+   "reward": "2x Salvage (1 Hour)"
   }
  ],
- "updated": "2026-12-21T05:05:49.492Z",
+ "updated": "2026-12-22T23:08:16.273Z",
  "source": "https://robloxden.com/game-codes/machine-party"
 }

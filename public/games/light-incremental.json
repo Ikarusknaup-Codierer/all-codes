@@ -43,10 +43,6 @@
    "reward": "a Rainbow and a Ticket"
   },
   {
-   "code": "UPDATE3",
-   "reward": "3 Rainbows , 10 Tickets , and a All Stats Potion"
-  },
-  {
    "code": "UPDATE2",
    "reward": "2 Rainbows , 7 Tickets , and a Rune Potion"
   },
@@ -75,6 +71,6 @@
    "reward": "2,500 Lights , 3 Tickets , and a Double Light Potion"
   }
  ],
- "updated": "2026-12-21T05:05:04.206Z",
+ "updated": "2026-12-22T23:07:35.718Z",
  "source": "https://robloxden.com/game-codes/light-incremental"
 }

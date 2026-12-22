@@ -15,22 +15,6 @@
    "reward": "Cash"
   },
   {
-   "code": "WEAPON",
-   "reward": "Cash"
-  },
-  {
-   "code": "DAMAGE",
-   "reward": "Cash"
-  },
-  {
-   "code": "ILIKECODES",
-   "reward": "Cash"
-  },
-  {
-   "code": "EZZZ",
-   "reward": "Cash"
-  },
-  {
    "code": "DRPPRS",
    "reward": "Cash"
   },
@@ -119,7 +103,23 @@
    "reward": "Cash"
   },
   {
+   "code": "WEAPON",
+   "reward": "Cash"
+  },
+  {
    "code": "DEATH",
+   "reward": "Cash"
+  },
+  {
+   "code": "DAMAGE",
+   "reward": "Cash"
+  },
+  {
+   "code": "ILIKECODES",
+   "reward": "Cash"
+  },
+  {
+   "code": "EZZZ",
    "reward": "Cash"
   },
   {
@@ -147,6 +147,6 @@
    "reward": "10,000 Cash"
   }
  ],
- "updated": "2026-12-21T04:56:28.180Z",
+ "updated": "2026-12-22T22:58:43.180Z",
  "source": "https://robloxden.com/game-codes/infinite-tower-tycoon"
 }

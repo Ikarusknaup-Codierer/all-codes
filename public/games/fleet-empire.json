@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "CANDY",
-   "reward": "500x Candy"
-  },
-  {
    "code": "1MVISITS",
    "reward": "2x Delivery Speed (120 Minutes)"
   },
@@ -41,8 +37,12 @@
   {
    "code": "CABOVER",
    "reward": "a 3-Star Cabover Tractor-Trailer"
+  },
+  {
+   "code": "CANDY",
+   "reward": "500x Candy"
   }
  ],
- "updated": "2026-12-21T05:01:52.388Z",
+ "updated": "2026-12-22T23:04:19.782Z",
  "source": "https://robloxden.com/game-codes/fleet-empire"
 }

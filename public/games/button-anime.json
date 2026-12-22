@@ -27,10 +27,14 @@
    "reward": "1x Luck Potion, 1x Open Potion, 1x Stats Potion and 1x Damage Potion"
   },
   {
-   "code": "UPD5",
-   "reward": "Free Rewards"
+   "code": "PotionsFix",
+   "reward": "1x Luck Potion, 1x Open Potion, 1x Stats Potion and 1x Damage Potion"
+  },
+  {
+   "code": "FirstCode",
+   "reward": "10 Capsule Tokens, 10 Mark Tokens and 10 Spiritual Tokens"
   }
  ],
- "updated": "2026-12-21T05:04:16.278Z",
+ "updated": "2026-12-22T23:06:50.357Z",
  "source": "https://robloxden.com/game-codes/button-anime"
 }

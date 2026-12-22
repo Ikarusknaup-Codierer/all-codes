@@ -39,10 +39,14 @@
    "reward": "50,000 Cash and 25 Gems"
   },
   {
-   "code": "40klikes",
-   "reward": "Free Cash and 1 Token"
+   "code": "30klikes",
+   "reward": "Free Cash"
+  },
+  {
+   "code": "10klikes",
+   "reward": "Free Tokens"
   }
  ],
- "updated": "2026-12-21T04:58:09.864Z",
+ "updated": "2026-12-22T23:00:32.829Z",
  "source": "https://robloxden.com/game-codes/anime-unlimited"
 }

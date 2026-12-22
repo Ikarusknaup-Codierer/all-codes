@@ -11,12 +11,12 @@
    "reward": "100 Augment Rerolls, 10 Companion Rolls and 2 Weapon Locks"
   },
   {
-   "code": "3KLIKES",
-   "reward": "30 Augment Rerolls, 1 Ultra Cash Booster (30m) and 1 Ultra XP Booster "
-  },
-  {
    "code": "HORDEMODE",
    "reward": "50 Souls, 10 Class Rerolls and 15 Augment Reroll"
+  },
+  {
+   "code": "30KMEMBERS",
+   "reward": "2 Ultra Luck Booster (10m), 2 Ultra XP Booster (10m) and 2 Ultra Cash "
   },
   {
    "code": "UPDATE5",
@@ -27,6 +27,6 @@
    "reward": "1 Ultra Luck Booster (60m), 1 Ultra XP Booster (60m) and 1 Ultra Cash "
   }
  ],
- "updated": "2026-12-21T05:00:04.827Z",
+ "updated": "2026-12-22T23:02:41.235Z",
  "source": "https://robloxden.com/game-codes/undead-rng"
 }

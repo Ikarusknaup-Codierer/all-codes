@@ -39,10 +39,14 @@
    "reward": "150 Coins and 300 Shards"
   },
   {
-   "code": "CodeTime",
-   "reward": "150 Coins and 300 Shards"
+   "code": "WelcomeToAniverse",
+   "reward": "100 Coins and 300 Shards"
+  },
+  {
+   "code": "SorryShutdown",
+   "reward": "200 Coins"
   }
  ],
- "updated": "2026-12-21T05:01:17.653Z",
+ "updated": "2026-12-22T23:03:45.776Z",
  "source": "https://robloxden.com/game-codes/aniverse"
 }

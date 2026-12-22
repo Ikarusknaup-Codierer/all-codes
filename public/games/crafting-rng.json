@@ -11,8 +11,12 @@
    "reward": "1000x Luck Potion"
   },
   {
-   "code": "MINING",
-   "reward": "30 Minutes Of All Tier 4 Boosts"
+   "code": "LAVA",
+   "reward": "Freebies"
+  },
+  {
+   "code": "100LIKES",
+   "reward": "Freebies"
   },
   {
    "code": "1MVISITS",
@@ -21,12 +25,8 @@
   {
    "code": "10KLIKES",
    "reward": "All Tier 4 Boosts (30 minutes)"
-  },
-  {
-   "code": "1KLIKES",
-   "reward": "All Tier 4 Boosts (30 minutes)"
   }
  ],
- "updated": "2026-12-21T05:02:36.436Z",
+ "updated": "2026-12-22T23:05:01.976Z",
  "source": "https://robloxden.com/game-codes/crafting-rng"
 }

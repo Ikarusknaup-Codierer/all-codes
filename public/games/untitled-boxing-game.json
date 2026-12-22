@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "akuma",
-   "reward": "5 Lucky Spins"
-  },
-  {
    "code": "ragingdemon",
    "reward": "10 Spins"
   },
@@ -35,6 +31,10 @@
    "reward": "Free Emote"
   },
   {
+   "code": "akuma",
+   "reward": "5 Lucky Spins"
+  },
+  {
    "code": "ryu",
    "reward": "10x Spins"
   },
@@ -47,6 +47,6 @@
    "reward": "15 Spins"
   }
  ],
- "updated": "2026-12-21T05:05:29.725Z",
+ "updated": "2026-12-22T23:07:59.206Z",
  "source": "https://robloxden.com/game-codes/untitled-boxing-game"
 }

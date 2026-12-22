@@ -7,12 +7,8 @@
    "reward": "Description"
   },
   {
-   "code": "NEWGAMEMODE",
-   "reward": "Free Rewards"
-  },
-  {
    "code": "MELEEUPD",
-   "reward": "rewards"
+   "reward": "50 Points and 150 XP"
   },
   {
    "code": "CLASSANDMISSION",
@@ -23,10 +19,14 @@
    "reward": "rewards"
   },
   {
+   "code": "3500LIKES",
+   "reward": "rewards"
+  },
+  {
    "code": "NEWCODESUPDATE",
    "reward": "rewards"
   }
  ],
- "updated": "2026-12-21T05:02:43.320Z",
+ "updated": "2026-12-22T23:05:09.432Z",
  "source": "https://robloxden.com/game-codes/cqb-hell"
 }

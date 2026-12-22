@@ -43,14 +43,6 @@
    "reward": "1,000 Cash and 1 Crimson Crate"
   },
   {
-   "code": "MADDERSYT",
-   "reward": "the Madderian Set"
-  },
-  {
-   "code": "CHIVVEDYT",
-   "reward": "the Chivved YT Set"
-  },
-  {
    "code": "REMASTERED",
    "reward": "1,000 Cash"
   },
@@ -61,10 +53,6 @@
   {
    "code": "JAILBIRDSTARTER",
    "reward": "1 EXP Booster"
-  },
-  {
-   "code": "MADDERS",
-   "reward": "1 Regular Crate and 1 Cash Booster"
   },
   {
    "code": "OPTIMISATION",
@@ -93,8 +81,20 @@
   {
    "code": "S5RELEASE",
    "reward": "2,500 Cash"
+  },
+  {
+   "code": "MADDERSYT",
+   "reward": "the Madderian Set"
+  },
+  {
+   "code": "CHIVVEDYT",
+   "reward": "the Chivved YT Set"
+  },
+  {
+   "code": "MADDERS",
+   "reward": "1 Regular Crate and 1 Cash Booster"
   }
  ],
- "updated": "2026-12-20T21:32:32.422Z",
+ "updated": "2026-12-22T13:58:06.888Z",
  "source": "https://robloxden.com/game-codes/jailbird"
 }

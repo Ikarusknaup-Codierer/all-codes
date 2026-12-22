@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
+   "code": "SORRYSHUTDOWN",
+   "reward": "2500 Shards, 10 Tickets, 1 Rune Luck Potion, 1 Rune Bulk Potion, 1 Run"
+  },
+  {
    "code": "Release",
    "reward": "a Pickaxe Crate"
   },
   {
    "code": "UPDATE1",
    "reward": "Pickaxe Crate , a Rune Luck Potion , a Rune Speed Potion , a Rune Bulk"
-  },
-  {
-   "code": "SORRYSHUTDOWN",
-   "reward": "2 Skin Cases"
   },
   {
    "code": "HELLO",
@@ -27,6 +27,6 @@
    "reward": "a Pickaxe Crate and 5 Wooden Chests"
   }
  ],
- "updated": "2026-12-20T21:34:46.387Z",
+ "updated": "2026-12-22T14:00:21.279Z",
  "source": "https://robloxden.com/game-codes/mining-incremental"
 }

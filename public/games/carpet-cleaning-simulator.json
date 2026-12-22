@@ -7,12 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "SCRUBBYSQUAD",
-   "reward": "500 Cash"
-  },
-  {
    "code": "SPOTLESSSTART",
    "reward": "a Beginner Cleaning Boost"
+  },
+  {
+   "code": "PETCLEANERS",
+   "reward": "a Free Pet Egg"
   },
   {
    "code": "BUBBLESANDFOAM",
@@ -27,6 +27,6 @@
    "reward": "an Equipment Upgrade Token"
   }
  ],
- "updated": "2026-12-20T21:19:44.361Z",
+ "updated": "2026-12-22T13:46:13.420Z",
  "source": "https://robloxden.com/game-codes/carpet-cleaning-simulator"
 }

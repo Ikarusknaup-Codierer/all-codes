@@ -23,10 +23,6 @@
    "reward": "Free Rewards . To use this code, you must be at least level 20 in-game"
   },
   {
-   "code": "19KActives",
-   "reward": "Rewards . To use this code, you must be at least level 200 in-game"
-  },
-  {
    "code": "WeeklyUPD4",
    "reward": "Free Rewards . You must be at least Level 100 to use this code"
   },
@@ -137,6 +133,10 @@
   {
    "code": "PVP",
    "reward": "Rewards . To use this code, you must be at least level 100 in-game"
+  },
+  {
+   "code": "19KActives",
+   "reward": "Rewards . To use this code, you must be at least level 200 in-game"
   },
   {
    "code": "36MVisits",
@@ -307,6 +307,6 @@
    "reward": "10 Tickets , 15 Crystals , and 20,000 Cash . You must be level 20 to c"
   }
  ],
- "updated": "2026-12-20T21:29:53.769Z",
+ "updated": "2026-12-22T13:55:28.740Z",
  "source": "https://robloxden.com/game-codes/heavyweight-fishing"
 }

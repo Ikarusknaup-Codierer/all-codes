@@ -11,10 +11,6 @@
    "reward": "40 Power Shards"
   },
   {
-   "code": "1MILLION",
-   "reward": "65 Power Shards"
-  },
-  {
    "code": "ICANTTHINKOFANAME",
    "reward": "30 Power Shards"
   },
@@ -39,10 +35,14 @@
    "reward": "15 Power Shards"
   },
   {
+   "code": "1MILLION",
+   "reward": "65 Power Shards"
+  },
+  {
    "code": "LAG",
    "reward": "Free rewards"
   }
  ],
- "updated": "2026-12-20T21:20:43.888Z",
+ "updated": "2026-12-22T13:47:11.969Z",
  "source": "https://robloxden.com/game-codes/worldbreaker"
 }

@@ -11,10 +11,6 @@
    "reward": "300 Fire Crystals , 300 Wind Crystals , 300 Earth Crystals , and 300 W"
   },
   {
-   "code": "welcomeback",
-   "reward": "80 Ncoins"
-  },
-  {
    "code": "map5",
    "reward": "100 of Each Elemental Crystal and 5 Random Advanced Crystal"
   },
@@ -29,6 +25,10 @@
   {
    "code": "nookloot",
    "reward": "5K Coins and 5 N Coins"
+  },
+  {
+   "code": "welcomeback",
+   "reward": "80 Ncoins"
   },
   {
    "code": "trade",
@@ -47,6 +47,6 @@
    "reward": "100 of Each Crystal and 5 Random Advance Crystals"
   }
  ],
- "updated": "2026-12-20T21:33:36.197Z",
+ "updated": "2026-12-22T13:59:11.138Z",
  "source": "https://robloxden.com/game-codes/nook-loot"
 }

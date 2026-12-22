@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "ChristmasGift",
-   "reward": "a Combat_P"
-  },
-  {
    "code": "SantasDeagle",
    "reward": "a Pistol .50"
   },
@@ -77,6 +73,10 @@
   {
    "code": "CandyCane",
    "reward": "Rewards . For level 2+ only"
+  },
+  {
+   "code": "ChristmasGift",
+   "reward": "a Combat_P"
   },
   {
    "code": "ChristmasLights",
@@ -567,6 +567,6 @@
    "reward": "25 Diamonds"
   }
  ],
- "updated": "2026-12-20T21:23:11.554Z",
+ "updated": "2026-12-22T13:49:33.344Z",
  "source": "https://robloxden.com/game-codes/aladia"
 }

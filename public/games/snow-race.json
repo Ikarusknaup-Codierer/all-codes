@@ -1,7 +1,36 @@
 {
  "slug": "snow-race",
  "name": "Snow Race",
- "codes": [],
- "updated": "2026-12-20T21:32:32.967Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RACING",
+   "reward": "Captain Octopus"
+  },
+  {
+   "code": "SNOW",
+   "reward": "200 Gold, 1 Coin Potion, And The Little Seal Pet"
+  },
+  {
+   "code": "like3000",
+   "reward": "Free Tickets"
+  },
+  {
+   "code": "like1000",
+   "reward": "Free Tickets"
+  },
+  {
+   "code": "like30k",
+   "reward": "4,000 Cash"
+  },
+  {
+   "code": "like40k",
+   "reward": "3,000 Cash"
+  }
+ ],
+ "updated": "2026-12-22T13:58:07.462Z",
  "source": "https://robloxden.com/game-codes/snow-race"
 }

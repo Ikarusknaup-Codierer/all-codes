@@ -15,10 +15,6 @@
    "reward": "1 Hour of X2 Drop and 1 Hour of X2 Yen"
   },
   {
-   "code": "!update4",
-   "reward": "15 Unstable Clan Reroll Potions , 10 Unstable BDA Reroll Potions , 1 U"
-  },
-  {
    "code": "!update4boost",
    "reward": "2x Drop Rate (2 Hours) and 2x Yen (2 Hours)"
   },
@@ -33,6 +29,10 @@
   {
    "code": "!20kfavourites",
    "reward": "5 Unstable Nichirin Appearance Reroll Potions , 5 Unstable Nichirin Co"
+  },
+  {
+   "code": "!update4",
+   "reward": "15 Unstable Clan Reroll Potions , 10 Unstable BDA Reroll Potions , 1 U"
   },
   {
    "code": "!2mvisits",
@@ -71,6 +71,6 @@
    "reward": "2x Drop Rate Boost (2 Hours) and 2x Yen Boost (2 Hours)"
   }
  ],
- "updated": "2026-12-20T21:28:22.534Z",
+ "updated": "2026-12-22T13:54:05.247Z",
  "source": "https://robloxden.com/game-codes/untitled-slayer"
 }

@@ -7,11 +7,15 @@
    "reward": "Description"
   },
   {
+   "code": "ASSASSIN",
+   "reward": "Gems and Stars"
+  },
+  {
    "code": "ANIM3PLAYTIM3",
    "reward": "Coins And Gems"
   },
   {
-   "code": "release2",
+   "code": "vol",
    "reward": "Gift"
   },
   {
@@ -19,14 +23,10 @@
    "reward": "Gift"
   },
   {
-   "code": "kobuzo",
+   "code": "chavez",
    "reward": "Gift"
-  },
-  {
-   "code": "RELEASE",
-   "reward": "2,000 Coins and 2,000 Gems"
   }
  ],
- "updated": "2026-12-20T21:24:20.745Z",
+ "updated": "2026-12-22T13:50:35.695Z",
  "source": "https://robloxden.com/game-codes/anime-legend"
 }

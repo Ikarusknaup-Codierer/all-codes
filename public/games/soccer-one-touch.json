@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "COMEBACK",
+   "reward": "1 Spin And 3,000 Coins"
+  },
+  {
+   "code": "WINTER",
+   "reward": "1 Spin And 3,000 Coins"
+  },
+  {
    "code": "CRAZYCODE",
    "reward": "Free Rewards"
   },
   {
-   "code": "10MVISITS",
-   "reward": "1,000 Coins and a Sports Box"
-  },
-  {
-   "code": "5MVISITS",
+   "code": "50KMEMBERS",
    "reward": "1,000 Coins"
   },
   {
-   "code": "THANKSFROMPUG",
-   "reward": "500 Coins"
-  },
-  {
-   "code": "7KINTERESTED",
-   "reward": "2 Summer Boxes"
+   "code": "TACOS",
+   "reward": "2,000 Coins"
   }
  ],
- "updated": "2026-12-20T21:34:09.382Z",
+ "updated": "2026-12-22T13:59:43.471Z",
  "source": "https://robloxden.com/game-codes/soccer-one-touch"
 }

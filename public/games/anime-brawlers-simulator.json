@@ -105,8 +105,12 @@
   {
    "code": "SORRYDELAY1",
    "reward": "50 Dragon Crystals , 50 Ninja Crystals , 50 Titan Crystals , 50 Vacuum"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "rewards"
   }
  ],
- "updated": "2026-12-20T21:20:06.787Z",
+ "updated": "2026-12-22T13:46:36.461Z",
  "source": "https://robloxden.com/game-codes/anime-brawlers-simulator"
 }

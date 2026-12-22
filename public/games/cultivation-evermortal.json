@@ -15,10 +15,6 @@
    "reward": "Jades and Alchemy Materials"
   },
   {
-   "code": "InfiniteTower",
-   "reward": "800 Spirit Jade"
-  },
-  {
    "code": "DynastyUpdate",
    "reward": "2,000 Spirit Jade"
   },
@@ -27,14 +23,14 @@
    "reward": "1,500 Spirit Jade"
   },
   {
-   "code": "Spiritbeasts",
-   "reward": "500 Spirit Jades"
+   "code": "InfiniteTower",
+   "reward": "800 Spirit Jade"
   },
   {
-   "code": "5kccu",
-   "reward": "500 Spirit Jade"
+   "code": "Spiritbeasts",
+   "reward": "500 Spirit Jades"
   }
  ],
- "updated": "2026-12-20T17:19:48.638Z",
+ "updated": "2026-12-22T13:45:36.603Z",
  "source": "https://robloxden.com/game-codes/cultivation-evermortal"
 }

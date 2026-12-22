@@ -55,14 +55,14 @@
    "reward": "20 Luck Potion III , 20 Roll Speed Potion III , and 20 Weather Potion"
   },
   {
-   "code": "DUNGEONSDELAY",
-   "reward": "30 Luck Potion 3 , 25 Roll Speed 3 , and 25 Weather Potion"
+   "code": "SORRYFORDELAY",
+   "reward": "a Reward"
   },
   {
-   "code": "DUNGEONS",
-   "reward": "30 Luck Potion 3 , 25 Roll Speed 3 , and 25 Weather Potion"
+   "code": "QOLUPDATE",
+   "reward": "a Reward"
   }
  ],
- "updated": "2026-12-20T21:20:50.410Z",
+ "updated": "2026-12-22T13:47:17.733Z",
  "source": "https://robloxden.com/game-codes/anime-card-crusade"
 }

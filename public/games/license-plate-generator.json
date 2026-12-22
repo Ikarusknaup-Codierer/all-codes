@@ -7,14 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "CLANS",
-   "reward": "Luck , Speed , and Money Potions . This code requires you to join the "
-  },
-  {
-   "code": "UPDATE3",
-   "reward": "Luck Potion II (15 Minutes)"
-  },
-  {
    "code": "ORIGINAL",
    "reward": "an Elixir II Potion"
   },
@@ -23,10 +15,18 @@
    "reward": "Lucky Roll 300x"
   },
   {
+   "code": "UPDATE3",
+   "reward": "Luck Potion II (15 Minutes)"
+  },
+  {
    "code": "RELEASE",
    "reward": "a Wheel Spin"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "a Wheel Spin and an Epic Plate Coupon"
   }
  ],
- "updated": "2026-12-20T21:32:57.418Z",
+ "updated": "2026-12-22T13:58:32.271Z",
  "source": "https://robloxden.com/game-codes/license-plate-generator"
 }

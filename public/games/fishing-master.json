@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "RAIDANDBOSS",
-   "reward": "1 Raid Ticket and 1 Rainbow Fish Bait"
-  },
-  {
    "code": "UPDDELAY",
-   "reward": "75 Gems"
+   "reward": "50 Gems"
   },
   {
    "code": "UPD1FM",
    "reward": "the Celestial Bow"
+  },
+  {
+   "code": "TRUNGTHU2026",
+   "reward": "the Star Lantern Skin"
   },
   {
    "code": "BUMROBLOX",
@@ -27,6 +27,6 @@
    "reward": "the Blossom Guitar Skin"
   }
  ],
- "updated": "2026-12-20T17:12:14.034Z",
+ "updated": "2026-12-22T00:23:17.756Z",
  "source": "https://robloxden.com/game-codes/fishing-master"
 }

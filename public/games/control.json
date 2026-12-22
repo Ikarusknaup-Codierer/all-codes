@@ -23,14 +23,14 @@
    "reward": "5,000 Money and 25 Fragments"
   },
   {
-   "code": "LOSTHOPE",
-   "reward": "3,500 Money And 25 Fragments"
-  },
-  {
    "code": "UPDATE01",
    "reward": "25 Fragments"
+  },
+  {
+   "code": "BUGFIXES01",
+   "reward": "2,000 Cash"
   }
  ],
- "updated": "2026-12-20T17:15:55.836Z",
+ "updated": "2026-12-22T00:26:45.205Z",
  "source": "https://robloxden.com/game-codes/control"
 }

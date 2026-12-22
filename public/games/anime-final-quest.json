@@ -15,16 +15,8 @@
    "reward": "150,000 Gold and 50 Gear Lucky Spins"
   },
   {
-   "code": "TRAITFEATURE",
-   "reward": "100 Runes"
-  },
-  {
    "code": "XPREWARDS",
    "reward": "100 Gear Lucky Spins and 50K Cash"
-  },
-  {
-   "code": "SANDVILLAGE",
-   "reward": "75,000 Gold , 5 Raid Tickets , and 5 Frog Eggs"
   },
   {
    "code": "NEWTRAITFEATURE",
@@ -123,6 +115,6 @@
    "reward": "50 Runes"
   }
  ],
- "updated": "2026-12-20T17:07:50.384Z",
+ "updated": "2026-12-22T00:18:58.237Z",
  "source": "https://robloxden.com/game-codes/anime-final-quest"
 }

@@ -15,18 +15,18 @@
    "reward": "3,000 Cash"
   },
   {
-   "code": "ZOMBIES",
-   "reward": "1,500 Coins"
-  },
-  {
-   "code": "GRAVEYARD",
+   "code": "CLANS",
    "reward": "1,500 Coins"
   },
   {
    "code": "BOWIE",
    "reward": "1,500 Coins"
+  },
+  {
+   "code": "Summer",
+   "reward": "3,000 Cash"
   }
  ],
- "updated": "2026-12-20T17:08:15.316Z",
+ "updated": "2026-12-22T00:19:22.308Z",
  "source": "https://robloxden.com/game-codes/knife-duels"
 }

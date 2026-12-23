@@ -7,20 +7,20 @@
    "reward": "Description"
   },
   {
-   "code": "GhostFoxNight",
-   "reward": "Double Diamonds (30 Minutes)"
-  },
-  {
-   "code": "DualFruit",
-   "reward": "3 Arcade Tickets"
-  },
-  {
    "code": "Disc0rd",
    "reward": "1,500 Diamonds"
   },
   {
    "code": "VibeStarter",
    "reward": "1 Revive"
+  },
+  {
+   "code": "GhostFoxNight",
+   "reward": "Double Diamonds (30 Minutes)"
+  },
+  {
+   "code": "DualFruit",
+   "reward": "3 Arcade Tickets"
   },
   {
    "code": "LastNight",
@@ -99,6 +99,6 @@
    "reward": "1 Artifact Crate Roll with x2 Luck"
   }
  ],
- "updated": "2026-12-22T13:53:33.938Z",
+ "updated": "2026-12-23T22:52:35.740Z",
  "source": "https://robloxden.com/game-codes/fruit-zombie-survival"
 }

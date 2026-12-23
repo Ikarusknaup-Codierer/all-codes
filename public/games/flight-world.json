@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "300KLIKES",
-   "reward": "40,000 Cash"
-  },
-  {
    "code": "125KLIKES",
    "reward": "25,000 Cash"
   },
@@ -25,8 +21,12 @@
   {
    "code": "NEWPLANES",
    "reward": "25k Cash"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "25,000 Cash"
   }
  ],
- "updated": "2026-12-22T13:54:09.352Z",
+ "updated": "2026-12-23T22:53:12.483Z",
  "source": "https://robloxden.com/game-codes/flight-world"
 }

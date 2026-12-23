@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
+   "code": "LIKED",
+   "reward": "2,000 Coins and an Artist Pack . You must like and add the game to you"
+  },
+  {
    "code": "500KVISITS",
    "reward": "6K Coins and 3 Free Million packs"
   },
   {
    "code": "HALLOWEEN",
    "reward": "6,000 Coins and 10 Halloween Candies"
-  },
-  {
-   "code": "LIKED",
-   "reward": "2,000 Coins and an Artist Pack . You must like and add the game to you"
   },
   {
    "code": "NEWPOWERUPS",
@@ -27,6 +27,6 @@
    "reward": "3 Artist Packs and 3 Golden Artist Packs"
   }
  ],
- "updated": "2026-12-22T13:49:27.532Z",
+ "updated": "2026-12-23T22:48:32.493Z",
  "source": "https://robloxden.com/game-codes/song-rng"
 }

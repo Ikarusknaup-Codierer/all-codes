@@ -47,14 +47,14 @@
    "reward": "500 Boomcoins and 1 Roman Candle"
   },
   {
-   "code": "UPDATE32",
-   "reward": "2,500 Boomcoins"
+   "code": "UPDATE30",
+   "reward": "2,500 BoomCoins"
   },
   {
-   "code": "UPDATE15",
-   "reward": "1,000 Boomcoins"
+   "code": "HALLOWEEN",
+   "reward": "5,000 Boomcoins"
   }
  ],
- "updated": "2026-12-22T13:57:33.007Z",
+ "updated": "2026-12-23T22:56:30.584Z",
  "source": "https://robloxden.com/game-codes/firework-testground"
 }

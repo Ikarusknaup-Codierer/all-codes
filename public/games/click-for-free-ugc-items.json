@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "CLICK",
+   "code": "FREUGC",
+   "reward": "Clicks"
+  },
+  {
+   "code": "VALENTINE",
    "reward": "Clicks And Potions"
   },
   {
-   "code": "POTIONS",
-   "reward": "Clicks And Potions"
-  },
-  {
-   "code": "CRAFT",
+   "code": "15KLIKES",
    "reward": "Extra Boosts"
   },
   {
-   "code": "UGC",
-   "reward": "20,000 Clicks and 150 Gems"
+   "code": "3MVISITS",
+   "reward": "Extra Boosts"
   },
   {
-   "code": "NEWUGC",
-   "reward": "50,000 Clicks"
+   "code": "1MVISITS",
+   "reward": "Extra Boosts"
   }
  ],
- "updated": "2026-12-22T13:58:52.286Z",
+ "updated": "2026-12-23T22:57:46.033Z",
  "source": "https://robloxden.com/game-codes/click-for-free-ugc-items"
 }

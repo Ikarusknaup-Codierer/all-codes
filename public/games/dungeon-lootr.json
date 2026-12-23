@@ -51,22 +51,6 @@
    "reward": "200 Expedition Points , a Revive Sigil , and 5 Reforge Stones"
   },
   {
-   "code": "TORUS",
-   "reward": "5 Exotic Ingots and 10 Reforge Stones"
-  },
-  {
-   "code": "MOONWITCH",
-   "reward": "30 Normal Spins and 10 Lucky Spins"
-  },
-  {
-   "code": "NECROMANCER",
-   "reward": "30 Normal Spins and 10 Lucky Spins"
-  },
-  {
-   "code": "UPDATE2",
-   "reward": "300 Payload Currency , 10 Reforge Stones , and 2 Aspect Gems"
-  },
-  {
    "code": "EXPEDITION",
    "reward": "15 Exotic Ingots , 10 GM Blessing III , 50 Mystery Boxes , and 5,000 S"
   },
@@ -89,6 +73,22 @@
   {
    "code": "UPDATE2_5",
    "reward": "4 Aspect Gems , 25 Lucky Spins , 3 Exotic Ingots and 3 Perfect Reforge"
+  },
+  {
+   "code": "TORUS",
+   "reward": "5 Exotic Ingots and 10 Reforge Stones"
+  },
+  {
+   "code": "MOONWITCH",
+   "reward": "30 Normal Spins and 10 Lucky Spins"
+  },
+  {
+   "code": "NECROMANCER",
+   "reward": "30 Normal Spins and 10 Lucky Spins"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "300 Payload Currency , 10 Reforge Stones , and 2 Aspect Gems"
   },
   {
    "code": "PAYLOAD",
@@ -159,6 +159,6 @@
    "reward": "1,000 Coins"
   }
  ],
- "updated": "2026-12-22T13:51:21.506Z",
+ "updated": "2026-12-23T22:50:21.790Z",
  "source": "https://robloxden.com/game-codes/dungeon-lootr"
 }

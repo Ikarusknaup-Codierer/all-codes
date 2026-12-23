@@ -15,14 +15,14 @@
    "reward": "1 Rift Chest"
   },
   {
-   "code": "400kVisits",
-   "reward": "5,000 Coins"
-  },
-  {
    "code": "DiscountedDemon",
    "reward": "1 Demon Chest"
+  },
+  {
+   "code": "SORRY4SHUTDOWN",
+   "reward": "3 Premium Crest Chests"
   }
  ],
- "updated": "2026-12-22T13:54:11.793Z",
+ "updated": "2026-12-23T22:53:14.909Z",
  "source": "https://robloxden.com/game-codes/rng-showdown"
 }

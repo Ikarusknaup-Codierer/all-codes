@@ -107,10 +107,14 @@
    "reward": "50 Dragon Crystals , 50 Ninja Crystals , 50 Titan Crystals , 50 Vacuum"
   },
   {
-   "code": "RELEASE",
+   "code": "MASSIVE",
+   "reward": "rewards"
+  },
+  {
+   "code": "BUGFIX",
    "reward": "rewards"
   }
  ],
- "updated": "2026-12-22T13:46:36.461Z",
+ "updated": "2026-12-23T22:45:44.911Z",
  "source": "https://robloxden.com/game-codes/anime-brawlers-simulator"
 }

@@ -67,10 +67,6 @@
    "reward": "Free Rewards"
   },
   {
-   "code": "OOPSIES!!",
-   "reward": "Trait Rerolls and Gems"
-  },
-  {
    "code": "Re-Release!",
    "reward": "50 Trait Rerolls , 2,000 Gems , 7,500 Gold , 9 Green Essences , 3 Othe"
   },
@@ -95,10 +91,10 @@
    "reward": "50 Trait Rerolls and 2,000 Gems"
   },
   {
-   "code": "FATE!",
-   "reward": "25 Rerolls , 3 Rainbow Essence , and 5,000 Dabloons"
+   "code": "SORRYFORBUGS",
+   "reward": "Rerolls and Chips"
   }
  ],
- "updated": "2026-12-22T13:45:55.471Z",
+ "updated": "2026-12-23T22:45:04.603Z",
  "source": "https://robloxden.com/game-codes/anime-paradox"
 }

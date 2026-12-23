@@ -11,11 +11,7 @@
    "reward": "50 Wins"
   },
   {
-   "code": "SORRYSHUT1",
-   "reward": "Double Power Boost (15 Minutes)"
-  },
-  {
-   "code": "Valentine",
+   "code": "BugsSquashed",
    "reward": "Double Power Boost (10 Minutes)"
   },
   {
@@ -23,10 +19,14 @@
    "reward": "Double Coins Boost (5 Minutes)"
   },
   {
-   "code": "FeelingLucky",
-   "reward": "Super Luck Boost (5 Minutes)"
+   "code": "Celestial",
+   "reward": "Super Luck Boost (10 Minutes)"
+  },
+  {
+   "code": "sorry4luck",
+   "reward": "Double Power Boost (15 Minutes)"
   }
  ],
- "updated": "2026-12-22T13:56:23.355Z",
+ "updated": "2026-12-23T22:55:22.491Z",
  "source": "https://robloxden.com/game-codes/missile-simulator"
 }

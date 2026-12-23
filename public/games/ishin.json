@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "DELAYSRY",
-   "reward": "Rerolls"
-  },
-  {
    "code": "COOKING2",
    "reward": "Rerolls"
   },
@@ -19,14 +15,18 @@
    "reward": "Rewards"
   },
   {
-   "code": "RIDE",
-   "reward": "13,500 Yen"
+   "code": "QUICCPATCH",
+   "reward": "Rerolls"
   },
   {
-   "code": "3KTHANKS",
-   "reward": "60 Rerolls"
+   "code": "srydude",
+   "reward": "35 Rerolls"
+  },
+  {
+   "code": "RIDE",
+   "reward": "13,500 Yen"
   }
  ],
- "updated": "2026-12-22T13:51:43.574Z",
+ "updated": "2026-12-23T22:50:43.220Z",
  "source": "https://robloxden.com/game-codes/ishin"
 }

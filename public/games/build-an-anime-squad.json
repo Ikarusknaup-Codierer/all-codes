@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "355LIKES!",
-   "reward": "2,000 Yen"
-  },
-  {
    "code": "DELAYED",
    "reward": "rewards"
   },
@@ -25,8 +21,12 @@
   {
    "code": "SORRYFORBUGS!",
    "reward": "rewards"
+  },
+  {
+   "code": "20CCU",
+   "reward": "Characters"
   }
  ],
- "updated": "2026-12-22T00:29:02.415Z",
+ "updated": "2026-12-23T13:40:38.896Z",
  "source": "https://robloxden.com/game-codes/build-an-anime-squad"
 }

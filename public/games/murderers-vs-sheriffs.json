@@ -8,23 +8,23 @@
   },
   {
    "code": "EGGHUNT",
-   "reward": "1,500 Coins"
+   "reward": "1,500 Cash"
   },
   {
    "code": "HOTEL",
-   "reward": "a Flare Gun Skin"
+   "reward": "Flare Gun"
   },
   {
    "code": "FREE",
-   "reward": "a Sea Sword Skin"
+   "reward": "SeaSword"
   },
   {
    "code": "GAME",
-   "reward": "2,500 Coins"
+   "reward": "2,500 Cash"
   },
   {
    "code": "BACK",
-   "reward": "2,000 Coins"
+   "reward": "2,000 Cash"
   },
   {
    "code": "SEER",
@@ -35,6 +35,6 @@
    "reward": "Rainbow Gun"
   }
  ],
- "updated": "2026-12-22T00:17:08.028Z",
+ "updated": "2026-12-23T13:28:47.203Z",
  "source": "https://robloxden.com/game-codes/murderers-vs-sheriffs"
 }

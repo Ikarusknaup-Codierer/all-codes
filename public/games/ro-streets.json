@@ -11,10 +11,6 @@
    "reward": "50,000 Cash"
   },
   {
-   "code": "5000LIKES",
-   "reward": "Cash"
-  },
-  {
    "code": "50KFAV",
    "reward": "Cash"
   },
@@ -23,10 +19,14 @@
    "reward": "Cash"
   },
   {
+   "code": "4KLIKES",
+   "reward": "50,000 Cash"
+  },
+  {
    "code": "ROSTREETS2025",
    "reward": "50,000 Cash"
   }
  ],
- "updated": "2026-12-22T00:20:26.866Z",
+ "updated": "2026-12-23T13:32:07.449Z",
  "source": "https://robloxden.com/game-codes/ro-streets"
 }

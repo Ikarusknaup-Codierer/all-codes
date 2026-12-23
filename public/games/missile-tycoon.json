@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "charm",
-   "reward": "1 Charm-Cluster Missile"
-  },
-  {
    "code": "ballistic",
    "reward": "1 OTR-AN Ballistic Missile"
   },
@@ -23,10 +19,6 @@
    "reward": "the Next Warship on Sale"
   },
   {
-   "code": "ZYNOISKING",
-   "reward": "a Base Shield (5 mins)"
-  },
-  {
    "code": "MISSILEMADNESS",
    "reward": "5 APR Missiles"
   },
@@ -37,8 +29,16 @@
   {
    "code": "ADMINMAYHEM",
    "reward": "$500,000 Cash"
+  },
+  {
+   "code": "charm",
+   "reward": "1 Charm-Cluster Missile"
+  },
+  {
+   "code": "ZYNOISKING",
+   "reward": "a Base Shield (5 mins)"
   }
  ],
- "updated": "2026-12-22T00:26:04.281Z",
+ "updated": "2026-12-23T13:37:45.271Z",
  "source": "https://robloxden.com/game-codes/missile-tycoon"
 }

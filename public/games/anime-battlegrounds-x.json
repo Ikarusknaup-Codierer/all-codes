@@ -7,12 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "plzwork",
-   "reward": "200 Gems"
-  },
-  {
    "code": "launch",
    "reward": "150 Gems"
+  },
+  {
+   "code": "update1",
+   "reward": "Free Gems"
+  },
+  {
+   "code": "1WEEK",
+   "reward": "10 Wish Shards"
   },
   {
    "code": "DIO",
@@ -21,12 +25,8 @@
   {
    "code": "BIZARRE",
    "reward": "15 Wish Shards"
-  },
-  {
-   "code": "LABOFAWAKENING",
-   "reward": "12 Wish Shards"
   }
  ],
- "updated": "2026-12-22T00:16:48.393Z",
+ "updated": "2026-12-23T13:28:27.108Z",
  "source": "https://robloxden.com/game-codes/anime-battlegrounds-x"
 }

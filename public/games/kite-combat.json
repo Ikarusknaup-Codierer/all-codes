@@ -1,7 +1,20 @@
 {
  "slug": "kite-combat",
  "name": "Kite Combat",
- "codes": [],
- "updated": "2026-12-22T00:28:35.863Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "premium",
+   "reward": "10 Diamonds"
+  },
+  {
+   "code": "money",
+   "reward": "100 Money"
+  }
+ ],
+ "updated": "2026-12-23T13:40:13.885Z",
  "source": "https://robloxden.com/game-codes/kite-combat"
 }

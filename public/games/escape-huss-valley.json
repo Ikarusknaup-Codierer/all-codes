@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "BOUNTYTIME",
-   "reward": "50 Gems and 500 Coins"
-  },
-  {
    "code": "HUSSYORK",
    "reward": "100 Gems"
   },
@@ -39,14 +35,14 @@
    "reward": "2x Gem Boost (15 Minutes) , +100 Gems and a random emote (e.g. E Dance"
   },
   {
-   "code": "GhostKey",
-   "reward": "1 Ghost Key and 250 Candy Corn"
+   "code": "BOUNTYTIME",
+   "reward": "50 Gems and 500 Coins"
   },
   {
-   "code": "TRICKORTREAT",
-   "reward": "150 Candy Corn"
+   "code": "GhostKey",
+   "reward": "1 Ghost Key and 250 Candy Corn"
   }
  ],
- "updated": "2026-12-22T00:21:33.767Z",
+ "updated": "2026-12-23T13:33:14.051Z",
  "source": "https://robloxden.com/game-codes/escape-huss-valley"
 }

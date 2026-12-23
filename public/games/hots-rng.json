@@ -31,22 +31,6 @@
    "reward": "100 Eternal II , 10 Soft Cream , and 20 Soul's Fate"
   },
   {
-   "code": "Velvet",
-   "reward": "75 Eternal Potions II , 10 Soft Cream , and 5 Soul's Fate"
-  },
-  {
-   "code": "Delayyy",
-   "reward": "150x Eternal Potion II and 99999x Eternal Potion"
-  },
-  {
-   "code": "18MVisits",
-   "reward": "100 Eternal Potions II , 20 Soft Serve Ice Creams , and 10 Soul's Fate"
-  },
-  {
-   "code": "AoC",
-   "reward": "10 Soft Serve Ice Creams , 75 Eternal Potions II , and 5 Soul's Fates"
-  },
-  {
    "code": "Birthday18",
    "reward": "18 Hot's Birthday Cake , 183 Eternal Potion II , 18 Soul's Fate , and "
   },
@@ -237,8 +221,24 @@
   {
    "code": "Stars",
    "reward": "50 Eternal Potion II, 10 Soft Serve Ice Cream and 5 Soul's Fate"
+  },
+  {
+   "code": "Velvet",
+   "reward": "75 Eternal Potions II , 10 Soft Cream , and 5 Soul's Fate"
+  },
+  {
+   "code": "Delayyy",
+   "reward": "150x Eternal Potion II and 99999x Eternal Potion"
+  },
+  {
+   "code": "18MVisits",
+   "reward": "100 Eternal Potions II , 20 Soft Serve Ice Creams , and 10 Soul's Fate"
+  },
+  {
+   "code": "AoC",
+   "reward": "10 Soft Serve Ice Creams , 75 Eternal Potions II , and 5 Soul's Fates"
   }
  ],
- "updated": "2026-12-22T00:22:39.309Z",
+ "updated": "2026-12-23T13:34:18.687Z",
  "source": "https://robloxden.com/game-codes/hots-rng"
 }

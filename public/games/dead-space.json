@@ -11,10 +11,6 @@
    "reward": "9 Shards"
   },
   {
-   "code": "UPDATE3",
-   "reward": "Free Rewards"
-  },
-  {
    "code": "TYFOR6MVISITS",
    "reward": ""
   },
@@ -25,8 +21,12 @@
   {
    "code": "WELCOMETOSPACE",
    "reward": "5 Shards"
+  },
+  {
+   "code": "REROLL",
+   "reward": "5 Shards"
   }
  ],
- "updated": "2026-12-22T00:22:24.182Z",
+ "updated": "2026-12-23T13:34:03.915Z",
  "source": "https://robloxden.com/game-codes/dead-space"
 }

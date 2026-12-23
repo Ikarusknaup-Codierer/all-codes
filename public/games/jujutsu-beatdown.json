@@ -1,7 +1,32 @@
 {
  "slug": "jujutsu-beatdown",
  "name": "Jujutsu Beatdown",
- "codes": [],
- "updated": "2026-12-22T00:28:42.181Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "AbsoluteComedy",
+   "reward": "200 Gems"
+  },
+  {
+   "code": "FreeFrozen",
+   "reward": "222 Gems"
+  },
+  {
+   "code": "BadFatherBase",
+   "reward": "75 Gems"
+  },
+  {
+   "code": "SorryForDelay",
+   "reward": "250 Gems"
+  },
+  {
+   "code": "RagaSummon",
+   "reward": "Free Rewards"
+  }
+ ],
+ "updated": "2026-12-23T13:40:20.225Z",
  "source": "https://robloxden.com/game-codes/jujutsu-beatdown"
 }

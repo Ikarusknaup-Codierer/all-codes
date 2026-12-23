@@ -7,20 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "armyofbosses",
-   "reward": "15 Uncommon Fusion Shards and 2 Spin Tickets"
-  },
-  {
-   "code": "claimthethrone",
-   "reward": "125 Souls and 2 Forge Stones"
-  },
-  {
    "code": "bossmodeon",
    "reward": "6,000 Coins and 2 Forge Stones"
   },
   {
    "code": "ulttheboss",
-   "reward": "a Health Booster , a Attack Booster , and 4 Spin Tickets"
+   "reward": "a Health Booster , a Attack Booster , and 5 Spin Tickets"
   },
   {
    "code": "unstoppableboss",
@@ -43,10 +35,6 @@
    "reward": "1,000 Coins"
   },
   {
-   "code": "betheboss",
-   "reward": "1,000 Coins"
-  },
-  {
    "code": "BIGBUGFIXUPDATE",
    "reward": "100 Gear Lucky Spins , 100 Weapon Lucky Spins , 1.5M Gold , 150 Runes "
   },
@@ -63,10 +51,22 @@
    "reward": "6 Rare Fusion Shards and 3 Forge Stones"
   },
   {
+   "code": "armyofbosses",
+   "reward": "15 Uncommon Fusion Shards and 2 Spin Tickets"
+  },
+  {
+   "code": "claimthethrone",
+   "reward": "125 Souls and 2 Forge Stones"
+  },
+  {
    "code": "cantkilldaboss",
-   "reward": "a Soul Booster , 5 Epic Fusion Shards , and 3 Spin Tickets"
+   "reward": "a Soul Booster , 5 Epic Fusion Shards , and 4 Spin Tickets"
+  },
+  {
+   "code": "betheboss",
+   "reward": "1,000 Coins"
   }
  ],
- "updated": "2026-12-22T00:18:55.718Z",
+ "updated": "2026-12-23T13:30:36.086Z",
  "source": "https://robloxden.com/game-codes/be-the-final-boss"
 }

@@ -7,26 +7,22 @@
    "reward": "Description"
   },
   {
-   "code": "decoy",
-   "reward": "5 Decoy Deploy"
-  },
-  {
-   "code": "SPOOKYSEASON",
-   "reward": "Bonus Scrap"
+   "code": "SCRAPTASTIC",
+   "reward": "50 Scraps"
   },
   {
    "code": "F2TM",
    "reward": "200 Coins, An F2TM Trail, And 10 Gems"
   },
   {
-   "code": "taiga",
-   "reward": "30 Gems"
+   "code": "SEASON4",
+   "reward": "25 gems"
   },
   {
-   "code": "THANKSGIVING2020",
-   "reward": "40 gems"
+   "code": "TOMATOES",
+   "reward": "10 tomatoes"
   }
  ],
- "updated": "2026-12-22T00:16:33.147Z",
+ "updated": "2026-12-23T13:28:11.934Z",
  "source": "https://robloxden.com/game-codes/deathrun"
 }

@@ -1,7 +1,28 @@
 {
  "slug": "rb-world-5",
  "name": "RB World 5",
- "codes": [],
- "updated": "2026-12-22T00:28:49.629Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RBWORLD5",
+   "reward": "rewards"
+  },
+  {
+   "code": "coolius",
+   "reward": "rewards"
+  },
+  {
+   "code": "SeasonOne",
+   "reward": "rewards"
+  },
+  {
+   "code": "RBW5",
+   "reward": "rewards"
+  }
+ ],
+ "updated": "2026-12-23T13:40:27.217Z",
  "source": "https://robloxden.com/game-codes/rb-world-5"
 }

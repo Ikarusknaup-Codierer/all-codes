@@ -1,7 +1,32 @@
 {
  "slug": "jujutsu-infinite",
  "name": "Jujutsu Infinite",
- "codes": [],
- "updated": "2026-12-22T00:28:46.211Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "CALAMITY_TESTER",
+   "reward": "50 Spins"
+  },
+  {
+   "code": "EXCHANGE_20K",
+   "reward": "100 Spins"
+  },
+  {
+   "code": "SANTA_SHUTDOWN",
+   "reward": "50 Spins And 5 Candy Canes"
+  },
+  {
+   "code": "WINTER_SHUTDOWN",
+   "reward": "50 Spins"
+  },
+  {
+   "code": "SKILLS_SORRY",
+   "reward": "50 Spins"
+  }
+ ],
+ "updated": "2026-12-23T13:40:24.020Z",
  "source": "https://robloxden.com/game-codes/jujutsu-infinite"
 }

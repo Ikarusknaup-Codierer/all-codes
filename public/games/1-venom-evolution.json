@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "VOIDKING",
-   "reward": "2x Venom (30 mins) , 2x Wins (30 mins) , and 1 Revive"
-  },
-  {
    "code": "HAPPY100K",
    "reward": "2x Venom (45 mins) , 2x Wins (45 mins) , 1 Mega Chest , and 1 Revive"
   },
@@ -39,6 +35,10 @@
    "reward": "2x Mutagen (15 minutes)"
   },
   {
+   "code": "VOIDKING",
+   "reward": "2x Venom (30 mins) , 2x Wins (30 mins) , and 1 Revive"
+  },
+  {
    "code": "WORLD3",
    "reward": "x2 Venom (30 mins) , x2 Wins (30 mins) , and 1 Revive"
   },
@@ -47,6 +47,6 @@
    "reward": "1 Halloween Chest and 1 Tower Ticket"
   }
  ],
- "updated": "2026-12-21T14:58:15.593Z",
+ "updated": "2026-12-23T13:26:51.463Z",
  "source": "https://robloxden.com/game-codes/1-venom-evolution"
 }

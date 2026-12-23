@@ -39,10 +39,6 @@
    "reward": "2 Power Potion III , 2 Luck Potion III , and 10 Power"
   },
   {
-   "code": "GOBBLE",
-   "reward": "300 Turkey Legs , 1 Legendary Egg , and Coin Boost (60 minutes)"
-  },
-  {
    "code": "ADMIN2",
    "reward": "3 Power Potion III , 2 Mega Coin Potions , and 10 Power"
   },
@@ -69,8 +65,12 @@
   {
    "code": "Shield",
    "reward": "5 Power Potion III"
+  },
+  {
+   "code": "GOBBLE",
+   "reward": "300 Turkey Legs , 1 Legendary Egg , and Coin Boost (60 minutes)"
   }
  ],
- "updated": "2026-12-22T00:18:03.641Z",
+ "updated": "2026-12-23T13:29:42.423Z",
  "source": "https://robloxden.com/game-codes/1-forge-blade-loot"
 }

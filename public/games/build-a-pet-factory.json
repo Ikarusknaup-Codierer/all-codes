@@ -39,10 +39,6 @@
    "reward": "4 Lucky 67 Block Crates"
   },
   {
-   "code": "abc1",
-   "reward": "2 Minutes of Each Boost"
-  },
-  {
    "code": "verygood",
    "reward": "500 Cash"
   },
@@ -91,6 +87,10 @@
    "reward": "5 Minutes of Each Boost"
   },
   {
+   "code": "abc1",
+   "reward": "2 Minutes of Each Boost"
+  },
+  {
    "code": "water",
    "reward": "2 Minutes of Each Boost"
   },
@@ -99,6 +99,6 @@
    "reward": "2 Minutes of Each Boost"
   }
  ],
- "updated": "2026-12-22T00:17:53.859Z",
+ "updated": "2026-12-23T13:29:32.540Z",
  "source": "https://robloxden.com/game-codes/build-a-pet-factory"
 }

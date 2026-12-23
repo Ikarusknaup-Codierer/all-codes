@@ -7,24 +7,8 @@
    "reward": "Description"
   },
   {
-   "code": "GALAXY",
-   "reward": "4 Mythic Packs"
-  },
-  {
-   "code": "GOLDEN",
-   "reward": "2 Mutation Luck Potions"
-  },
-  {
-   "code": "GREEK24",
-   "reward": "4 Mythic Packs"
-  },
-  {
    "code": "ALPHABET2",
    "reward": "4 Mythic Packs"
-  },
-  {
-   "code": "MASTER",
-   "reward": "3 Mythic Packs"
   },
   {
    "code": "UPDATE3",
@@ -47,8 +31,24 @@
    "reward": "a Mythic Pack"
   },
   {
+   "code": "GALAXY",
+   "reward": "4 Mythic Packs"
+  },
+  {
+   "code": "GOLDEN",
+   "reward": "2 Mutation Luck Potions"
+  },
+  {
+   "code": "GREEK24",
+   "reward": "4 Mythic Packs"
+  },
+  {
    "code": "RANDOM",
    "reward": "2x Luck Potion"
+  },
+  {
+   "code": "MASTER",
+   "reward": "3 Mythic Packs"
   },
   {
    "code": "SOSORRY",
@@ -83,6 +83,6 @@
    "reward": "1 Mythic Pack"
   }
  ],
- "updated": "2026-12-22T00:18:12.491Z",
+ "updated": "2026-12-23T13:29:51.331Z",
  "source": "https://robloxden.com/game-codes/collect-the-alphabet"
 }

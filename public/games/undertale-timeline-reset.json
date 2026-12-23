@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "PREBETA",
-   "reward": "a free reward"
-  },
-  {
    "code": "PUBLICRELEASE",
    "reward": "Free Souls"
   },
@@ -25,8 +21,12 @@
   {
    "code": "NEWUPDATE",
    "reward": "200 Dust"
+  },
+  {
+   "code": "FreeStuff",
+   "reward": "900 Souls"
   }
  ],
- "updated": "2026-12-22T00:26:40.816Z",
+ "updated": "2026-12-23T13:38:22.601Z",
  "source": "https://robloxden.com/game-codes/undertale-timeline-reset"
 }

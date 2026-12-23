@@ -20,7 +20,7 @@
   },
   {
    "code": "TRUEWARRIOR",
-   "reward": "300,000 Coins , 15 Raid Tickets , 20 Trait Rerolls , 15 Lucky Ability "
+   "reward": "300,000 Coins , 15 Raid Tickets , 20 Trait Rerolls , 6 Lucky Ability S"
   },
   {
    "code": "THEESPER",
@@ -48,11 +48,11 @@
   },
   {
    "code": "CYBERPSYCHO",
-   "reward": "300,000 Coins , 15 Raid Tickets , 20 Trait Rerolls , 15 Lucky Ability "
+   "reward": "300,000 Coins , X15 Raid Ticket , X20 Trait Reroll , X15 Lucky Ability"
   },
   {
    "code": "SANDEVISTAN",
-   "reward": "300,000 Coins , 15 Raid Tickets , 20 Trait Rerolls , 10 Boss Fragments"
+   "reward": "300,000 Coins , X15 Raid Ticket , X20 Trait Reroll , X10 Boss Fragment"
   },
   {
    "code": "RAIDENSHOGUN",
@@ -327,6 +327,6 @@
    "reward": "55,000 Coins , 30 Raid Tickets , 18 Trait Rerolls , 15 Normal Ability "
   }
  ],
- "updated": "2026-12-22T00:24:50.704Z",
+ "updated": "2026-12-23T13:36:28.590Z",
  "source": "https://robloxden.com/game-codes/anime-apocalypse"
 }

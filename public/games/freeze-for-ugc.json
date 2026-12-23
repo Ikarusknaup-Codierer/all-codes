@@ -1,7 +1,44 @@
 {
  "slug": "freeze-for-ugc",
  "name": "Freeze for UGC",
- "codes": [],
- "updated": "2026-12-22T00:28:45.715Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "JUAN",
+   "reward": "200 Time"
+  },
+  {
+   "code": "HALLOWEEN",
+   "reward": "200 Time"
+  },
+  {
+   "code": "YEAR2026",
+   "reward": "200 Time"
+  },
+  {
+   "code": "LOL",
+   "reward": "200 Time"
+  },
+  {
+   "code": "ART",
+   "reward": "200 Time"
+  },
+  {
+   "code": "SKIBIDI",
+   "reward": "200 Time"
+  },
+  {
+   "code": "ARTGOAT",
+   "reward": "250 Time"
+  },
+  {
+   "code": "ILOVEART",
+   "reward": "1K Time"
+  }
+ ],
+ "updated": "2026-12-23T13:40:23.395Z",
  "source": "https://robloxden.com/game-codes/freeze-for-ugc"
 }

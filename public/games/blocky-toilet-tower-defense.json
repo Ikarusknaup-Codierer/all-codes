@@ -23,10 +23,6 @@
    "reward": "500 Gems"
   },
   {
-   "code": "BUGFIXESUPDATE2",
-   "reward": "1250 Gems"
-  },
-  {
    "code": "BUGFIXESUPDATE3",
    "reward": "7500 Cash"
   },
@@ -41,8 +37,12 @@
   {
    "code": "FIXGEMSBUG",
    "reward": "30,000 Coins"
+  },
+  {
+   "code": "BUGFIXESUPDATE2",
+   "reward": "1250 Gems"
   }
  ],
- "updated": "2026-12-22T00:23:14.641Z",
+ "updated": "2026-12-23T13:34:52.389Z",
  "source": "https://robloxden.com/game-codes/blocky-toilet-tower-defense"
 }

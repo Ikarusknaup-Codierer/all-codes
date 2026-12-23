@@ -7,18 +7,18 @@
    "reward": "Description"
   },
   {
-   "code": "HALLOWEEN",
-   "reward": "3 Hellrider Spins and 250 Candy Corn"
-  },
-  {
    "code": "SORRYCANDY",
-   "reward": "200 Candy Corn"
+   "reward": "300 Candy Corn"
   },
   {
    "code": "SORRYDELAY",
    "reward": "2 Frozen Hoard Spins"
+  },
+  {
+   "code": "HALLOWEEN",
+   "reward": "3 Hellrider Spins and 200 Candy Corn"
   }
  ],
- "updated": "2026-12-22T00:20:27.406Z",
+ "updated": "2026-12-23T13:32:07.976Z",
  "source": "https://robloxden.com/game-codes/chop-a-forest"
 }

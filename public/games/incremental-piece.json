@@ -11,14 +11,6 @@
    "reward": "10 Haki Scrolls , 1,500 Gems and 10 Clan Scrolls"
   },
   {
-   "code": "BugFixingTap",
-   "reward": "900k Gems , 10 Haki Rolls , and 10 Clan Rolls"
-  },
-  {
-   "code": "WAITWAITWAIT",
-   "reward": "900k Gems , 10 Haki Rolls , and 10 Clan Rolls"
-  },
-  {
    "code": "FixingSomeStuff",
    "reward": "900k Gems , 5 Haki Rolls , and 5 Clan Rolls"
   },
@@ -53,8 +45,16 @@
   {
    "code": "300LIKES!",
    "reward": "1.8k Gems , 20 Haki Rolls , and 20 Clan Rolls"
+  },
+  {
+   "code": "BugFixingTap",
+   "reward": "900k Gems , 10 Haki Rolls , and 10 Clan Rolls"
+  },
+  {
+   "code": "WAITWAITWAIT",
+   "reward": "900k Gems , 10 Haki Rolls , and 10 Clan Rolls"
   }
  ],
- "updated": "2026-12-22T00:22:34.931Z",
+ "updated": "2026-12-23T13:34:14.514Z",
  "source": "https://robloxden.com/game-codes/incremental-piece"
 }

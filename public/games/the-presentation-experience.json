@@ -111,14 +111,14 @@
    "reward": "80 Points"
   },
   {
-   "code": "unexpectedcode",
-   "reward": "50 Points and 5 Gems"
-  },
-  {
    "code": "intensesilence",
    "reward": "Intense Silence"
+  },
+  {
+   "code": "UNEXPECTED",
+   "reward": "15 Gems"
   }
  ],
- "updated": "2026-12-21T14:48:58.939Z",
+ "updated": "2026-12-23T05:36:24.908Z",
  "source": "https://robloxden.com/game-codes/the-presentation-experience"
 }

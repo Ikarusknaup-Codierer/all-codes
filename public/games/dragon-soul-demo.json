@@ -19,10 +19,6 @@
    "reward": "6 Dragon Balls"
   },
   {
-   "code": "webrokeraidss",
-   "reward": "a Raid Cooldown Reset"
-  },
-  {
    "code": "dragonballs",
    "reward": "5 Dragon Balls"
   },
@@ -39,6 +35,10 @@
    "reward": "a 3 Hour +30% XP Boost"
   },
   {
+   "code": "webrokeraidss",
+   "reward": "a Raid Cooldown Reset"
+  },
+  {
    "code": "webrokeraids",
    "reward": "Raid Cooldown Reset"
   },
@@ -51,6 +51,6 @@
    "reward": "Seven Dragon Balls"
   }
  ],
- "updated": "2026-12-21T14:43:00.760Z",
+ "updated": "2026-12-23T05:30:45.455Z",
  "source": "https://robloxden.com/game-codes/dragon-soul-demo"
 }

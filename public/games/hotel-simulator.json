@@ -11,10 +11,6 @@
    "reward": "750 Cash"
   },
   {
-   "code": "broke75",
-   "reward": "Broke 75"
-  },
-  {
    "code": "jackpot777",
    "reward": "Jackpot 777"
   },
@@ -25,8 +21,12 @@
   {
    "code": "money99",
    "reward": "Money 99"
+  },
+  {
+   "code": "checkingin50",
+   "reward": "Checkingin 50"
   }
  ],
- "updated": "2026-12-21T14:43:23.325Z",
+ "updated": "2026-12-23T05:31:07.195Z",
  "source": "https://robloxden.com/game-codes/hotel-simulator"
 }

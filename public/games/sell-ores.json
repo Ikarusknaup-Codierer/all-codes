@@ -1,76 +1,7 @@
 {
  "slug": "sell-ores",
  "name": "Sell Ores",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "MEGAPETS",
-   "reward": "Prim ordial Coating"
-  },
-  {
-   "code": "FOSSIL",
-   "reward": "a Growth Gem"
-  },
-  {
-   "code": "FREECOATING",
-   "reward": "1 Primordial Coating"
-  },
-  {
-   "code": "frenzy",
-   "reward": "8 Hour Time Skip"
-  },
-  {
-   "code": "DIGSITE",
-   "reward": "1 Devil's Growth Gem"
-  },
-  {
-   "code": "ADMINMUTATION",
-   "reward": "an Admin Coating Spray"
-  },
-  {
-   "code": "FRAGMENTS",
-   "reward": "25 Admin Ore Fragments"
-  },
-  {
-   "code": "ROBLOXSERVERS",
-   "reward": "a 24 Hour Time Skip"
-  },
-  {
-   "code": "SORRYFORDATA",
-   "reward": "a 24-hour Time Skip"
-  },
-  {
-   "code": "BALANCE",
-   "reward": "a 6-hour Time Skip"
-  },
-  {
-   "code": "PETFUSION",
-   "reward": "a Devil's Growth Gem"
-  },
-  {
-   "code": "EXPANSION",
-   "reward": "a Small Growth Gem"
-  },
-  {
-   "code": "RELEASE",
-   "reward": "$500"
-  },
-  {
-   "code": "ALMIGHTY",
-   "reward": "a 6-hour Time Skip"
-  },
-  {
-   "code": "SECRETCODE",
-   "reward": "Free Rewards"
-  },
-  {
-   "code": "FINALE",
-   "reward": "1 Hour Time Skip"
-  }
- ],
- "updated": "2026-12-21T14:56:30.068Z",
+ "codes": [],
+ "updated": "2026-12-23T05:43:09.283Z",
  "source": "https://robloxden.com/game-codes/sell-ores"
 }

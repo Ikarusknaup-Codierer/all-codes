@@ -35,10 +35,6 @@
    "reward": "15 Gems and a Green Cube"
   },
   {
-   "code": "theghostofschmooey",
-   "reward": "an Air Cube"
-  },
-  {
    "code": "imhappyinlife",
    "reward": "67 Gems and a Yuzi Cube"
   },
@@ -79,6 +75,10 @@
    "reward": "a Hammer"
   },
   {
+   "code": "theghostofschmooey",
+   "reward": "an Air Cube"
+  },
+  {
    "code": "Tutorial",
    "reward": "a Sledgehammer"
   },
@@ -107,6 +107,6 @@
    "reward": "a Certificate of Excellence"
   }
  ],
- "updated": "2026-12-21T14:54:33.516Z",
+ "updated": "2026-12-23T05:41:28.841Z",
  "source": "https://robloxden.com/game-codes/cubination"
 }

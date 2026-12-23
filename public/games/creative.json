@@ -1,7 +1,20 @@
 {
  "slug": "creative",
  "name": "Creative",
- "codes": [],
- "updated": "2026-12-21T14:55:35.922Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "TrollBlock",
+   "reward": "Troll Block"
+  },
+  {
+   "code": "APRILFOOLS",
+   "reward": "TrollBlock"
+  }
+ ],
+ "updated": "2026-12-23T05:42:24.341Z",
  "source": "https://robloxden.com/game-codes/creative"
 }

@@ -35,14 +35,14 @@
    "reward": "10,000 Cash"
   },
   {
-   "code": "Serverboost2x",
-   "reward": "Server x2 Luck Boost Time (15 mins)"
+   "code": "Lucksip2",
+   "reward": "a +50% Luck Potion (15 mins)"
   },
   {
-   "code": "Lucksip2",
+   "code": "Lucksip1",
    "reward": "a +50% Luck Potion (15 mins)"
   }
  ],
- "updated": "2026-12-21T14:51:18.940Z",
+ "updated": "2026-12-23T05:38:35.154Z",
  "source": "https://robloxden.com/game-codes/fishing-chef"
 }

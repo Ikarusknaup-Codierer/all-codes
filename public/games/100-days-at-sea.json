@@ -7,16 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "TURKEY",
-   "reward": "10 Pearls"
-  },
-  {
    "code": "RIVAL",
    "reward": "20 Pearls"
   },
   {
-   "code": "AQUARIUM",
-   "reward": "15 Pearls"
+   "code": "TURKEY",
+   "reward": "10 Pearls"
   },
   {
    "code": "CORAL",
@@ -25,8 +21,12 @@
   {
    "code": "SPOOKY",
    "reward": "20 Pearls"
+  },
+  {
+   "code": "SURVIVOR",
+   "reward": "20 Pearls"
   }
  ],
- "updated": "2026-12-21T14:45:10.337Z",
+ "updated": "2026-12-23T05:32:50.576Z",
  "source": "https://robloxden.com/game-codes/100-days-at-sea"
 }

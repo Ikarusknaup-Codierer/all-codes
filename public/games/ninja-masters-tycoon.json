@@ -7,19 +7,19 @@
    "reward": "Description"
   },
   {
-   "code": "GARXIK",
-   "reward": "500 Coins and 10 Gems"
-  },
-  {
    "code": "NINJA",
    "reward": "500 Coins and 10 Gems"
   },
   {
-   "code": "ExtraM0ney",
-   "reward": "1000 Ninja Cash"
+   "code": "Newstuff",
+   "reward": "50 Tokens"
   },
   {
-   "code": "SomeCoins",
+   "code": "3MVISITS",
+   "reward": "Special Rewards"
+  },
+  {
+   "code": "GoldCache",
    "reward": ""
   },
   {
@@ -27,6 +27,6 @@
    "reward": ""
   }
  ],
- "updated": "2026-12-21T14:44:50.584Z",
+ "updated": "2026-12-23T05:32:31.364Z",
  "source": "https://robloxden.com/game-codes/ninja-masters-tycoon"
 }

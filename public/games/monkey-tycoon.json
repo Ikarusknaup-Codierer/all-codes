@@ -11,15 +11,7 @@
    "reward": "Free Rewards"
   },
   {
-   "code": "Primate",
-   "reward": "Free Rewards"
-  },
-  {
    "code": "Nevergonnagiveyouup",
-   "reward": "1 Million Monkeys"
-  },
-  {
-   "code": "Nevergonnaletyoudown",
    "reward": "1 Million Monkeys"
   },
   {
@@ -171,14 +163,22 @@
    "reward": "Free Rewards"
   },
   {
+   "code": "Primate",
+   "reward": "Free Rewards"
+  },
+  {
    "code": "MonkeyTycoonForever",
    "reward": "4.8 Million Monkeys"
+  },
+  {
+   "code": "Nevergonnaletyoudown",
+   "reward": "1 Million Monkeys"
   },
   {
    "code": "RIGVSQERGIV",
    "reward": "4.8 Million Monkeys"
   }
  ],
- "updated": "2026-12-21T14:57:06.947Z",
+ "updated": "2026-12-23T05:43:41.743Z",
  "source": "https://robloxden.com/game-codes/monkey-tycoon"
 }

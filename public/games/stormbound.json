@@ -11,10 +11,6 @@
    "reward": "3.5K Cash"
   },
   {
-   "code": "CUSTOM",
-   "reward": "25,000 Cash , 7,500 XP and 50 Data"
-  },
-  {
    "code": "HURRICANE",
    "reward": "30,000 Cash , 7,500 XP , and 75 Data"
   },
@@ -61,8 +57,12 @@
   {
    "code": "MAKO",
    "reward": "20,000 Cash , 7,500 XP , and 75 Data"
+  },
+  {
+   "code": "CUSTOM",
+   "reward": "25,000 Cash , 7,500 XP and 50 Data"
   }
  ],
- "updated": "2026-12-21T14:50:55.745Z",
+ "updated": "2026-12-23T05:38:12.561Z",
  "source": "https://robloxden.com/game-codes/stormbound"
 }

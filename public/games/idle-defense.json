@@ -11,16 +11,16 @@
    "reward": "25 Olympus Presents"
   },
   {
-   "code": "OLYMPUSEVENT25",
-   "reward": "25 Olympus Presents"
-  },
-  {
    "code": "NEWBIE",
    "reward": "100,000 Cash"
   },
   {
    "code": "LONELYTREE25",
    "reward": "25 Dark Auras"
+  },
+  {
+   "code": "OLYMPUSEVENT25",
+   "reward": "25 Olympus Presents"
   },
   {
    "code": "CLOVER",
@@ -47,6 +47,6 @@
    "reward": "25 Summer Presents"
   }
  ],
- "updated": "2026-12-21T14:53:49.577Z",
+ "updated": "2026-12-23T05:40:48.920Z",
  "source": "https://robloxden.com/game-codes/idle-defense"
 }

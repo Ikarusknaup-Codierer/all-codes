@@ -1,44 +1,7 @@
 {
  "slug": "planet-rng",
  "name": "Planet RNG",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "SPACE",
-   "reward": "100,000 Cash and a Spin"
-  },
-  {
-   "code": "100KVISITS",
-   "reward": "6 Potions"
-  },
-  {
-   "code": "200CCU",
-   "reward": "8 Potions"
-  },
-  {
-   "code": "ASTRAL",
-   "reward": "1 Potion"
-  },
-  {
-   "code": "5KMEMBERS!",
-   "reward": "1 Potion"
-  },
-  {
-   "code": "400KVISITS!",
-   "reward": "1 Potion"
-  },
-  {
-   "code": "CELESTIAL",
-   "reward": "5 Potions"
-  },
-  {
-   "code": "MUTATE",
-   "reward": "5 Potions"
-  }
- ],
- "updated": "2026-12-21T14:56:47.690Z",
+ "codes": [],
+ "updated": "2026-12-23T05:43:24.417Z",
  "source": "https://robloxden.com/game-codes/planet-rng"
 }

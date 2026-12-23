@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "NEWPARK",
+   "reward": "10,000 Coins"
+  },
+  {
    "code": "SORRYFORINCONVENIENCE",
    "reward": "5,000 Coins"
   },
@@ -19,14 +23,10 @@
    "reward": "8,000 Coins , 25 Tickets , 2x Badge EXP Boost (5 Games) , and Scheme ("
   },
   {
-   "code": "100KLIKES",
-   "reward": "5,000 Coins , 25 Tickets , 2x Rep EXP Boost (5 Games) , and Basketball"
-  },
-  {
    "code": "RELEASE",
    "reward": "5,000 Coins and 2x Coins Boost (2 Games)"
   }
  ],
- "updated": "2026-12-21T14:55:08.616Z",
+ "updated": "2026-12-23T05:42:01.028Z",
  "source": "https://robloxden.com/game-codes/practical-basketball"
 }

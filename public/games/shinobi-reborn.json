@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "THANKSGIVING2026",
-   "reward": "450 Spins"
-  },
-  {
    "code": "THANKSGIVINGTOKENS",
    "reward": "520 Tokens"
   },
@@ -35,10 +31,6 @@
    "reward": "150 Spins"
   },
   {
-   "code": "210KMEMBERS",
-   "reward": "200 Spins"
-  },
-  {
    "code": "DICTATORSOLAN",
    "reward": "500 Spins"
   },
@@ -57,6 +49,14 @@
   {
    "code": "5MVISITS",
    "reward": "50 Spins"
+  },
+  {
+   "code": "THANKSGIVING2026",
+   "reward": "450 Spins"
+  },
+  {
+   "code": "210KMEMBERS",
+   "reward": "200 Spins"
   },
   {
    "code": "20KMEMBERS",
@@ -107,6 +107,6 @@
    "reward": "Spins"
   }
  ],
- "updated": "2026-12-21T14:57:38.746Z",
+ "updated": "2026-12-23T05:44:09.981Z",
  "source": "https://robloxden.com/game-codes/shinobi-reborn"
 }

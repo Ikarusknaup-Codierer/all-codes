@@ -139,10 +139,6 @@
    "reward": "200,000 Souls , 35,000 Gems , and 100,000,000 Beli"
   },
   {
-   "code": "5kLikes",
-   "reward": "400,000,000 Beli , 20,000 Gems , and 15 Poneglyphs"
-  },
-  {
    "code": "2kInterested",
    "reward": "200,000,000 Beli , 10,000 Gems , and 8 Poneglyphs"
   },
@@ -379,6 +375,10 @@
    "reward": "100 Poneglyphs"
   },
   {
+   "code": "5kLikes",
+   "reward": "400,000,000 Beli , 20,000 Gems , and 15 Poneglyphs"
+  },
+  {
    "code": "InfiniteTower!",
    "reward": "2x Drop (1 Hour)"
   },
@@ -563,6 +563,6 @@
    "reward": "30 Poneglyphs"
   }
  ],
- "updated": "2026-12-21T14:47:43.266Z",
+ "updated": "2026-12-23T05:35:13.563Z",
  "source": "https://robloxden.com/game-codes/reaopg"
 }

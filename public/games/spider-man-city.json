@@ -1,7 +1,44 @@
 {
  "slug": "spider-man-city",
  "name": "Spider-Man City",
- "codes": [],
- "updated": "2026-12-22T23:06:21.044Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BOOST",
+   "reward": "100 Cash"
+  },
+  {
+   "code": "SIGMA",
+   "reward": "100 Cash"
+  },
+  {
+   "code": "OOPS",
+   "reward": "100 Cash"
+  },
+  {
+   "code": "PARTY",
+   "reward": "100 Cash"
+  },
+  {
+   "code": "DEADPOOL",
+   "reward": "1,000 Cash"
+  },
+  {
+   "code": "SPIDEY",
+   "reward": "300 Cash"
+  },
+  {
+   "code": "BAD",
+   "reward": "Free Reward"
+  },
+  {
+   "code": "VALENTINE",
+   "reward": "250 Cash"
+  }
+ ],
+ "updated": "2026-12-24T05:45:00.072Z",
  "source": "https://robloxden.com/game-codes/spider-man-city"
 }

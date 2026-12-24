@@ -11,6 +11,10 @@
    "reward": "Upgraded Titan TV Man Unit"
   },
   {
+   "code": "UPDATE1",
+   "reward": "250 Coins"
+  },
+  {
    "code": "TOILET",
    "reward": "400 Coins"
   },
@@ -21,12 +25,8 @@
   {
    "code": "Release",
    "reward": "400 Coins"
-  },
-  {
-   "code": "Rovi23",
-   "reward": "TVMan Skin"
   }
  ],
- "updated": "2026-12-22T23:05:16.756Z",
+ "updated": "2026-12-24T05:44:03.686Z",
  "source": "https://robloxden.com/game-codes/toilet-legacy-defense"
 }

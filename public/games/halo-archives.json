@@ -11,10 +11,6 @@
    "reward": "Rewards"
   },
   {
-   "code": "Sorry261107",
-   "reward": "Rewards"
-  },
-  {
    "code": "10KMEMBERS",
    "reward": "Rewards"
   },
@@ -25,8 +21,12 @@
   {
    "code": "BACKDOOR",
    "reward": "1 Rare Loot and 4 Essence Crates"
+  },
+  {
+   "code": "nofair",
+   "reward": "3 Essence Crates"
   }
  ],
- "updated": "2026-12-22T14:00:52.114Z",
+ "updated": "2026-12-24T05:32:56.060Z",
  "source": "https://robloxden.com/game-codes/halo-archives"
 }

@@ -23,18 +23,14 @@
    "reward": "1,500 Coins"
   },
   {
-   "code": "10000LIKES",
-   "reward": "1,000 Coins"
-  },
-  {
    "code": "1000LIKES",
    "reward": "3,000 Coins"
   },
   {
-   "code": "500LIKES",
-   "reward": "3,000 Coins"
+   "code": "3000LIKES",
+   "reward": "Coins"
   }
  ],
- "updated": "2026-12-22T23:04:31.098Z",
+ "updated": "2026-12-24T05:43:22.880Z",
  "source": "https://robloxden.com/game-codes/iconic-battlegrounds"
 }

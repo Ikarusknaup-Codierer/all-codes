@@ -7,19 +7,19 @@
    "reward": "Description"
   },
   {
-   "code": "4MIL",
-   "reward": "$1,000"
-  },
-  {
-   "code": "FLAME",
+   "code": "PRIVATESERVERS",
    "reward": "$1,500"
   },
   {
-   "code": "SIEGEBUTGOOD",
+   "code": "NEWYEARS",
    "reward": "$2,500"
   },
   {
-   "code": "KALASH",
+   "code": "MAGNUM",
+   "reward": "Unknown Reward"
+  },
+  {
+   "code": "TSARSKELLY",
    "reward": "Unknown Reward"
   },
   {
@@ -27,6 +27,6 @@
    "reward": "Unknown Reward"
   }
  ],
- "updated": "2026-12-22T22:58:18.065Z",
+ "updated": "2026-12-24T05:38:02.599Z",
  "source": "https://robloxden.com/game-codes/dread"
 }

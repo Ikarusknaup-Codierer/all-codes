@@ -1,44 +1,7 @@
 {
  "slug": "last-stop",
  "name": "Last Stop",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "ILOVELASTSTOP",
-   "reward": "700 Tickets"
-  },
-  {
-   "code": "PASSIVES",
-   "reward": "3 Passive Rerolls"
-  },
-  {
-   "code": "THEOCEANISBACK!",
-   "reward": "600 Tickets"
-  },
-  {
-   "code": "TERMINAL",
-   "reward": "3 Passive Rerolls"
-  },
-  {
-   "code": "URANIUM",
-   "reward": "3 Passive Rerolls"
-  },
-  {
-   "code": "SORRYFORTHEDELAY",
-   "reward": "400 Tickets"
-  },
-  {
-   "code": "BUSRUSH!",
-   "reward": "300 Tickets"
-  },
-  {
-   "code": "ENDLESS",
-   "reward": "400 Tickets"
-  }
- ],
- "updated": "2026-12-22T23:07:13.606Z",
+ "codes": [],
+ "updated": "2026-12-24T05:45:47.097Z",
  "source": "https://robloxden.com/game-codes/last-stop"
 }

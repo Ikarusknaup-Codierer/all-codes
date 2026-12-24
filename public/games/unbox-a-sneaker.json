@@ -31,10 +31,6 @@
    "reward": "$200,000 Cash and 1,000 Gems"
   },
   {
-   "code": "FREEGEMS",
-   "reward": "1,500 Gems"
-  },
-  {
    "code": "LEGENDARYKICKS",
    "reward": "1 Legendary Shoe Box"
   },
@@ -55,14 +51,14 @@
    "reward": "25K Cash"
   },
   {
-   "code": "MONEYMODE",
-   "reward": "2x Cash Boost (15 Minutes)"
+   "code": "RICHKICKS",
+   "reward": "Rewards"
   },
   {
    "code": "GEMRAIN",
    "reward": "1K Gems"
   }
  ],
- "updated": "2026-12-22T22:53:39.290Z",
+ "updated": "2026-12-24T05:34:02.748Z",
  "source": "https://robloxden.com/game-codes/unbox-a-sneaker"
 }

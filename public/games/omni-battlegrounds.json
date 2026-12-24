@@ -7,6 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "5KLIKES",
+   "reward": "5,000 Cash"
+  },
+  {
+   "code": "2KLIKES",
+   "reward": "750 Cash"
+  },
+  {
+   "code": "AtomicArmorSoon",
+   "reward": "1,000 Cash"
+  },
+  {
+   "code": "500LIKES",
+   "reward": "2,000 Cash"
+  },
+  {
    "code": "MandomRountain",
    "reward": "$1000"
   },
@@ -17,24 +33,8 @@
   {
    "code": "7KLIKES",
    "reward": "$7000"
-  },
-  {
-   "code": "5KLIKES",
-   "reward": "5,000 Cash"
-  },
-  {
-   "code": "2KLIKES",
-   "reward": "2,000 Cash"
-  },
-  {
-   "code": "AtomicArmorSoon",
-   "reward": "1,000 Cash"
-  },
-  {
-   "code": "500LIKES",
-   "reward": "2,000 Cash"
   }
  ],
- "updated": "2026-12-22T22:57:15.515Z",
+ "updated": "2026-12-24T05:37:09.958Z",
  "source": "https://robloxden.com/game-codes/omni-battlegrounds"
 }

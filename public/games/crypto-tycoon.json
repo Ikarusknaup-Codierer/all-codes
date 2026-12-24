@@ -1,7 +1,36 @@
 {
  "slug": "crypto-tycoon",
  "name": "Crypto Tycoon",
- "codes": [],
- "updated": "2026-12-23T05:43:15.170Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "UPDATE1",
+   "reward": "200 Ether"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "200 Ether"
+  },
+  {
+   "code": "1000LIKES",
+   "reward": "200 Ether"
+  },
+  {
+   "code": "5KLIKES",
+   "reward": "1,000 Ether"
+  },
+  {
+   "code": "8KFAVS",
+   "reward": "400 Ether"
+  },
+  {
+   "code": "500FAVS",
+   "reward": "200 Ether"
+  }
+ ],
+ "updated": "2026-12-24T13:48:48.183Z",
  "source": "https://robloxden.com/game-codes/crypto-tycoon"
 }

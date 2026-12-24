@@ -43,10 +43,14 @@
    "reward": "Special Luck Elixir"
   },
   {
+   "code": "UPDATE1",
+   "reward": "250 Gems"
+  },
+  {
    "code": "combatchanges",
    "reward": "500 Gems"
   }
  ],
- "updated": "2026-12-23T05:31:56.790Z",
+ "updated": "2026-12-24T13:36:26.888Z",
  "source": "https://robloxden.com/game-codes/blades-rng"
 }

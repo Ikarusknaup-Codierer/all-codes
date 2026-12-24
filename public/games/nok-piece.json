@@ -27,10 +27,10 @@
    "reward": "Stat Reset"
   },
   {
-   "code": "UPDATE1",
-   "reward": ""
+   "code": "!ShutdownPiece",
+   "reward": "1 Stat Reset"
   }
  ],
- "updated": "2026-12-23T05:39:16.938Z",
+ "updated": "2026-12-24T13:44:19.331Z",
  "source": "https://robloxden.com/game-codes/nok-piece"
 }

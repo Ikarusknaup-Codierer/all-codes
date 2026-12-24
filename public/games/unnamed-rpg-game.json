@@ -1,7 +1,24 @@
 {
  "slug": "unnamed-rpg-game",
  "name": "Unnamed RPG Game",
- "codes": [],
- "updated": "2026-12-23T05:42:17.293Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "TUTORIAL",
+   "reward": "Server’s Gift"
+  },
+  {
+   "code": "tuna",
+   "reward": "Tuna"
+  },
+  {
+   "code": "EOSIVHNFDOS",
+   "reward": "Code Staff"
+  }
+ ],
+ "updated": "2026-12-24T13:47:41.486Z",
  "source": "https://robloxden.com/game-codes/unnamed-rpg-game"
 }

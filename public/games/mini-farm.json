@@ -1,7 +1,20 @@
 {
  "slug": "mini-farm",
  "name": "Mini Farm",
- "codes": [],
- "updated": "2026-12-23T05:41:29.390Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "like5000",
+   "reward": "2,000 Cash"
+  },
+  {
+   "code": "like10k",
+   "reward": "2,500 Cash"
+  }
+ ],
+ "updated": "2026-12-24T13:46:48.172Z",
  "source": "https://robloxden.com/game-codes/mini-farm"
 }

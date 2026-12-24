@@ -1,7 +1,32 @@
 {
  "slug": "dragon-ball-xl",
  "name": "Dragon Ball XL",
- "codes": [],
- "updated": "2026-12-23T05:43:02.169Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "AniversarryXL2026",
+   "reward": "Rewards"
+  },
+  {
+   "code": "HappyNewYear2022",
+   "reward": "Boost"
+  },
+  {
+   "code": "51MVISITS",
+   "reward": "5h33m BoostX1"
+  },
+  {
+   "code": "22KLIKES",
+   "reward": "1 Boost"
+  },
+  {
+   "code": "26KLIKES",
+   "reward": "1 Boost"
+  }
+ ],
+ "updated": "2026-12-24T13:48:33.100Z",
  "source": "https://robloxden.com/game-codes/dragon-ball-xl"
 }

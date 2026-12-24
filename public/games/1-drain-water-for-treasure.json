@@ -1,7 +1,32 @@
 {
  "slug": "1-drain-water-for-treasure",
  "name": "+1 Drain Water for Treasure",
- "codes": [],
- "updated": "2026-12-23T05:42:57.357Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "2mvisits",
+   "reward": "the 50 Lucky Rolls , a 2x Money Boost (30 Minutes) , a 2x Water Boost "
+  },
+  {
+   "code": "500kvisits",
+   "reward": "25 Lucky Rolls"
+  },
+  {
+   "code": "1mvisits",
+   "reward": "100 Lucky Rolls , 2x Money for 30 Minutes , and 2x Water for 30 Minute"
+  },
+  {
+   "code": "tyforplaying",
+   "reward": "50 Lucky Rolls"
+  },
+  {
+   "code": "bossevent",
+   "reward": "50 Lucky Rolls"
+  }
+ ],
+ "updated": "2026-12-24T13:48:27.655Z",
  "source": "https://robloxden.com/game-codes/1-drain-water-for-treasure"
 }

@@ -11,22 +11,22 @@
    "reward": "Cash"
   },
   {
+   "code": "tinycar",
+   "reward": "Limited Car"
+  },
+  {
    "code": "15KLIKES",
    "reward": "10K Cash"
   },
   {
-   "code": "1MVISITS",
+   "code": "5KLIKES",
    "reward": "10K Cash"
   },
   {
-   "code": "2DOT5KLIKES",
-   "reward": "10K Cash"
-  },
-  {
-   "code": "BETA",
-   "reward": "25K Cash"
+   "code": "1MIL",
+   "reward": "25,000 Cash"
   }
  ],
- "updated": "2026-12-23T05:36:27.948Z",
+ "updated": "2026-12-24T13:41:12.720Z",
  "source": "https://robloxden.com/game-codes/palm-shores-florida"
 }

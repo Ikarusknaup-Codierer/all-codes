@@ -1,7 +1,88 @@
 {
  "slug": "cabin-crew-simulator",
  "name": "Cabin Crew Simulator",
- "codes": [],
- "updated": "2026-12-23T05:42:05.328Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "thanksgiving",
+   "reward": "$5,000"
+  },
+  {
+   "code": "airbus",
+   "reward": "$3,000"
+  },
+  {
+   "code": "5years",
+   "reward": "$5,000"
+  },
+  {
+   "code": "tristar",
+   "reward": "3,000 Skybux"
+  },
+  {
+   "code": "capetown",
+   "reward": "3,000 Skybux"
+  },
+  {
+   "code": "1776",
+   "reward": "1,776 Skybux"
+  },
+  {
+   "code": "400m",
+   "reward": "4,000 Skybux"
+  },
+  {
+   "code": "legacy",
+   "reward": "2,500 Cash"
+  },
+  {
+   "code": "runway",
+   "reward": "2,500 Cash"
+  },
+  {
+   "code": "bunny",
+   "reward": "3,000 Skybux"
+  },
+  {
+   "code": "concorde",
+   "reward": "4,000 Skybux"
+  },
+  {
+   "code": "frost",
+   "reward": "4,000 Skybux"
+  },
+  {
+   "code": "dreamliner",
+   "reward": "3,000 Skybux"
+  },
+  {
+   "code": "spider",
+   "reward": "2,000 Skybux"
+  },
+  {
+   "code": "1m",
+   "reward": "2,000 Cash"
+  },
+  {
+   "code": "200m",
+   "reward": "2,000 Skybux"
+  },
+  {
+   "code": "myles",
+   "reward": "2,000 Skybux"
+  },
+  {
+   "code": "halloween",
+   "reward": "$3,000"
+  },
+  {
+   "code": "easter2025",
+   "reward": "3,500 Skybux"
+  }
+ ],
+ "updated": "2026-12-24T13:47:28.203Z",
  "source": "https://robloxden.com/game-codes/cabin-crew-simulator"
 }

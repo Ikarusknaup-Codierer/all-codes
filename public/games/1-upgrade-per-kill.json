@@ -1,7 +1,20 @@
 {
  "slug": "1-upgrade-per-kill",
  "name": "+1 Upgrade Per Kill",
- "codes": [],
- "updated": "2026-12-23T05:43:10.912Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "xp",
+   "reward": "XP Boost (1 hour)"
+  },
+  {
+   "code": "WELCOME",
+   "reward": "60 Emeralds and 1 Wood Crate"
+  }
+ ],
+ "updated": "2026-12-24T13:48:43.251Z",
  "source": "https://robloxden.com/game-codes/1-upgrade-per-kill"
 }

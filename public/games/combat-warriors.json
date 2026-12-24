@@ -1,7 +1,32 @@
 {
  "slug": "combat-warriors",
  "name": "Combat Warriors",
- "codes": [],
- "updated": "2026-12-23T05:42:27.440Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "GIVINGTHANKS",
+   "reward": "500 Credits and 250 Aethers"
+  },
+  {
+   "code": "BETTER_THAN_B4",
+   "reward": "1,000 Credits and 750 Aether"
+  },
+  {
+   "code": "C6NNON",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "C4PID",
+   "reward": "5 Free Valentine Crates"
+  },
+  {
+   "code": "LongSchnoze109",
+   "reward": "Credit and Aether"
+  }
+ ],
+ "updated": "2026-12-24T13:47:53.050Z",
  "source": "https://robloxden.com/game-codes/combat-warriors"
 }

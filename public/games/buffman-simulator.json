@@ -1,7 +1,32 @@
 {
  "slug": "buffman-simulator",
  "name": "Buffman Simulator",
- "codes": [],
- "updated": "2026-12-23T05:43:29.419Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "1 Triple Strength Boost"
+  },
+  {
+   "code": "LucasDevs",
+   "reward": "50 Coins & 50 Gems"
+  },
+  {
+   "code": "THANKS",
+   "reward": "1 Ultra Lucky Boost"
+  },
+  {
+   "code": "5KLIKES",
+   "reward": "1 Triple Coins Boost"
+  },
+  {
+   "code": "2KLIKES",
+   "reward": "1 Ultra Lucky Boost"
+  }
+ ],
+ "updated": "2026-12-24T13:49:04.006Z",
  "source": "https://robloxden.com/game-codes/buffman-simulator"
 }

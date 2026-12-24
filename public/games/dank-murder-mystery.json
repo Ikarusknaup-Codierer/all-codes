@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "HALLOWEEN26",
-   "reward": "500 Pumpkins"
-  },
-  {
    "code": "14KLIKES",
    "reward": "3,000 Coins"
   },
@@ -27,14 +23,14 @@
    "reward": "Capybara"
   },
   {
-   "code": "SUMMER26",
-   "reward": "Rewards"
+   "code": "HALLOWEEN26",
+   "reward": "500 Pumpkins"
   },
   {
-   "code": "1800LIKES",
-   "reward": "500 Gems"
+   "code": "SUMMER26",
+   "reward": "Rewards"
   }
  ],
- "updated": "2026-12-23T05:40:14.907Z",
+ "updated": "2026-12-24T13:45:24.467Z",
  "source": "https://robloxden.com/game-codes/dank-murder-mystery"
 }

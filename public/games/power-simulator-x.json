@@ -15,18 +15,18 @@
    "reward": "500 Coins"
   },
   {
+   "code": "50KLIKES",
+   "reward": "300 Tokens"
+  },
+  {
+   "code": "UPDATEDAY",
+   "reward": "2K Coins and 2 Aura Rerolls"
+  },
+  {
    "code": "20KLIKES",
    "reward": "250 Tokens and 2 Aura Rerolls"
-  },
-  {
-   "code": "10KLIKES",
-   "reward": "200 Tokens and 2 Aura Rerolls"
-  },
-  {
-   "code": "5KLIKES",
-   "reward": "100 Tokens and 1 Aura Reroll"
   }
  ],
- "updated": "2026-12-23T05:37:30.511Z",
+ "updated": "2026-12-24T13:42:20.658Z",
  "source": "https://robloxden.com/game-codes/power-simulator-x"
 }

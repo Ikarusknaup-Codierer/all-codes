@@ -95,19 +95,11 @@
    "reward": "1 Chat Token"
   },
   {
-   "code": "worldWIDE",
-   "reward": "1 Chat Token"
-  },
-  {
    "code": "zoooom",
    "reward": "+2 Walk Speed"
   },
   {
    "code": "killALLpls",
-   "reward": "1 Basic Crate"
-  },
-  {
-   "code": "winteriscoming",
    "reward": "1 Basic Crate"
   },
   {
@@ -141,8 +133,12 @@
   {
    "code": "thatswild",
    "reward": "1 Trade Token"
+  },
+  {
+   "code": "worldWIDE",
+   "reward": "1 Chat Token"
   }
  ],
- "updated": "2026-12-23T05:42:16.244Z",
+ "updated": "2026-12-24T13:47:40.343Z",
  "source": "https://robloxden.com/game-codes/def-1"
 }

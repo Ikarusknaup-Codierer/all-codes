@@ -1,7 +1,32 @@
 {
  "slug": "demo-ville-demolition-simulator",
  "name": "DemoVille Demolition Simulator",
- "codes": [],
- "updated": "2026-12-23T05:42:51.642Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "THANKS4THE35K",
+   "reward": "350 Cash"
+  },
+  {
+   "code": "Money",
+   "reward": "350 Coins"
+  },
+  {
+   "code": "HAMMER",
+   "reward": "300 Coins"
+  },
+  {
+   "code": "thanks4playing",
+   "reward": "1000 Coins"
+  },
+  {
+   "code": "CASH",
+   "reward": "750 Coins"
+  }
+ ],
+ "updated": "2026-12-24T13:48:20.811Z",
  "source": "https://robloxden.com/game-codes/demo-ville-demolition-simulator"
 }

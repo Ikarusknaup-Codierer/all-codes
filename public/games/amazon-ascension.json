@@ -7,11 +7,11 @@
    "reward": "Description"
   },
   {
-   "code": "UPDATE",
+   "code": "TRADE",
    "reward": "Free Rewards"
   },
   {
-   "code": "SHUTDOWN",
+   "code": "RELEASE",
    "reward": "Free Rewards"
   },
   {
@@ -23,6 +23,6 @@
    "reward": "400 Silver Dollars"
   }
  ],
- "updated": "2026-12-23T05:33:03.379Z",
+ "updated": "2026-12-24T13:37:36.085Z",
  "source": "https://robloxden.com/game-codes/amazon-ascension"
 }

@@ -1,7 +1,40 @@
 {
  "slug": "dungeons-incremental-2",
  "name": "Dungeons Incremental 2",
- "codes": [],
- "updated": "2026-12-23T13:39:39.017Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Swords",
+   "reward": "50 Tickets"
+  },
+  {
+   "code": "UpdatesSoon",
+   "reward": "100 Tickets"
+  },
+  {
+   "code": "SPIRITZ",
+   "reward": "Freebies"
+  },
+  {
+   "code": "NEWYEAR",
+   "reward": "200 Tickets"
+  },
+  {
+   "code": "Sorry4Bugs",
+   "reward": "70 Tickets and 10 Gems"
+  },
+  {
+   "code": "Update6",
+   "reward": "30 Gems"
+  },
+  {
+   "code": "Update3",
+   "reward": "30 Tickets"
+  }
+ ],
+ "updated": "2026-12-24T22:52:20.356Z",
  "source": "https://robloxden.com/game-codes/dungeons-incremental-2"
 }

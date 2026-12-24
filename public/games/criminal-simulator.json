@@ -1,7 +1,32 @@
 {
  "slug": "criminal-simulator",
  "name": "Criminal Simulator",
- "codes": [],
- "updated": "2026-12-23T13:38:06.966Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "HEIST",
+   "reward": "1,250 Cash"
+  },
+  {
+   "code": "CITY",
+   "reward": "1,000 Cash"
+  },
+  {
+   "code": "POLICE",
+   "reward": "600 Cash"
+  },
+  {
+   "code": "100KLIKES",
+   "reward": "2 God Mode Uses"
+  },
+  {
+   "code": "BUG",
+   "reward": "a God Mode Use"
+  }
+ ],
+ "updated": "2026-12-24T22:50:43.772Z",
  "source": "https://robloxden.com/game-codes/criminal-simulator"
 }

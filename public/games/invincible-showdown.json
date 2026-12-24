@@ -15,14 +15,18 @@
    "reward": "700 Cash"
   },
   {
-   "code": "SRYFORSHUTDOWN1",
+   "code": "UPDATE2SOON",
+   "reward": "500 Cash"
+  },
+  {
+   "code": "PATCHBEFOREUPDATE",
    "reward": "Spins"
   },
   {
-   "code": "10KMEMBERS",
-   "reward": "500 Cash"
+   "code": "SORRYFORDELAY",
+   "reward": "10 Spins"
   }
  ],
- "updated": "2026-12-23T13:37:41.926Z",
+ "updated": "2026-12-24T22:50:19.628Z",
  "source": "https://robloxden.com/game-codes/invincible-showdown"
 }

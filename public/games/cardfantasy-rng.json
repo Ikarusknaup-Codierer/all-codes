@@ -1,7 +1,72 @@
 {
  "slug": "cardfantasy-rng",
  "name": "CardFantasy RNG",
- "codes": [],
- "updated": "2026-12-23T13:39:53.531Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "REBIRTHUPD2",
+   "reward": "Freebies"
+  },
+  {
+   "code": "COLOSSEUM",
+   "reward": "Freebies"
+  },
+  {
+   "code": "PANTHEON",
+   "reward": "Freebies"
+  },
+  {
+   "code": "SORRYFORDELAY",
+   "reward": "Freebies"
+  },
+  {
+   "code": "REBIRTHUPD1",
+   "reward": "Freebies"
+  },
+  {
+   "code": "GUILDOVERHAUL",
+   "reward": "Freebies"
+  },
+  {
+   "code": "AUTUMNEVENT",
+   "reward": "Freebies"
+  },
+  {
+   "code": "REBIRTH",
+   "reward": "rewards"
+  },
+  {
+   "code": "SORRYFORSUMMERUPDBUGS",
+   "reward": "Freebies"
+  },
+  {
+   "code": "SUMMER2026",
+   "reward": "2 Summer Luck Potions , 30 Luck III , and 15 Roll Speed III"
+  },
+  {
+   "code": "DEEPDIVE",
+   "reward": "a Summer Boost Potion , 30 Shiny Luck III , and 15 Radiant Luck III"
+  },
+  {
+   "code": "STORMLEVIATHAN",
+   "reward": "a Summer Boost Potion , 20 Luck III , 20 Radiant Luck III , and 3 Grea"
+  },
+  {
+   "code": "BEACHDAY",
+   "reward": "3 Summer Luck Potions , 20 Roll Speed III , and 20 Shiny Luck III"
+  },
+  {
+   "code": "NEWCODE",
+   "reward": "50 Of Each Tier III Potion"
+  },
+  {
+   "code": "SORRYFORBUGS",
+   "reward": "10 Roll Speed III Potions , 10 Shiny Luck III Potions , 10 Radiant Luc"
+  }
+ ],
+ "updated": "2026-12-24T22:52:36.020Z",
  "source": "https://robloxden.com/game-codes/cardfantasy-rng"
 }

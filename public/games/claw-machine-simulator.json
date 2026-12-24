@@ -1,7 +1,20 @@
 {
  "slug": "claw-machine-simulator",
  "name": "Claw Machine Simulator",
- "codes": [],
- "updated": "2026-12-23T13:40:01.794Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "1,000 Tokens"
+  },
+  {
+   "code": "RUSSO",
+   "reward": "30 Tickets"
+  }
+ ],
+ "updated": "2026-12-24T22:52:45.146Z",
  "source": "https://robloxden.com/game-codes/claw-machine-simulator"
 }

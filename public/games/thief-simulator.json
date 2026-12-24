@@ -11,6 +11,10 @@
    "reward": "15,000 Cash"
   },
   {
+   "code": "daytime",
+   "reward": "Changes the Time of Day to 8:00 AM"
+  },
+  {
    "code": "nighttime",
    "reward": "Changes the Time of Day to 0:00 AM"
   },
@@ -19,14 +23,10 @@
    "reward": "Invisibility"
   },
   {
-   "code": "CARS",
-   "reward": "15,000 Cash"
-  },
-  {
-   "code": "20MILLION",
-   "reward": "9,000 Cash"
+   "code": "stealpickupold",
+   "reward": "May Have Spawned the Bolthorn 86 Classic"
   }
  ],
- "updated": "2026-12-23T13:27:26.270Z",
+ "updated": "2026-12-24T22:40:08.884Z",
  "source": "https://robloxden.com/game-codes/thief-simulator"
 }

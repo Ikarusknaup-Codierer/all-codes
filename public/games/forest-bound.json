@@ -11,12 +11,12 @@
    "reward": "5 Gold Bars"
   },
   {
-   "code": "300LIKES",
+   "code": "Release",
    "reward": "Free Rewards"
   },
   {
-   "code": "Release",
-   "reward": "Free Rewards"
+   "code": "2500LIKES",
+   "reward": "a free in-game gift"
   },
   {
    "code": "5000LIKES",
@@ -27,6 +27,6 @@
    "reward": "5 Gold"
   }
  ],
- "updated": "2026-12-23T13:29:31.958Z",
+ "updated": "2026-12-24T22:42:13.193Z",
  "source": "https://robloxden.com/game-codes/forest-bound"
 }

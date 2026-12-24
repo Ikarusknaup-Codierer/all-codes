@@ -1,7 +1,48 @@
 {
  "slug": "currency-incremental",
  "name": "Currency Incremental",
- "codes": [],
- "updated": "2026-12-23T13:38:49.470Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "LOVE4COMMUNITY",
+   "reward": "+5% Stats , 2 Rune Bulk , and +10% Rune Luck . This is a Community Ser"
+  },
+  {
+   "code": "500KVISITS!",
+   "reward": "Freebies"
+  },
+  {
+   "code": "SORRYITSLASTSHUTDOWN!",
+   "reward": "Freebies"
+  },
+  {
+   "code": "250KVISITS!",
+   "reward": "Freebies"
+  },
+  {
+   "code": "UPDATE1!",
+   "reward": "Freebies"
+  },
+  {
+   "code": "SORRYDELAY1!",
+   "reward": "Freebies"
+  },
+  {
+   "code": "MINIUPDATE",
+   "reward": "Unknown Rewards"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "50 Silver Coins"
+  },
+  {
+   "code": "QUICKFIXES1",
+   "reward": "Freebies"
+  }
+ ],
+ "updated": "2026-12-24T22:51:27.964Z",
  "source": "https://robloxden.com/game-codes/currency-incremental"
 }

@@ -1,7 +1,16 @@
 {
  "slug": "beauty-strutdown",
  "name": "Beauty Strutdown",
- "codes": [],
- "updated": "2026-12-23T13:39:26.307Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "HARVESTCENOURA",
+   "reward": "2,000 Coins"
+  }
+ ],
+ "updated": "2026-12-24T22:52:06.507Z",
  "source": "https://robloxden.com/game-codes/beauty-strutdown"
 }

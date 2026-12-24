@@ -7,22 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "SCRAPTASTIC",
-   "reward": "50 Scraps"
+   "code": "woah",
+   "reward": "25 Gems"
   },
   {
-   "code": "F2TM",
-   "reward": "200 Coins, An F2TM Trail, And 10 Gems"
+   "code": "SPOOKYSEASON",
+   "reward": "Bonus Scrap"
+  },
+  {
+   "code": "GLADIEGGOR",
+   "reward": "Coins And Gems"
   },
   {
    "code": "SEASON4",
    "reward": "25 gems"
   },
   {
-   "code": "TOMATOES",
-   "reward": "10 tomatoes"
+   "code": "THANKSGIVING2020",
+   "reward": "40 gems"
   }
  ],
- "updated": "2026-12-23T13:28:11.934Z",
+ "updated": "2026-12-24T22:40:53.350Z",
  "source": "https://robloxden.com/game-codes/deathrun"
 }

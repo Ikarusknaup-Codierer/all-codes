@@ -1,7 +1,28 @@
 {
  "slug": "sledding-game",
  "name": "Sledding Game",
- "codes": [],
- "updated": "2026-12-23T13:39:50.537Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RECODE",
+   "reward": "500 Cash"
+  },
+  {
+   "code": "CHRISTMAS",
+   "reward": "400 Cash"
+  },
+  {
+   "code": "UPDATEHYPE",
+   "reward": "Reward"
+  },
+  {
+   "code": "SLEDDING",
+   "reward": "Reward"
+  }
+ ],
+ "updated": "2026-12-24T22:52:32.972Z",
  "source": "https://robloxden.com/game-codes/sledding-game"
 }

@@ -1,7 +1,20 @@
 {
  "slug": "random-shenanigans",
  "name": "Random Shenanigans",
- "codes": [],
- "updated": "2026-12-23T13:40:04.513Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RANDOM",
+   "reward": "rewards"
+  },
+  {
+   "code": "RELEASE10",
+   "reward": "1,800 Cash and 3 Random Moves"
+  }
+ ],
+ "updated": "2026-12-24T22:52:48.218Z",
  "source": "https://robloxden.com/game-codes/random-shenanigans"
 }

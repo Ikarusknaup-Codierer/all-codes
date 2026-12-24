@@ -1,7 +1,32 @@
 {
  "slug": "unbox-it",
  "name": "Unbox it",
- "codes": [],
- "updated": "2026-12-23T13:39:40.610Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "2MPLS",
+   "reward": "Freebies"
+  },
+  {
+   "code": "BLUEMOON",
+   "reward": "Freebies"
+  },
+  {
+   "code": "500LIKES",
+   "reward": "Freebies"
+  },
+  {
+   "code": "2MWHEN",
+   "reward": "Freebies"
+  },
+  {
+   "code": "EVIL",
+   "reward": "3 Galaxy Packs"
+  }
+ ],
+ "updated": "2026-12-24T22:52:22.307Z",
  "source": "https://robloxden.com/game-codes/unbox-it"
 }

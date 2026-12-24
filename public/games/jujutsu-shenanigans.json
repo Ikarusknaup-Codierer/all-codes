@@ -11,10 +11,6 @@
    "reward": "Nep Achievement And \"Woven Insight\" Emote"
   },
   {
-   "code": "RIPBOWE",
-   "reward": "Free Emote"
-  },
-  {
    "code": "67",
    "reward": "67 Emote"
   },
@@ -25,8 +21,12 @@
   {
    "code": "SHUTDOWN",
    "reward": "Shutdown Reward"
+  },
+  {
+   "code": "120MVISITS",
+   "reward": "200 Cash and Party Emote"
   }
  ],
- "updated": "2026-12-23T13:34:41.927Z",
+ "updated": "2026-12-24T22:47:15.013Z",
  "source": "https://robloxden.com/game-codes/jujutsu-shenanigans"
 }

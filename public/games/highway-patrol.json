@@ -1,24 +1,7 @@
 {
  "slug": "highway-patrol",
  "name": "Highway Patrol",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "DOG",
-   "reward": "3,000 Coins"
-  },
-  {
-   "code": "Community",
-   "reward": "2,000 Coins"
-  },
-  {
-   "code": "SPOOKY",
-   "reward": "2,500 Coins"
-  }
- ],
- "updated": "2026-12-23T13:39:07.200Z",
+ "codes": [],
+ "updated": "2026-12-24T22:51:45.881Z",
  "source": "https://robloxden.com/game-codes/highway-patrol"
 }

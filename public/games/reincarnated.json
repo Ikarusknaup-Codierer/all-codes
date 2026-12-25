@@ -7,15 +7,11 @@
    "reward": "Description"
   },
   {
-   "code": "Pointer",
-   "reward": "Reward"
+   "code": "PatchinStuff",
+   "reward": "25 Cosmite"
   },
   {
    "code": "Crafting",
-   "reward": "Reward"
-  },
-  {
-   "code": "Winter",
    "reward": "Reward"
   },
   {
@@ -23,10 +19,14 @@
    "reward": "Reward"
   },
   {
-   "code": "SpookyPop",
-   "reward": "the Spooky Pop"
+   "code": "ChristmasEve",
+   "reward": "Reward"
+  },
+  {
+   "code": "WelcomeBack",
+   "reward": "1 Nature’s Grasp , 1 Giant Diamond Mine , and 5 Solar Boxes"
   }
  ],
- "updated": "2026-12-23T22:55:19.757Z",
+ "updated": "2026-12-25T05:33:07.664Z",
  "source": "https://robloxden.com/game-codes/reincarnated"
 }

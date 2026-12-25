@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "3KLIKES",
-   "reward": "3 Triple Wins Boost"
-  },
-  {
    "code": "20KMEMBERS",
    "reward": "2 Acceleration Boost"
   },
@@ -23,10 +19,14 @@
    "reward": "a Triple Win Boost"
   },
   {
+   "code": "10MVISITS",
+   "reward": "3 Auto Click Boost"
+  },
+  {
    "code": "20KFAVORITES",
    "reward": "3 Acceleration Boost"
   }
  ],
- "updated": "2026-12-23T22:56:02.524Z",
+ "updated": "2026-12-25T05:33:52.344Z",
  "source": "https://robloxden.com/game-codes/motorcycle-race"
 }

@@ -7,22 +7,22 @@
    "reward": "Description"
   },
   {
-   "code": "LAUNCHDAY",
-   "reward": "A Reward"
-  },
-  {
-   "code": "KRAKEN",
-   "reward": "Free Emote"
-  },
-  {
-   "code": "8KLIKES",
+   "code": "1KLIKESTY",
    "reward": "Freebies"
   },
   {
-   "code": "7KLIKES",
-   "reward": "Freebies"
+   "code": "FREEOUTFIT",
+   "reward": "A Free Outfit"
+  },
+  {
+   "code": "4KLIKES",
+   "reward": "120,000 Coins"
+  },
+  {
+   "code": "5KLIKES",
+   "reward": "100,000 Coins"
   }
  ],
- "updated": "2026-12-23T22:50:30.430Z",
+ "updated": "2026-12-25T05:27:58.904Z",
  "source": "https://robloxden.com/game-codes/kraken-game"
 }

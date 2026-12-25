@@ -1,7 +1,88 @@
 {
  "slug": "atomic-incremental",
  "name": "Atomic Incremental",
- "codes": [],
- "updated": "2026-12-23T22:57:31.639Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "UpdRuby10",
+   "reward": "10 Rubies"
+  },
+  {
+   "code": "RockProtons",
+   "reward": "2x Protons (5 Minutes)"
+  },
+  {
+   "code": "SnowyLuck",
+   "reward": "2x Luck (5 Minutes)"
+  },
+  {
+   "code": "Spaceluck",
+   "reward": "2x Luck (5 Minutes)"
+  },
+  {
+   "code": "AtomPeak",
+   "reward": "2x Atoms (5 Minutes)"
+  },
+  {
+   "code": "frozenminerals",
+   "reward": "x2 Minerals (15 minutes)"
+  },
+  {
+   "code": "ProtonTree",
+   "reward": "a x2 Protons Boost (5 Minutes)"
+  },
+  {
+   "code": "YetiLuck",
+   "reward": "a x3 Luck Boost (5 Minutes)"
+  },
+  {
+   "code": "UpdateMatter",
+   "reward": "x2 Matter (10 mins)"
+  },
+  {
+   "code": "UpdatePlasma",
+   "reward": "x2 Plasma (10 mins)"
+  },
+  {
+   "code": "UpdateProtons",
+   "reward": "x2 Protons (10 mins)"
+  },
+  {
+   "code": "NewMatters55",
+   "reward": "x2 Matter (15 mins) , x2 Dark Matter (15 mins) , x2 Anti-Matter (15 mi"
+  },
+  {
+   "code": "NewLuck55",
+   "reward": "x3 Luck (15 mins)"
+  },
+  {
+   "code": "VoidMatter2x10-NVQ5",
+   "reward": "x2 Void Matter (10 mins)"
+  },
+  {
+   "code": "AntiMatter2x10-ZP4W",
+   "reward": "x2 Anti-Matter (10 mins)"
+  },
+  {
+   "code": "DiscordMatter",
+   "reward": "x2 Matter (10 mins)"
+  },
+  {
+   "code": "DiscordPlasma",
+   "reward": "x2 Plasma (10 mins)"
+  },
+  {
+   "code": "DiscordProtons",
+   "reward": "x2 Protons (10 mins)"
+  },
+  {
+   "code": "MatterMountain",
+   "reward": "rewards"
+  }
+ ],
+ "updated": "2026-12-25T05:35:26.041Z",
  "source": "https://robloxden.com/game-codes/atomic-incremental"
 }

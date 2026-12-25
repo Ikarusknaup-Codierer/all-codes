@@ -7,15 +7,11 @@
    "reward": "Description"
   },
   {
-   "code": "EMOTE",
+   "code": "SORRY4DELAY",
    "reward": ""
   },
   {
-   "code": "UGC",
-   "reward": ""
-  },
-  {
-   "code": "DEER",
+   "code": "SAMMY",
    "reward": ""
   },
   {
@@ -23,10 +19,14 @@
    "reward": ""
   },
   {
-   "code": "OWL",
-   "reward": "20,000 Clicks"
+   "code": "NEWUGC",
+   "reward": "30,000 Clicks"
+  },
+  {
+   "code": "99NIGHT",
+   "reward": "65,000 Clicks"
   }
  ],
- "updated": "2026-12-23T22:46:51.780Z",
+ "updated": "2026-12-25T05:23:45.724Z",
  "source": "https://robloxden.com/game-codes/afk-for-free-ugc"
 }

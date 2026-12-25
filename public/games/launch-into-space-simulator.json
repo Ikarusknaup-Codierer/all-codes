@@ -7,7 +7,11 @@
    "reward": "Description"
   },
   {
-   "code": "100likes",
+   "code": "FL_Release",
+   "reward": "5,000 Flight Power"
+  },
+  {
+   "code": "250likes",
    "reward": ""
   },
   {
@@ -19,14 +23,10 @@
    "reward": "Unknown Reward"
   },
   {
-   "code": "update1",
-   "reward": "Unknown Reward"
-  },
-  {
    "code": "100klikes",
    "reward": "1 2x Stars Potion (1 hour)"
   }
  ],
- "updated": "2026-12-23T22:56:49.596Z",
+ "updated": "2026-12-25T05:34:42.381Z",
  "source": "https://robloxden.com/game-codes/launch-into-space-simulator"
 }

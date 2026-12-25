@@ -207,14 +207,14 @@
    "reward": "+1 All Potions"
   },
   {
-   "code": "1500ccu",
-   "reward": "5 ALL Potions , 100 Diamonds and 25 Husk"
-  },
-  {
    "code": "MiniPatch",
    "reward": "+2 All Potions"
+  },
+  {
+   "code": "MiniUpdate",
+   "reward": "10 Diamonds and 25 Red Stars"
   }
  ],
- "updated": "2026-12-23T22:47:29.167Z",
+ "updated": "2026-12-25T05:24:28.470Z",
  "source": "https://robloxden.com/game-codes/resource-incremental"
 }

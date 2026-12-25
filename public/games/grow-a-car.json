@@ -11,6 +11,10 @@
    "reward": "the Posha Diamond Car"
   },
   {
+   "code": "UPDATE",
+   "reward": "Reward"
+  },
+  {
    "code": "GROWFAST",
    "reward": "An Exclusive Car Skin"
   },
@@ -21,12 +25,8 @@
   {
    "code": "SPEEDYUPGRADE",
    "reward": "A Free Engine Upgrade"
-  },
-  {
-   "code": "CARBONFIBER",
-   "reward": "A Limited-Time Car Part"
   }
  ],
- "updated": "2026-12-23T22:53:48.271Z",
+ "updated": "2026-12-25T05:31:33.552Z",
  "source": "https://robloxden.com/game-codes/grow-a-car"
 }

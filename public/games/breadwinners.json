@@ -1,7 +1,32 @@
 {
  "slug": "breadwinners",
  "name": "Breadwinners",
- "codes": [],
- "updated": "2026-12-23T22:57:15.161Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "15KLIKES",
+   "reward": "Corgi Chef Pet"
+  },
+  {
+   "code": "SUB2TBOUDREAU23",
+   "reward": "100 Gems"
+  },
+  {
+   "code": "TwitterPumpkinCoins",
+   "reward": "2500 PumpkinCoins"
+  },
+  {
+   "code": "PUMPKINSPICE",
+   "reward": "500 PumpkinCoins"
+  },
+  {
+   "code": "7DAYS",
+   "reward": "70 Gems"
+  }
+ ],
+ "updated": "2026-12-25T05:35:08.495Z",
  "source": "https://robloxden.com/game-codes/breadwinners"
 }

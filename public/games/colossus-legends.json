@@ -1,7 +1,32 @@
 {
  "slug": "colossus-legends",
  "name": "Colossus Legends",
- "codes": [],
- "updated": "2026-12-24T05:45:17.127Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "NIGHTMARE",
+   "reward": "Coins"
+  },
+  {
+   "code": "NEWYEARS2021",
+   "reward": "A Random Party Hat"
+  },
+  {
+   "code": "THANKSGIVING19",
+   "reward": "1 Turkey Helmet"
+  },
+  {
+   "code": "LUCY",
+   "reward": "1 Lucy Disguise"
+  },
+  {
+   "code": "JULYBETA",
+   "reward": "500 Gold"
+  }
+ ],
+ "updated": "2026-12-25T13:38:40.666Z",
  "source": "https://robloxden.com/game-codes/colossus-legends"
 }

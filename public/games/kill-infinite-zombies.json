@@ -1,7 +1,32 @@
 {
  "slug": "kill-infinite-zombies",
  "name": "Kill Infinite Zombies",
- "codes": [],
- "updated": "2026-12-24T05:45:23.523Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FARM",
+   "reward": "5K Grims and 1 Spin"
+  },
+  {
+   "code": "RELICS",
+   "reward": "5,000 Grimes and 1 Relic"
+  },
+  {
+   "code": "ALIENDROP",
+   "reward": "20,000 Grimes"
+  },
+  {
+   "code": "WELCOME",
+   "reward": "10,000 Grimes"
+  },
+  {
+   "code": "WHEELDEAL",
+   "reward": "rewards"
+  }
+ ],
+ "updated": "2026-12-25T13:38:47.720Z",
  "source": "https://robloxden.com/game-codes/kill-infinite-zombies"
 }

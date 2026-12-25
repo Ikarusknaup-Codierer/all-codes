@@ -27,14 +27,14 @@
    "reward": "30,000 Cash and 30 Cart Coins"
   },
   {
-   "code": "UPDATEDAY",
-   "reward": "Unknown Reward"
-  },
-  {
    "code": "enchanted",
    "reward": "25 Coins"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "50 Coins"
   }
  ],
- "updated": "2026-12-24T05:33:26.883Z",
+ "updated": "2026-12-25T13:25:42.610Z",
  "source": "https://robloxden.com/game-codes/2-player-cart-ride-tycoon"
 }

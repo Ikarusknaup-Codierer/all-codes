@@ -1,7 +1,32 @@
 {
  "slug": "squat-simulator",
  "name": "Squat Simulator",
- "codes": [],
- "updated": "2026-12-24T05:45:24.027Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "UPDATE1",
+   "reward": "3 of All Boosts"
+  },
+  {
+   "code": "RELEASE!",
+   "reward": "1,000 Strength"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "Boost"
+  },
+  {
+   "code": "FOOD",
+   "reward": "2x Strength (30 minutes)"
+  },
+  {
+   "code": "WINTER2023",
+   "reward": "Free rewards"
+  }
+ ],
+ "updated": "2026-12-25T13:38:48.257Z",
  "source": "https://robloxden.com/game-codes/squat-simulator"
 }

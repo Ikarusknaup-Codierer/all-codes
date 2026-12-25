@@ -1,7 +1,32 @@
 {
  "slug": "beast-games",
  "name": "Beast Games",
- "codes": [],
- "updated": "2026-12-24T05:44:00.857Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "TICKET",
+   "reward": "1 Ticket"
+  },
+  {
+   "code": "ISLAND",
+   "reward": "50,000 Beast Bucks"
+  },
+  {
+   "code": "GAMES",
+   "reward": "50,000 Beast Bucks"
+  },
+  {
+   "code": "CHAMPION",
+   "reward": "100,000 Beast Bucks"
+  },
+  {
+   "code": "BEAST",
+   "reward": "25,000 Beast Bucks"
+  }
+ ],
+ "updated": "2026-12-25T13:37:16.464Z",
  "source": "https://robloxden.com/game-codes/beast-games"
 }

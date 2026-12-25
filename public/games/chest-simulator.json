@@ -1,7 +1,24 @@
 {
  "slug": "chest-simulator",
  "name": "Chest Simulator",
- "codes": [],
- "updated": "2026-12-24T05:45:02.148Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "LUCKY",
+   "reward": "a 1 Hour Lucky Boost"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "600 Gems"
+  },
+  {
+   "code": "1KLIKES",
+   "reward": "50,000 Gems"
+  }
+ ],
+ "updated": "2026-12-25T13:38:23.455Z",
  "source": "https://robloxden.com/game-codes/chest-simulator"
 }

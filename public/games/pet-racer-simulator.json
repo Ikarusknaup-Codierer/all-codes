@@ -51,10 +51,14 @@
    "reward": "This code credits your accounts with Duck Pet"
   },
   {
-   "code": "GoldBoost",
-   "reward": "This code credits your accounts with 1 Gold Pet Potion"
+   "code": "Release",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "10MVisits",
+   "reward": "A Rainbow Pet"
   }
  ],
- "updated": "2026-12-24T05:35:30.919Z",
+ "updated": "2026-12-25T13:27:59.772Z",
  "source": "https://robloxden.com/game-codes/pet-racer-simulator"
 }

@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "100k_Special",
-   "reward": "5,000 Free Cash"
+   "code": "NO_COLLISION",
+   "reward": "2,500 Cash"
   },
   {
    "code": "Quads",
    "reward": "2,500 Free Cash"
   },
   {
+   "code": "REVAMP_FR",
+   "reward": "5,000 Cash"
+  },
+  {
+   "code": "20MIL_VISITS",
+   "reward": "238 Cash"
+  },
+  {
    "code": "2MVisits",
    "reward": "Free Cash"
-  },
-  {
-   "code": "15M_Visits",
-   "reward": "5,000 Free Cash"
-  },
-  {
-   "code": "MINI_UPDATE",
-   "reward": "3,500 Cash"
   }
  ],
- "updated": "2026-12-24T05:42:44.939Z",
+ "updated": "2026-12-25T13:35:52.146Z",
  "source": "https://robloxden.com/game-codes/bikelife-miami-2"
 }

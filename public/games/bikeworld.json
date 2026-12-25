@@ -19,14 +19,14 @@
    "reward": "3,000 EXP"
   },
   {
-   "code": "NEWBIKES",
+   "code": "3BIKES",
    "reward": "Cash"
   },
   {
-   "code": "FASTBIKES",
-   "reward": "5,000 Cash"
+   "code": "BIKER",
+   "reward": "EXP"
   }
  ],
- "updated": "2026-12-23T22:58:57.310Z",
+ "updated": "2026-12-25T13:24:19.152Z",
  "source": "https://robloxden.com/game-codes/bikeworld"
 }

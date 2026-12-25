@@ -1,7 +1,32 @@
 {
  "slug": "don-quixote-knight-simulator",
  "name": "Knight Save Princess Simulator",
- "codes": [],
- "updated": "2026-12-24T05:43:42.108Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "LIKE5000",
+   "reward": "10 Gems"
+  },
+  {
+   "code": "LIKE3000",
+   "reward": "1 Hatch Golden Chance Potion"
+  },
+  {
+   "code": "NEW",
+   "reward": "40 Gems"
+  },
+  {
+   "code": "LIKE300",
+   "reward": "1 2x Wins Potion"
+  },
+  {
+   "code": "LIKE15K",
+   "reward": "2 Blue Crystals"
+  }
+ ],
+ "updated": "2026-12-25T13:36:54.338Z",
  "source": "https://robloxden.com/game-codes/don-quixote-knight-simulator"
 }

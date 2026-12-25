@@ -1,7 +1,36 @@
 {
  "slug": "terminal-escape-room",
  "name": "Terminal [Escape Room]",
- "codes": [],
- "updated": "2026-12-24T05:45:18.709Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "HUNTED",
+   "reward": "1 Hint"
+  },
+  {
+   "code": "INNOVATION",
+   "reward": "a Hint"
+  },
+  {
+   "code": "SUMMER25",
+   "reward": "Hint"
+  },
+  {
+   "code": "FULLCIRCLE",
+   "reward": "Free Hint"
+  },
+  {
+   "code": "COMINGSOON",
+   "reward": "Hint"
+  },
+  {
+   "code": "GIFT4U",
+   "reward": "Free Hint"
+  }
+ ],
+ "updated": "2026-12-25T13:38:42.327Z",
  "source": "https://robloxden.com/game-codes/terminal-escape-room"
 }

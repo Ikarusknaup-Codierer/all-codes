@@ -1,7 +1,32 @@
 {
  "slug": "retro-tds",
  "name": "Retro TDS",
- "codes": [],
- "updated": "2026-12-24T05:44:16.132Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SF0TH",
+   "reward": "350 Cash"
+  },
+  {
+   "code": "34k",
+   "reward": "A 2x XP And Coins Boost"
+  },
+  {
+   "code": "REL",
+   "reward": "A Reward"
+  },
+  {
+   "code": "HappyBDAYBelow",
+   "reward": "250 Coins"
+  },
+  {
+   "code": "GOLDEN",
+   "reward": "Coins"
+  }
+ ],
+ "updated": "2026-12-25T13:37:32.872Z",
  "source": "https://robloxden.com/game-codes/retro-tds"
 }

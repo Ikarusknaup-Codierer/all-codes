@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "TURKEYHUNT",
-   "reward": "30,000 Gems"
-  },
-  {
    "code": "MULTIUNBOX",
    "reward": "Free Rewards . To use this code, you must have Multi Unboxing Pass"
   },
   {
    "code": "PLUSHIE",
    "reward": "50,000 Gems"
+  },
+  {
+   "code": "TURKEYHUNT",
+   "reward": "30,000 Gems"
   },
   {
    "code": "YUMMY",
@@ -39,6 +39,6 @@
    "reward": "50,000 Gems"
   }
  ],
- "updated": "2026-12-24T05:43:02.483Z",
+ "updated": "2026-12-25T13:36:11.455Z",
  "source": "https://robloxden.com/game-codes/death-ball"
 }

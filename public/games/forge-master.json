@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "BETARELEASE!",
+   "reward": ""
+  },
+  {
    "code": "CAVE!",
    "reward": "5 Hammer Boxes and 250 Event Currency"
   },
@@ -21,12 +25,8 @@
   {
    "code": "UPDATE2",
    "reward": "30,000 Credits , 3 Hammer Boxes , and 280 Event Currency"
-  },
-  {
-   "code": "100KVISITS",
-   "reward": "25,000 Credits , 80 Event Currency , and 3 Emerald Ores"
   }
  ],
- "updated": "2026-12-24T05:43:15.251Z",
+ "updated": "2026-12-25T13:36:25.244Z",
  "source": "https://robloxden.com/game-codes/forge-master"
 }

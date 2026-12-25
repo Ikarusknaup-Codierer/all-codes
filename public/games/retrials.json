@@ -11,22 +11,22 @@
    "reward": "10 Race Rerolls"
   },
   {
-   "code": "HwEvent",
+   "code": "SubToP",
    "reward": "10 Race Rerolls"
-  },
-  {
-   "code": "750KVISITS",
-   "reward": "20 Race Rerolls"
   },
   {
    "code": "MidUpdate",
    "reward": "20 Race Rerolls"
   },
   {
+   "code": "TheWatchtower",
+   "reward": "20 Race Rolls"
+  },
+  {
    "code": "Wrath",
    "reward": "12 Race Rerolls"
   }
  ],
- "updated": "2026-12-24T05:33:53.941Z",
+ "updated": "2026-12-25T13:26:12.801Z",
  "source": "https://robloxden.com/game-codes/retrials"
 }

@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "PRIVATESERVERS",
-   "reward": "$1,500"
+   "code": "JULY4TH",
+   "reward": "$1,000"
   },
   {
-   "code": "NEWYEARS",
-   "reward": "$2,500"
+   "code": "SCORPSAINTCRABS",
+   "reward": "$750"
   },
   {
-   "code": "MAGNUM",
+   "code": "3YEARS",
+   "reward": "$1,000"
+  },
+  {
+   "code": "ZOBIES",
    "reward": "Unknown Reward"
   },
   {
-   "code": "TSARSKELLY",
-   "reward": "Unknown Reward"
-  },
-  {
-   "code": "ZUPER",
-   "reward": "Unknown Reward"
+   "code": "PRIVATESERVER",
+   "reward": "1,500 Cash"
   }
  ],
- "updated": "2026-12-24T05:38:02.599Z",
+ "updated": "2026-12-25T13:30:43.226Z",
  "source": "https://robloxden.com/game-codes/dread"
 }

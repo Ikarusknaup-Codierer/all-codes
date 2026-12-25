@@ -1,7 +1,32 @@
 {
  "slug": "anime-immortals",
  "name": "Anime Immortals",
- "codes": [],
- "updated": "2026-12-24T05:45:08.575Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BLOOM",
+   "reward": "100 Gems And 100 Mythic Bloom Stones"
+  },
+  {
+   "code": "FREE",
+   "reward": "2 Orbs of Potential and 100 Gems"
+  },
+  {
+   "code": "SMALL",
+   "reward": "2 Orbs of Potential and 300 Gems"
+  },
+  {
+   "code": "UPDATE3",
+   "reward": "500 Gems"
+  },
+  {
+   "code": "UPDATE4",
+   "reward": "500 Gems"
+  }
+ ],
+ "updated": "2026-12-25T13:38:30.877Z",
  "source": "https://robloxden.com/game-codes/anime-immortals"
 }

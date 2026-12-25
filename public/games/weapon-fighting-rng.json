@@ -15,18 +15,18 @@
    "reward": "3 Lucky Boost II, 3 Roll Speed Boost II, 3 Stone Boost II, And 3 EXP B"
   },
   {
-   "code": "arise2",
-   "reward": "2 Lucky Boost I, 2 Roll Speed Boost I, 2 Stone Boost I, And 2 EXP Boos"
-  },
-  {
    "code": "kun",
    "reward": "Free Rewards"
   },
   {
-   "code": "treasure",
+   "code": "shark",
    "reward": "Free Rewards"
+  },
+  {
+   "code": "boss",
+   "reward": "5 Boss Skip Scrolls"
   }
  ],
- "updated": "2026-12-24T05:38:55.385Z",
+ "updated": "2026-12-25T13:31:42.874Z",
  "source": "https://robloxden.com/game-codes/weapon-fighting-rng"
 }

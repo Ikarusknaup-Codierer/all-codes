@@ -1,7 +1,16 @@
 {
  "slug": "tps-ultimate-soccer",
  "name": "TPS: Ultimate Soccer",
- "codes": [],
- "updated": "2026-12-24T05:45:05.199Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "NEXTTPS",
+   "reward": "Rewards"
+  }
+ ],
+ "updated": "2026-12-25T13:38:27.009Z",
  "source": "https://robloxden.com/game-codes/tps-ultimate-soccer"
 }

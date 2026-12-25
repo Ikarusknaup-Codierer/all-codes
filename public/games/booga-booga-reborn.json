@@ -1,7 +1,32 @@
 {
  "slug": "booga-booga-reborn",
  "name": "Booga Booga [REBORN]",
- "codes": [],
- "updated": "2026-12-24T05:45:12.800Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "ANCIENTBOOGA",
+   "reward": "Rewards"
+  },
+  {
+   "code": "WORMFOOD!",
+   "reward": "10 Worms"
+  },
+  {
+   "code": "PirateSummer",
+   "reward": "300 Coins"
+  },
+  {
+   "code": "10MVisits",
+   "reward": "Free Coins"
+  },
+  {
+   "code": "4000Likes",
+   "reward": "Freebies"
+  }
+ ],
+ "updated": "2026-12-25T13:38:35.698Z",
  "source": "https://robloxden.com/game-codes/booga-booga-reborn"
 }

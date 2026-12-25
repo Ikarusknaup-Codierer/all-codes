@@ -1,7 +1,28 @@
 {
  "slug": "eternal-battlegrounds",
  "name": "Eternal Battlegrounds",
- "codes": [],
- "updated": "2026-12-24T05:45:12.281Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "KAME",
+   "reward": "Goku"
+  },
+  {
+   "code": "Eternal",
+   "reward": "Tanjiro, 300 Coins, And 5 Gems"
+  },
+  {
+   "code": "3000likes",
+   "reward": "1,000 Coins"
+  },
+  {
+   "code": "2000likes",
+   "reward": "300 Coins And 5 Gems"
+  }
+ ],
+ "updated": "2026-12-25T13:38:35.002Z",
  "source": "https://robloxden.com/game-codes/eternal-battlegrounds"
 }

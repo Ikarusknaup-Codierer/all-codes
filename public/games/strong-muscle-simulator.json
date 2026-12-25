@@ -11,7 +11,11 @@
    "reward": "15,000 Muscle"
   },
   {
-   "code": "BOSS",
+   "code": "SECRET",
+   "reward": ""
+  },
+  {
+   "code": "PATRICKS",
    "reward": ""
   },
   {
@@ -19,14 +23,10 @@
    "reward": ""
   },
   {
-   "code": "20MVIS1T",
-   "reward": "25 Crowns"
-  },
-  {
-   "code": "W1NCOD3F",
-   "reward": "25 Crowns"
+   "code": "FR33W3IGHT",
+   "reward": "2,000,000 Gems"
   }
  ],
- "updated": "2026-12-24T13:37:52.738Z",
+ "updated": "2026-12-25T22:44:02.888Z",
  "source": "https://robloxden.com/game-codes/strong-muscle-simulator"
 }

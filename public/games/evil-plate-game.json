@@ -15,16 +15,8 @@
    "reward": "rewards"
   },
   {
-   "code": "SHARDCROWN",
-   "reward": "Free Rewards"
-  },
-  {
    "code": "MURICA",
    "reward": "1,000 Shards and the American Flag Tool"
-  },
-  {
-   "code": "SUMMERUPDATE",
-   "reward": "7,500 Shards"
   },
   {
    "code": "3MIL",
@@ -87,6 +79,14 @@
    "reward": "4,000 Shards"
   },
   {
+   "code": "SHARDCROWN",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "SUMMERUPDATE",
+   "reward": "7,500 Shards"
+  },
+  {
    "code": "THECAKEISALIE",
    "reward": "Free Rewards"
   },
@@ -95,6 +95,6 @@
    "reward": "2,500 Shards"
   }
  ],
- "updated": "2026-12-24T13:46:12.234Z",
+ "updated": "2026-12-25T22:51:03.092Z",
  "source": "https://robloxden.com/game-codes/evil-plate-game"
 }

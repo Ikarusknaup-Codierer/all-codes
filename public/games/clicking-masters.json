@@ -1,7 +1,16 @@
 {
  "slug": "clicking-masters",
  "name": "Clicking Masters",
- "codes": [],
- "updated": "2026-12-24T05:46:09.072Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "100likes",
+   "reward": "1 2x Clicks Boost"
+  }
+ ],
+ "updated": "2026-12-25T22:39:50.634Z",
  "source": "https://robloxden.com/game-codes/clicking-masters"
 }

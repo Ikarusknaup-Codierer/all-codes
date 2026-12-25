@@ -1,7 +1,28 @@
 {
  "slug": "evolve-and-survive",
  "name": "Evolve & Survive",
- "codes": [],
- "updated": "2026-12-24T05:45:36.016Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "5KLIKES",
+   "reward": "50 Gold and 3 Revives"
+  },
+  {
+   "code": "500Likes",
+   "reward": "25 Kills and 1 Revive"
+  },
+  {
+   "code": "SpinTheWheel",
+   "reward": "3 Spins"
+  },
+  {
+   "code": "Update2",
+   "reward": "50 Gold, 75 Kills and 4 Revives"
+  }
+ ],
+ "updated": "2026-12-25T22:39:15.341Z",
  "source": "https://robloxden.com/game-codes/evolve-and-survive"
 }

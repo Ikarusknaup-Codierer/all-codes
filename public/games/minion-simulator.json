@@ -11,22 +11,22 @@
    "reward": "1,000 Taps and 1,000 Gems"
   },
   {
-   "code": "LIKE5000",
-   "reward": "2 Lucky Boosters"
-  },
-  {
    "code": "LIKE250",
    "reward": "3,000 Gems"
   },
   {
-   "code": "Hats",
-   "reward": "Common Reindeer Hat"
+   "code": "LIKE250K",
+   "reward": "20 Gem Boosters And 15 Mega Lucky Boosters"
   },
   {
-   "code": "WUMPUS20K",
-   "reward": "Mega Lucky Booster"
+   "code": "HAPPYFRIDAY",
+   "reward": "2x Triple Gems, Super Lucky Boost, Triple Damage Boost, And Mega Lucky"
+  },
+  {
+   "code": "LIKE190K",
+   "reward": "Triple Gems Boost And Triple Damage Boost"
   }
  ],
- "updated": "2026-12-24T13:46:38.827Z",
+ "updated": "2026-12-25T22:51:25.059Z",
  "source": "https://robloxden.com/game-codes/minion-simulator"
 }

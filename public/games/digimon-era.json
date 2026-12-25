@@ -1,7 +1,40 @@
 {
  "slug": "digimon-era",
  "name": "Digimon Era",
- "codes": [],
- "updated": "2026-12-24T05:46:09.580Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Release",
+   "reward": "1000 Bits, 10 DigiGold, 10 Brave Point A, 3 Single Heal Potion S, 3 Si"
+  },
+  {
+   "code": "chipsupport",
+   "reward": "10 Vaccine Chip , 10 Virus Chip , and 10 Data Chip"
+  },
+  {
+   "code": "discord",
+   "reward": "500 Bits , 50 DigiGold , 5 Single Heal Potion , 5 Party Heal Potion , "
+  },
+  {
+   "code": "digimonera",
+   "reward": "500 Bits , 100 DigiGold , 10 Brave Point A , and 5 Single Revive Devic"
+  },
+  {
+   "code": "welcome",
+   "reward": "5,000 Bits , 5 Single Heal Potion , and 5 Party Heal Potion"
+  },
+  {
+   "code": "chargebugsorry",
+   "reward": "200 DigiGold"
+  },
+  {
+   "code": "serverupdate",
+   "reward": "500 Bits , 75 DigiGold , 10 Brave Point A , and 5 Single Revive Device"
+  }
+ ],
+ "updated": "2026-12-25T22:39:51.252Z",
  "source": "https://robloxden.com/game-codes/digimon-era"
 }

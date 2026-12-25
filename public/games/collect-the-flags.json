@@ -1,32 +1,7 @@
 {
  "slug": "collect-the-flags",
  "name": "Collect The Flags",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "SHINY2500",
-   "reward": "2,500 Diamonds"
-  },
-  {
-   "code": "MYTHIC3",
-   "reward": "3 Mythic Packs"
-  },
-  {
-   "code": "RTO27QRCL",
-   "reward": "x2 Pack Luck (10 mins)"
-  },
-  {
-   "code": "NEWPLAYER",
-   "reward": "5,000 Cash"
-  },
-  {
-   "code": "DOUBLEBOOST",
-   "reward": "x2 Conveyor (20 mins)"
-  }
- ],
- "updated": "2026-12-24T13:48:19.500Z",
+ "codes": [],
+ "updated": "2026-12-25T22:52:48.170Z",
  "source": "https://robloxden.com/game-codes/collect-the-flags"
 }

@@ -1,7 +1,24 @@
 {
  "slug": "animal-race",
  "name": "Animal Race",
- "codes": [],
- "updated": "2026-12-24T05:46:07.405Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "2026",
+   "reward": "a Flamethrower"
+  },
+  {
+   "code": "Release",
+   "reward": "15,000 Wins"
+  },
+  {
+   "code": "update4",
+   "reward": "2x Wins Boost (30 minutes) and 2x Strength Boost (30 minutes)"
+  }
+ ],
+ "updated": "2026-12-25T22:39:48.830Z",
  "source": "https://robloxden.com/game-codes/animal-race"
 }

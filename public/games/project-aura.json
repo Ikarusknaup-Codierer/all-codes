@@ -1,7 +1,28 @@
 {
  "slug": "project-aura",
  "name": "Project: Aura",
- "codes": [],
- "updated": "2026-12-24T05:45:58.248Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "CELESTIAL",
+   "reward": "20 Aura Roll Tickets , 10 Lucky Roll Tickets , 250 Prisms , 100 Stat R"
+  },
+  {
+   "code": "DELAYSORRY",
+   "reward": "20 Aura Roll Tickets , 10 Lucky Roll Tickets , 250 Prisms , 100 Stat R"
+  },
+  {
+   "code": "UPDATE1-2",
+   "reward": "1,000 Prisms , 10 Aura Roll Tickets , 100 Stat Rerolls , and 50 Stat L"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "800 Prisms , 10 Aura Roll Tickets , and 5 Lucky Aura Roll Tickets"
+  }
+ ],
+ "updated": "2026-12-25T22:39:38.490Z",
  "source": "https://robloxden.com/game-codes/project-aura"
 }

@@ -1,7 +1,32 @@
 {
  "slug": "rocket-wings-simulator",
  "name": "Rocket Wings Simulator",
- "codes": [],
- "updated": "2026-12-24T05:45:32.007Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "GoldenR",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "HyWind",
+   "reward": "999 Speed"
+  },
+  {
+   "code": "Wind",
+   "reward": "100 Wins"
+  },
+  {
+   "code": "SpeedUp",
+   "reward": "900 Speed"
+  },
+  {
+   "code": "Wing",
+   "reward": "20 Wins"
+  }
+ ],
+ "updated": "2026-12-25T22:39:11.086Z",
  "source": "https://robloxden.com/game-codes/rocket-wings-simulator"
 }

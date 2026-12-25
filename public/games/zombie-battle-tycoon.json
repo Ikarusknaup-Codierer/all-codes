@@ -11,22 +11,22 @@
    "reward": "50,000 Cash"
   },
   {
+   "code": "HALLOWEEN",
+   "reward": "100k Cash"
+  },
+  {
    "code": "plane",
    "reward": "50k Free Cash"
   },
   {
-   "code": "carrier",
+   "code": "nuke",
    "reward": "50k Free Cash"
   },
   {
-   "code": "cargo",
-   "reward": "50k Free Cash"
-  },
-  {
-   "code": "Zombie",
+   "code": "Exosuit",
    "reward": "50k Cash"
   }
  ],
- "updated": "2026-12-24T13:40:02.971Z",
+ "updated": "2026-12-25T22:45:53.115Z",
  "source": "https://robloxden.com/game-codes/zombie-battle-tycoon"
 }

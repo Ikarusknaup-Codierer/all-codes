@@ -39,10 +39,6 @@
    "reward": "x2 Money (15 Minutes) , x2 Fish Caught (15 Minutes) , x2 Luck (15 Minu"
   },
   {
-   "code": "MONARCH",
-   "reward": "15 minutes worth of your income"
-  },
-  {
    "code": "SEAMASTER",
    "reward": "10 minutes worth of your income"
   },
@@ -95,6 +91,6 @@
    "reward": "rewards"
   }
  ],
- "updated": "2026-12-24T13:47:09.499Z",
+ "updated": "2026-12-25T22:51:51.095Z",
  "source": "https://robloxden.com/game-codes/net-a-fish"
 }

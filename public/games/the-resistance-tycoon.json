@@ -1,7 +1,36 @@
 {
  "slug": "the-resistance-tycoon",
  "name": "The Resistance Tycoon",
- "codes": [],
- "updated": "2026-12-24T05:45:42.478Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "bloater2",
+   "reward": "1 Nuke"
+  },
+  {
+   "code": "150k",
+   "reward": "1 Nuke"
+  },
+  {
+   "code": "zombie",
+   "reward": "A Nuke"
+  },
+  {
+   "code": "Prestige4",
+   "reward": "2x Income Boost (10 minutes) and 1 Nuke"
+  },
+  {
+   "code": "50000likes",
+   "reward": "10 Minutes Of 2x Income And 1 Free Nuke"
+  },
+  {
+   "code": "30000likes",
+   "reward": "10 Minutes Of Double Income And One Free Nuke"
+  }
+ ],
+ "updated": "2026-12-25T22:39:22.299Z",
  "source": "https://robloxden.com/game-codes/the-resistance-tycoon"
 }

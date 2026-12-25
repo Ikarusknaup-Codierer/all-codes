@@ -1,7 +1,28 @@
 {
  "slug": "raise-an-anomaly-scp",
  "name": "Raise an Anomaly (SCP)",
- "codes": [],
- "updated": "2026-12-24T05:45:58.767Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "UPDATE1",
+   "reward": "1 Cursed Cake"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "25,000 Speed"
+  },
+  {
+   "code": "jellyfish",
+   "reward": "1 Cursed Cake"
+  },
+  {
+   "code": "FAIRY",
+   "reward": "1 Fairy Cake"
+  }
+ ],
+ "updated": "2026-12-25T22:39:39.091Z",
  "source": "https://robloxden.com/game-codes/raise-an-anomaly-scp"
 }

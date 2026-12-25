@@ -1,7 +1,28 @@
 {
  "slug": "escape-the-monster",
  "name": "Escape The Monster",
- "codes": [],
- "updated": "2026-12-24T05:46:00.921Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "escape",
+   "reward": "100 Coins"
+  },
+  {
+   "code": "escape100",
+   "reward": "100 Coins"
+  },
+  {
+   "code": "chucky",
+   "reward": "100 Coins"
+  },
+  {
+   "code": "talent",
+   "reward": "200 Coins"
+  }
+ ],
+ "updated": "2026-12-25T22:39:41.404Z",
  "source": "https://robloxden.com/game-codes/escape-the-monster"
 }

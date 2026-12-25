@@ -1,7 +1,60 @@
 {
  "slug": "anime-switch",
  "name": "Anime Switch",
- "codes": [],
- "updated": "2026-12-24T05:45:51.293Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BPBACKUP",
+   "reward": "1,000 Gems"
+  },
+  {
+   "code": "80KLIKES",
+   "reward": "900 Diamonds"
+  },
+  {
+   "code": "90KLIKES",
+   "reward": "1,000 Diamonds"
+  },
+  {
+   "code": "ANIMESWITCHER",
+   "reward": "500 Diamonds"
+  },
+  {
+   "code": "BATTLEPASS",
+   "reward": "500 Diamonds"
+  },
+  {
+   "code": "GETSOMETRAITS",
+   "reward": "Trait Tokens"
+  },
+  {
+   "code": "COMEBACK",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "IXSTUDIO",
+   "reward": "1,000 Diamonds"
+  },
+  {
+   "code": "MYRO",
+   "reward": "700 Diamonds"
+  },
+  {
+   "code": "SPEEDYDAD",
+   "reward": "1,000 Diamonds"
+  },
+  {
+   "code": "BPFIX",
+   "reward": "Reward"
+  },
+  {
+   "code": "5MVISTS",
+   "reward": "Reward"
+  }
+ ],
+ "updated": "2026-12-25T22:39:31.076Z",
  "source": "https://robloxden.com/game-codes/anime-switch"
 }

@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "CLWONSANDBOZOS",
+   "code": "STATRESET9",
+   "reward": "a Stat Reset"
+  },
+  {
+   "code": "LATENIGHTRACE",
+   "reward": "Race Spins"
+  },
+  {
+   "code": "GODMAGIC",
+   "reward": "Magic Spins"
+  },
+  {
+   "code": "QUICKEERACE",
+   "reward": "20 Race Spins"
+  },
+  {
+   "code": "HOLDITWELL",
    "reward": "Spins"
-  },
-  {
-   "code": "HERENOWSHOO",
-   "reward": "some free spins"
-  },
-  {
-   "code": "SUB2SWEENALPHI",
-   "reward": "10 Race Spins"
-  },
-  {
-   "code": "BETARELEASE",
-   "reward": "5 Race Spins"
-  },
-  {
-   "code": "QUICKEEMAGIC",
-   "reward": "20 Magic Spins"
   }
  ],
- "updated": "2026-12-24T13:45:16.134Z",
+ "updated": "2026-12-25T22:50:15.421Z",
  "source": "https://robloxden.com/game-codes/holy-war-3"
 }

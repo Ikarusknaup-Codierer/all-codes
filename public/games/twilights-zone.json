@@ -31,14 +31,14 @@
    "reward": "100 Volts"
   },
   {
-   "code": "HOLIDAYDELAY",
-   "reward": "1,000 Snowflakes"
-  },
-  {
    "code": "HOLIDAY25",
    "reward": "250 Volts and 150 Snowflakes"
+  },
+  {
+   "code": "HALLOWEEN",
+   "reward": "200 Volts and 100 Candy Corns"
   }
  ],
- "updated": "2026-12-25T05:27:02.472Z",
+ "updated": "2026-12-26T12:49:41.871Z",
  "source": "https://robloxden.com/game-codes/twilights-zone"
 }

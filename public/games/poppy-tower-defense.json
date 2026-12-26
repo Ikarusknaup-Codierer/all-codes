@@ -19,14 +19,14 @@
    "reward": "200 Coins"
   },
   {
-   "code": "UPDATEONE",
+   "code": "UPD1",
    "reward": "200 Coins"
   },
   {
-   "code": "RELEASE",
-   "reward": "250 Coins"
+   "code": "UPDATEONE",
+   "reward": "200 Coins"
   }
  ],
- "updated": "2026-12-25T05:23:38.917Z",
+ "updated": "2026-12-26T12:47:00.533Z",
  "source": "https://robloxden.com/game-codes/poppy-tower-defense"
 }

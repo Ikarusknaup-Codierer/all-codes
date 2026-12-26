@@ -107,14 +107,14 @@
    "reward": "1,000 Gems"
   },
   {
-   "code": "400LIKES",
-   "reward": ""
-  },
-  {
    "code": "1000LIKES",
    "reward": "An In-Game Reward"
+  },
+  {
+   "code": "SORRY4DELAY",
+   "reward": "1,000 Gems"
   }
  ],
- "updated": "2026-12-25T05:28:07.188Z",
+ "updated": "2026-12-26T12:50:33.718Z",
  "source": "https://robloxden.com/game-codes/hoop-heroes"
 }

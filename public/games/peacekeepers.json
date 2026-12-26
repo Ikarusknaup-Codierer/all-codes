@@ -7,16 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "absolutegarbage",
-   "reward": ""
+   "code": "notsosmartai",
+   "reward": "7,500 Credits"
   },
   {
-   "code": "coolcode",
-   "reward": ""
-  },
-  {
-   "code": "absolutelyterrible",
-   "reward": "15 Rare Crates"
+   "code": "realismisnot_theway",
+   "reward": "1 Legendary Crate"
   },
   {
    "code": "dogkeepers",
@@ -25,8 +21,12 @@
   {
    "code": "ilovepeace",
    "reward": "15,000 Credits"
+  },
+  {
+   "code": "targetaudience",
+   "reward": "5 Legendary Crates"
   }
  ],
- "updated": "2026-12-25T05:21:30.353Z",
+ "updated": "2026-12-26T12:45:18.673Z",
  "source": "https://robloxden.com/game-codes/peacekeepers"
 }

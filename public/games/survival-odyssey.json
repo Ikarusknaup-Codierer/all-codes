@@ -119,14 +119,14 @@
    "reward": "2,500 Coins"
   },
   {
-   "code": "FARMING",
-   "reward": "10,000 Coins"
+   "code": "content",
+   "reward": ""
   },
   {
-   "code": "QOLUPDATE",
-   "reward": "3,500 Coins"
+   "code": "CivilizationUpdate",
+   "reward": "400 Coins"
   }
  ],
- "updated": "2026-12-25T05:33:23.946Z",
+ "updated": "2026-12-26T12:55:05.561Z",
  "source": "https://robloxden.com/game-codes/survival-odyssey"
 }

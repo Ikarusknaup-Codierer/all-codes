@@ -1,32 +1,7 @@
 {
  "slug": "missile-simulator",
  "name": "Missile Simulator",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "BOMB",
-   "reward": "50 Wins"
-  },
-  {
-   "code": "NewYear",
-   "reward": "Double Power Boost (10 Minutes)"
-  },
-  {
-   "code": "Ascend",
-   "reward": "Double Power Boost (5 Minutes)"
-  },
-  {
-   "code": "Spraden",
-   "reward": "Double Coins Boost (5 Minutes)"
-  },
-  {
-   "code": "FeelingLucky",
-   "reward": "Super Luck Boost (5 Minutes)"
-  }
- ],
- "updated": "2026-12-25T05:33:10.454Z",
+ "codes": [],
+ "updated": "2026-12-26T12:54:53.573Z",
  "source": "https://robloxden.com/game-codes/missile-simulator"
 }

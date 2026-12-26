@@ -19,14 +19,14 @@
    "reward": "Luck Potion II (15 Minutes)"
   },
   {
-   "code": "UPDATE1",
-   "reward": "a Wheel Spin and a 1.5x Speed Boost (10 Minutes)"
-  },
-  {
    "code": "RELEASE",
    "reward": "a Wheel Spin"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "a Wheel Spin and an Epic Plate Coupon"
   }
  ],
- "updated": "2026-12-25T05:35:21.386Z",
+ "updated": "2026-12-26T12:56:46.243Z",
  "source": "https://robloxden.com/game-codes/license-plate-generator"
 }

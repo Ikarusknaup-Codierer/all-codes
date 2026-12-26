@@ -19,14 +19,14 @@
    "reward": "1.5x Luck Boost (20 minutes)"
   },
   {
-   "code": "Roll",
-   "reward": "2x Luck Boost"
-  },
-  {
    "code": "RELEASE",
    "reward": "2x Luck Boost (20 minutes)"
+  },
+  {
+   "code": "500LIKES",
+   "reward": "1.5x Luck Boost (15 minutes)"
   }
  ],
- "updated": "2026-12-25T05:28:35.035Z",
+ "updated": "2026-12-26T12:50:55.309Z",
  "source": "https://robloxden.com/game-codes/horrors-rng"
 }

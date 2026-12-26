@@ -7,15 +7,15 @@
    "reward": "Description"
   },
   {
-   "code": "ultracharges",
-   "reward": "2,000 Gems"
+   "code": "tournament",
+   "reward": "1,500 Gems"
   },
   {
-   "code": "guilds",
-   "reward": "2,000 Gems"
+   "code": "kill!",
+   "reward": "2,500 Gems"
   },
   {
-   "code": "Gone",
+   "code": "Ranked",
    "reward": "3,000 Gems"
   },
   {
@@ -27,6 +27,6 @@
    "reward": "1,000 Gems"
   }
  ],
- "updated": "2026-12-24T22:52:45.803Z",
+ "updated": "2026-12-26T12:43:17.872Z",
  "source": "https://robloxden.com/game-codes/jump-stars"
 }

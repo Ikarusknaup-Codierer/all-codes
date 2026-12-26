@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "Updateyay",
-   "reward": "3 Rolls"
-  },
-  {
    "code": "ABSOLUTE",
    "reward": "7 Rolls"
   },
@@ -21,8 +17,12 @@
   {
    "code": "CHRISTMAS2025",
    "reward": "8 Rolls"
+  },
+  {
+   "code": "50KLIKES",
+   "reward": "1 Roll"
   }
  ],
- "updated": "2026-12-25T05:27:44.541Z",
+ "updated": "2026-12-26T12:50:16.447Z",
  "source": "https://robloxden.com/game-codes/chasing"
 }

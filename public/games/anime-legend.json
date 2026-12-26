@@ -7,15 +7,11 @@
    "reward": "Description"
   },
   {
-   "code": "ASSASSIN",
-   "reward": "Gems and Stars"
-  },
-  {
-   "code": "FREEPET",
+   "code": "ANIM3PLAYTIM3",
    "reward": "Coins And Gems"
   },
   {
-   "code": "ANIM3PLAYTIM3",
+   "code": "10KLIK3",
    "reward": "Coins And Gems"
   },
   {
@@ -23,10 +19,14 @@
    "reward": "Gift"
   },
   {
+   "code": "chavez",
+   "reward": "Gift"
+  },
+  {
    "code": "bugsfix",
    "reward": "Gift"
   }
  ],
- "updated": "2026-12-25T05:26:56.393Z",
+ "updated": "2026-12-26T12:49:37.087Z",
  "source": "https://robloxden.com/game-codes/anime-legend"
 }

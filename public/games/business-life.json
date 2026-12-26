@@ -11,6 +11,10 @@
    "reward": "500 Gold"
   },
   {
+   "code": "INTERN",
+   "reward": "Free Rewards"
+  },
+  {
    "code": "FAST",
    "reward": "2x Cash Boost (9 minutes) and 2x Worker Speed Boost (10 minutes)"
   },
@@ -21,12 +25,8 @@
   {
    "code": "DISCO",
    "reward": "2 Tickets"
-  },
-  {
-   "code": "ASSISTANT",
-   "reward": "5,000 Cash"
   }
  ],
- "updated": "2026-12-25T05:36:04.343Z",
+ "updated": "2026-12-26T21:35:39.147Z",
  "source": "https://robloxden.com/game-codes/business-life"
 }

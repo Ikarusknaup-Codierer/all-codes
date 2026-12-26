@@ -11,8 +11,8 @@
    "reward": "100 Cash"
   },
   {
-   "code": "Rock",
-   "reward": "Cash"
+   "code": "SantaRock",
+   "reward": ""
   },
   {
    "code": "RELEASE",
@@ -23,6 +23,6 @@
    "reward": "500 Cash"
   }
  ],
- "updated": "2026-12-25T13:36:26.375Z",
+ "updated": "2026-12-26T21:49:30.283Z",
  "source": "https://robloxden.com/game-codes/firework-simulator-2"
 }

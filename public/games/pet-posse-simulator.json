@@ -7,22 +7,22 @@
    "reward": "Description"
   },
   {
+   "code": "10KLikes",
+   "reward": "50 Mega Coins"
+  },
+  {
    "code": "6KLikes1",
    "reward": "50 Mega Coins"
   },
   {
-   "code": "3kLikes",
-   "reward": "50 Mega Coins"
+   "code": "750Likes",
+   "reward": "a reward"
   },
   {
-   "code": "ThanksRusso",
-   "reward": "100 Pet Points"
-  },
-  {
-   "code": "1500Likes",
-   "reward": "75 Mega Coins"
+   "code": "65KLikes",
+   "reward": ""
   }
  ],
- "updated": "2026-12-25T13:30:22.148Z",
+ "updated": "2026-12-26T21:43:13.428Z",
  "source": "https://robloxden.com/game-codes/pet-posse-simulator"
 }

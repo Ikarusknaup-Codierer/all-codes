@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "MOREKEYS",
-   "reward": "5 Crate Keys"
-  },
-  {
    "code": "200M",
    "reward": "1 Legendary Crate"
   },
@@ -23,10 +19,14 @@
    "reward": "8 Crate Keys and 2 Rare Crates"
   },
   {
+   "code": "25MILLION",
+   "reward": "25,000 Cash"
+  },
+  {
    "code": "50K",
    "reward": "50,000 Cash"
   }
  ],
- "updated": "2026-12-25T13:31:56.547Z",
+ "updated": "2026-12-26T21:44:50.793Z",
  "source": "https://robloxden.com/game-codes/driving-simulator"
 }

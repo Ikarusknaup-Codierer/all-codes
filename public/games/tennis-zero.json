@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "UPDATEHYPE",
-   "reward": "Spins And Yen"
+   "code": "NEWFLOW",
+   "reward": "25,000 Yen"
   },
   {
-   "code": "UPD9",
-   "reward": "25,000 Yen"
+   "code": "SORRYFORSHUTDOWN4",
+   "reward": "5 Lucky Style & Flow Spins"
+  },
+  {
+   "code": "RANKEDSEASON2",
+   "reward": "10 Lucky Style Spins and 10 Lucky Flow Spins"
   },
   {
    "code": "BIG10",
    "reward": "20 Lucky Style & 20 Lucky Flow Spins"
   },
   {
-   "code": "SUNCHILDBUFF",
-   "reward": "5 Lucky Style Spins and 5 Lucky Flow Spins"
-  },
-  {
-   "code": "SLAYERHYPE",
-   "reward": "5,000 Yen , 5 Style Lucky Spins , and 5 Flow Lucky Spins"
+   "code": "JACKPOTBUFF",
+   "reward": "2 Lucky Style Spins and 2 Lucky Flow Spins"
   }
  ],
- "updated": "2026-12-25T13:28:56.401Z",
+ "updated": "2026-12-26T21:41:17.559Z",
  "source": "https://robloxden.com/game-codes/tennis-zero"
 }

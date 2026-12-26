@@ -1,7 +1,12 @@
 {
  "slug": "unread",
  "name": "Unread",
- "codes": [],
- "updated": "2026-12-25T13:27:08.600Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  }
+ ],
+ "updated": "2026-12-26T21:39:24.133Z",
  "source": "https://robloxden.com/game-codes/unread"
 }

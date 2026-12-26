@@ -1,7 +1,32 @@
 {
  "slug": "disaster-island",
  "name": "Disaster Island Survival",
- "codes": [],
- "updated": "2026-12-24T22:50:41.826Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "75KLIKES",
+   "reward": "1 Mini Potion , 1 Giant Potion and 500 Credits"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "450 Credits"
+  },
+  {
+   "code": "EASTERISLAND",
+   "reward": "150 Emeralds"
+  },
+  {
+   "code": "Disaster123",
+   "reward": "A Reward"
+  },
+  {
+   "code": "2500LIKES",
+   "reward": "2x Snowballs"
+  }
+ ],
+ "updated": "2026-12-26T05:31:19.261Z",
  "source": "https://robloxden.com/game-codes/disaster-island"
 }

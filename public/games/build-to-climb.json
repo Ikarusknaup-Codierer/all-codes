@@ -1,7 +1,36 @@
 {
  "slug": "build-to-climb",
  "name": "Build To Climb",
- "codes": [],
- "updated": "2026-12-24T22:50:36.914Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "THEME5UPDATE",
+   "reward": "1 Palm And 1 Tulip Bud"
+  },
+  {
+   "code": "CHRISTMASEVE2025",
+   "reward": "500 Coins"
+  },
+  {
+   "code": "MERRYCHRISTMAS2025",
+   "reward": "300 Coins"
+  },
+  {
+   "code": "WELCOMEBUILDTOCLIMB",
+   "reward": "the Mint Stump Pet"
+  },
+  {
+   "code": "WELCOMETOBUILDTOCLIMB",
+   "reward": ""
+  },
+  {
+   "code": "WEEKENDSURPRISE12",
+   "reward": "Freebies"
+  }
+ ],
+ "updated": "2026-12-26T05:31:14.246Z",
  "source": "https://robloxden.com/game-codes/build-to-climb"
 }

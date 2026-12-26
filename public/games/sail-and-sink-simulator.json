@@ -15,14 +15,14 @@
    "reward": "50 Anchors"
   },
   {
-   "code": "SINKABLES",
-   "reward": "111 Anchors"
-  },
-  {
    "code": "NEWISLAND",
    "reward": "120 Anchors"
+  },
+  {
+   "code": "RESEARCH",
+   "reward": "150 Anchors"
   }
  ],
- "updated": "2026-12-24T22:42:41.890Z",
+ "updated": "2026-12-26T05:23:22.433Z",
  "source": "https://robloxden.com/game-codes/sail-and-sink-simulator"
 }

@@ -1,7 +1,40 @@
 {
  "slug": "granny-ride",
  "name": "Granny Ride",
- "codes": [],
- "updated": "2026-12-24T22:51:16.737Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Svyle",
+   "reward": "5 Crystals and 1 Revive"
+  },
+  {
+   "code": "Release",
+   "reward": "20 Crystals and 3 Revives"
+  },
+  {
+   "code": "Tsee",
+   "reward": "5 Crystals and 1 Revive"
+  },
+  {
+   "code": "Vedless",
+   "reward": "6 Crystals"
+  },
+  {
+   "code": "Hexon",
+   "reward": "5 Crystals and 1 Revive"
+  },
+  {
+   "code": "Silly",
+   "reward": "5 Crystals"
+  },
+  {
+   "code": "Tearless",
+   "reward": "5 Crystals"
+  }
+ ],
+ "updated": "2026-12-26T05:31:53.595Z",
  "source": "https://robloxden.com/game-codes/granny-ride"
 }

@@ -11,22 +11,22 @@
    "reward": "15,000 Cash"
   },
   {
-   "code": "daytime",
-   "reward": "Changes the Time of Day to 8:00 AM"
-  },
-  {
    "code": "nighttime",
    "reward": "Changes the Time of Day to 0:00 AM"
   },
   {
-   "code": "ghost",
-   "reward": "Invisibility"
+   "code": "iknowall",
+   "reward": "Learns All of the Tenant Routines from Every Lot in Each Neighborhood"
   },
   {
    "code": "stealpickupold",
    "reward": "May Have Spawned the Bolthorn 86 Classic"
+  },
+  {
+   "code": "sostaheist",
+   "reward": "3.5K Cash"
   }
  ],
- "updated": "2026-12-24T22:40:08.884Z",
+ "updated": "2026-12-26T05:20:45.898Z",
  "source": "https://robloxden.com/game-codes/thief-simulator"
 }

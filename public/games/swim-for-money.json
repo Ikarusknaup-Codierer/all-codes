@@ -1,7 +1,32 @@
 {
  "slug": "swim-for-money",
  "name": "Swim for Money",
- "codes": [],
- "updated": "2026-12-24T22:50:41.306Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "GETLUCKY",
+   "reward": "a Luck Boost (15 Minutes)"
+  },
+  {
+   "code": "GETRICHQUICK",
+   "reward": "a Cash Boost (15 Minutes)"
+  },
+  {
+   "code": "SWIM",
+   "reward": "1,000 Coins"
+  },
+  {
+   "code": "250LIKES",
+   "reward": "a Cash Boost (25 Minutes)"
+  },
+  {
+   "code": "ALBIEISNOOB",
+   "reward": "Luck Boost (25 Minutes)"
+  }
+ ],
+ "updated": "2026-12-26T05:31:18.625Z",
  "source": "https://robloxden.com/game-codes/swim-for-money"
 }

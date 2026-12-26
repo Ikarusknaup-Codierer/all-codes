@@ -1,7 +1,40 @@
 {
  "slug": "kick-battles",
  "name": "Kick Battles",
- "codes": [],
- "updated": "2026-12-24T22:51:39.298Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Cheezler",
+   "reward": "Exclusive Cheese Skin"
+  },
+  {
+   "code": "Prison",
+   "reward": "15 Gems"
+  },
+  {
+   "code": "SorryForTheDelay",
+   "reward": "500 KP"
+  },
+  {
+   "code": "Cheese",
+   "reward": "300 KP"
+  },
+  {
+   "code": "20KMEMBERS",
+   "reward": "200 KP"
+  },
+  {
+   "code": "5KMEMBERS",
+   "reward": "250 KP"
+  },
+  {
+   "code": "Juggernaut",
+   "reward": "15 Gems"
+  }
+ ],
+ "updated": "2026-12-26T05:32:15.324Z",
  "source": "https://robloxden.com/game-codes/kick-battles"
 }

@@ -23,10 +23,6 @@
    "reward": "100,000 Cash"
   },
   {
-   "code": "VALENTINES",
-   "reward": "200,000 Cash"
-  },
-  {
    "code": "GIFT",
    "reward": "200,000 Cash"
   },
@@ -99,14 +95,14 @@
    "reward": "200,000 Cash"
   },
   {
-   "code": "355KFREE",
-   "reward": "355,000 Cash"
-  },
-  {
    "code": "FREEGEMS",
    "reward": "6,000 Gems"
+  },
+  {
+   "code": "VALENTINES",
+   "reward": "200,000 Cash"
   }
  ],
- "updated": "2026-12-24T22:47:20.877Z",
+ "updated": "2026-12-26T05:28:07.233Z",
  "source": "https://robloxden.com/game-codes/airport-tycoon"
 }

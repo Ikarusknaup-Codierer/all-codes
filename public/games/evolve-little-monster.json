@@ -1,7 +1,24 @@
 {
  "slug": "evolve-little-monster",
  "name": "Evolve, Little Monster",
- "codes": [],
- "updated": "2026-12-24T22:52:01.834Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "equipbox",
+   "reward": "2 Equipment Chests and 1 Advanced Equipment Chests"
+  },
+  {
+   "code": "world7release",
+   "reward": "5 Exp Potions and 5 Win Potions"
+  },
+  {
+   "code": "NiceGame",
+   "reward": "5 Exp Potions and 8 Win Potions"
+  }
+ ],
+ "updated": "2026-12-26T05:32:37.462Z",
  "source": "https://robloxden.com/game-codes/evolve-little-monster"
 }

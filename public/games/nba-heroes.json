@@ -11,16 +11,8 @@
    "reward": "2 OP Player Packs"
   },
   {
-   "code": "WRAPS",
-   "reward": "5 OP Player Packs"
-  },
-  {
    "code": "Wemby",
    "reward": "3 OP Packs"
-  },
-  {
-   "code": "JOKER",
-   "reward": "2 OP Player Packs"
   },
   {
    "code": "STEALSv2",
@@ -31,14 +23,18 @@
    "reward": "2 OP Player Packs and the Rare Shrug Emote"
   },
   {
-   "code": "CROSSED",
+   "code": "WRAPS",
+   "reward": "5 OP Player Packs"
+  },
+  {
+   "code": "JOKER",
    "reward": "2 OP Player Packs"
   },
   {
-   "code": "5kCCU",
-   "reward": "2 OP Player Packs and the Rare Shrug Emote"
+   "code": "CROSSED",
+   "reward": "2 OP Player Packs"
   }
  ],
- "updated": "2026-12-24T22:40:48.688Z",
+ "updated": "2026-12-26T05:21:25.357Z",
  "source": "https://robloxden.com/game-codes/nba-heroes"
 }

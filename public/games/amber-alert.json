@@ -11,6 +11,10 @@
    "reward": "5 Amber Crates"
   },
   {
+   "code": "20kMembers",
+   "reward": "200 Ambers"
+  },
+  {
    "code": "SEWERS",
    "reward": "50 Ambers"
   },
@@ -19,14 +23,10 @@
    "reward": "1 Amber Crate and Amber Boost (30 Minutes)"
   },
   {
-   "code": "SORRY",
-   "reward": "60 Amber"
-  },
-  {
-   "code": "AMBERALERT2",
-   "reward": "80 Amber"
+   "code": "DELAYBOOST",
+   "reward": "an Amber Boost (2 Hours)"
   }
  ],
- "updated": "2026-12-24T22:47:37.937Z",
+ "updated": "2026-12-26T05:28:22.819Z",
  "source": "https://robloxden.com/game-codes/amber-alert"
 }

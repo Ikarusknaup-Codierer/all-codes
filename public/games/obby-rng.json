@@ -11,10 +11,6 @@
    "reward": "1 Boost Item"
   },
   {
-   "code": "UPD2",
-   "reward": "250,000 Money"
-  },
-  {
    "code": "quests",
    "reward": "200,000 Money"
   },
@@ -23,10 +19,14 @@
    "reward": "5 Boost Items"
   },
   {
+   "code": "update",
+   "reward": "250,000 Money"
+  },
+  {
    "code": "release",
    "reward": "100,000 Money"
   }
  ],
- "updated": "2026-12-25T13:38:30.183Z",
+ "updated": "2026-12-27T05:02:10.885Z",
  "source": "https://robloxden.com/game-codes/obby-rng"
 }

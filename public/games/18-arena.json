@@ -1,7 +1,20 @@
 {
  "slug": "18-arena",
  "name": "1.8 Arena",
- "codes": [],
- "updated": "2026-12-25T22:50:57.940Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "GAMBLING",
+   "reward": "20,000 Coins and 1 Loot Chest"
+  },
+  {
+   "code": "UPDATE",
+   "reward": "15,000 Coins"
+  }
+ ],
+ "updated": "2026-12-27T05:16:50.058Z",
  "source": "https://robloxden.com/game-codes/18-arena"
 }

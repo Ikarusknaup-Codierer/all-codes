@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "Welcome",
+   "reward": "1,000 Beli and 5 Ruby"
+  },
+  {
    "code": "Release",
    "reward": "1,000 Beli and 10 Ruby"
   },
   {
-   "code": "100LikesHi",
-   "reward": "2,500 Beli and 5 Fingers"
-  },
-  {
-   "code": "UPD7",
-   "reward": "Extra Free In-Game Beli And Extra Free In-Game Ruby"
-  },
-  {
-   "code": "LIKEFORMOREUPD",
-   "reward": "Extra Free In-Game Beli And Extra Free In-Game Ruby"
-  },
-  {
-   "code": "Saitama",
+   "code": "SRYFORDELAY",
    "reward": "Free Rewards"
+  },
+  {
+   "code": "800LikesNoway",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "UPD_ONEPIECE",
+   "reward": "Extra Free In-Game Beli And Extra Free In-Game Ruby"
   }
  ],
- "updated": "2026-12-25T22:39:11.698Z",
+ "updated": "2026-12-27T05:02:38.905Z",
  "source": "https://robloxden.com/game-codes/royal-seas"
 }

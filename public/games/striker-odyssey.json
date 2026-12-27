@@ -59,14 +59,14 @@
    "reward": "Stat Reset"
   },
   {
-   "code": "SPINSCode",
-   "reward": "Spins"
+   "code": "NewSPResetCodeWow",
+   "reward": "Stat Points Reset"
   },
   {
-   "code": "AnotherShutdown",
-   "reward": "Reward"
+   "code": "15KLikes",
+   "reward": "Spins"
   }
  ],
- "updated": "2026-12-25T22:48:46.332Z",
+ "updated": "2026-12-27T05:13:12.326Z",
  "source": "https://robloxden.com/game-codes/striker-odyssey"
 }

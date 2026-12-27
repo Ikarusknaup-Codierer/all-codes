@@ -1,7 +1,36 @@
 {
  "slug": "swag-tycoon",
  "name": "Swag Tycoon",
- "codes": [],
- "updated": "2026-12-25T22:50:18.913Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BOX7",
+   "reward": "50,000 Cash . This code requires you to join the Box7! Studios Roblox "
+  },
+  {
+   "code": "1MILLION",
+   "reward": "a 10 Minute 2x Swagbux Boost"
+  },
+  {
+   "code": "MORESWAG",
+   "reward": "a 15 Minute 2x Swagbux Boost"
+  },
+  {
+   "code": "SWAG",
+   "reward": "1,000 Swagbux"
+  },
+  {
+   "code": "Swaggin",
+   "reward": "5,555 Swagbux"
+  },
+  {
+   "code": "DEMONTIME",
+   "reward": "a 5 Minute 2x Swagbux Boost"
+  }
+ ],
+ "updated": "2026-12-27T05:15:05.667Z",
  "source": "https://robloxden.com/game-codes/swag-tycoon"
 }

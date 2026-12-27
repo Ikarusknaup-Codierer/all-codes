@@ -1,7 +1,12 @@
 {
  "slug": "an-unordinary-campaign",
  "name": "An Unordinary Campaign",
- "codes": [],
- "updated": "2026-12-25T22:42:14.436Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  }
+ ],
+ "updated": "2026-12-27T05:05:58.485Z",
  "source": "https://robloxden.com/game-codes/an-unordinary-campaign"
 }

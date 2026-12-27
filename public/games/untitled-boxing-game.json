@@ -7,18 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "ragingdemon",
-   "reward": "10 Spins"
-  },
-  {
-   "code": "streetfighter",
-   "reward": "6x Lucky Spins"
-  },
-  {
-   "code": "terror",
-   "reward": "15 Spins"
-  },
-  {
    "code": "100KCASH",
    "reward": "1 Spin"
   },
@@ -35,8 +23,20 @@
    "reward": "5 Lucky Spins"
   },
   {
+   "code": "ragingdemon",
+   "reward": "10 Spins"
+  },
+  {
+   "code": "streetfighter",
+   "reward": "6x Lucky Spins"
+  },
+  {
    "code": "ryu",
    "reward": "10x Spins"
+  },
+  {
+   "code": "terror",
+   "reward": "15 Spins"
   },
   {
    "code": "deimos",
@@ -47,6 +47,6 @@
    "reward": "15 Spins"
   }
  ],
- "updated": "2026-12-25T22:40:11.458Z",
+ "updated": "2026-12-27T05:03:41.265Z",
  "source": "https://robloxden.com/game-codes/untitled-boxing-game"
 }

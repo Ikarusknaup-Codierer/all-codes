@@ -1,7 +1,36 @@
 {
  "slug": "cavity",
  "name": "cavity",
- "codes": [],
- "updated": "2026-12-25T22:51:57.371Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "TripleT",
+   "reward": "67 Money"
+  },
+  {
+   "code": "folkvalley",
+   "reward": "1 Money"
+  },
+  {
+   "code": "InfiniteeWantsToBuySpeedster",
+   "reward": "15 Money"
+  },
+  {
+   "code": "1MVisitsAND10KLikes",
+   "reward": "250 Money"
+  },
+  {
+   "code": "500kvisitsAND1000ccu",
+   "reward": "100 Money"
+  },
+  {
+   "code": "bidbirdiscrazy",
+   "reward": "28 Money"
+  }
+ ],
+ "updated": "2026-12-27T05:18:23.896Z",
  "source": "https://robloxden.com/game-codes/cavity"
 }

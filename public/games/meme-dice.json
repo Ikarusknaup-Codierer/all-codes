@@ -1,7 +1,12 @@
 {
  "slug": "meme-dice",
  "name": "Meme Dice",
- "codes": [],
- "updated": "2026-12-25T22:42:17.994Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  }
+ ],
+ "updated": "2026-12-27T05:06:01.660Z",
  "source": "https://robloxden.com/game-codes/meme-dice"
 }

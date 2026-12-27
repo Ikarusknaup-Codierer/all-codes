@@ -1,7 +1,24 @@
 {
  "slug": "soccer-squads",
  "name": "Soccer Squads",
- "codes": [],
- "updated": "2026-12-25T22:51:52.086Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "UPDATE4",
+   "reward": "100 Rerolls, 20 Refreshes and 100K Coins"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "80 Rerolls"
+  },
+  {
+   "code": "UPDATE1",
+   "reward": "60 Rerolls"
+  }
+ ],
+ "updated": "2026-12-27T05:18:17.745Z",
  "source": "https://robloxden.com/game-codes/soccer-squads"
 }

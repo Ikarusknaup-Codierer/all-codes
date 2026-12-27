@@ -7,12 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "Thanksgivingday",
-   "reward": "20,000 Coins"
-  },
-  {
    "code": "SORRYFORINCONVENIENCE",
    "reward": "5,000 Coins"
+  },
+  {
+   "code": "YOUGOTMAIL",
+   "reward": "7,500 Coins and 1 Blueprint"
   },
   {
    "code": "100KCCUPLS",
@@ -27,6 +27,6 @@
    "reward": "5,000 Coins and 2x Coins Boost (2 Games)"
   }
  ],
- "updated": "2026-12-25T22:52:01.343Z",
+ "updated": "2026-12-27T05:18:28.420Z",
  "source": "https://robloxden.com/game-codes/practical-basketball"
 }

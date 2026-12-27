@@ -1,7 +1,12 @@
 {
  "slug": "catastrophe",
  "name": "Catastrophe",
- "codes": [],
- "updated": "2026-12-25T22:39:55.074Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  }
+ ],
+ "updated": "2026-12-27T05:03:24.927Z",
  "source": "https://robloxden.com/game-codes/catastrophe"
 }

@@ -1,7 +1,28 @@
 {
  "slug": "tien-tien-piece",
  "name": "Tien Tien Piece",
- "codes": [],
- "updated": "2026-12-25T22:51:19.834Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "11KFAVS",
+   "reward": "500,000 Gems"
+  },
+  {
+   "code": "UTAISLIVENOW",
+   "reward": "200,000 Gems"
+  },
+  {
+   "code": "FOLLOWTWITTER",
+   "reward": "20,000 Gems"
+  },
+  {
+   "code": "SUBTOARCHSTUDIOS",
+   "reward": "30,000 Gems"
+  }
+ ],
+ "updated": "2026-12-27T05:17:40.535Z",
  "source": "https://robloxden.com/game-codes/tien-tien-piece"
 }

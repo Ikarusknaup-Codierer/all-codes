@@ -11,11 +11,11 @@
    "reward": "500 Cash"
   },
   {
-   "code": "CODECASH",
-   "reward": "Reward"
+   "code": "0Likes",
+   "reward": "rewards"
   },
   {
-   "code": "FLAPPY",
+   "code": "SEASIDE",
    "reward": "Reward"
   },
   {
@@ -31,6 +31,6 @@
    "reward": "rewards"
   }
  ],
- "updated": "2026-12-26T12:45:53.792Z",
+ "updated": "2026-12-27T22:04:31.883Z",
  "source": "https://robloxden.com/game-codes/skybase-tycoon"
 }

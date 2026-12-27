@@ -19,14 +19,14 @@
    "reward": "Race Reset"
   },
   {
-   "code": "STATS2",
-   "reward": "the Stats Reset"
+   "code": "RESET2",
+   "reward": "the Race Reset"
   },
   {
-   "code": "YOKO",
-   "reward": "8 Spins"
+   "code": "anothershutdown",
+   "reward": "12 Spins"
   }
  ],
- "updated": "2026-12-26T12:50:10.279Z",
+ "updated": "2026-12-27T22:08:56.678Z",
  "source": "https://robloxden.com/game-codes/slayerbound"
 }

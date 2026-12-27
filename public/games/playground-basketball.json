@@ -1,7 +1,32 @@
 {
  "slug": "playground-basketball",
  "name": "Playground Basketball",
- "codes": [],
- "updated": "2026-12-26T12:55:41.587Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RECUPDATE",
+   "reward": "4,500 Coins"
+  },
+  {
+   "code": "UPDATE8",
+   "reward": "4,500 Coins"
+  },
+  {
+   "code": "UPDATE7",
+   "reward": "4,500 Coins"
+  },
+  {
+   "code": "25MVISITS",
+   "reward": "7.5k Coins"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "4.5k Coins"
+  }
+ ],
+ "updated": "2026-12-27T22:14:29.557Z",
  "source": "https://robloxden.com/game-codes/playground-basketball"
 }

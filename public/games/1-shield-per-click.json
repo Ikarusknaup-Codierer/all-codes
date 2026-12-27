@@ -1,7 +1,24 @@
 {
  "slug": "1-shield-per-click",
  "name": "+1 Shield Per Click",
- "codes": [],
- "updated": "2026-12-26T12:55:58.851Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "WORLD3",
+   "reward": "3 Spins , 3 Lucky Rolls , 3 Wins Potions , and 3 Shield Potions"
+  },
+  {
+   "code": "WORLD2",
+   "reward": "2 Spins , 3 Lucky Rolls , 3 Wins Potions , and 3 Shield Potions"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "3 Spins , 3 Lucky Rolls , 2x Luck Boost (20 Minutes) , and 2x Shield B"
+  }
+ ],
+ "updated": "2026-12-27T22:14:47.607Z",
  "source": "https://robloxden.com/game-codes/1-shield-per-click"
 }

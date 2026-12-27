@@ -1,7 +1,40 @@
 {
  "slug": "make-a-boat",
  "name": "Make a Boat",
- "codes": [],
- "updated": "2026-12-26T12:55:38.943Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "3,000 Doubloons"
+  },
+  {
+   "code": "SAILING",
+   "reward": "1 Normal Motor"
+  },
+  {
+   "code": "CONTROLLERYAY",
+   "reward": "1 Thrust Controller"
+  },
+  {
+   "code": "REBIRTHUPD",
+   "reward": "12,345 Doubloons"
+  },
+  {
+   "code": "FIXING",
+   "reward": "12,345 Doubloons"
+  },
+  {
+   "code": "NITRODROPTHANKS",
+   "reward": "2 Normal Nitros"
+  },
+  {
+   "code": "UPDATE4",
+   "reward": "8,000 Doubloons"
+  }
+ ],
+ "updated": "2026-12-27T22:14:26.375Z",
  "source": "https://robloxden.com/game-codes/make-a-boat"
 }

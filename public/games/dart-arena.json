@@ -1,7 +1,16 @@
 {
  "slug": "dart-arena",
  "name": "Dart Arena",
- "codes": [],
- "updated": "2026-12-26T12:54:20.042Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "1,000 Tokens"
+  }
+ ],
+ "updated": "2026-12-27T22:13:10.581Z",
  "source": "https://robloxden.com/game-codes/dart-arena"
 }

@@ -1,7 +1,28 @@
 {
  "slug": "camper-van-trip",
  "name": "Camper Van Trip",
- "codes": [],
- "updated": "2026-12-26T12:55:02.231Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "auramonster",
+   "reward": "123 Silver and Rock Skin"
+  },
+  {
+   "code": "hi",
+   "reward": "1 Silver"
+  },
+  {
+   "code": "RamSkullIsTheMeta",
+   "reward": "500 Silver"
+  },
+  {
+   "code": "JournalTuff",
+   "reward": "2K Silver"
+  }
+ ],
+ "updated": "2026-12-27T22:13:51.569Z",
  "source": "https://robloxden.com/game-codes/camper-van-trip"
 }

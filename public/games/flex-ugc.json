@@ -7,16 +7,8 @@
    "reward": "Description"
   },
   {
-   "code": "5615",
-   "reward": "the Thanksgiving Turkey Nest Cone"
-  },
-  {
    "code": "CYBWOB",
    "reward": "the Cyberian Wings Of Battle LITECORDIA"
-  },
-  {
-   "code": "Str4berry",
-   "reward": "Cute Strawberry Hair"
   },
   {
    "code": "FFDS5",
@@ -455,6 +447,14 @@
    "reward": "the Star Backling"
   },
   {
+   "code": "5615",
+   "reward": "the Thanksgiving Turkey Nest Cone"
+  },
+  {
+   "code": "Str4berry",
+   "reward": "Cute Strawberry Hair"
+  },
+  {
    "code": "Watermelonslide",
    "reward": "Rewards"
   },
@@ -539,6 +539,6 @@
    "reward": "the Ultimate Fedora"
   }
  ],
- "updated": "2026-12-26T12:47:34.687Z",
+ "updated": "2026-12-27T22:06:22.981Z",
  "source": "https://robloxden.com/game-codes/flex-ugc"
 }

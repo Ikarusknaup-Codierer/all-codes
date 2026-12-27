@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "tournament",
+   "code": "1mVisits",
+   "reward": "Reward Unknown"
+  },
+  {
+   "code": "privatematches",
    "reward": "1,500 Gems"
   },
   {
-   "code": "kill!",
+   "code": "guilds",
+   "reward": "2,000 Gems"
+  },
+  {
+   "code": "SummerEvent!",
    "reward": "2,500 Gems"
   },
   {
-   "code": "Ranked",
-   "reward": "3,000 Gems"
-  },
-  {
-   "code": "Update2",
+   "code": "group1mthx",
    "reward": "2,500 Gems"
-  },
-  {
-   "code": "100kInterested",
-   "reward": "1,000 Gems"
   }
  ],
- "updated": "2026-12-26T12:43:17.872Z",
+ "updated": "2026-12-27T22:01:57.289Z",
  "source": "https://robloxden.com/game-codes/jump-stars"
 }

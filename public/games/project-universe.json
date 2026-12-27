@@ -1,7 +1,32 @@
 {
  "slug": "project-universe",
  "name": "Project Universe",
- "codes": [],
- "updated": "2026-12-26T12:55:43.218Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BIGTHINGSSOON",
+   "reward": "1,000 G-Cells"
+  },
+  {
+   "code": "BETAUPDATEYAY",
+   "reward": "1,500 G-Cells . You must join the game's group first"
+  },
+  {
+   "code": "ONEMILLIONVISITS",
+   "reward": "750 G-Cells . You must join the game's group first"
+  },
+  {
+   "code": "BUGFIXES",
+   "reward": "500 G-Cells . You must join the game's group first"
+  },
+  {
+   "code": "HISORRYFORRESTART",
+   "reward": "1,500 G-Cells"
+  }
+ ],
+ "updated": "2026-12-27T22:14:31.150Z",
  "source": "https://robloxden.com/game-codes/project-universe"
 }

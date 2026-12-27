@@ -11,11 +11,7 @@
    "reward": "20% Spore Boost"
   },
   {
-   "code": "5000LIKES",
-   "reward": "Coins and Diamonds"
-  },
-  {
-   "code": "GOLDIFY",
+   "code": "10KLIKES",
    "reward": "Coins and Diamonds"
   },
   {
@@ -23,10 +19,14 @@
    "reward": "5,000 Scrap"
   },
   {
+   "code": "RELEASE",
+   "reward": ""
+  },
+  {
    "code": "3000LIKES",
    "reward": "Coins and Diamonds"
   }
  ],
- "updated": "2026-12-26T12:46:30.955Z",
+ "updated": "2026-12-27T22:05:10.266Z",
  "source": "https://robloxden.com/game-codes/zombie-army-rng"
 }

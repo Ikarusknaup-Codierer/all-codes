@@ -1,7 +1,32 @@
 {
  "slug": "marvel-omega",
  "name": "Marvel Omega",
- "codes": [],
- "updated": "2026-12-26T12:56:00.503Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Halloween2026",
+   "reward": "8,000 Cash"
+  },
+  {
+   "code": "thesunisback",
+   "reward": "6k Dollars"
+  },
+  {
+   "code": "Carolthrewme",
+   "reward": "4,000 Cash"
+  },
+  {
+   "code": "StormStompsYourFavs",
+   "reward": "4,000 Cash"
+  },
+  {
+   "code": "TAVERSIA",
+   "reward": "4,000 Cash"
+  }
+ ],
+ "updated": "2026-12-27T22:14:49.427Z",
  "source": "https://robloxden.com/game-codes/marvel-omega"
 }

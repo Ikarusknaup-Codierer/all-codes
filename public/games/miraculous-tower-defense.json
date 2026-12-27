@@ -15,18 +15,18 @@
    "reward": "10 Croissants"
   },
   {
-   "code": "TRICKORTREAT",
-   "reward": "2,500 Charms"
-  },
-  {
    "code": "SPAWN15",
    "reward": "2,500 Coins"
+  },
+  {
+   "code": "ADVENT15",
+   "reward": "2,000 Coins"
   },
   {
    "code": "ADVENT22",
    "reward": "2,500 Coins"
   }
  ],
- "updated": "2026-12-26T12:46:35.598Z",
+ "updated": "2026-12-27T22:05:15.296Z",
  "source": "https://robloxden.com/game-codes/miraculous-tower-defense"
 }

@@ -11,14 +11,22 @@
    "reward": "5 Potions of Each and a Legendary Chest"
   },
   {
+   "code": "NextUPDSoon!",
+   "reward": "2 Luck Potions And 2 Elixir Potions"
+  },
+  {
+   "code": "SorryForRestart!",
+   "reward": "4 x10 Luck Potions, And 3 x10 Elixir Potions"
+  },
+  {
    "code": "Sorry!",
    "reward": "5 Elixir Potions And 5 Luck Potions"
   },
   {
-   "code": "LEVEL3",
+   "code": "UncStatus",
    "reward": "1 Chest"
   }
  ],
- "updated": "2026-12-26T12:49:56.073Z",
+ "updated": "2026-12-27T22:08:43.090Z",
  "source": "https://robloxden.com/game-codes/clash-rng"
 }

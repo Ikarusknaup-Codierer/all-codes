@@ -1,7 +1,68 @@
 {
  "slug": "rivals",
  "name": "RIVALS",
- "codes": [],
- "updated": "2026-12-25T22:52:10.257Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "ELBILLUG",
+   "reward": "Nothing"
+  },
+  {
+   "code": "BOOST",
+   "reward": "One Key"
+  },
+  {
+   "code": "roblox_rtc",
+   "reward": "5 Keys"
+  },
+  {
+   "code": "BONUS",
+   "reward": "1 Key"
+  },
+  {
+   "code": "FREE208",
+   "reward": "3 Keys"
+  },
+  {
+   "code": "FREE207",
+   "reward": "3 Keys"
+  },
+  {
+   "code": "COMMUNITY28",
+   "reward": "1 Community Wrap"
+  },
+  {
+   "code": "FREE206",
+   "reward": "3 Keys"
+  },
+  {
+   "code": "GARGOYLEWEEN",
+   "reward": "1 Spooky Prize Wheel"
+  },
+  {
+   "code": "SPOOKYSCARYGARGOYLES",
+   "reward": "1 Spooky Prize Wheel"
+  },
+  {
+   "code": "community27",
+   "reward": "the Community Wrap"
+  },
+  {
+   "code": "FREE203",
+   "reward": "3 Keys"
+  },
+  {
+   "code": "COMMUNITY26",
+   "reward": "1 Community Wrap"
+  },
+  {
+   "code": "FREE198",
+   "reward": "3 Keys"
+  }
+ ],
+ "updated": "2026-12-27T12:54:41.857Z",
  "source": "https://robloxden.com/game-codes/rivals"
 }

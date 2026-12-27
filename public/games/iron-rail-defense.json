@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "NEWCHEST",
-   "reward": "150 Tokens and 1 Bonus Ticket"
+   "code": "1YEARLATER",
+   "reward": "the Anniversary Tag and the Party Popper Emote"
   },
   {
-   "code": "HAPPYNEWYEAR",
-   "reward": "1 Firework Tag"
+   "code": "ROGUEMODE",
+   "reward": "150 Prime Tokens"
+  },
+  {
+   "code": "NEWCHEST",
+   "reward": "150 Tokens and 1 Bonus Ticket"
   },
   {
    "code": "NEWMODESOON",
    "reward": "1 Bonus Ticket"
   },
   {
-   "code": "1KLIKES",
-   "reward": "1 Bonus Ticket and the Like Emote"
-  },
-  {
    "code": "MERRYCHRISTMAS",
    "reward": "100 Prime"
   }
  ],
- "updated": "2026-12-26T05:25:24.943Z",
+ "updated": "2026-12-27T13:02:10.216Z",
  "source": "https://robloxden.com/game-codes/iron-rail-defense"
 }

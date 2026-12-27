@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "danger",
-   "reward": "Rewards"
-  },
-  {
    "code": "objet",
    "reward": "Rewards"
   },
@@ -41,8 +37,12 @@
   {
    "code": "among",
    "reward": "Rewards"
+  },
+  {
+   "code": "danger",
+   "reward": "Rewards"
   }
  ],
- "updated": "2026-12-26T05:21:53.914Z",
+ "updated": "2026-12-27T12:58:59.482Z",
  "source": "https://robloxden.com/game-codes/school-rp"
 }

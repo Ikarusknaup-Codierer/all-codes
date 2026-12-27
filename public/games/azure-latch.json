@@ -63,10 +63,6 @@
    "reward": "2,500 Style Coins and 3,000 Cash"
   },
   {
-   "code": "BROTHERNOAH",
-   "reward": "Brother Noah Emote"
-  },
-  {
    "code": "REALLY_SMALL_UPDATE_SORRY",
    "reward": "2,500 Candy"
   },
@@ -227,10 +223,14 @@
    "reward": "My Anime Fans Man Emote"
   },
   {
+   "code": "BROTHERNOAH",
+   "reward": "Brother Noah Emote"
+  },
+  {
    "code": "QUIET",
    "reward": "X Emote"
   }
  ],
- "updated": "2026-12-26T05:30:25.173Z",
+ "updated": "2026-12-27T13:06:50.714Z",
  "source": "https://robloxden.com/game-codes/azure-latch"
 }

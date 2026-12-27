@@ -1,7 +1,12 @@
 {
  "slug": "war-aces",
  "name": "War Aces",
- "codes": [],
- "updated": "2026-12-25T22:52:33.129Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  }
+ ],
+ "updated": "2026-12-27T12:55:05.387Z",
  "source": "https://robloxden.com/game-codes/war-aces"
 }

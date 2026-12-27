@@ -1,7 +1,16 @@
 {
  "slug": "wwe-2-k23",
  "name": "WWE 2K23",
- "codes": [],
- "updated": "2026-12-25T22:52:48.671Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "20KLIKES",
+   "reward": "50 Coins"
+  }
+ ],
+ "updated": "2026-12-27T12:55:21.729Z",
  "source": "https://robloxden.com/game-codes/wwe-2-k23"
 }

@@ -1,7 +1,20 @@
 {
  "slug": "speed-boat-tsunami",
  "name": "Speed Boat Tsunami",
- "codes": [],
- "updated": "2026-12-25T22:52:15.079Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "oof",
+   "reward": "500 Coins"
+  },
+  {
+   "code": "BITPORTERS",
+   "reward": "700 Coins"
+  }
+ ],
+ "updated": "2026-12-27T12:54:47.318Z",
  "source": "https://robloxden.com/game-codes/speed-boat-tsunami"
 }

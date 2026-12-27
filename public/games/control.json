@@ -1,36 +1,7 @@
 {
  "slug": "control",
  "name": "CONTROL",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "ROCKSTAR",
-   "reward": "3,000 Money and 30 Fragments"
-  },
-  {
-   "code": "2KCOUNTING",
-   "reward": "4,000 Money and 35 Fragments"
-  },
-  {
-   "code": "SORRY4DELAY2",
-   "reward": "5,000 Money and 30 Fragments"
-  },
-  {
-   "code": "SORRY!",
-   "reward": "5,000 Money and 25 Fragments"
-  },
-  {
-   "code": "UPDATE01",
-   "reward": "25 Fragments"
-  },
-  {
-   "code": "BUGFIXES01",
-   "reward": "2,000 Cash"
-  }
- ],
- "updated": "2026-12-26T05:31:40.499Z",
+ "codes": [],
+ "updated": "2026-12-27T13:07:59.126Z",
  "source": "https://robloxden.com/game-codes/control"
 }

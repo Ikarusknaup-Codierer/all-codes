@@ -1,7 +1,12 @@
 {
  "slug": "smash-fun",
  "name": "SMASH FUN",
- "codes": [],
- "updated": "2026-12-25T22:52:30.343Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  }
+ ],
+ "updated": "2026-12-27T12:55:02.606Z",
  "source": "https://robloxden.com/game-codes/smash-fun"
 }

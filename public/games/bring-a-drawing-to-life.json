@@ -1,7 +1,24 @@
 {
  "slug": "bring-a-drawing-to-life",
  "name": "Bring a Drawing to Life!",
- "codes": [],
- "updated": "2026-12-25T22:52:21.675Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "turkey",
+   "reward": "500 Paint Cans"
+  },
+  {
+   "code": "doodle",
+   "reward": "800 Paint Cans"
+  },
+  {
+   "code": "5klikes",
+   "reward": "500 Paint Cans"
+  }
+ ],
+ "updated": "2026-12-27T12:54:53.658Z",
  "source": "https://robloxden.com/game-codes/bring-a-drawing-to-life"
 }

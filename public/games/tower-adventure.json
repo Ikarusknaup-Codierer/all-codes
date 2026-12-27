@@ -11,22 +11,22 @@
    "reward": "2,067 Stardusts"
   },
   {
-   "code": "TEST",
-   "reward": "10,000 Coins"
-  },
-  {
-   "code": "1KCCU",
-   "reward": "1,000"
+   "code": "CASH",
+   "reward": "777"
   },
   {
    "code": "SHROOM",
    "reward": "300 Tickets"
   },
   {
+   "code": "SWORD",
+   "reward": "500 Stardusts"
+  },
+  {
    "code": "RELEASE",
    "reward": "1K Coins"
   }
  ],
- "updated": "2026-12-26T05:25:36.961Z",
+ "updated": "2026-12-27T13:02:21.560Z",
  "source": "https://robloxden.com/game-codes/tower-adventure"
 }

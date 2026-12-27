@@ -11,22 +11,22 @@
    "reward": "5 Amber Crates"
   },
   {
+   "code": "Backrooms",
+   "reward": "5 Amber Crates"
+  },
+  {
    "code": "20kMembers",
    "reward": "200 Ambers"
   },
   {
-   "code": "SEWERS",
-   "reward": "50 Ambers"
+   "code": "DELAYREWARD",
+   "reward": "2 Amber Crates"
   },
   {
-   "code": "SORRY2",
-   "reward": "1 Amber Crate and Amber Boost (30 Minutes)"
-  },
-  {
-   "code": "DELAYBOOST",
-   "reward": "an Amber Boost (2 Hours)"
+   "code": "WELCOMEHOME",
+   "reward": "1 Wheel Spin"
   }
  ],
- "updated": "2026-12-26T05:28:22.819Z",
+ "updated": "2026-12-27T13:04:51.352Z",
  "source": "https://robloxden.com/game-codes/amber-alert"
 }

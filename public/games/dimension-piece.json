@@ -1,7 +1,12 @@
 {
  "slug": "dimension-piece",
  "name": "Dimension Piece",
- "codes": [],
- "updated": "2026-12-26T05:19:47.129Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  }
+ ],
+ "updated": "2026-12-27T12:57:03.652Z",
  "source": "https://robloxden.com/game-codes/dimension-piece"
 }

@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "PARAMOUNT",
+   "reward": "25 Qi Rerolls , 15 Colour Rerolls , and 25 Race Rerolls"
+  },
+  {
    "code": "TANGCLAN3",
    "reward": "10 Colour Rerolls"
   },
@@ -15,18 +19,14 @@
    "reward": "20 Race Rerolls"
   },
   {
-   "code": "CHAINEDDEMON",
-   "reward": "1 Starbone Rebirth Pill and 1 Heaven-Piercing Pill"
+   "code": "HEAVENSUPD",
+   "reward": "25 Qi Rerolls, 15 Colour Rerolls, 25 Race Rerolls and 1 Immortal Peach"
   },
   {
-   "code": "SUNWUKONG",
-   "reward": "1 Tribulation Thunder Pill and 1 Heavenly Peach Brew"
-  },
-  {
-   "code": "REFORGE40",
-   "reward": "rewards"
+   "code": "SORRY2",
+   "reward": "1 Immortal Peach"
   }
  ],
- "updated": "2026-12-26T05:25:56.097Z",
+ "updated": "2026-12-27T13:02:39.199Z",
  "source": "https://robloxden.com/game-codes/origin"
 }

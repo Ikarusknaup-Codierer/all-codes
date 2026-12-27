@@ -15,18 +15,18 @@
    "reward": "50 Scent Capsules , 2,000 Coins , 300 Acorns , and 25 Candles"
   },
   {
-   "code": "NOVA",
-   "reward": "50 Scent Capsules , 1,500 Coins , and 100 Acorns"
-  },
-  {
-   "code": "QUESTIONMARK",
-   "reward": "50 Scent Capsules , 1,000 Coins , and 200 Acorns"
-  },
-  {
    "code": "SEB",
    "reward": "50 Scent Capsules , 1,500 Coins , and 150 Acorns"
+  },
+  {
+   "code": "Refund",
+   "reward": "200 Acorns"
+  },
+  {
+   "code": "SPECIALDELIVERY",
+   "reward": "50 Acorns and 10 Scent Capsules"
   }
  ],
- "updated": "2026-12-26T05:31:24.306Z",
+ "updated": "2026-12-27T13:07:43.909Z",
  "source": "https://robloxden.com/game-codes/make-soaps"
 }

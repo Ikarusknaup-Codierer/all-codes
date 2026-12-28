@@ -11,22 +11,22 @@
    "reward": "Rare Case"
   },
   {
-   "code": "MoreCode",
-   "reward": "1,000 Cash And One Free Wheel Spin"
+   "code": "ARCADE",
+   "reward": "1,000 Cash"
   },
   {
-   "code": "SpinsSpinsSpins",
-   "reward": "One Free Wheel Spin"
-  },
-  {
-   "code": "OnceCommonCrate",
-   "reward": "A Free Common Crate"
-  },
-  {
-   "code": "coolandgift",
+   "code": "keepitup",
    "reward": "1 Likes Box"
+  },
+  {
+   "code": "verynice",
+   "reward": "1 Skin"
+  },
+  {
+   "code": "veryhappy",
+   "reward": "500 Coins"
   }
  ],
- "updated": "2026-12-26T21:50:14.806Z",
+ "updated": "2026-12-28T05:52:21.157Z",
  "source": "https://robloxden.com/game-codes/hide-and-sneak"
 }

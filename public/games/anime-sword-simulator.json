@@ -1,7 +1,32 @@
 {
  "slug": "anime-sword-simulator",
  "name": "Anime Sword Simulator",
- "codes": [],
- "updated": "2026-12-26T21:47:33.162Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "WELCOME",
+   "reward": "Giyuu Pet"
+  },
+  {
+   "code": "3KLIKES",
+   "reward": "Double Gems"
+  },
+  {
+   "code": "UPDATE12",
+   "reward": "Double Gems"
+  },
+  {
+   "code": "10KLikes",
+   "reward": "10 Minute Gems Potion"
+  },
+  {
+   "code": "GMARKET",
+   "reward": "1.25k Energy"
+  }
+ ],
+ "updated": "2026-12-28T05:49:36.134Z",
  "source": "https://robloxden.com/game-codes/anime-sword-simulator"
 }

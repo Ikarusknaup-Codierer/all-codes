@@ -11,10 +11,6 @@
    "reward": "XP"
   },
   {
-   "code": "giveme",
-   "reward": "800 Gems"
-  },
-  {
    "code": "xpcake",
    "reward": "35 XP"
   },
@@ -47,6 +43,6 @@
    "reward": "1K Cash"
   }
  ],
- "updated": "2026-12-26T21:49:49.679Z",
+ "updated": "2026-12-28T05:51:56.054Z",
  "source": "https://robloxden.com/game-codes/card-battles"
 }

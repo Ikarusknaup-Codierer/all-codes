@@ -1,7 +1,16 @@
 {
  "slug": "steal-time-x",
  "name": "Steal Time X",
- "codes": [],
- "updated": "2026-12-26T12:56:20.726Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "DIAMONDS",
+   "reward": "40 Diamonds"
+  }
+ ],
+ "updated": "2026-12-28T05:36:05.170Z",
  "source": "https://robloxden.com/game-codes/steal-time-x"
 }

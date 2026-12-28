@@ -1,7 +1,48 @@
 {
  "slug": "elemental-duels",
  "name": "Elemental Duels",
- "codes": [],
- "updated": "2026-12-26T12:56:16.071Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "50KLikes!",
+   "reward": "20 Spins"
+  },
+  {
+   "code": "Sorry4Spins!",
+   "reward": "10 Spins"
+  },
+  {
+   "code": "HammerRelease!",
+   "reward": "15 Spins"
+  },
+  {
+   "code": "SHIMMER!",
+   "reward": "15 Spins"
+  },
+  {
+   "code": "NewLighting!",
+   "reward": "25 Spins"
+  },
+  {
+   "code": "RankedRelease!",
+   "reward": "35 Spins"
+  },
+  {
+   "code": "MagmaRelease!",
+   "reward": "35 Spins"
+  },
+  {
+   "code": "THANKS!",
+   "reward": "10 Spins"
+  },
+  {
+   "code": "MECHISHERE",
+   "reward": "25 Spins"
+  }
+ ],
+ "updated": "2026-12-28T05:35:59.877Z",
  "source": "https://robloxden.com/game-codes/elemental-duels"
 }

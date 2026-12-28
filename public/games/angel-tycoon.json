@@ -1,7 +1,32 @@
 {
  "slug": "angel-tycoon",
  "name": "Angel Tycoon",
- "codes": [],
- "updated": "2026-12-26T12:56:12.748Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "DUCKY",
+   "reward": "Duckie Pet"
+  },
+  {
+   "code": "CUPID",
+   "reward": "Angel Duckie"
+  },
+  {
+   "code": "EASTER",
+   "reward": "100 Gems"
+  },
+  {
+   "code": "BOO",
+   "reward": "Ghostly Dominus"
+  },
+  {
+   "code": "MEGA",
+   "reward": "Maga Dominus Pet"
+  }
+ ],
+ "updated": "2026-12-28T05:35:55.128Z",
  "source": "https://robloxden.com/game-codes/angel-tycoon"
 }

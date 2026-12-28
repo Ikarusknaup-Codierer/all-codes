@@ -7,12 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "ThanksFor1M",
-   "reward": "rewards"
-  },
-  {
    "code": "ThxFor100Mil",
    "reward": "75,000 Cash"
+  },
+  {
+   "code": "ThanksFor1M",
+   "reward": "rewards"
   },
   {
    "code": "ThanksFor990k",
@@ -31,6 +31,6 @@
    "reward": "$30,000"
   }
  ],
- "updated": "2026-12-26T21:40:52.478Z",
+ "updated": "2026-12-28T05:42:54.065Z",
  "source": "https://robloxden.com/game-codes/midnight-chasers-highway-racing"
 }

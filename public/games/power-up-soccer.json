@@ -1,7 +1,32 @@
 {
  "slug": "power-up-soccer",
  "name": "Power-Up Soccer",
- "codes": [],
- "updated": "2026-12-26T12:56:15.567Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "EMOTE",
+   "reward": "Free Emotes Roll"
+  },
+  {
+   "code": "SKILLQ17",
+   "reward": "1 Random Skill"
+  },
+  {
+   "code": "GOAL999Q",
+   "reward": "1 Random Effect"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "500 Cash"
+  },
+  {
+   "code": "KICKOFF1024",
+   "reward": "800 Cash"
+  }
+ ],
+ "updated": "2026-12-28T05:35:59.101Z",
  "source": "https://robloxden.com/game-codes/power-up-soccer"
 }

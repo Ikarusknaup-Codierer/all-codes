@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "IDKWHATTONAMETHISCODE",
-   "reward": "$1,000"
+   "code": "BUFF",
+   "reward": "$2,500"
   },
   {
-   "code": "JULY4TH",
-   "reward": "$1,000"
-  },
-  {
-   "code": "BLUBLU",
+   "code": "PHROG",
    "reward": "$1,500"
   },
   {
-   "code": "LOCKNLOAD",
+   "code": "AA13",
+   "reward": "$1,000"
+  },
+  {
+   "code": "2020BADGES",
    "reward": "Unknown Reward"
   },
   {
-   "code": "TSARSKELLY",
+   "code": "ZASTAVA",
    "reward": "Unknown Reward"
   }
  ],
- "updated": "2026-12-26T21:43:34.055Z",
+ "updated": "2026-12-28T05:45:25.586Z",
  "source": "https://robloxden.com/game-codes/dread"
 }

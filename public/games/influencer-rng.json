@@ -1,7 +1,56 @@
 {
  "slug": "influencer-rng",
  "name": "Influencer RNG",
- "codes": [],
- "updated": "2026-12-26T21:47:26.872Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "IPICKSTEAM1",
+   "reward": "Potions"
+  },
+  {
+   "code": "TY2KLIKES",
+   "reward": "1 Rare Potion"
+  },
+  {
+   "code": "SQUIDGAME",
+   "reward": "1 Rare Potion"
+  },
+  {
+   "code": "TY1KLIKES",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "SPOOKYTEAM1",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "TY20K",
+   "reward": "2 2x Luck Potions"
+  },
+  {
+   "code": "TY30MEMBERS",
+   "reward": "1 2x Luck Potion"
+  },
+  {
+   "code": "TY500LIKES",
+   "reward": "1 2x Luck Potion"
+  },
+  {
+   "code": "UPDATE3",
+   "reward": "5 4x Luck Potions"
+  },
+  {
+   "code": "ITOTYTEAM1",
+   "reward": "4 4x Luck Potions"
+  },
+  {
+   "code": "ITOTYTEAM2",
+   "reward": "1 2x Luck Potion"
+  }
+ ],
+ "updated": "2026-12-28T05:49:29.665Z",
  "source": "https://robloxden.com/game-codes/influencer-rng"
 }

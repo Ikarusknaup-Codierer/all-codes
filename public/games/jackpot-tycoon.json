@@ -1,7 +1,28 @@
 {
  "slug": "jackpot-tycoon",
  "name": "Jackpot Tycoon",
- "codes": [],
- "updated": "2026-12-26T12:56:18.237Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FREE",
+   "reward": "300 Cash"
+  },
+  {
+   "code": "UPDATE",
+   "reward": "800 Tickets and 3 Jackpots"
+  },
+  {
+   "code": "jackpot",
+   "reward": "1,000 Tickets and 3 Jackpots"
+  },
+  {
+   "code": "NEWUPDATE",
+   "reward": "1,000 Tickets and 7 Jackpots"
+  }
+ ],
+ "updated": "2026-12-28T05:36:02.280Z",
  "source": "https://robloxden.com/game-codes/jackpot-tycoon"
 }

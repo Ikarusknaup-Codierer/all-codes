@@ -1,7 +1,36 @@
 {
  "slug": "drone-simulator",
  "name": "Drone Simulator",
- "codes": [],
- "updated": "2026-12-26T12:56:20.136Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "5M",
+   "reward": "30,000 Cash"
+  },
+  {
+   "code": "SpeedPotion",
+   "reward": "1 Speed Potion"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "500 Cash"
+  },
+  {
+   "code": "MoneyPotion",
+   "reward": "1 Money Potion"
+  },
+  {
+   "code": "PumpkinPatch",
+   "reward": "10 Pumpkins"
+  },
+  {
+   "code": "HALLOWEEN2024",
+   "reward": "15 Pumpkins"
+  }
+ ],
+ "updated": "2026-12-28T05:36:04.560Z",
  "source": "https://robloxden.com/game-codes/drone-simulator"
 }

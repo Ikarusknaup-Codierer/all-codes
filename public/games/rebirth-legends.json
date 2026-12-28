@@ -15,10 +15,6 @@
    "reward": "x3 Luck (2 Hours)"
   },
   {
-   "code": "NEW",
-   "reward": "2 hours of x3 Luck"
-  },
-  {
    "code": "MediumCode050110",
    "reward": ""
   },
@@ -157,8 +153,12 @@
   {
    "code": "LAVA",
    "reward": "1x 50 Minute Super Luck Boost"
+  },
+  {
+   "code": "NEW",
+   "reward": "2 hours of x3 Luck"
   }
  ],
- "updated": "2026-12-26T21:42:15.247Z",
+ "updated": "2026-12-28T05:43:59.282Z",
  "source": "https://robloxden.com/game-codes/rebirth-legends"
 }

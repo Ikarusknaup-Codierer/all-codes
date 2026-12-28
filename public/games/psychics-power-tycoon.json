@@ -7,15 +7,15 @@
    "reward": "Description"
   },
   {
-   "code": "WELCOMEFOA",
+   "code": "PSYCHICSCID",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "GNDSTUDIO10M",
    "reward": "1,000 Gold"
   },
   {
-   "code": "PSYCHICSRIMURU",
-   "reward": "1,000 Cash"
-  },
-  {
-   "code": "5000Likes",
+   "code": "PsychicLove",
    "reward": "2x Energy Boost"
   },
   {
@@ -27,6 +27,6 @@
    "reward": "1,000 Cash"
   }
  ],
- "updated": "2026-12-26T21:43:29.297Z",
+ "updated": "2026-12-28T05:45:19.661Z",
  "source": "https://robloxden.com/game-codes/psychics-power-tycoon"
 }

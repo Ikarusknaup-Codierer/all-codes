@@ -1,7 +1,32 @@
 {
  "slug": "rng-odyssey",
  "name": "RNG Odyssey",
- "codes": [],
- "updated": "2026-12-26T12:56:17.723Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "1MVISITS",
+   "reward": "1 of Every Potion"
+  },
+  {
+   "code": "OCTDAY6",
+   "reward": "Reward"
+  },
+  {
+   "code": "WELOVEDELAYS",
+   "reward": "Free In-Game Rewards"
+  },
+  {
+   "code": "SORRYFORRESTART",
+   "reward": "XP Potion And Luck Potion"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "200 Coins and 150 Gems"
+  }
+ ],
+ "updated": "2026-12-28T05:36:01.704Z",
  "source": "https://robloxden.com/game-codes/rng-odyssey"
 }

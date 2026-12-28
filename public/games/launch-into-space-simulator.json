@@ -1,7 +1,32 @@
 {
  "slug": "launch-into-space-simulator",
  "name": "Launch Into Space Simulator",
- "codes": [],
- "updated": "2026-12-26T12:56:12.246Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "THANKYOU_FORPLAYING",
+   "reward": "5 MVP Lions"
+  },
+  {
+   "code": "100likes",
+   "reward": ""
+  },
+  {
+   "code": "250likes",
+   "reward": ""
+  },
+  {
+   "code": "2500likes",
+   "reward": "Unknown Reward"
+  },
+  {
+   "code": "100klikes",
+   "reward": "1 2x Stars Potion (1 hour)"
+  }
+ ],
+ "updated": "2026-12-28T05:35:54.379Z",
  "source": "https://robloxden.com/game-codes/launch-into-space-simulator"
 }

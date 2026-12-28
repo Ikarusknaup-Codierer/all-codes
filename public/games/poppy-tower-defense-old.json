@@ -23,14 +23,14 @@
    "reward": "300 Coins and 50 Gems"
   },
   {
-   "code": "UPDATEONE",
-   "reward": "200 Coins"
+   "code": "ENDLESS",
+   "reward": "200 Coins and 20 Gems"
   },
   {
-   "code": "RELEASE",
-   "reward": "200 Coins"
+   "code": "SORRYFORDELAY",
+   "reward": "200 Coins and 20 Gems"
   }
  ],
- "updated": "2026-12-27T05:04:07.875Z",
+ "updated": "2026-12-28T16:02:04.630Z",
  "source": "https://robloxden.com/game-codes/poppy-tower-defense-old"
 }

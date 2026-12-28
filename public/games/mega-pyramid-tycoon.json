@@ -11,12 +11,8 @@
    "reward": "$3,000 Cash"
   },
   {
-   "code": "7000LIKES",
-   "reward": "Reward"
-  },
-  {
-   "code": "65KLIKES",
-   "reward": "3,000 Cash and 25 Gems"
+   "code": "15K",
+   "reward": "10,000 Cash"
   },
   {
    "code": "DIZZY",
@@ -25,8 +21,12 @@
   {
    "code": "MEMBER",
    "reward": "$3,000 Cash"
+  },
+  {
+   "code": "45KLIKES",
+   "reward": "$3,000 Cash and 25 Gems"
   }
  ],
- "updated": "2026-12-27T05:03:16.127Z",
+ "updated": "2026-12-28T16:01:13.048Z",
  "source": "https://robloxden.com/game-codes/mega-pyramid-tycoon"
 }

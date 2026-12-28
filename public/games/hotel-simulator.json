@@ -11,10 +11,6 @@
    "reward": "750 Cash"
   },
   {
-   "code": "paycheck100",
-   "reward": "Paycheck 100"
-  },
-  {
    "code": "jackpot777",
    "reward": "Jackpot 777"
   },
@@ -23,10 +19,14 @@
    "reward": "Silkytowels 55"
   },
   {
+   "code": "cloggedtoilet101",
+   "reward": "Cloggedtoilet 101"
+  },
+  {
    "code": "money99",
    "reward": "Money 99"
   }
  ],
- "updated": "2026-12-27T05:05:48.744Z",
+ "updated": "2026-12-28T16:03:40.649Z",
  "source": "https://robloxden.com/game-codes/hotel-simulator"
 }

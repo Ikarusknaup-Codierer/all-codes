@@ -7,30 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "PUMPKIN",
-   "reward": "50 Coins"
-  },
-  {
-   "code": "YourTalkingAndrusha",
-   "reward": "Plushie"
-  },
-  {
    "code": "YourTalkingSerega",
    "reward": "Talking Plush of Game Creator"
   },
   {
-   "code": "YourTalkingCosmo",
-   "reward": "Plushie"
+   "code": "PUMPKIN",
+   "reward": "50 Coins"
   },
   {
    "code": "CHRISTMAS2026",
    "reward": "100 Coins"
   },
   {
-   "code": "50Million",
-   "reward": "100 Coins"
+   "code": "YourTalkingAndrusha",
+   "reward": "Plushie"
+  },
+  {
+   "code": "YourTalkingCosmo",
+   "reward": "Plushie"
   }
  ],
- "updated": "2026-12-27T05:04:39.770Z",
+ "updated": "2026-12-28T16:02:35.944Z",
  "source": "https://robloxden.com/game-codes/elevator-of-fun"
 }

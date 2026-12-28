@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "40KLIKES",
+   "reward": "40 Shards"
+  },
+  {
    "code": "25MVISITS",
    "reward": "a Random Case"
   },
@@ -19,14 +23,10 @@
    "reward": "600 Gems"
   },
   {
-   "code": "PSYCHEM20",
-   "reward": "800 Gems"
-  },
-  {
    "code": "1V1HYPE",
    "reward": "1,500 Gems"
   }
  ],
- "updated": "2026-12-27T05:08:17.752Z",
+ "updated": "2026-12-28T16:06:16.447Z",
  "source": "https://robloxden.com/game-codes/killstreak"
 }

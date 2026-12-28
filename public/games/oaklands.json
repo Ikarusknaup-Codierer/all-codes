@@ -61,8 +61,16 @@
   {
    "code": "LOST",
    "reward": "Lostvorce Property Sign"
+  },
+  {
+   "code": "NewPlayers!",
+   "reward": "Rewards"
+  },
+  {
+   "code": "GRABMONEY",
+   "reward": "10,001 Cash"
   }
  ],
- "updated": "2026-12-27T05:03:49.772Z",
+ "updated": "2026-12-28T16:01:46.824Z",
  "source": "https://robloxden.com/game-codes/oaklands"
 }

@@ -11,10 +11,6 @@
    "reward": "1M Cash"
   },
   {
-   "code": "HALLOWEEN26",
-   "reward": "2,000,000 DHC"
-  },
-  {
    "code": "MACRO!",
    "reward": "1,000,000 DHC"
   },
@@ -25,8 +21,12 @@
   {
    "code": "Milk",
    "reward": "Unknown Reward"
+  },
+  {
+   "code": "mummy2023",
+   "reward": "300,000 Cash"
   }
  ],
- "updated": "2026-12-27T05:17:41.238Z",
+ "updated": "2026-12-28T16:13:56.117Z",
  "source": "https://robloxden.com/game-codes/da-hood"
 }

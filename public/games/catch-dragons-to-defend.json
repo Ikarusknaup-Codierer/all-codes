@@ -27,16 +27,16 @@
    "reward": "1 Charm Capsule"
   },
   {
-   "code": "SpookyTime",
-   "reward": "1,000 Candy"
-  },
-  {
    "code": "EpicBoss",
    "reward": "1 Charm Capsule"
   },
   {
    "code": "Charming",
    "reward": "1 Epic Lucky Clover Charm"
+  },
+  {
+   "code": "SpookyTime",
+   "reward": "1,000 Candy"
   },
   {
    "code": "SorryForShutdown",
@@ -57,16 +57,8 @@
   {
    "code": "EggTime",
    "reward": "1 Epic Egg"
-  },
-  {
-   "code": "2400Likes",
-   "reward": "3 Fire Rate Boost Potions"
-  },
-  {
-   "code": "7400Likes",
-   "reward": "2 Apex Capture Balls"
   }
  ],
- "updated": "2026-12-27T05:14:13.190Z",
+ "updated": "2026-12-28T16:12:08.094Z",
  "source": "https://robloxden.com/game-codes/catch-dragons-to-defend"
 }

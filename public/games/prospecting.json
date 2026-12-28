@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "Halloween",
-   "reward": "300 Shards , a 2× Luck Boost (1 Hour) , and a 2× Modifier Boost (1 Hou"
-  },
-  {
    "code": "stuff",
    "reward": "$20,000 , 200 Meteor Shards , and 2× Luck (30 Minutes)"
   },
@@ -24,21 +20,21 @@
   },
   {
    "code": "oneyear",
-   "reward": "$50,000 , 300 Meteor Shards , 2x Luck (2 Hours), 1.5x Sell Boost (2 Ho"
+   "reward": "$50,000 , 400 Meteor Shards , 2x Luck (2 Hours), 1.5x Sell Boost (2 Ho"
   },
   {
    "code": "starfall",
    "reward": "$20,000 , 200 Meteor Shards , and 2x Luck (1 Hour)"
   },
   {
-   "code": "shiny",
-   "reward": "20K Cash"
+   "code": "Halloween",
+   "reward": "300 Shards , a 2× Luck Boost (1 Hour) , and a 2× Modifier Boost (1 Hou"
   },
   {
-   "code": "volcanic",
-   "reward": "15,000 Cash and a 30 Minute Luck Boost"
+   "code": "shiny",
+   "reward": "20K Cash"
   }
  ],
- "updated": "2026-12-27T05:15:50.753Z",
+ "updated": "2026-12-28T16:13:11.189Z",
  "source": "https://robloxden.com/game-codes/prospecting"
 }

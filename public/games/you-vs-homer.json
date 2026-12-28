@@ -7,16 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "FREEQUIDZ",
-   "reward": "500 Quidz"
-  },
-  {
    "code": "EASTER",
    "reward": "1,000 Quidz"
   },
   {
    "code": "aprilfools",
-   "reward": "150 Quidz"
+   "reward": "250 Quidz"
   },
   {
    "code": "LEEEEEPROCHAUN",
@@ -25,8 +21,12 @@
   {
    "code": "SORRY",
    "reward": "1,000 Quidz and 150 Candy Hearts"
+  },
+  {
+   "code": "FREEQUIDZ",
+   "reward": "500 Quidz"
   }
  ],
- "updated": "2026-12-27T05:17:22.658Z",
+ "updated": "2026-12-28T16:13:42.292Z",
  "source": "https://robloxden.com/game-codes/you-vs-homer"
 }

@@ -11,10 +11,6 @@
    "reward": "Resets Assigned Ability Points and Hotbar Ability Slots"
   },
   {
-   "code": "BadlandsVIP",
-   "reward": "1 Badlands Ticket (Party) . You must have the Testing Realm gamepass t"
-  },
-  {
    "code": "StarterPack",
    "reward": "10 Orange Potions and 10 Purple Potions"
   },
@@ -25,10 +21,6 @@
   {
    "code": "GroupBonus",
    "reward": "100 Ethyr . For level 5+ only"
-  },
-  {
-   "code": "Desolation",
-   "reward": "1 Revive Tome . Forum Basic trust"
   },
   {
    "code": "ancient",
@@ -75,14 +67,14 @@
    "reward": "Stat Reset"
   },
   {
-   "code": "Golden_God",
-   "reward": "1 Golden Gift and Soulbound"
+   "code": "BadlandsVIP",
+   "reward": "1 Badlands Ticket (Party) . You must have the Testing Realm gamepass t"
   },
   {
-   "code": "DragonGift",
-   "reward": "Dragon Gift Reward"
+   "code": "Desolation",
+   "reward": "1 Revive Tome . Forum Basic trust"
   }
  ],
- "updated": "2026-12-27T05:04:01.413Z",
+ "updated": "2026-12-28T16:01:58.482Z",
  "source": "https://robloxden.com/game-codes/vesteria"
 }

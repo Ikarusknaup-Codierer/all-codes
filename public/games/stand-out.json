@@ -11,10 +11,6 @@
    "reward": "3 Mysterious Arrows , 500 Dalas , and 2x EXP (60 minutes)"
   },
   {
-   "code": "REAL200KLIKES",
-   "reward": "2 Bizarre Arrows and 4,000 Dalas"
-  },
-  {
    "code": "Crazydiamond",
    "reward": "1 Opal Roka (D Rank) , 20 Steel , and 2,000 Dalas"
   },
@@ -23,10 +19,14 @@
    "reward": "1 Mysterious Arrow , 1 Bizarre Arrow , 1 Lucky Arrow , and 1 Arrow Par"
   },
   {
-   "code": "HUGE100K",
-   "reward": "1 Bizarre Arrow"
+   "code": "RELEASE",
+   "reward": "3 Mysterious Arrows"
+  },
+  {
+   "code": "100KLIKESHUGE",
+   "reward": "3 Mysterious Arrows , 1 Lucky Arrow , 3 Arrow Parts , and 333 Dalas"
   }
  ],
- "updated": "2026-12-27T05:08:13.857Z",
+ "updated": "2026-12-28T16:06:12.606Z",
  "source": "https://robloxden.com/game-codes/stand-out"
 }

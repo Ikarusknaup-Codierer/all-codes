@@ -11,22 +11,22 @@
    "reward": "1 Triple Strength Boost"
   },
   {
-   "code": "UPDATE3",
-   "reward": "Op Boost"
+   "code": "1MVISITS",
+   "reward": "Luck Boost"
   },
   {
-   "code": "RockDevs",
-   "reward": "50 Coins & 50 Gems"
-  },
-  {
-   "code": "BuffCode",
-   "reward": "20 Coins & 20 Gems"
+   "code": "UPDATE6",
+   "reward": "1 Super Lucky Boost"
   },
   {
    "code": "5KSERVERMEMBERS",
    "reward": "1 Ultra Lucky Boost, 1 Triple Coins Boost, 1 Triple Strength Boost and"
+  },
+  {
+   "code": "3MVISITS",
+   "reward": "1 Super Lucky Boost"
   }
  ],
- "updated": "2026-12-27T12:56:00.205Z",
+ "updated": "2026-12-29T01:41:21.279Z",
  "source": "https://robloxden.com/game-codes/buffman-simulator"
 }

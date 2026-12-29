@@ -1,7 +1,36 @@
 {
  "slug": "battle-cat-training",
  "name": "Battle Cat Training",
- "codes": [],
- "updated": "2026-12-27T13:07:27.151Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "race",
+   "reward": "3 Win Potions"
+  },
+  {
+   "code": "cat",
+   "reward": "3 Rainbow Potions"
+  },
+  {
+   "code": "winner",
+   "reward": "3 Energy Potions"
+  },
+  {
+   "code": "mysterygift",
+   "reward": "3 Win Potions"
+  },
+  {
+   "code": "shiver",
+   "reward": "1 Small Win Potion and 1 Small EXP Potion"
+  },
+  {
+   "code": "iceworld",
+   "reward": "1 Bronze Treasure Chest"
+  }
+ ],
+ "updated": "2026-12-29T01:54:06.812Z",
  "source": "https://robloxden.com/game-codes/battle-cat-training"
 }

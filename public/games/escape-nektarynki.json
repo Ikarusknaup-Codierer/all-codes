@@ -1,7 +1,24 @@
 {
  "slug": "escape-nektarynki",
  "name": "Escape Nektarynki",
- "codes": [],
- "updated": "2026-12-27T13:06:54.998Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "XMAS25",
+   "reward": "1 Baby Henio"
+  },
+  {
+   "code": "GOOGOOGAGA",
+   "reward": "1 Baby Henio"
+  },
+  {
+   "code": "Henio",
+   "reward": "Free Items"
+  }
+ ],
+ "updated": "2026-12-29T01:53:29.399Z",
  "source": "https://robloxden.com/game-codes/escape-nektarynki"
 }

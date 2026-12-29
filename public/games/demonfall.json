@@ -11,14 +11,18 @@
    "reward": "5 Muzan Blood , 5 Breath Indict , and 5 Wipe Potion"
   },
   {
-   "code": "!MAINTENANCE",
+   "code": "TWITTER1",
+   "reward": "1 Wipe Potion"
+  },
+  {
+   "code": "!BUGFIX",
    "reward": "Unknown Reward"
   },
   {
-   "code": "!update30",
-   "reward": "5 Musan Blood, 5 Wipes and 5 Breath Indict"
+   "code": "!MAINTENANCE",
+   "reward": "Unknown Reward"
   }
  ],
- "updated": "2026-12-27T12:57:42.583Z",
+ "updated": "2026-12-29T01:43:19.005Z",
  "source": "https://robloxden.com/game-codes/demonfall"
 }

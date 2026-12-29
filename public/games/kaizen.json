@@ -11,10 +11,6 @@
    "reward": "8 Lucky Clan Spins and 10 Binding Vow Spins"
   },
   {
-   "code": "Halloween!",
-   "reward": "12 Lucky Clan Spins and 12 Binding Vows Spins"
-  },
-  {
    "code": "Uro!",
    "reward": "12 Lucky Clan Spins and 20 Grade 1 Broken Vows"
   },
@@ -41,6 +37,10 @@
   {
    "code": "Unban!",
    "reward": "5 Lucky Clan Spins and 5 Binding Vow Spins"
+  },
+  {
+   "code": "Halloween!",
+   "reward": "12 Lucky Clan Spins and 12 Binding Vows Spins"
   },
   {
    "code": "DELAYZEN",
@@ -99,6 +99,6 @@
    "reward": "6 Lucky Clan Spins and 45 Minutes 2x Raid Rewards"
   }
  ],
- "updated": "2026-12-27T13:06:33.034Z",
+ "updated": "2026-12-29T01:53:05.346Z",
  "source": "https://robloxden.com/game-codes/kaizen"
 }

@@ -119,14 +119,14 @@
    "reward": "100 Cash and 10 Basic Dice"
   },
   {
-   "code": "TURKEYDINNER",
-   "reward": "500 Gems and a Turkey Dice"
-  },
-  {
    "code": "SPOOKY",
    "reward": "3 Pumpkin Dice"
+  },
+  {
+   "code": "CHEDDAR",
+   "reward": "500K Cash, 200 Gems, 100 Refined Dice, 50 Auric Dice, 10 Obsidian Dice"
   }
  ],
- "updated": "2026-12-27T13:04:02.858Z",
+ "updated": "2026-12-29T01:50:26.155Z",
  "source": "https://robloxden.com/game-codes/spin-a-kitty"
 }

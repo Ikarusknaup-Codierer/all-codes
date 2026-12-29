@@ -8,15 +8,11 @@
   },
   {
    "code": "1900LIKES",
-   "reward": "5 Throwns"
+   "reward": "5 Throws"
   },
   {
    "code": "56KMEMBERS",
-   "reward": "8 Throwns"
-  },
-  {
-   "code": "13K",
-   "reward": "12 Throwns"
+   "reward": "4 Throws"
   },
   {
    "code": "1500LIKES",
@@ -47,14 +43,14 @@
    "reward": "+12 Thrown"
   },
   {
-   "code": "5K",
-   "reward": "Free Rewards"
+   "code": "13K",
+   "reward": "12 Throwns"
   },
   {
-   "code": "1000LIKES",
+   "code": "5K",
    "reward": "Free Rewards"
   }
  ],
- "updated": "2026-12-27T12:58:46.965Z",
+ "updated": "2026-12-29T01:44:32.360Z",
  "source": "https://robloxden.com/game-codes/pyro-test"
 }

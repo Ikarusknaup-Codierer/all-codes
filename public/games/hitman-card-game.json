@@ -1,7 +1,28 @@
 {
  "slug": "hitman-card-game",
  "name": "Hitman Card Game",
- "codes": [],
- "updated": "2026-12-27T13:06:56.582Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "STARTERPACK",
+   "reward": "3,000 Cash"
+  },
+  {
+   "code": "TODAYSPICKS",
+   "reward": "Tons Of Freebies"
+  },
+  {
+   "code": "HAPPYHOLIDAYS",
+   "reward": "Tons Of Freebies"
+  },
+  {
+   "code": "365DAYS",
+   "reward": "the Birthday Cake Charm , Birthday Cards Banner , 365 Days Legendary C"
+  }
+ ],
+ "updated": "2026-12-29T01:53:31.319Z",
  "source": "https://robloxden.com/game-codes/hitman-card-game"
 }

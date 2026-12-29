@@ -83,14 +83,14 @@
    "reward": "500 Size Increase"
   },
   {
-   "code": "START",
-   "reward": "One-Time Size Increase"
+   "code": "UPDATE",
+   "reward": "Free Cash"
   },
   {
-   "code": "THANKSGIVING",
-   "reward": "Free Rewards"
+   "code": "WEEKSPECIAL",
+   "reward": "One-Time Size Increase"
   }
  ],
- "updated": "2026-12-27T12:56:43.742Z",
+ "updated": "2026-12-29T01:42:10.178Z",
  "source": "https://robloxden.com/game-codes/ball-eating-simulator"
 }

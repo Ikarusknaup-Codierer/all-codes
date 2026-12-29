@@ -1,7 +1,44 @@
 {
  "slug": "gohan",
  "name": "Gohan 悟飯",
- "codes": [],
- "updated": "2026-12-27T13:07:19.417Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "GRAVEYARDRESET",
+   "reward": "the Story Reset"
+  },
+  {
+   "code": "TRICKORZENI",
+   "reward": "50,000 Zeni"
+  },
+  {
+   "code": "SPOOKYSPINS",
+   "reward": "15 Spins and 15 Trait Spins"
+  },
+  {
+   "code": "HitReset",
+   "reward": "Stats Reset"
+  },
+  {
+   "code": "StoryRestart",
+   "reward": "the Slot Reset"
+  },
+  {
+   "code": "Zeni50K",
+   "reward": "50,000 Zeni"
+  },
+  {
+   "code": "StatReset",
+   "reward": "a Stat Reset . Code will take effect immediately"
+  },
+  {
+   "code": "StoryReset",
+   "reward": "a Story Reset . Code will take effect immediately"
+  }
+ ],
+ "updated": "2026-12-29T01:53:57.996Z",
  "source": "https://robloxden.com/game-codes/gohan"
 }

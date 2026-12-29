@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "DELAY",
-   "reward": "2,067 Stardusts"
-  },
-  {
    "code": "CASH",
    "reward": "777"
   },
   {
-   "code": "SHROOM",
-   "reward": "300 Tickets"
+   "code": "1KCCU",
+   "reward": "1,000"
   },
   {
    "code": "SWORD",
    "reward": "500 Stardusts"
   },
   {
+   "code": "RAIN",
+   "reward": "500 Stardust"
+  },
+  {
    "code": "RELEASE",
    "reward": "1K Coins"
   }
  ],
- "updated": "2026-12-27T13:02:21.560Z",
+ "updated": "2026-12-29T01:48:32.955Z",
  "source": "https://robloxden.com/game-codes/tower-adventure"
 }

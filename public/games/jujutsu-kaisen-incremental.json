@@ -7,20 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "TITLES",
-   "reward": "15 All Rolls"
-  },
-  {
-   "code": "TENSURA",
-   "reward": "15 All Rolls and 1 Companion Roll"
-  },
-  {
    "code": "1KREACTSBAKA",
    "reward": "500 CT Rolls , 500 Style Rolls , 25 Trait Rolls , 25 Clan Rolls , and "
   },
   {
    "code": "HAPPYBDAYMEOW",
-   "reward": "15 All Rolls"
+   "reward": "12 All Rolls"
   },
   {
    "code": "HEIAN",
@@ -61,8 +53,16 @@
   {
    "code": "WEATHER",
    "reward": "30 All Rolls"
+  },
+  {
+   "code": "TITLES",
+   "reward": "15 All Rolls"
+  },
+  {
+   "code": "TENSURA",
+   "reward": "15 All Rolls and 1 Companion Roll"
   }
  ],
- "updated": "2026-12-27T13:02:05.860Z",
+ "updated": "2026-12-29T01:48:15.232Z",
  "source": "https://robloxden.com/game-codes/jujutsu-kaisen-incremental"
 }

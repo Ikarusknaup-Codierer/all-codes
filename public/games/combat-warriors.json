@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "GIVINGTHANKS",
-   "reward": "500 Credits and 250 Aethers"
-  },
-  {
    "code": "BETTER_THAN_B4",
    "reward": "1,000 Credits and 750 Aether"
   },
@@ -23,10 +19,14 @@
    "reward": "5 Free Valentine Crates"
   },
   {
+   "code": "masol",
+   "reward": "Free Rewards"
+  },
+  {
    "code": "LongSchnoze109",
    "reward": "Credit and Aether"
   }
  ],
- "updated": "2026-12-27T12:54:58.819Z",
+ "updated": "2026-12-29T01:40:09.432Z",
  "source": "https://robloxden.com/game-codes/combat-warriors"
 }

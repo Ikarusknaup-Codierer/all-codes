@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "10kFavesWow",
+   "code": "5000LikesWow",
    "reward": "Freebies"
   },
   {
-   "code": "7kFavesYay",
-   "reward": "Freebies"
-  },
-  {
-   "code": "THANKSFOR400",
+   "code": "200FAVESTHANKS",
    "reward": "1 Golden Scroll"
+  },
+  {
+   "code": "500LIKESWOO",
+   "reward": "15 Teleport Stones and 5 Magic Coins"
   },
   {
    "code": "1KTHANKYOU",
@@ -27,6 +27,6 @@
    "reward": "1 Glowing Scroll"
   }
  ],
- "updated": "2026-12-28T05:48:50.292Z",
+ "updated": "2026-12-29T23:31:05.315Z",
  "source": "https://robloxden.com/game-codes/flower-simulator"
 }

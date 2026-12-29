@@ -91,14 +91,14 @@
    "reward": "a 2x Luck Boost"
   },
   {
-   "code": "LikeGoalReached",
+   "code": "Secret",
    "reward": "a Click Boost"
   },
   {
-   "code": "Egypt",
-   "reward": "a Click Boost"
+   "code": "RELEASE",
+   "reward": "2,500 Gems"
   }
  ],
- "updated": "2026-12-28T05:46:19.838Z",
+ "updated": "2026-12-29T23:28:42.562Z",
  "source": "https://robloxden.com/game-codes/tapper-simulator"
 }

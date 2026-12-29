@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "WELCOME1",
-   "reward": "5,000 Tongues"
-  },
-  {
-   "code": "BONUS500",
-   "reward": "7,000 Tongues"
-  },
-  {
-   "code": "FREEBOOST",
-   "reward": "a 2x Tongue Boost (30 Minutes)"
-  },
-  {
    "code": "FALSE",
    "reward": "2x Tongue (20 Minutes) and 2x Wins (10 Minutes)"
   },
   {
    "code": "WAGGLEWIN",
    "reward": "2x Tongue (20 Minutes) and 2x Wins (10 Minutes)"
+  },
+  {
+   "code": "WELCOME1",
+   "reward": "7,000 Tongues"
+  },
+  {
+   "code": "BONUS500",
+   "reward": "10,000 Tongues"
+  },
+  {
+   "code": "FREEBOOST",
+   "reward": "a 2x Tongue Boost (30 Minutes)"
   }
  ],
- "updated": "2026-12-28T05:48:08.895Z",
+ "updated": "2026-12-29T23:30:26.240Z",
  "source": "https://robloxden.com/game-codes/1-tongue-escape"
 }

@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "FATESPINS",
+   "reward": "20 Fate Spins"
+  },
+  {
    "code": "4000CCU",
    "reward": "50 Clan Spins , 10 Fate Spins , and 1 Breathing/Art Reset"
   },
@@ -21,10 +25,6 @@
   {
    "code": "2000CCU",
    "reward": "50 Clan Spins"
-  },
-  {
-   "code": "FATESPINS",
-   "reward": "20 Fate Spins"
   },
   {
    "code": "HAPPYEASTER!",
@@ -63,6 +63,6 @@
    "reward": "10 Mystery Ores"
   }
  ],
- "updated": "2026-12-28T05:47:55.817Z",
+ "updated": "2026-12-29T23:30:13.762Z",
  "source": "https://robloxden.com/game-codes/weak-legacy-2"
 }

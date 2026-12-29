@@ -19,10 +19,6 @@
    "reward": "30 Lucky Weapon Spins , 20 Lucky Perk Spins , and 20 Traits"
   },
   {
-   "code": "RUPTURESHOTFIX",
-   "reward": "5M Coins , 100 Lucky Weapon Spins , 1 Tier 1 Rupture , 3 Tier 1 Cataly"
-  },
-  {
    "code": "SorryForBadCode",
    "reward": "25 Lucky Weapon Spins , 25 Lucky Perk Spins , 50 Raid Tickets , 100 Tr"
   },
@@ -169,6 +165,10 @@
   {
    "code": "AnchorEvo!",
    "reward": "50 Lucky Spins and 50 Traits"
+  },
+  {
+   "code": "RUPTURESHOTFIX",
+   "reward": "5M Coins , 100 Lucky Weapon Spins , 1 Tier 1 Rupture , 3 Tier 1 Cataly"
   },
   {
    "code": "CursedBuffs!",
@@ -419,6 +419,6 @@
    "reward": "30 Lucky Weapon Spins and 30 Lucky Perk Spins"
   }
  ],
- "updated": "2026-12-28T05:43:51.012Z",
+ "updated": "2026-12-29T23:26:33.158Z",
  "source": "https://robloxden.com/game-codes/hunty-zombie"
 }

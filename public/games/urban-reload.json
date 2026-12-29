@@ -11,10 +11,6 @@
    "reward": "100K Cash"
   },
   {
-   "code": "SUN",
-   "reward": "100K Cash"
-  },
-  {
    "code": "DATA",
    "reward": "100K Cash"
   },
@@ -25,8 +21,12 @@
   {
    "code": "SORRYFORLATE",
    "reward": "100K Cash"
+  },
+  {
+   "code": "Voidevent",
+   "reward": "250,000 Cash"
   }
  ],
- "updated": "2026-12-28T05:46:44.226Z",
+ "updated": "2026-12-29T23:29:05.293Z",
  "source": "https://robloxden.com/game-codes/urban-reload"
 }

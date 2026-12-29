@@ -1,24 +1,7 @@
 {
  "slug": "brick-a-house",
  "name": "Brick a House",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "EGG",
-   "reward": "1 Brick Egg"
-  },
-  {
-   "code": "WELCOME",
-   "reward": "100 Gems"
-  },
-  {
-   "code": "WHEEL",
-   "reward": "1 Wheel Spin"
-  }
- ],
- "updated": "2026-12-28T05:49:18.864Z",
+ "codes": [],
+ "updated": "2026-12-29T23:31:33.011Z",
  "source": "https://robloxden.com/game-codes/brick-a-house"
 }

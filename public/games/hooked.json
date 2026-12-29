@@ -7,16 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "TRAITFORGING",
-   "reward": "5 Forge Stones"
-  },
-  {
    "code": "HOOKED7KLIKES",
    "reward": "500 Gold and 10 Skill Shards"
   },
   {
    "code": "HOOKED4KLIKES",
-   "reward": "400 Gold"
+   "reward": "300 Gold"
   },
   {
    "code": "HOOKED3KLIKES",
@@ -40,17 +36,17 @@
   },
   {
    "code": "JOINHOOKEDDC",
-   "reward": "500 Gold"
+   "reward": "400 Gold"
+  },
+  {
+   "code": "TRAITFORGING",
+   "reward": "5 Forge Stones"
   },
   {
    "code": "HOOKRUSH",
    "reward": "500 Event Currency"
-  },
-  {
-   "code": "HOOKEDDC10K",
-   "reward": "500 Gold"
   }
  ],
- "updated": "2026-12-28T05:47:01.700Z",
+ "updated": "2026-12-29T23:29:22.090Z",
  "source": "https://robloxden.com/game-codes/hooked"
 }

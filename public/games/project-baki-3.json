@@ -91,14 +91,6 @@
    "reward": "300 Summer Board Points , 4M Untradeable Yen and 300 Summer Points"
   },
   {
-   "code": "FREEBALLZ",
-   "reward": "3 Dragonballs"
-  },
-  {
-   "code": "DBZUPD1",
-   "reward": "1,000,000 Yen and a 7 Star Dragon Ball"
-  },
-  {
    "code": "DBZDELAY",
    "reward": "1,000,000 Yen and a Dark Soul"
   },
@@ -127,10 +119,14 @@
    "reward": "the Rewards"
   },
   {
-   "code": "YUJIFISHBOY",
-   "reward": "Yen and Stat Resets"
+   "code": "FREEBALLZ",
+   "reward": "3 Dragonballs"
+  },
+  {
+   "code": "DBZUPD1",
+   "reward": "1,000,000 Yen and a 7 Star Dragon Ball"
   }
  ],
- "updated": "2026-12-28T05:44:45.029Z",
+ "updated": "2026-12-29T23:27:20.627Z",
  "source": "https://robloxden.com/game-codes/project-baki-3"
 }

@@ -7,18 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "viperclipz",
-   "reward": "A Free Reward"
-  },
-  {
-   "code": "90mVisits",
-   "reward": "Cash Boost (15 minutes)"
-  },
-  {
-   "code": "AfterrFluff",
-   "reward": "Free Rewards"
-  },
-  {
    "code": "80mVisits",
    "reward": "Sunstone Boost (5 minutes)"
   },
@@ -67,10 +55,18 @@
    "reward": "2x OV15 Fan"
   },
   {
-   "code": "newyear2024",
-   "reward": "All Boosts (10 minutes)"
+   "code": "viperclipz",
+   "reward": "A Free Reward"
+  },
+  {
+   "code": "90mVisits",
+   "reward": "Cash Boost (15 minutes)"
+  },
+  {
+   "code": "AfterrFluff",
+   "reward": "Free Rewards"
   }
  ],
- "updated": "2026-12-28T05:45:36.973Z",
+ "updated": "2026-12-29T23:28:05.864Z",
  "source": "https://robloxden.com/game-codes/custom-pc-tycoon"
 }

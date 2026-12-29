@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "100KMOREWOOD",
+   "reward": "100,000 Wood"
+  },
+  {
    "code": "100KBRICK",
    "reward": "100,000 Brick"
   },
@@ -19,14 +23,14 @@
    "reward": "a Free Default Skin"
   },
   {
-   "code": "100KMOREWOOD",
-   "reward": "100,000 Wood"
-  },
-  {
    "code": "300KMEMBERS",
    "reward": "3,000 B-Bucks"
+  },
+  {
+   "code": "AUGUSTCOMP",
+   "reward": "8,000 Wood"
   }
  ],
- "updated": "2026-12-28T05:43:08.853Z",
+ "updated": "2026-12-29T23:25:56.586Z",
  "source": "https://robloxden.com/game-codes/fortblox"
 }

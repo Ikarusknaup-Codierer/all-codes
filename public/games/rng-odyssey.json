@@ -15,18 +15,18 @@
    "reward": "Reward"
   },
   {
-   "code": "WELOVEDELAYS",
-   "reward": "Free In-Game Rewards"
-  },
-  {
    "code": "SORRYFORRESTART",
    "reward": "XP Potion And Luck Potion"
   },
   {
    "code": "RELEASE",
    "reward": "200 Coins and 150 Gems"
+  },
+  {
+   "code": "MATERIALS",
+   "reward": "1 Gems Potion and 1 XP Potion"
   }
  ],
- "updated": "2026-12-28T05:36:01.704Z",
+ "updated": "2026-12-29T23:19:26.166Z",
  "source": "https://robloxden.com/game-codes/rng-odyssey"
 }

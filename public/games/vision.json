@@ -31,14 +31,14 @@
    "reward": "1,000 UT"
   },
   {
-   "code": "2500LIKES",
-   "reward": "500 UT"
-  },
-  {
    "code": "2000CCU",
    "reward": "500 UT, 1 Prod Spin, 1 Flow Spin, And 1 SP Reset"
+  },
+  {
+   "code": "ANNOYINGMATCHMAKING",
+   "reward": "1 Prod Spin, 1 Flow Spin, And 1 SP Reset"
   }
  ],
- "updated": "2026-12-28T05:50:15.169Z",
+ "updated": "2026-12-29T23:32:26.349Z",
  "source": "https://robloxden.com/game-codes/vision"
 }

@@ -1,7 +1,32 @@
 {
  "slug": "brawl-rng",
  "name": "Brawl RNG",
- "codes": [],
- "updated": "2026-12-27T22:12:47.616Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "NewSzn!",
+   "reward": "1 Golden Dice"
+  },
+  {
+   "code": "NOVA",
+   "reward": "50 Boxes"
+  },
+  {
+   "code": "10KLIKES",
+   "reward": "10 Boxes and 5 Mega Boxes"
+  },
+  {
+   "code": "DEMONIC",
+   "reward": "5 Omega Boxes"
+  },
+  {
+   "code": "ANGELIC",
+   "reward": "5 Omega Boxes"
+  }
+ ],
+ "updated": "2026-12-29T15:01:15.034Z",
  "source": "https://robloxden.com/game-codes/brawl-rng"
 }

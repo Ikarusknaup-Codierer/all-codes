@@ -11,22 +11,22 @@
    "reward": "500 Credits"
   },
   {
-   "code": "FREE_CREDITS",
-   "reward": "Credits"
-  },
-  {
    "code": "100kMembers",
    "reward": "1,000 Credits"
   },
   {
-   "code": "100k",
-   "reward": "Freebies"
+   "code": "80kMembers",
+   "reward": "500 Credits"
+  },
+  {
+   "code": "OopsiesSorry",
+   "reward": "2500 Credits"
   },
   {
    "code": "30kMembers",
    "reward": "500 Credits"
   }
  ],
- "updated": "2026-12-27T22:02:54.246Z",
+ "updated": "2026-12-29T14:50:47.969Z",
  "source": "https://robloxden.com/game-codes/lone-survival"
 }

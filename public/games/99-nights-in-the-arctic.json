@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "awardwinner_yay",
-   "reward": "15 Gems and 3 Random Flames"
-  },
-  {
    "code": "X40KLIKEZ",
    "reward": "100 Gems"
   },
@@ -19,14 +15,18 @@
    "reward": "5 Gems"
   },
   {
+   "code": "awardwinner_yay",
+   "reward": "15 Gems and 3 Random Flames"
+  },
+  {
    "code": "X20KLIKEZ",
    "reward": "30 Gems"
   },
   {
    "code": "X15KLIKEZ",
-   "reward": "30 Gems"
+   "reward": "70 Gems"
   }
  ],
- "updated": "2026-12-27T22:02:18.792Z",
+ "updated": "2026-12-29T14:50:07.997Z",
  "source": "https://robloxden.com/game-codes/99-nights-in-the-arctic"
 }

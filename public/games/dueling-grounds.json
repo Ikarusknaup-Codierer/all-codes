@@ -11,10 +11,6 @@
    "reward": "1,000 Coins and 100 Gems"
   },
   {
-   "code": "NightOfHallows",
-   "reward": "500 Coins and 100 Gems"
-  },
-  {
    "code": "MidSeasonUpdate",
    "reward": "1,250 Coins and 150 Gems"
   },
@@ -23,10 +19,14 @@
    "reward": "1,000 Coins and 125 Gems"
   },
   {
+   "code": "HappyNewYear",
+   "reward": "850 Coins and 50 Gems"
+  },
+  {
    "code": "FirstSpecialCode",
    "reward": "650 Coins and 75 Gems"
   }
  ],
- "updated": "2026-12-27T22:06:15.377Z",
+ "updated": "2026-12-29T14:54:17.883Z",
  "source": "https://robloxden.com/game-codes/dueling-grounds"
 }

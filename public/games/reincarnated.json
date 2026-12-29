@@ -1,7 +1,32 @@
 {
  "slug": "reincarnated",
  "name": "Reincarnated",
- "codes": [],
- "updated": "2026-12-27T22:13:40.421Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Retrooooo",
+   "reward": "2,500 Rocoins and 3 Solar Boxes"
+  },
+  {
+   "code": "StPattys",
+   "reward": "2,500 Lucky Clovers and 3 Solar Boxes"
+  },
+  {
+   "code": "Pointer",
+   "reward": "Reward"
+  },
+  {
+   "code": "Blueprints",
+   "reward": "Reward"
+  },
+  {
+   "code": "Fixes",
+   "reward": "Reward"
+  }
+ ],
+ "updated": "2026-12-29T15:02:09.893Z",
  "source": "https://robloxden.com/game-codes/reincarnated"
 }

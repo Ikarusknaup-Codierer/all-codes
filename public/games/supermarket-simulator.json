@@ -11,12 +11,8 @@
    "reward": "1,500 Cash"
   },
   {
-   "code": "Outstanding",
-   "reward": "1,400 Cash"
-  },
-  {
    "code": "Favorites200k",
-   "reward": "2,000 Cash"
+   "reward": "2500 Cash"
   },
   {
    "code": "Awesome25k",
@@ -25,8 +21,12 @@
   {
    "code": "Great5k",
    "reward": "5 Minutes Of Double Buff Boost"
+  },
+  {
+   "code": "Outstanding",
+   "reward": "Z"
   }
  ],
- "updated": "2026-12-27T22:08:57.857Z",
+ "updated": "2026-12-29T14:57:17.667Z",
  "source": "https://robloxden.com/game-codes/supermarket-simulator"
 }

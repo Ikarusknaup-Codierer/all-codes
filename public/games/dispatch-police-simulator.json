@@ -1,7 +1,32 @@
 {
  "slug": "dispatch-police-simulator",
  "name": "Dispatch: Police Simulator",
- "codes": [],
- "updated": "2026-12-27T22:12:15.959Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "MEGAUPDATE1",
+   "reward": "$222 Cash"
+  },
+  {
+   "code": "STREET",
+   "reward": "$123 Cash"
+  },
+  {
+   "code": "NEVERDESCENDING",
+   "reward": "606 Cash"
+  },
+  {
+   "code": "POLICEDISPATCH",
+   "reward": "101 Cash"
+  },
+  {
+   "code": "NEWMAP",
+   "reward": "606 Cash"
+  }
+ ],
+ "updated": "2026-12-29T15:00:41.485Z",
  "source": "https://robloxden.com/game-codes/dispatch-police-simulator"
 }

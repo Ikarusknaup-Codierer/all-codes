@@ -7,15 +7,15 @@
    "reward": "Description"
   },
   {
-   "code": "THENEWHOPE",
-   "reward": "50000 Credits"
-  },
-  {
    "code": "ForTheGreatestDarkness",
    "reward": "50 Crystals"
   },
   {
    "code": "OMICRON",
+   "reward": "Rewards"
+  },
+  {
+   "code": "OMEGA",
    "reward": "Rewards"
   },
   {
@@ -27,6 +27,6 @@
    "reward": "10000 Credits"
   }
  ],
- "updated": "2026-12-27T22:09:19.523Z",
+ "updated": "2026-12-29T14:57:40.151Z",
  "source": "https://robloxden.com/game-codes/1-speed-and-1-jump-every-second"
 }

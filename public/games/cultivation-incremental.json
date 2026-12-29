@@ -31,10 +31,6 @@
    "reward": "68 Aptitude Spins"
   },
   {
-   "code": "1kLikes!!!",
-   "reward": "20 Jade Tokens"
-  },
-  {
    "code": "250KVisits",
    "reward": "25 Jade Tokens"
   },
@@ -65,8 +61,12 @@
   {
    "code": "NEWMAP",
    "reward": "20 Jade Tokens"
+  },
+  {
+   "code": "1kLikes!!!",
+   "reward": "20 Jade Tokens"
   }
  ],
- "updated": "2026-12-27T22:08:23.608Z",
+ "updated": "2026-12-29T14:56:38.616Z",
  "source": "https://robloxden.com/game-codes/cultivation-incremental"
 }

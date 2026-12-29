@@ -7,8 +7,12 @@
    "reward": "Description"
   },
   {
-   "code": "1million",
-   "reward": "100 Coins"
+   "code": "mimic2",
+   "reward": "1,000 FazTokens"
+  },
+  {
+   "code": "golden2026",
+   "reward": "1,000 Coins"
   },
   {
    "code": "VICT0RY",
@@ -21,12 +25,8 @@
   {
    "code": "likes23",
    "reward": "Free Rewards"
-  },
-  {
-   "code": "4thofjuly",
-   "reward": "500 Coins"
   }
  ],
- "updated": "2026-12-27T22:03:48.525Z",
+ "updated": "2026-12-29T14:51:49.003Z",
  "source": "https://robloxden.com/game-codes/five-nights-hunted"
 }

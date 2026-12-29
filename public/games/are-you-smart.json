@@ -1,7 +1,28 @@
 {
  "slug": "are-you-smart",
  "name": "Are You Smart?",
- "codes": [],
- "updated": "2026-12-27T22:13:52.737Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "100 Bucks"
+  },
+  {
+   "code": "test",
+   "reward": "5 Bucks"
+  },
+  {
+   "code": "FOURBOATS",
+   "reward": "75 Bucks"
+  },
+  {
+   "code": "THANKYOU",
+   "reward": "50 Bucks"
+  }
+ ],
+ "updated": "2026-12-29T15:02:23.845Z",
  "source": "https://robloxden.com/game-codes/are-you-smart"
 }

@@ -7,14 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "CORSAIR",
-   "reward": "1 Mythical Chest"
-  },
-  {
-   "code": "PXPVEF",
-   "reward": "10 Super Pear and 3 Celestial Genesis Fruit"
-  },
-  {
    "code": "VELOROS",
    "reward": "5,000 Wanderer's Coin"
   },
@@ -111,8 +103,16 @@
    "reward": "12,000 Wanderer's Coins"
   },
   {
+   "code": "CORSAIR",
+   "reward": "1 Mythical Chest"
+  },
+  {
    "code": "BIGOPUS",
    "reward": "1 Nightmare Bloodcore Egg"
+  },
+  {
+   "code": "PXPVEF",
+   "reward": "10 Super Pear and 3 Celestial Genesis Fruit"
   },
   {
    "code": "NEXA",
@@ -139,6 +139,6 @@
    "reward": "2K Lamp Tokens and 2 Genesis Fruits"
   }
  ],
- "updated": "2026-12-27T13:08:03.974Z",
+ "updated": "2026-12-29T14:48:04.049Z",
  "source": "https://robloxden.com/game-codes/catch-a-monster"
 }

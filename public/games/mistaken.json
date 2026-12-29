@@ -1,7 +1,52 @@
 {
  "slug": "mistaken",
  "name": "Mistaken",
- "codes": [],
- "updated": "2026-12-27T13:08:04.967Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "67",
+   "reward": "67 Money and 6.7 Malice"
+  },
+  {
+   "code": "Gullible",
+   "reward": "-100 Money"
+  },
+  {
+   "code": "Mistaken",
+   "reward": "250 Money"
+  },
+  {
+   "code": "Sixer",
+   "reward": "666 Money"
+  },
+  {
+   "code": "NewMap",
+   "reward": "100 Money"
+  },
+  {
+   "code": "Killer",
+   "reward": "5 Malice"
+  },
+  {
+   "code": "NerfJohnDoe",
+   "reward": "200 Money"
+  },
+  {
+   "code": "Homeless",
+   "reward": "the Speed Skin"
+  },
+  {
+   "code": "AlienzAreReal!",
+   "reward": "1,000 Cash"
+  },
+  {
+   "code": "SanchoRework",
+   "reward": "1,500 Money"
+  }
+ ],
+ "updated": "2026-12-29T14:48:05.205Z",
  "source": "https://robloxden.com/game-codes/mistaken"
 }

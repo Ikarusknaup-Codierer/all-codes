@@ -15,10 +15,6 @@
    "reward": "150 Gems"
   },
   {
-   "code": "GIVEWORLDSTONE",
-   "reward": "1 Worldline Stone"
-  },
-  {
    "code": "DOUBLEDAGGERS",
    "reward": "1 Double Daggers"
   },
@@ -131,14 +127,14 @@
    "reward": "500 Gems , 1 Potion Bundle , and 5 Dungeon Keys"
   },
   {
-   "code": "FATESOON",
-   "reward": "5,000 Petals"
+   "code": "WORLDSTONES",
+   "reward": "1 World Stone"
   },
   {
-   "code": "1MVISITLETSGOO",
-   "reward": "250 Gems , 3 Wheel Spins , and 2 Dungeon Keys"
+   "code": "RELEASED!",
+   "reward": "500 Gems , All Potions , and 10 Talent Rerolls"
   }
  ],
- "updated": "2026-12-27T22:10:11.997Z",
+ "updated": "2026-12-29T14:58:37.049Z",
  "source": "https://robloxden.com/game-codes/anime-tactical-simulator"
 }

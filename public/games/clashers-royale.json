@@ -11,12 +11,12 @@
    "reward": "3 Lucky Drop"
   },
   {
-   "code": "BATTLERAM",
+   "code": "LUCKYDROP",
    "reward": "3 Lucky Drops"
   },
   {
-   "code": "LUCKYDROP",
-   "reward": "3 Lucky Drops"
+   "code": "JUNGLEARENA",
+   "reward": "100 Gems"
   },
   {
    "code": "BUGFIX",
@@ -27,6 +27,6 @@
    "reward": "200 Gems"
   }
  ],
- "updated": "2026-12-27T22:12:48.260Z",
+ "updated": "2026-12-29T15:01:15.766Z",
  "source": "https://robloxden.com/game-codes/clashers-royale"
 }

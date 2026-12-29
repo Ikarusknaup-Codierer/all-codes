@@ -1,7 +1,32 @@
 {
  "slug": "crash-bots",
  "name": "Crash Bots",
- "codes": [],
- "updated": "2026-12-27T13:07:34.048Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "carlos",
+   "reward": "200 Gems"
+  },
+  {
+   "code": "tradinTime",
+   "reward": "75 Gems"
+  },
+  {
+   "code": "du3l",
+   "reward": "150 Gems"
+  },
+  {
+   "code": "LETSGONOW",
+   "reward": "Freebies"
+  },
+  {
+   "code": "GOGOGO",
+   "reward": "Freebies"
+  }
+ ],
+ "updated": "2026-12-29T14:47:27.970Z",
  "source": "https://robloxden.com/game-codes/crash-bots"
 }

@@ -11,10 +11,6 @@
    "reward": "the Posha Diamond Car"
   },
   {
-   "code": "THANKYOU",
-   "reward": "Reward"
-  },
-  {
    "code": "UPDATE",
    "reward": "Reward"
   },
@@ -25,8 +21,12 @@
   {
    "code": "RACER2025",
    "reward": "500 Coins And A Rare Spoiler"
+  },
+  {
+   "code": "SPEEDYUPGRADE",
+   "reward": "A Free Engine Upgrade"
   }
  ],
- "updated": "2026-12-27T22:12:17.877Z",
+ "updated": "2026-12-29T15:00:43.377Z",
  "source": "https://robloxden.com/game-codes/grow-a-car"
 }

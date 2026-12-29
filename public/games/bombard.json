@@ -1,7 +1,32 @@
 {
  "slug": "bombard",
  "name": "BOMBARD",
- "codes": [],
- "updated": "2026-12-27T13:07:50.660Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "free21",
+   "reward": "20,000 Tokens"
+  },
+  {
+   "code": "bombarddiscord",
+   "reward": "50,000 Tokens"
+  },
+  {
+   "code": "free20",
+   "reward": "20,000 Tokens"
+  },
+  {
+   "code": "free18",
+   "reward": "Tokens"
+  },
+  {
+   "code": "free8",
+   "reward": "20,000 Tokens"
+  }
+ ],
+ "updated": "2026-12-29T14:47:48.151Z",
  "source": "https://robloxden.com/game-codes/bombard"
 }

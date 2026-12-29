@@ -1,7 +1,16 @@
 {
  "slug": "gnomes",
  "name": "Gnomes!",
- "codes": [],
- "updated": "2026-12-27T13:08:01.238Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASE!",
+   "reward": "125 Coins"
+  }
+ ],
+ "updated": "2026-12-29T14:48:00.510Z",
  "source": "https://robloxden.com/game-codes/gnomes"
 }

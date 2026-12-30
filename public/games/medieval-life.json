@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
+   "code": "SPOOKYSEASON",
+   "reward": "III Knight EXP, III Noble EXP, III Priest EXP, III Monarch EXP and III"
+  },
+  {
    "code": "KNIGHTUPGRADE",
    "reward": "Freebies"
   },
   {
    "code": "BAKERSDOZEN",
    "reward": "1,000 Villager EXP"
-  },
-  {
-   "code": "GETTOWORK",
-   "reward": "676 Priest EXP and 676 Knight EXP"
   },
   {
    "code": "BIGBOOM24",
@@ -27,6 +27,6 @@
    "reward": "567 Gold and 267 EXP for all roles"
   }
  ],
- "updated": "2026-12-29T01:47:41.966Z",
+ "updated": "2026-12-30T14:04:26.248Z",
  "source": "https://robloxden.com/game-codes/medieval-life"
 }

@@ -15,10 +15,18 @@
    "reward": "a Super Training Potion and 500 Candies"
   },
   {
-   "code": "DRAGONROAR",
-   "reward": "30 Dragon Scales"
+   "code": "LAPIS",
+   "reward": "a Lapis"
+  },
+  {
+   "code": "TRAININGFIX",
+   "reward": "a Training Potion and a Super Training Potion"
+  },
+  {
+   "code": "UPD2",
+   "reward": "a Super Lucky Potion"
   }
  ],
- "updated": "2026-12-29T01:42:43.571Z",
+ "updated": "2026-12-30T13:59:38.870Z",
  "source": "https://robloxden.com/game-codes/magic-loot"
 }

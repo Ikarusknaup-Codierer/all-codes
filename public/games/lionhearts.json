@@ -1,7 +1,20 @@
 {
  "slug": "lionhearts",
  "name": "Lionhearts",
- "codes": [],
- "updated": "2026-12-29T01:52:37.621Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FRGLD",
+   "reward": "50 Gold"
+  },
+  {
+   "code": "ThankYou",
+   "reward": "exclusive rewards for new servers"
+  }
+ ],
+ "updated": "2026-12-30T14:09:31.192Z",
  "source": "https://robloxden.com/game-codes/lionhearts"
 }

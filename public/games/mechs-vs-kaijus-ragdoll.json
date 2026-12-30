@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
+   "code": "JUNGLE",
+   "reward": "4 Packs"
+  },
+  {
    "code": "DRILL",
    "reward": "2 Packs"
   },
   {
    "code": "500KVISITS",
    "reward": "a Packs"
-  },
-  {
-   "code": "1KACTIVE",
-   "reward": "1,000 Scraps"
   },
   {
    "code": "BUGS",
@@ -27,6 +27,6 @@
    "reward": "a 2x Scrap Boost (10 Minutes)"
   }
  ],
- "updated": "2026-12-29T01:47:30.693Z",
+ "updated": "2026-12-30T14:04:15.261Z",
  "source": "https://robloxden.com/game-codes/mechs-vs-kaijus-ragdoll"
 }

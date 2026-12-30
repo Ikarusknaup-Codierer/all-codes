@@ -19,14 +19,14 @@
    "reward": "1 Potion"
   },
   {
-   "code": "1MVISITS",
+   "code": "200KVISITS",
    "reward": "1 Coins Potion"
   },
   {
-   "code": "200KVISITS",
-   "reward": "1 Coins Potion"
+   "code": "2KLIKES",
+   "reward": "1 EXP Potion"
   }
  ],
- "updated": "2026-12-29T01:47:52.535Z",
+ "updated": "2026-12-30T14:04:36.628Z",
  "source": "https://robloxden.com/game-codes/anime-loot-odyssey"
 }

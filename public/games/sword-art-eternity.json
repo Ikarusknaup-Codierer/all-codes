@@ -19,18 +19,22 @@
    "reward": "2x Luck (1 Hour)"
   },
   {
+   "code": "DEATHMODE",
+   "reward": "1.5x Exp (1 Hour)"
+  },
+  {
    "code": "FLOOR2STORY",
    "reward": "2x Col (1 Hours) and 2x Luck (1 Hours)"
   },
   {
-   "code": "DEATHMODE",
-   "reward": "1.5x Exp (1 Hour)"
+   "code": "FSCDWEEMM",
+   "reward": "Floor 1 Boss Code"
   },
   {
    "code": "STORYMODE",
    "reward": "a Reward"
   }
  ],
- "updated": "2026-12-29T01:39:27.470Z",
+ "updated": "2026-12-30T13:56:35.056Z",
  "source": "https://robloxden.com/game-codes/sword-art-eternity"
 }

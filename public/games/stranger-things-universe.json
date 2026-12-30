@@ -1,7 +1,32 @@
 {
  "slug": "stranger-things-universe",
  "name": "Stranger Things: Universe",
- "codes": [],
- "updated": "2026-12-29T01:52:11.674Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "S5REVEAL",
+   "reward": "500 Waffles (Coins)"
+  },
+  {
+   "code": "STRANGERTHINGSUNIVERSE",
+   "reward": "3,000 Waffles (Coins)"
+  },
+  {
+   "code": "BUGFIXES",
+   "reward": "­"
+  },
+  {
+   "code": "4MVISITS",
+   "reward": "4,000 Waffles (Coins)"
+  },
+  {
+   "code": "BEGINNER",
+   "reward": "­"
+  }
+ ],
+ "updated": "2026-12-30T14:09:04.765Z",
  "source": "https://robloxden.com/game-codes/stranger-things-universe"
 }

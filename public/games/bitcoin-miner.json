@@ -1,36 +1,7 @@
 {
  "slug": "bitcoin-miner",
  "name": "Bitcoin Miner",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "CHANGEPROGRESS",
-   "reward": "This code Changes the beta version to the regular version"
-  },
-  {
-   "code": "FREELVL",
-   "reward": "1 Level"
-  },
-  {
-   "code": "EXTRA",
-   "reward": "1 Starter Electricity Box"
-  },
-  {
-   "code": "SANDFLOOR",
-   "reward": "the Sand Plot Floor"
-  },
-  {
-   "code": "LongBoost",
-   "reward": "a 5 Minute x4 Boost"
-  },
-  {
-   "code": "STONEBOOST",
-   "reward": "1 Super Mining Boost"
-  }
- ],
- "updated": "2026-12-29T01:51:05.543Z",
+ "codes": [],
+ "updated": "2026-12-30T14:07:56.439Z",
  "source": "https://robloxden.com/game-codes/bitcoin-miner"
 }

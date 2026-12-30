@@ -15,18 +15,18 @@
    "reward": "10 Race Rolls , 10 Subordinate Rolls , 10 Skill Rolls , 10 Trait Rolls"
   },
   {
-   "code": "14KLIKES",
-   "reward": "15 Race Rolls , 5 Subordinate Rolls , 5 Skill Rolls , 5 Trait Rolls , "
+   "code": "600KVISITS",
+   "reward": "5 Race Rolls , 5 Spirit Rolls , and 5 Skill Rolls"
   },
   {
-   "code": "UNINVITED",
-   "reward": "5 Race Rolls , 5 Subordinate Rolls , 5 Spirit Rolls , and 5 Trait Roll"
-  },
-  {
-   "code": "300KVISITS",
+   "code": "450KVISITS",
    "reward": "5 Race Rolls , 3 Skill Rolls , and 3 Spirit Roll 3s"
+  },
+  {
+   "code": "SPIRITS",
+   "reward": "rewards"
   }
  ],
- "updated": "2026-12-29T01:50:17.893Z",
+ "updated": "2026-12-30T14:07:10.635Z",
  "source": "https://robloxden.com/game-codes/tensura-incremental"
 }

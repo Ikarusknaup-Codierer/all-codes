@@ -1,7 +1,16 @@
 {
  "slug": "shrink-for-eggs",
  "name": "Shrink For Eggs",
- "codes": [],
- "updated": "2026-12-29T01:52:12.765Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Release",
+   "reward": "250,000 Cash , 1 Trex Egg , and 100 Event Pass EXP"
+  }
+ ],
+ "updated": "2026-12-30T14:09:05.872Z",
  "source": "https://robloxden.com/game-codes/shrink-for-eggs"
 }

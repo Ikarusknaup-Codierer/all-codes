@@ -11,22 +11,22 @@
    "reward": "15,000 Cash"
   },
   {
-   "code": "daytime",
-   "reward": "Changes the Time of Day to 8:00 AM"
+   "code": "1star",
+   "reward": "Changes the Police Star Alert to Level 1"
+  },
+  {
+   "code": "allskills",
+   "reward": "Unlocks All of the Skills on the Skill Tree"
   },
   {
    "code": "nighttime",
    "reward": "Changes the Time of Day to 0:00 AM"
   },
   {
-   "code": "sostaheist",
-   "reward": "3.5K Cash"
-  },
-  {
-   "code": "20MILLION",
-   "reward": "9,000 Cash"
+   "code": "stealpickupnew",
+   "reward": "May Have Spawned the Bolthorn Family MkV"
   }
  ],
- "updated": "2026-12-29T01:43:35.175Z",
+ "updated": "2026-12-30T14:00:27.413Z",
  "source": "https://robloxden.com/game-codes/thief-simulator"
 }

@@ -1,7 +1,32 @@
 {
  "slug": "burgeria-tycoon",
  "name": "Burgeria Tycoon",
- "codes": [],
- "updated": "2026-12-29T15:00:35.892Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "NEW",
+   "reward": "a 5 Minute 2x Money Boost"
+  },
+  {
+   "code": "FOLLOWTIJORO",
+   "reward": "a 5 Minute 2x Money Boost"
+  },
+  {
+   "code": "15KLIKES",
+   "reward": "a 10 Minute 2x Money Boost"
+  },
+  {
+   "code": "5KFOLLOWERS",
+   "reward": "a 5 Minute 2x Money Boost"
+  },
+  {
+   "code": "350KVISITS",
+   "reward": "a 5 Minute 2x Money Boost"
+  }
+ ],
+ "updated": "2026-12-30T23:53:49.815Z",
  "source": "https://robloxden.com/game-codes/burgeria-tycoon"
 }

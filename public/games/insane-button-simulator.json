@@ -7,22 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "300Likes",
-   "reward": "150 Gems"
-  },
-  {
-   "code": "Holidays",
+   "code": "200Likes",
    "reward": "100 Gems"
   },
   {
-   "code": "NewYear",
-   "reward": "1,000 Snowflakes"
+   "code": "ByeHalloween",
+   "reward": "1 2x Gems Potion"
   },
   {
-   "code": "Crater",
-   "reward": "50 Gems"
+   "code": "15K_LIKES",
+   "reward": "200 Gems"
+  },
+  {
+   "code": "TH3_GR1M_R34P3R",
+   "reward": "400 Gems"
+  },
+  {
+   "code": "1NS4NITY",
+   "reward": "300 Gems"
   }
  ],
- "updated": "2026-12-29T14:52:42.256Z",
+ "updated": "2026-12-30T23:46:09.693Z",
  "source": "https://robloxden.com/game-codes/insane-button-simulator"
 }

@@ -1,7 +1,24 @@
 {
  "slug": "stone-miner-evolution",
  "name": "Stone Miner Evolution",
- "codes": [],
- "updated": "2026-12-29T15:00:29.821Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "map5",
+   "reward": "1 Bronze Treasure Chest"
+  },
+  {
+   "code": "newstone",
+   "reward": "3 Trophy Potions"
+  },
+  {
+   "code": "good1000",
+   "reward": "2 Trophy Potions V"
+  }
+ ],
+ "updated": "2026-12-30T23:53:43.735Z",
  "source": "https://robloxden.com/game-codes/stone-miner-evolution"
 }

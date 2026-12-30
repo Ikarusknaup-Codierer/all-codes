@@ -1,7 +1,32 @@
 {
  "slug": "hide-the-body",
  "name": "Hide the body",
- "codes": [],
- "updated": "2026-12-29T15:00:40.764Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "NewLobby!",
+   "reward": "1,000 Cash"
+  },
+  {
+   "code": "200M",
+   "reward": "rewards"
+  },
+  {
+   "code": "OnceCommonCrate",
+   "reward": "a Common Crate"
+  },
+  {
+   "code": "HereBeUpdate",
+   "reward": "rewards"
+  },
+  {
+   "code": "MoreCode",
+   "reward": "rewards"
+  }
+ ],
+ "updated": "2026-12-30T23:53:55.342Z",
  "source": "https://robloxden.com/game-codes/hide-the-body"
 }

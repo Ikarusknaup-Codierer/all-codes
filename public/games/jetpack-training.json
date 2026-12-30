@@ -19,14 +19,14 @@
    "reward": "1 Starting Potion"
   },
   {
-   "code": "update2",
+   "code": "update1",
    "reward": "20 Wins"
   },
   {
-   "code": "update1",
-   "reward": "20 Wins"
+   "code": "onemillion",
+   "reward": "1 Power Potion"
   }
  ],
- "updated": "2026-12-29T14:52:09.244Z",
+ "updated": "2026-12-30T23:45:39.941Z",
  "source": "https://robloxden.com/game-codes/jetpack-training"
 }

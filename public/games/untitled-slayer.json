@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "!halloweenevent2026",
-   "reward": "5 Unstable Clan Reroll Potion , 5 Unstable BDA Reroll Potion , 5 Unsta"
-  },
-  {
    "code": "!halloweenboost2026",
    "reward": "1 Hour of X2 Drop and 1 Hour of X2 Yen"
   },
@@ -21,6 +17,10 @@
   {
    "code": "ireadtips",
    "reward": "1 Unstable Clan Reroll Potion"
+  },
+  {
+   "code": "!halloweenevent2026",
+   "reward": "5 Unstable Clan Reroll Potion , 5 Unstable BDA Reroll Potion , 5 Unsta"
   },
   {
    "code": "!clanadvisorfix",
@@ -71,6 +71,6 @@
    "reward": "2x Drop Rate Boost (2 Hours) and 2x Yen Boost (2 Hours)"
   }
  ],
- "updated": "2026-12-29T15:00:04.763Z",
+ "updated": "2026-12-30T23:53:19.007Z",
  "source": "https://robloxden.com/game-codes/untitled-slayer"
 }

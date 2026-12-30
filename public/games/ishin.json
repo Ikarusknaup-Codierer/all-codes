@@ -11,22 +11,22 @@
    "reward": "Rerolls"
   },
   {
-   "code": "COOKING",
-   "reward": "Rerolls"
-  },
-  {
-   "code": "fixedlol",
-   "reward": "Rewards"
-  },
-  {
    "code": "NEWUI",
    "reward": "12,500 Yen"
   },
   {
-   "code": "RIDE",
-   "reward": "13,500 Yen"
+   "code": "1M",
+   "reward": "45 Rerolls"
+  },
+  {
+   "code": "srydude",
+   "reward": "35 Rerolls"
+  },
+  {
+   "code": "SKATE",
+   "reward": "65 Rerolls"
   }
  ],
- "updated": "2026-12-29T14:57:47.855Z",
+ "updated": "2026-12-30T23:51:02.063Z",
  "source": "https://robloxden.com/game-codes/ishin"
 }

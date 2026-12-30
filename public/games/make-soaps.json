@@ -15,14 +15,18 @@
    "reward": "50 Scent Capsules , 2,000 Coins , 300 Acorns , and 25 Candles"
   },
   {
-   "code": "TOASTY",
-   "reward": "5 Scent Capsules , 500 Coins , and 50 Acorns"
+   "code": "FIREPLACE",
+   "reward": "15 Scent Capsules , 500 Coins , and 100 Acorns"
   },
   {
-   "code": "CABINET",
-   "reward": "25 Scent Capsules"
+   "code": "500KVISITS",
+   "reward": "30 Scent Capsules"
+  },
+  {
+   "code": "50KPLAYS",
+   "reward": "50 Scent Capsules"
   }
  ],
- "updated": "2026-12-29T14:47:40.544Z",
+ "updated": "2026-12-30T23:41:28.751Z",
  "source": "https://robloxden.com/game-codes/make-soaps"
 }

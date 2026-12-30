@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "CALAMITY_TESTER",
-   "reward": "50 Spins"
-  },
-  {
    "code": "SANTA_SHUTDOWN",
    "reward": "50 Spins And 5 Candy Canes"
   },
@@ -19,14 +15,18 @@
    "reward": "50 Spins"
   },
   {
-   "code": "PLANT_SOON",
+   "code": "SOUL_SOON_REWORK",
    "reward": "50 Spins"
   },
   {
    "code": "PROJECTION_20K",
    "reward": "100 Spins"
+  },
+  {
+   "code": "PROJECTION_SOON",
+   "reward": "50 Spins"
   }
  ],
- "updated": "2026-12-29T14:50:10.024Z",
+ "updated": "2026-12-30T23:43:47.985Z",
  "source": "https://robloxden.com/game-codes/jujutsu-infinite"
 }

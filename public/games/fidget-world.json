@@ -11,7 +11,11 @@
    "reward": "35 Coins"
   },
   {
-   "code": "Halloween",
+   "code": "Imposter",
+   "reward": "Pop It Pack"
+  },
+  {
+   "code": "Release",
    "reward": "50 Coins"
   },
   {
@@ -21,12 +25,8 @@
   {
    "code": "icouldreallyuseawish",
    "reward": "30 Coins"
-  },
-  {
-   "code": "sus",
-   "reward": "35 Coins"
   }
  ],
- "updated": "2026-12-28T16:13:05.400Z",
+ "updated": "2026-12-30T05:55:28.241Z",
  "source": "https://robloxden.com/game-codes/fidget-world"
 }

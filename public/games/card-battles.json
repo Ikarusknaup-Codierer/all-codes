@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "cxkape",
-   "reward": "XP"
-  },
-  {
    "code": "xpcake",
    "reward": "35 XP"
   },
@@ -41,8 +37,12 @@
   {
    "code": "CARDUPDATE5",
    "reward": "1K Cash"
+  },
+  {
+   "code": "cxkape",
+   "reward": "XP"
   }
  ],
- "updated": "2026-12-28T05:51:56.054Z",
+ "updated": "2026-12-30T05:42:09.201Z",
  "source": "https://robloxden.com/game-codes/card-battles"
 }

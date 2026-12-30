@@ -11,22 +11,22 @@
    "reward": "Rare Case"
   },
   {
-   "code": "ARCADE",
+   "code": "HereBeUpdate",
    "reward": "1,000 Cash"
   },
   {
-   "code": "keepitup",
+   "code": "mysterybox",
+   "reward": "Reward"
+  },
+  {
+   "code": "supergame",
+   "reward": "1,000 Coins"
+  },
+  {
+   "code": "coolandgift",
    "reward": "1 Likes Box"
-  },
-  {
-   "code": "verynice",
-   "reward": "1 Skin"
-  },
-  {
-   "code": "veryhappy",
-   "reward": "500 Coins"
   }
  ],
- "updated": "2026-12-28T05:52:21.157Z",
+ "updated": "2026-12-30T05:42:31.470Z",
  "source": "https://robloxden.com/game-codes/hide-and-sneak"
 }

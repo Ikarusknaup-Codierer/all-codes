@@ -1,7 +1,36 @@
 {
  "slug": "sharkbite",
  "name": "Sharkbite",
- "codes": [],
- "updated": "2026-12-28T16:11:57.611Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RGBSHARK",
+   "reward": "50 Shark Teeth"
+  },
+  {
+   "code": "SHARKBITE2",
+   "reward": "200 Shark Teeth"
+  },
+  {
+   "code": "1BILLION",
+   "reward": "100 Shark Teeth"
+  },
+  {
+   "code": "FROGGYBOAT",
+   "reward": "50 Shark Teeth"
+  },
+  {
+   "code": "SwimingLizard",
+   "reward": "50 Shark Teeth"
+  },
+  {
+   "code": "TWOYEARS",
+   "reward": "Free Rewards"
+  }
+ ],
+ "updated": "2026-12-30T05:54:27.094Z",
  "source": "https://robloxden.com/game-codes/sharkbite"
 }

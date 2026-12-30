@@ -7,14 +7,18 @@
    "reward": "Description"
   },
   {
-   "code": "Pirarucu",
-   "reward": "400 Silver Dollars"
+   "code": "TRADE",
+   "reward": "Free Rewards"
   },
   {
-   "code": "DeltaMaxmus",
-   "reward": "250 Silver Dollars"
+   "code": "RELEASE",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "CalangoBR",
+   "reward": "400 Silver Dollars"
   }
  ],
- "updated": "2026-12-28T16:05:37.712Z",
+ "updated": "2026-12-30T05:48:43.946Z",
  "source": "https://robloxden.com/game-codes/amazon-ascension"
 }

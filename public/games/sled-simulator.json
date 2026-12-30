@@ -15,6 +15,10 @@
    "reward": "a 1 Hour 2x Money Boost"
   },
   {
+   "code": "BACKTOBASICS",
+   "reward": "1 Cosmetic Base"
+  },
+  {
    "code": "10KVISITS",
    "reward": "1,000 Money"
   },
@@ -51,14 +55,14 @@
    "reward": "a 2 Hour 2x Health Boost, 10,000 Money and a 2 Hour 2x Money Boost"
   },
   {
-   "code": "FOURLEAFCLOVER",
-   "reward": "1 Clover"
+   "code": "RELEASE",
+   "reward": "700 Money"
   },
   {
-   "code": "BACKTOBASICS",
-   "reward": "1 Cosmetic Base"
+   "code": "FOURLEAFCLOVER",
+   "reward": "1 Clover"
   }
  ],
- "updated": "2026-12-28T16:10:20.247Z",
+ "updated": "2026-12-30T05:53:00.066Z",
  "source": "https://robloxden.com/game-codes/sled-simulator"
 }

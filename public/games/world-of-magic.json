@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "ThanksGiving",
+   "reward": "Free Rewards"
+  },
+  {
    "code": "Fireball",
    "reward": "Free Rewards"
   },
   {
-   "code": "Wicked",
-   "reward": "Free Rewards"
+   "code": "GREATHOLIDAYZ",
+   "reward": "a 24 Hour 2x Crown Boost and a 24 Hour 2x XP Boost"
   },
   {
-   "code": "HADESBOOST",
-   "reward": "a 10 Hour 1.6x XP Boost"
+   "code": "CHOSENONE",
+   "reward": "a 5 Hour 2x XP Boost"
   },
   {
-   "code": "CURSE300",
+   "code": "WARAGES300",
    "reward": "300 Crowns"
-  },
-  {
-   "code": "DEEPSEA300",
-   "reward": "250 Crowns"
   }
  ],
- "updated": "2026-12-28T16:09:10.384Z",
+ "updated": "2026-12-30T05:51:57.950Z",
  "source": "https://robloxden.com/game-codes/world-of-magic"
 }

@@ -7,11 +7,15 @@
    "reward": "Description"
   },
   {
+   "code": "Season3",
+   "reward": "150 Coins"
+  },
+  {
    "code": "Spooky",
    "reward": "100 Halloween Coins"
   },
   {
-   "code": "CoinsStage",
+   "code": "NewPlaza",
    "reward": "100 Coins"
   },
   {
@@ -19,14 +23,10 @@
    "reward": "50 EXP"
   },
   {
-   "code": "100XP",
-   "reward": "100 EXP"
-  },
-  {
    "code": "30k",
    "reward": "150 EXP"
   }
  ],
- "updated": "2026-12-28T16:08:32.364Z",
+ "updated": "2026-12-30T05:51:22.863Z",
  "source": "https://robloxden.com/game-codes/hoops-life-basketball"
 }

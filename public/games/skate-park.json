@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "starsub",
-   "reward": "2,000 Credits"
+   "code": "star",
+   "reward": "1,000 Credits"
+  },
+  {
+   "code": "milo",
+   "reward": "1,000 Credits"
+  },
+  {
+   "code": "skateboarding",
+   "reward": "Free Credits"
   },
   {
    "code": "flamingo",
    "reward": "Free Credits"
   },
   {
-   "code": "REVAMP",
-   "reward": "1,500 Credits"
-  },
-  {
-   "code": "SORRY",
+   "code": "RACE",
    "reward": "1,000 Credits"
-  },
-  {
-   "code": "100K",
-   "reward": "3,000 Credits"
   }
  ],
- "updated": "2026-12-28T16:04:28.173Z",
+ "updated": "2026-12-30T05:47:43.822Z",
  "source": "https://robloxden.com/game-codes/skate-park"
 }

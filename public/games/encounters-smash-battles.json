@@ -1,7 +1,40 @@
 {
  "slug": "encounters-smash-battles",
  "name": "Encounters SMASH Battles",
- "codes": [],
- "updated": "2026-12-28T16:12:32.146Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "trick",
+   "reward": "rewards"
+  },
+  {
+   "code": "treat",
+   "reward": "rewards"
+  },
+  {
+   "code": "halloween",
+   "reward": "rewards"
+  },
+  {
+   "code": "crate",
+   "reward": "a Crate"
+  },
+  {
+   "code": "Gullible",
+   "reward": "80 Gems"
+  },
+  {
+   "code": "conga",
+   "reward": "a Kusanagi Skin"
+  },
+  {
+   "code": "summer",
+   "reward": "Zhao Skin"
+  }
+ ],
+ "updated": "2026-12-30T05:54:57.730Z",
  "source": "https://robloxden.com/game-codes/encounters-smash-battles"
 }

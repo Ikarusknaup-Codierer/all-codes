@@ -11,11 +11,11 @@
    "reward": "500 Cores"
   },
   {
-   "code": "SOULPRISON",
-   "reward": "500 Cores"
+   "code": "COMBAT",
+   "reward": "750 Cores"
   },
   {
-   "code": "TRICKORTREAT",
+   "code": "SOULPRISON",
    "reward": "500 Cores"
   },
   {
@@ -27,6 +27,6 @@
    "reward": "500 Cores"
   }
  ],
- "updated": "2026-12-28T16:07:26.130Z",
+ "updated": "2026-12-30T05:50:21.509Z",
  "source": "https://robloxden.com/game-codes/drill-to-earths-core"
 }

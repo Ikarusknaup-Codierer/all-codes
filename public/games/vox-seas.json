@@ -11,6 +11,10 @@
    "reward": "1 Stat Reset Token"
   },
   {
+   "code": "BugFix4",
+   "reward": "Rewards"
+  },
+  {
    "code": "BugFix3",
    "reward": "Rewards"
   },
@@ -21,12 +25,8 @@
   {
    "code": "BugFix1",
    "reward": "Rewards"
-  },
-  {
-   "code": "Release",
-   "reward": "Rewards"
   }
  ],
- "updated": "2026-12-28T15:59:13.695Z",
+ "updated": "2026-12-30T05:42:55.003Z",
  "source": "https://robloxden.com/game-codes/vox-seas"
 }

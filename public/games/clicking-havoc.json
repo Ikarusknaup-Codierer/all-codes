@@ -215,14 +215,14 @@
    "reward": "the Mythic Lava Elemental Pet"
   },
   {
-   "code": "UPDATE26",
-   "reward": "20 Minutes Of 2x Luck"
+   "code": "UPDATE25",
+   "reward": "20 Minutes Of 2x Boss Damage And 2x Luck"
   },
   {
-   "code": "TOXIC",
-   "reward": "the Mythic Toxic Bot Pet"
+   "code": "POTION",
+   "reward": "Test Tube Pet"
   }
  ],
- "updated": "2026-12-28T16:09:18.160Z",
+ "updated": "2026-12-30T05:52:04.718Z",
  "source": "https://robloxden.com/game-codes/clicking-havoc"
 }

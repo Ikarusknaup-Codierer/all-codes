@@ -11,6 +11,10 @@
    "reward": "1 Coin"
   },
   {
+   "code": "bigboss",
+   "reward": "a Big Dice"
+  },
+  {
    "code": "beammeup",
    "reward": "1 Roll"
   },
@@ -19,14 +23,10 @@
    "reward": "1 Luck Boost and 1 Ultra Luck Boost"
   },
   {
-   "code": "test",
-   "reward": "100 Coins"
-  },
-  {
    "code": "GOFAST",
    "reward": "Free Rewards"
   }
  ],
- "updated": "2026-12-28T16:04:50.982Z",
+ "updated": "2026-12-30T05:48:04.621Z",
  "source": "https://robloxden.com/game-codes/slime-rng"
 }

@@ -15,18 +15,18 @@
    "reward": "Rewards"
   },
   {
-   "code": "arrr",
+   "code": "gladtidings",
+   "reward": "Expired Reward"
+  },
+  {
+   "code": "Kawaii",
    "reward": "Luck Potion VI (60 minutes)"
   },
   {
-   "code": "10years4",
-   "reward": "Shards Potion VI (60 minutes)"
-  },
-  {
-   "code": "magnanimous",
-   "reward": "Luck Potion VI (131 minutes)"
+   "code": "10years1",
+   "reward": "Level Potion VI (60 minutes)"
   }
  ],
- "updated": "2026-12-28T16:05:39.828Z",
+ "updated": "2026-12-30T05:48:44.576Z",
  "source": "https://robloxden.com/game-codes/admin-simulator"
 }

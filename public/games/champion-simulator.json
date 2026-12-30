@@ -11,18 +11,22 @@
    "reward": "15 Minutes Cog And Battery Boost"
   },
   {
-   "code": "Coins",
-   "reward": "CoinRain"
+   "code": "RebirthUpdate",
+   "reward": "some freebies"
   },
   {
-   "code": "FreePet40kLikes",
-   "reward": "One Free King Dominus Aureus Pet"
+   "code": "SpookySeason",
+   "reward": "Free Boost"
   },
   {
-   "code": "FreeGift",
-   "reward": "Free Big Gift"
+   "code": "CyborgDominus",
+   "reward": "Free Boost"
+  },
+  {
+   "code": "FREECOINS",
+   "reward": "5,000 Coins"
   }
  ],
- "updated": "2026-12-28T16:09:01.256Z",
+ "updated": "2026-12-30T05:51:49.723Z",
  "source": "https://robloxden.com/game-codes/champion-simulator"
 }

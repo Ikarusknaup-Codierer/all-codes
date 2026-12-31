@@ -7,26 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "bugcompensation0703",
-   "reward": "30,000 Gems"
-  },
-  {
-   "code": "kljrgnvc",
-   "reward": "3,000 Diamonds"
-  },
-  {
-   "code": "campionclock",
-   "reward": "3,000 Diamonds"
-  },
-  {
-   "code": "clocklaunching",
-   "reward": "3,000 Diamonds"
-  },
-  {
-   "code": "resourceleaderboard",
-   "reward": "3,000 Diamonds"
-  },
-  {
    "code": "35000members",
    "reward": "35k Diamonds"
   },
@@ -63,14 +43,34 @@
    "reward": "25,000 Diamonds"
   },
   {
+   "code": "bugcompensation0703",
+   "reward": "30,000 Gems"
+  },
+  {
    "code": "drquvc",
    "reward": "3,000 Diamonds"
   },
   {
    "code": "timedeliver",
    "reward": "3,000 Diamonds"
+  },
+  {
+   "code": "kljrgnvc",
+   "reward": "3,000 Diamonds"
+  },
+  {
+   "code": "campionclock",
+   "reward": "3,000 Diamonds"
+  },
+  {
+   "code": "clocklaunching",
+   "reward": "3,000 Diamonds"
+  },
+  {
+   "code": "resourceleaderboard",
+   "reward": "3,000 Diamonds"
   }
  ],
- "updated": "2026-12-29T23:22:46.355Z",
+ "updated": "2026-12-31T05:47:43.292Z",
  "source": "https://robloxden.com/game-codes/skibidi-toilet-battle-boom"
 }

@@ -7,14 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "saturn",
-   "reward": "the La Vacca Saturno Saturnita"
-  },
-  {
-   "code": "Sammy",
-   "reward": "a Reward"
-  },
-  {
    "code": "DIVINECURSED",
    "reward": "Strawberry Elephant"
   },
@@ -23,10 +15,18 @@
    "reward": "1 Strawberry Elephant"
   },
   {
+   "code": "BESTBRAINROTEVER",
+   "reward": "La Vacca Saturno Saturnita"
+  },
+  {
    "code": "FREEOCTOBLOCK777",
    "reward": "Octo Lucky Block"
+  },
+  {
+   "code": "SUMMERUPD3",
+   "reward": "Rocketini Frostini (75%) or Frullato Framingo (25%)"
   }
  ],
- "updated": "2026-12-29T23:22:43.616Z",
+ "updated": "2026-12-31T05:47:40.798Z",
  "source": "https://robloxden.com/game-codes/steal-a-brainrot"
 }

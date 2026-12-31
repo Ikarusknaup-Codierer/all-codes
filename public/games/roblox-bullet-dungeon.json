@@ -11,6 +11,10 @@
    "reward": "50 Emeralds"
   },
   {
+   "code": "2025update",
+   "reward": "80 Emeralds"
+  },
+  {
    "code": "RevivalEvent",
    "reward": "2 Event Spin Tickets"
   },
@@ -19,14 +23,10 @@
    "reward": "100 Emeralds"
   },
   {
-   "code": "EVENTRELEASE",
-   "reward": "90 Emeralds"
-  },
-  {
    "code": "FIRST",
    "reward": "100 Emeralds"
   }
  ],
- "updated": "2026-12-29T15:02:22.008Z",
+ "updated": "2026-12-31T05:43:31.450Z",
  "source": "https://robloxden.com/game-codes/roblox-bullet-dungeon"
 }

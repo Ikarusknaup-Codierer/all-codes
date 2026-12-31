@@ -1,7 +1,16 @@
 {
  "slug": "1-blow-bubbles",
  "name": "+1 Blow Bubbles",
- "codes": [],
- "updated": "2026-12-29T23:31:56.747Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BUBBLEKING",
+   "reward": "3,600 Breathe"
+  }
+ ],
+ "updated": "2026-12-31T05:55:48.897Z",
  "source": "https://robloxden.com/game-codes/1-blow-bubbles"
 }

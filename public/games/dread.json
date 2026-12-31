@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "EPICDANCE",
-   "reward": "$650"
-  },
-  {
    "code": "SWAGER21",
    "reward": "$750"
   },
@@ -19,14 +15,18 @@
    "reward": "$1,500"
   },
   {
-   "code": "MAGNUM",
+   "code": "2020BADGES",
    "reward": "Unknown Reward"
   },
   {
-   "code": "SURVIVORSWON",
+   "code": "JINGLEBELLS",
    "reward": "Unknown Reward"
+  },
+  {
+   "code": "EADGBE",
+   "reward": "2,000 Cash"
   }
  ],
- "updated": "2026-12-29T23:27:56.600Z",
+ "updated": "2026-12-31T05:52:15.824Z",
  "source": "https://robloxden.com/game-codes/dread"
 }

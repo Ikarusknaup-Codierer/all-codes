@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "RELEASE",
+   "reward": "Free Rewards"
+  },
+  {
    "code": "UPDATE2",
    "reward": "2 Spins"
   },
@@ -21,12 +25,8 @@
   {
    "code": "50KFAV",
    "reward": "1 Spin"
-  },
-  {
-   "code": "5KLIKES",
-   "reward": "1 Spin"
   }
  ],
- "updated": "2026-12-29T23:21:26.230Z",
+ "updated": "2026-12-31T05:46:28.727Z",
  "source": "https://robloxden.com/game-codes/slime-crushers"
 }

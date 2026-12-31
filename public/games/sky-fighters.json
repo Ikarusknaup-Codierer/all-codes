@@ -11,12 +11,12 @@
    "reward": "500M Yen"
   },
   {
-   "code": "WORTHTHEWAIT",
-   "reward": "3 Lucky Rolls"
-  },
-  {
    "code": "UPDATEDAY",
    "reward": "Revive"
+  },
+  {
+   "code": "GIMMEYEN",
+   "reward": "Misc. Rewards"
   },
   {
    "code": "RANKED",
@@ -27,6 +27,6 @@
    "reward": "3 Power Rolls"
   }
  ],
- "updated": "2026-12-29T15:02:23.284Z",
+ "updated": "2026-12-31T05:43:32.575Z",
  "source": "https://robloxden.com/game-codes/sky-fighters"
 }

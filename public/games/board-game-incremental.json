@@ -11,18 +11,22 @@
    "reward": "100 Gems , 100 Vouchers , and an Inferno Capsule"
   },
   {
-   "code": "BOARD2",
-   "reward": "30 Crowns and 5 Doom Keys"
+   "code": "BOARD2PATCH1",
+   "reward": "20 Crowns and 1 Free Capsule Luck Upgrade"
   },
   {
    "code": "CHEESE",
    "reward": "50 Crowns and 1 Doom Tower Speed Potion"
   },
   {
+   "code": "DOOMTOWER",
+   "reward": "3 Doom Keys and Capsule Luck Tier Upgrade"
+  },
+  {
    "code": "600CCU",
    "reward": "30 Crowns"
   }
  ],
- "updated": "2026-12-29T23:24:43.503Z",
+ "updated": "2026-12-31T05:49:25.295Z",
  "source": "https://robloxden.com/game-codes/board-game-incremental"
 }

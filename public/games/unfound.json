@@ -1,32 +1,7 @@
 {
  "slug": "unfound",
  "name": "Unfound",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "RELEASE",
-   "reward": "This code credits your account wtih 250 Credits"
-  },
-  {
-   "code": "BUGS",
-   "reward": "This code credits your account wtih 150 Credits and 3 Rolls"
-  },
-  {
-   "code": "GTA",
-   "reward": "250 Credits and XP Boost (10 Minutes)"
-  },
-  {
-   "code": "WORMUPDATE",
-   "reward": "3 Rolls and XP Boost (30 Minutes) . You must join the YS: Backroom Rob"
-  },
-  {
-   "code": "UPDATE1",
-   "reward": "This code credits your account wtih 250 Credits"
-  }
- ],
- "updated": "2026-12-29T23:31:57.504Z",
+ "codes": [],
+ "updated": "2026-12-31T05:55:49.383Z",
  "source": "https://robloxden.com/game-codes/unfound"
 }

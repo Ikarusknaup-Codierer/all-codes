@@ -1,7 +1,32 @@
 {
  "slug": "the-phone",
  "name": "THE PHONE",
- "codes": [],
- "updated": "2026-12-29T23:31:56.208Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "2KLIKES",
+   "reward": "2,500 Coins"
+  },
+  {
+   "code": "1500LIKES",
+   "reward": "3,000 Coins"
+  },
+  {
+   "code": "SORRY",
+   "reward": "1,500 Coins"
+  },
+  {
+   "code": "1KLIKES",
+   "reward": "1,500 Coins"
+  },
+  {
+   "code": "THEPHONE",
+   "reward": "1,000 Coins"
+  }
+ ],
+ "updated": "2026-12-31T05:55:48.305Z",
  "source": "https://robloxden.com/game-codes/the-phone"
 }

@@ -1,7 +1,32 @@
 {
  "slug": "tongue-battles",
  "name": "Tongue Battles",
- "codes": [],
- "updated": "2026-12-29T23:30:53.932Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "tongue",
+   "reward": "200 Coins"
+  },
+  {
+   "code": "like10k",
+   "reward": "Free Coins"
+  },
+  {
+   "code": "l2k",
+   "reward": "Free Coins"
+  },
+  {
+   "code": "l500",
+   "reward": "Free Coins"
+  },
+  {
+   "code": "150kliks",
+   "reward": "200 Coins"
+  }
+ ],
+ "updated": "2026-12-31T05:54:52.036Z",
  "source": "https://robloxden.com/game-codes/tongue-battles"
 }

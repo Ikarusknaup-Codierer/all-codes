@@ -1,7 +1,24 @@
 {
  "slug": "this-is-krakeruzz",
  "name": "this is krakeruzz!",
- "codes": [],
- "updated": "2026-12-30T05:54:19.217Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "N3WC0D3",
+   "reward": "Void Scythe"
+  },
+  {
+   "code": "R4YGUN",
+   "reward": "Raygun Trophies"
+  },
+  {
+   "code": "S2NBL4D3",
+   "reward": "Sunblade Knife"
+  }
+ ],
+ "updated": "2026-12-31T14:22:04.787Z",
  "source": "https://robloxden.com/game-codes/this-is-krakeruzz"
 }

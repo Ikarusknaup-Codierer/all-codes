@@ -1,7 +1,32 @@
 {
  "slug": "hunting-together",
  "name": "Hunting Together",
- "codes": [],
- "updated": "2026-12-30T05:54:12.419Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SORRY6",
+   "reward": "an Old Card Box , a Dungeon Key , and 2 EXP Potions +50%"
+  },
+  {
+   "code": "SORRY5",
+   "reward": "1 Drop Potion, 1 XP Potion and 1 Dungeon Key"
+  },
+  {
+   "code": "DUNGEON",
+   "reward": "4 Dungeon Keys and 1 Heart Shard"
+  },
+  {
+   "code": "HALLOWEEN",
+   "reward": "50 Red Potions and 3 Drop Potions"
+  },
+  {
+   "code": "BETATESTER",
+   "reward": "Rewards"
+  }
+ ],
+ "updated": "2026-12-31T14:21:58.175Z",
  "source": "https://robloxden.com/game-codes/hunting-together"
 }

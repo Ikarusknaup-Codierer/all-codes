@@ -19,6 +19,10 @@
    "reward": "250 Gems"
   },
   {
+   "code": "SORRY",
+   "reward": "200 Gems"
+  },
+  {
    "code": "FOLLOWSTRAIN",
    "reward": "500 Snowflakes"
   },
@@ -29,20 +33,8 @@
   {
    "code": "CHRISTMASUPDATE",
    "reward": "250 Snowflakes"
-  },
-  {
-   "code": "SORRY",
-   "reward": "200 Gems"
-  },
-  {
-   "code": "baro",
-   "reward": "125 Coins"
-  },
-  {
-   "code": "helloworld",
-   "reward": "100 Coins"
   }
  ],
- "updated": "2026-12-30T05:42:19.421Z",
+ "updated": "2026-12-31T14:09:49.131Z",
  "source": "https://robloxden.com/game-codes/skibidi-tower-defense"
 }

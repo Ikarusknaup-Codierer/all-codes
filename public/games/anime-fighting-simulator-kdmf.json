@@ -7,14 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "SSJGOD",
-   "reward": "2,000 Chikara , 6,000 Tensei Shards , 1,500 Candy , 4 Stat Boosts , 5 "
-  },
-  {
-   "code": "100KCOMMUNITYMEMBERS",
-   "reward": "2,500 Tensei Shards , 5,000 Chikara , 1,500 Candy , 3 Upper One Keys ,"
-  },
-  {
    "code": "HELLOWORLD",
    "reward": "1 Standard Limit Break Vial , 1 Hour of Passive Income , 5 Training Sp"
   },
@@ -51,6 +43,10 @@
    "reward": "12 Trait Rerolls , 5 Fruit Rolls , 2 Clover Giftboxes , 2 Trick-or-Tre"
   },
   {
+   "code": "SSJGOD",
+   "reward": "2,000 Chikara , 6,000 Tensei Shards , 1,500 Candy , 4 Stat Boosts , 5 "
+  },
+  {
    "code": "500KMEMBERS",
    "reward": "6,000 Tensei Shards , 3 Server Boosts , 10 Training Speed Boosts , and"
   },
@@ -77,6 +73,10 @@
   {
    "code": "BLEACHEXPANSION",
    "reward": "1,000 Tensei Shards , 2,000 Chikara , and 5 Limbo Keys"
+  },
+  {
+   "code": "100KCOMMUNITYMEMBERS",
+   "reward": "2,500 Tensei Shards , 5,000 Chikara , 1,500 Candy , 3 Upper One Keys ,"
   },
   {
    "code": "MAINTENANCE",
@@ -111,6 +111,6 @@
    "reward": "5,000 Chikara , 3,000 Tensei Shards , 12 Trait Rerolls , 4 Stat Boosts"
   }
  ],
- "updated": "2026-12-30T05:49:25.836Z",
+ "updated": "2026-12-31T14:17:07.139Z",
  "source": "https://robloxden.com/game-codes/anime-fighting-simulator-kdmf"
 }

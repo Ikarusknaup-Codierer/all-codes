@@ -1,7 +1,76 @@
 {
  "slug": "undertale-rng",
  "name": "Undertale RNG",
- "codes": [],
- "updated": "2026-12-30T05:54:02.516Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "housesfixesmap",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "trickorpumpkin",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "halloweenpass",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "weloveducks",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "whatstopsign",
+   "reward": "Rewards"
+  },
+  {
+   "code": "spookymonthbugfixes",
+   "reward": "Rewards"
+  },
+  {
+   "code": "fixbrokendata",
+   "reward": "Rewards"
+  },
+  {
+   "code": "countingcode",
+   "reward": "15 Heavens"
+  },
+  {
+   "code": "duck",
+   "reward": "2 Heavens"
+  },
+  {
+   "code": "milestone2026",
+   "reward": "a Heaven , 15 Soul Tickets , and 5.5milestone title"
+  },
+  {
+   "code": "firstsummerevent",
+   "reward": "250 Ducks and 2 Nice Creams"
+  },
+  {
+   "code": "smalldelaysummer",
+   "reward": "5,500 DarkDollars and 3 Heavens"
+  },
+  {
+   "code": "npcfix2",
+   "reward": "5 Heavens"
+  },
+  {
+   "code": "npcfix3",
+   "reward": "100 DarkDollars , 2 Monster Candies , and 7 Heavens"
+  },
+  {
+   "code": "jarona",
+   "reward": "10,300 DarkDollars , 500 Ducks , and 3 Monster Candies"
+  },
+  {
+   "code": "summereventpatch",
+   "reward": "4,000 DarkDollars , 500 Ducks , and 2 Spider Ciders"
+  }
+ ],
+ "updated": "2026-12-31T14:21:48.164Z",
  "source": "https://robloxden.com/game-codes/undertale-rng"
 }

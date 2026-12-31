@@ -1,7 +1,16 @@
 {
  "slug": "kit-pvp-ffa",
  "name": "Kit PVP FFA",
- "codes": [],
- "updated": "2026-12-30T05:54:29.309Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "125 Coins"
+  }
+ ],
+ "updated": "2026-12-31T14:22:14.421Z",
  "source": "https://robloxden.com/game-codes/kit-pvp-ffa"
 }

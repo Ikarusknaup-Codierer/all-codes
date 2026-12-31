@@ -11,6 +11,10 @@
    "reward": "2x Experience (20 Minutes)"
   },
   {
+   "code": "STARCODEHERO",
+   "reward": "2x Experience Points for 20 Minutes"
+  },
+  {
    "code": "Chandler",
    "reward": "0 Cash"
   },
@@ -99,18 +103,14 @@
    "reward": "a 20 Minute 2x XP Boost"
   },
   {
-   "code": "STARCODEHERO",
-   "reward": "2x Experience Points for 20 Minutes"
-  },
-  {
    "code": "1M40KRAZY!!",
    "reward": ""
   },
   {
-   "code": "GIFTING_HOURS",
-   "reward": "2x Exp Boost (20 minutes)"
+   "code": "1M60WOWZER",
+   "reward": ""
   }
  ],
- "updated": "2026-12-30T05:49:23.669Z",
+ "updated": "2026-12-31T14:17:04.905Z",
  "source": "https://robloxden.com/game-codes/blox-fruits"
 }

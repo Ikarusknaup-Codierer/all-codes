@@ -1,7 +1,32 @@
 {
  "slug": "heroes-battlegrounds",
  "name": "Heroes Battlegrounds",
- "codes": [],
- "updated": "2026-12-30T05:53:33.560Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "EXPLOSIONHEROMASTERYRELEASE",
+   "reward": "5 Mastery Progress"
+  },
+  {
+   "code": "WELOVEDELAYSITHINK",
+   "reward": "3 Free Emotes"
+  },
+  {
+   "code": "100k",
+   "reward": "the Running Man emote , the Coinflip emote , and the Free Stuff! emote"
+  },
+  {
+   "code": "MOREDELAYSPLEASEPLEASE",
+   "reward": "5 Emojis"
+  },
+  {
+   "code": "RobloxStudioIsAmazing",
+   "reward": "an Emote"
+  }
+ ],
+ "updated": "2026-12-31T14:21:18.469Z",
  "source": "https://robloxden.com/game-codes/heroes-battlegrounds"
 }

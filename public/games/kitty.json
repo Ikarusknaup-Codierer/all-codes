@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "SECRETKUROMI",
-   "reward": "100 BowTies"
-  },
-  {
    "code": "CUTIE",
    "reward": "100 BowTies"
   },
@@ -23,10 +19,14 @@
    "reward": "35,000 Cheese"
   },
   {
+   "code": "CH8SecretEnding",
+   "reward": "Cheese"
+  },
+  {
    "code": "AWG106",
    "reward": "8,000,000 Cheese"
   }
  ],
- "updated": "2026-12-30T05:53:01.838Z",
+ "updated": "2026-12-31T14:20:46.316Z",
  "source": "https://robloxden.com/game-codes/kitty"
 }

@@ -11,10 +11,6 @@
    "reward": "the Iridescent Slycer Crafting Recipe"
   },
   {
-   "code": "MINING",
-   "reward": "Charcoal Slycer"
-  },
-  {
    "code": "5MILLION",
    "reward": "100 Coins And 50 XP"
   },
@@ -25,8 +21,12 @@
   {
    "code": "vote1m",
    "reward": "Millionth Slycer"
+  },
+  {
+   "code": "MINING",
+   "reward": "Charcoal Slycer"
   }
  ],
- "updated": "2026-12-30T05:50:17.332Z",
+ "updated": "2026-12-31T14:17:57.653Z",
  "source": "https://robloxden.com/game-codes/survive-the-killer"
 }

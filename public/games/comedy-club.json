@@ -1,7 +1,16 @@
 {
  "slug": "comedy-club",
  "name": "Comedy Club",
- "codes": [],
- "updated": "2026-12-30T05:54:09.115Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SUMMER",
+   "reward": "7,500 Smiles"
+  }
+ ],
+ "updated": "2026-12-31T14:21:54.666Z",
  "source": "https://robloxden.com/game-codes/comedy-club"
 }

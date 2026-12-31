@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "UPDATE7",
-   "reward": "3 Legendary Orbs Of Potential And 250 Gems"
-  },
-  {
    "code": "UPDATE5",
    "reward": "5 Legendary Orbs Of Potential"
   },
   {
-   "code": "UPDATE9",
-   "reward": "3 Orbs of Potential and 200 Gems"
+   "code": "GEMSPLEASE",
+   "reward": "3 Keys Of Potential And 100 Gems"
   },
   {
-   "code": "CODEPLEASE",
-   "reward": "2 Orbs of Potential and 100 Gems"
+   "code": "SMALL",
+   "reward": "2 Orbs of Potential and 300 Gems"
   },
   {
-   "code": "WELCOME",
-   "reward": "2 Random Potion Boxes and 50 Gems"
+   "code": "UPDATE2",
+   "reward": "2 Orbs of Potential and 250 Gems"
+  },
+  {
+   "code": "SORRYBUG",
+   "reward": "50 Evil Gems"
   }
  ],
- "updated": "2026-12-30T05:43:44.719Z",
+ "updated": "2026-12-31T14:11:13.846Z",
  "source": "https://robloxden.com/game-codes/anime-immortals"
 }

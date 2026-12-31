@@ -1,7 +1,28 @@
 {
  "slug": "jujutsu-lineage",
  "name": "Jujutsu Lineage",
- "codes": [],
- "updated": "2026-12-30T05:54:35.896Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "clanrerollswow",
+   "reward": "35 Clan Rerolls"
+  },
+  {
+   "code": "ilovegambling",
+   "reward": "40 Of Each Reroll"
+  },
+  {
+   "code": "500ccu",
+   "reward": "50 Of Each Reroll"
+  },
+  {
+   "code": "1klikes",
+   "reward": "rerolls"
+  }
+ ],
+ "updated": "2026-12-31T14:22:21.881Z",
  "source": "https://robloxden.com/game-codes/jujutsu-lineage"
 }

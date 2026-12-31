@@ -1,7 +1,72 @@
 {
  "slug": "striker-odyssey",
  "name": "Striker Odyssey",
- "codes": [],
- "updated": "2026-12-30T05:53:42.428Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "1MVisists",
+   "reward": "30 Spins and 3 Prodigy Spins"
+  },
+  {
+   "code": "15MVisits",
+   "reward": "20 Spins"
+  },
+  {
+   "code": "25MVisitsSpins",
+   "reward": "Spins"
+  },
+  {
+   "code": "25MVisitsSP",
+   "reward": "Stat Reset"
+  },
+  {
+   "code": "HappyMothersDaySpins",
+   "reward": "Spins"
+  },
+  {
+   "code": "HappyMothersDaySPReset1",
+   "reward": "Stat Reset"
+  },
+  {
+   "code": "HappyMothersDaySPReset2",
+   "reward": "Stat Reset"
+  },
+  {
+   "code": "HappyMothersDaySPReset3",
+   "reward": "Stat Reset"
+  },
+  {
+   "code": "40KLikesSpins",
+   "reward": "Spins"
+  },
+  {
+   "code": "40KLikesSPReset",
+   "reward": "Stat Reset"
+  },
+  {
+   "code": "40KLikesSPReset2",
+   "reward": "Stat Reset"
+  },
+  {
+   "code": "RIPAkiraToriyama",
+   "reward": "Spins"
+  },
+  {
+   "code": "25MVisitsSP2",
+   "reward": "Stat Reset"
+  },
+  {
+   "code": "50KFavoritesSP",
+   "reward": "Stat Points Reset"
+  },
+  {
+   "code": "AIKU",
+   "reward": "Spins"
+  }
+ ],
+ "updated": "2026-12-31T14:21:27.403Z",
  "source": "https://robloxden.com/game-codes/striker-odyssey"
 }

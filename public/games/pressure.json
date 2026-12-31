@@ -1,7 +1,36 @@
 {
  "slug": "pressure",
  "name": "Pressure",
- "codes": [],
- "updated": "2026-12-30T05:54:46.377Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "CodeThatRemoves1000Kroner",
+   "reward": "-1,000 Kroner"
+  },
+  {
+   "code": "wawa",
+   "reward": "1 Revive Token"
+  },
+  {
+   "code": "ModifiersAndMovies",
+   "reward": "2,500 Kroner"
+  },
+  {
+   "code": "Gullible",
+   "reward": "-300 Kroner . This code takes away 300 kroner from your account"
+  },
+  {
+   "code": "Raveyard",
+   "reward": "Two Revives"
+  },
+  {
+   "code": "1YEAR!!!",
+   "reward": "Free Rewards"
+  }
+ ],
+ "updated": "2026-12-31T14:22:32.311Z",
  "source": "https://robloxden.com/game-codes/pressure"
 }

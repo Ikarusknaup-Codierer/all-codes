@@ -1,7 +1,20 @@
 {
  "slug": "2-player-games",
  "name": "2 Player Games",
- "codes": [],
- "updated": "2026-12-30T05:54:06.784Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "REVAMP",
+   "reward": "15 Gems"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "250 Coins"
+  }
+ ],
+ "updated": "2026-12-31T14:21:52.168Z",
  "source": "https://robloxden.com/game-codes/2-player-games"
 }

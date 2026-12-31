@@ -15,14 +15,18 @@
    "reward": ""
   },
   {
-   "code": "CANDY",
-   "reward": "500 Cash"
+   "code": "10kvisits",
+   "reward": "Cash"
+  },
+  {
+   "code": "DESERT-ZONE",
+   "reward": "Cash"
   },
   {
    "code": "RELEASE",
    "reward": "400 Cash"
   }
  ],
- "updated": "2026-12-29T23:33:45.959Z",
+ "updated": "2026-12-31T14:09:21.386Z",
  "source": "https://robloxden.com/game-codes/firework-simulator-2"
 }

@@ -1,7 +1,32 @@
 {
  "slug": "pressure-wash-simulator",
  "name": "Pressure Wash Simulator",
- "codes": [],
- "updated": "2026-12-30T05:53:26.326Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "ONETHOUSAND",
+   "reward": "1.5K Coins"
+  },
+  {
+   "code": "DEVWRKSWASHERE",
+   "reward": "500 Coins"
+  },
+  {
+   "code": "MORESKINS",
+   "reward": "1 Random Skin Crate"
+  },
+  {
+   "code": "PRESSURE",
+   "reward": "800 Free Coins"
+  },
+  {
+   "code": "LIKEANDFAVORITE",
+   "reward": "500 Free Coins"
+  }
+ ],
+ "updated": "2026-12-31T14:21:11.343Z",
  "source": "https://robloxden.com/game-codes/pressure-wash-simulator"
 }

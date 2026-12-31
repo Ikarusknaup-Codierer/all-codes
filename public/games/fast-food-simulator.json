@@ -1,7 +1,32 @@
 {
  "slug": "fast-food-simulator",
  "name": "Fast Food Simulator",
- "codes": [],
- "updated": "2026-12-30T05:55:07.794Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "DRAGONLARRY",
+   "reward": "the Dragon Larry Pet"
+  },
+  {
+   "code": "imitationkrabs",
+   "reward": "700 Cash"
+  },
+  {
+   "code": "100cranky",
+   "reward": "1,500 Cash"
+  },
+  {
+   "code": "dankburgers",
+   "reward": "1,000 Cash"
+  },
+  {
+   "code": "coolcash",
+   "reward": "250 Cash"
+  }
+ ],
+ "updated": "2026-12-31T23:19:36.998Z",
  "source": "https://robloxden.com/game-codes/fast-food-simulator"
 }

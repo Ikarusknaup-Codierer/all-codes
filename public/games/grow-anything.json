@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
+   "code": "EXTENTION",
+   "reward": "Free Rewards"
+  },
+  {
    "code": "THEMOONWILLRISE",
    "reward": "1 Rare Egg"
   },
   {
    "code": "MOONLIT",
    "reward": "1 Void Sprinkler"
-  },
-  {
-   "code": "30K",
-   "reward": "1 Meteor Pack"
   },
   {
    "code": "OCEAN",
@@ -27,6 +27,6 @@
    "reward": "1 Jack O Fertilizer"
   }
  ],
- "updated": "2026-12-30T14:08:25.111Z",
+ "updated": "2026-12-31T23:32:46.250Z",
  "source": "https://robloxden.com/game-codes/grow-anything"
 }

@@ -11,10 +11,6 @@
    "reward": "Double Cash Boost For 2 Minutes"
   },
   {
-   "code": "UPDATE5",
-   "reward": ""
-  },
-  {
    "code": "RELEASE",
    "reward": ""
   },
@@ -23,10 +19,14 @@
    "reward": "a 30 Minute 2x Poobux Boost"
   },
   {
-   "code": "3FLOORS",
+   "code": "6MIL",
    "reward": "a 10 Minute 2x Poobux Boost"
+  },
+  {
+   "code": "mushroom",
+   "reward": "a 5 Minute 2x Poobux Boost"
   }
  ],
- "updated": "2026-12-30T14:01:31.262Z",
+ "updated": "2026-12-31T23:26:11.258Z",
  "source": "https://robloxden.com/game-codes/poo-tycoon"
 }

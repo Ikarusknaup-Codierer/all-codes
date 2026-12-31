@@ -23,10 +23,6 @@
    "reward": "the Kinetic Staff"
   },
   {
-   "code": "WORLDALIVE",
-   "reward": "the Crystalline Companion"
-  },
-  {
    "code": "VICTORYRUN",
    "reward": "Build It Backpack"
   },
@@ -37,8 +33,12 @@
   {
    "code": "HIGHSCORE",
    "reward": "Winner’s Wave Emote"
+  },
+  {
+   "code": "WORLDALIVE",
+   "reward": "the Crystalline Companion"
   }
  ],
- "updated": "2026-12-30T13:59:11.626Z",
+ "updated": "2026-12-31T23:23:49.423Z",
  "source": "https://robloxden.com/game-codes/island-of-move"
 }

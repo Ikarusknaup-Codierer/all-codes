@@ -1,7 +1,60 @@
 {
  "slug": "xeno-online-3",
  "name": "Xeno Online 3",
- "codes": [],
- "updated": "2026-12-30T05:55:07.274Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SPINSBONUS",
+   "reward": "Free Spins"
+  },
+  {
+   "code": "ZENIBONUS",
+   "reward": "Free Spins"
+  },
+  {
+   "code": "BPBONUS",
+   "reward": "Free Spins"
+  },
+  {
+   "code": "ALMOSTFRIDAY",
+   "reward": "Free Spins"
+  },
+  {
+   "code": "STARTERPACK",
+   "reward": "Free Spins"
+  },
+  {
+   "code": "LESSZENIGRIND2",
+   "reward": "Free Spins"
+  },
+  {
+   "code": "ASSASSINALIENCHANGES",
+   "reward": "Free Spins"
+  },
+  {
+   "code": "GAMEWIPE",
+   "reward": "Free Spins"
+  },
+  {
+   "code": "LESSZENIGRIND",
+   "reward": "Free Spins"
+  },
+  {
+   "code": "NOMORETALENTEDWARNING",
+   "reward": "4,000 Spins"
+  },
+  {
+   "code": "GETMEOUTOFHERE",
+   "reward": "15,000 Zeni"
+  },
+  {
+   "code": "GOODBYEXENO",
+   "reward": "500 Spins"
+  }
+ ],
+ "updated": "2026-12-31T23:19:36.372Z",
  "source": "https://robloxden.com/game-codes/xeno-online-3"
 }

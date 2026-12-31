@@ -1,7 +1,16 @@
 {
  "slug": "dont-spill-the-water",
  "name": "Dont Spill the Water!",
- "codes": [],
- "updated": "2026-12-30T14:07:38.096Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "ILOVEWATER",
+   "reward": "100 Bux"
+  }
+ ],
+ "updated": "2026-12-31T23:32:01.876Z",
  "source": "https://robloxden.com/game-codes/dont-spill-the-water"
 }

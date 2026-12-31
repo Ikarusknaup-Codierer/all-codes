@@ -31,18 +31,6 @@
    "reward": "100 Eternal II , 10 Soft Cream , and 20 Soul's Fate"
   },
   {
-   "code": "Birthday18",
-   "reward": "18 Hot's Birthday Cake , 183 Eternal Potion II , 18 Soul's Fate , and "
-  },
-  {
-   "code": "Lost",
-   "reward": "10 Soft Serve Ice Creams , 50 Eternal Potion II , and 5 Soul's Fate"
-  },
-  {
-   "code": "toletole",
-   "reward": "50 Eternal Potion II , 10 Soft Cream , and 5 Soul's Fate"
-  },
-  {
    "code": "Summer2026",
    "reward": "10 Soft Serve Ice Creams , 75 Eternal Potion II , and 5 Soul's Fate"
   },
@@ -203,10 +191,6 @@
    "reward": "75 Eternal Potion II , 10 Soft Serve Ice Cream , 10 Soul's Fate , and "
   },
   {
-   "code": "Bullseye",
-   "reward": "50 Eternal Potion II , 10 Soft Cream , and 5 Soul's Fate"
-  },
-  {
    "code": "durr",
    "reward": "50 Eternal Potion Ⅱ , 10 Soft Cream , 5 Soul's Fate , and 1 Durr"
   },
@@ -237,8 +221,20 @@
   {
    "code": "AoC",
    "reward": "10 Soft Serve Ice Creams , 75 Eternal Potions II , and 5 Soul's Fates"
+  },
+  {
+   "code": "Birthday18",
+   "reward": "18 Hot's Birthday Cake , 183 Eternal Potion II , 18 Soul's Fate , and "
+  },
+  {
+   "code": "Lost",
+   "reward": "10 Soft Serve Ice Creams , 50 Eternal Potion II , and 5 Soul's Fate"
+  },
+  {
+   "code": "toletole",
+   "reward": "50 Eternal Potion II , 10 Soft Cream , and 5 Soul's Fate"
   }
  ],
- "updated": "2026-12-30T14:07:26.109Z",
+ "updated": "2026-12-31T23:31:50.214Z",
  "source": "https://robloxden.com/game-codes/hots-rng"
 }

@@ -1,7 +1,32 @@
 {
  "slug": "kaiju-alpha",
  "name": "Kaiju Alpha",
- "codes": [],
- "updated": "2026-12-30T14:07:56.937Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SrryForBugGuys",
+   "reward": "100 Tokens"
+  },
+  {
+   "code": "Rose",
+   "reward": "60M Cells and 60M XP"
+  },
+  {
+   "code": "xecretisreal",
+   "reward": "60,000,000 EXP and 60,000,000 Cells"
+  },
+  {
+   "code": "Srryforbugs",
+   "reward": "180,000,000 XP"
+  },
+  {
+   "code": "Srryforbug",
+   "reward": "30M EXP and 30M Cells"
+  }
+ ],
+ "updated": "2026-12-31T23:32:20.784Z",
  "source": "https://robloxden.com/game-codes/kaiju-alpha"
 }

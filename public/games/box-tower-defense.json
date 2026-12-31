@@ -1,7 +1,36 @@
 {
  "slug": "box-tower-defense",
  "name": "Box Tower Defense",
- "codes": [],
- "updated": "2026-12-30T05:55:11.751Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Upgraded",
+   "reward": "50 Gems"
+  },
+  {
+   "code": "WreckedCode",
+   "reward": "50 Gems"
+  },
+  {
+   "code": "FactoryReactor",
+   "reward": "50 Gems"
+  },
+  {
+   "code": "tysmforplaying",
+   "reward": "40 Gems"
+  },
+  {
+   "code": "NEWYEARNEWME",
+   "reward": "Freebies"
+  },
+  {
+   "code": "projectorrace",
+   "reward": "Freebies"
+  }
+ ],
+ "updated": "2026-12-31T23:19:41.450Z",
  "source": "https://robloxden.com/game-codes/box-tower-defense"
 }

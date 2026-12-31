@@ -11,22 +11,22 @@
    "reward": "15,000 Cash"
   },
   {
-   "code": "1star",
-   "reward": "Changes the Police Star Alert to Level 1"
-  },
-  {
-   "code": "allskills",
-   "reward": "Unlocks All of the Skills on the Skill Tree"
-  },
-  {
    "code": "nighttime",
    "reward": "Changes the Time of Day to 0:00 AM"
   },
   {
-   "code": "stealpickupnew",
-   "reward": "May Have Spawned the Bolthorn Family MkV"
+   "code": "iknowall",
+   "reward": "Learns All of the Tenant Routines from Every Lot in Each Neighborhood"
+  },
+  {
+   "code": "thieftools",
+   "reward": "A Full Set of Tools"
+  },
+  {
+   "code": "newworld",
+   "reward": "5K Cash"
   }
  ],
- "updated": "2026-12-30T14:00:27.413Z",
+ "updated": "2026-12-31T23:25:06.515Z",
  "source": "https://robloxden.com/game-codes/thief-simulator"
 }

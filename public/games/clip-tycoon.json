@@ -11,11 +11,15 @@
    "reward": "5-Minute Money Boost Potion"
   },
   {
-   "code": "SUMMER",
-   "reward": "x2 Money (5 Minutes)"
+   "code": "BUILDING",
+   "reward": "a Money Boost Potion (5 Minutes)"
   },
   {
    "code": "REMOTE",
+   "reward": "Freebies"
+  },
+  {
+   "code": "1M",
    "reward": "Freebies"
   },
   {
@@ -23,6 +27,6 @@
    "reward": "Money Boost Potion"
   }
  ],
- "updated": "2026-12-30T14:03:21.185Z",
+ "updated": "2026-12-31T23:28:00.611Z",
  "source": "https://robloxden.com/game-codes/clip-tycoon"
 }

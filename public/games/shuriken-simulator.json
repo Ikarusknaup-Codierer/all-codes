@@ -15,18 +15,18 @@
    "reward": "the Wumpus Pet"
   },
   {
+   "code": "UPDATE1",
+   "reward": "Free Yen"
+  },
+  {
    "code": "Release",
    "reward": "Free Yen"
   },
   {
-   "code": "JeffBlox",
-   "reward": "JeeffBlox Pet"
-  },
-  {
-   "code": "Tofuu",
-   "reward": "Tofuu Pet"
+   "code": "FreeTokens",
+   "reward": "Free Yen"
   }
  ],
- "updated": "2026-12-30T23:53:26.957Z",
+ "updated": "2027-01-01T06:14:42.548Z",
  "source": "https://robloxden.com/game-codes/shuriken-simulator"
 }

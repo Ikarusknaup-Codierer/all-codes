@@ -11,22 +11,22 @@
    "reward": "1,000 Wood"
   },
   {
-   "code": "mine",
-   "reward": "Free Rewards"
-  },
-  {
-   "code": "bee",
-   "reward": "Free Rewards"
-  },
-  {
-   "code": "boss",
+   "code": "sky",
    "reward": "Free Rewards"
   },
   {
    "code": "squid",
    "reward": "Free Rewards"
+  },
+  {
+   "code": "PETS",
+   "reward": "5,000 Wood, 5 Coins, 10 Bread, and 5 Meat"
+  },
+  {
+   "code": "Boat",
+   "reward": "5,000 Wood , 5 Coins , 10 Bread , and 5 Meat"
   }
  ],
- "updated": "2026-12-30T23:45:45.776Z",
+ "updated": "2027-01-01T06:07:35.100Z",
  "source": "https://robloxden.com/game-codes/my-dream-island"
 }

@@ -1,7 +1,32 @@
 {
  "slug": "flight-world",
  "name": "Flight World",
- "codes": [],
- "updated": "2026-12-30T23:53:22.816Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "125KLIKES",
+   "reward": "25,000 Cash"
+  },
+  {
+   "code": "ONEHUNDRED",
+   "reward": "$25,000 Cash"
+  },
+  {
+   "code": "THANKSFORSUPPORT",
+   "reward": "30,000 Cash"
+  },
+  {
+   "code": "NEWPLANES",
+   "reward": "25k Cash"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "25,000 Cash"
+  }
+ ],
+ "updated": "2027-01-01T06:14:39.122Z",
  "source": "https://robloxden.com/game-codes/flight-world"
 }

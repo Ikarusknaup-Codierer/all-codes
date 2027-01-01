@@ -1,7 +1,20 @@
 {
  "slug": "emergency-dispatch-simulator",
  "name": "Emergency Dispatch Simulator",
- "codes": [],
- "updated": "2026-12-30T23:53:13.121Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "IMSORRY",
+   "reward": "Cash"
+  },
+  {
+   "code": "NERD100",
+   "reward": "Cash"
+  }
+ ],
+ "updated": "2027-01-01T06:14:30.864Z",
  "source": "https://robloxden.com/game-codes/emergency-dispatch-simulator"
 }

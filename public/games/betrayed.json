@@ -15,18 +15,18 @@
    "reward": "the Gubby Cosmetic"
   },
   {
+   "code": "PARTY",
+   "reward": "350 Cash"
+  },
+  {
    "code": "WEARESUPEERSORRY",
    "reward": "3 Wheel Spins"
   },
   {
-   "code": "HOMECOMING",
-   "reward": "1K Cash"
-  },
-  {
-   "code": "BETA",
-   "reward": "250 Cash"
+   "code": "SUPERSORRYFORDELAY",
+   "reward": "750 Cash"
   }
  ],
- "updated": "2026-12-30T23:40:47.696Z",
+ "updated": "2027-01-01T06:02:35.083Z",
  "source": "https://robloxden.com/game-codes/betrayed"
 }

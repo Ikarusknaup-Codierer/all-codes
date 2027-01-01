@@ -55,10 +55,14 @@
    "reward": "3 Lucky Potions"
   },
   {
-   "code": "10klikes",
-   "reward": "1 Coin Potion"
+   "code": "ROYALE",
+   "reward": "3 Coin Potions"
+  },
+  {
+   "code": "chickennuggets",
+   "reward": "3 Distance Potions"
   }
  ],
- "updated": "2026-12-30T23:42:18.890Z",
+ "updated": "2027-01-01T06:04:01.421Z",
  "source": "https://robloxden.com/game-codes/flying-boot-race-simulator"
 }

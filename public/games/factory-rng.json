@@ -1,7 +1,32 @@
 {
  "slug": "factory-rng",
  "name": "Factory RNG",
- "codes": [],
- "updated": "2026-12-30T23:53:50.347Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "UPD3",
+   "reward": "1 3x Cash Boost Potion"
+  },
+  {
+   "code": "50klikes",
+   "reward": "Reward"
+  },
+  {
+   "code": "pets",
+   "reward": "Reward"
+  },
+  {
+   "code": "40klikes",
+   "reward": "Reward"
+  },
+  {
+   "code": "verified",
+   "reward": "Reward"
+  }
+ ],
+ "updated": "2027-01-01T06:15:04.918Z",
  "source": "https://robloxden.com/game-codes/factory-rng"
 }

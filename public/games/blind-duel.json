@@ -1,7 +1,24 @@
 {
  "slug": "blind-duel",
  "name": "Blind Duel",
- "codes": [],
- "updated": "2026-12-30T23:53:30.678Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "MIAOW",
+   "reward": "200 coins"
+  },
+  {
+   "code": "DISCORD",
+   "reward": "250 Coins"
+  },
+  {
+   "code": "SUIII",
+   "reward": "200 Coins"
+  }
+ ],
+ "updated": "2027-01-01T06:14:45.896Z",
  "source": "https://robloxden.com/game-codes/blind-duel"
 }

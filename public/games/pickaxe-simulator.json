@@ -1,44 +1,7 @@
 {
  "slug": "pickaxe-simulator",
  "name": "Pickaxe Simulator",
- "codes": [
-  {
-   "code": "Code",
-   "reward": "Description"
-  },
-  {
-   "code": "event60m",
-   "reward": "2 Speed Potions , 2 Luck Potions , 2 Coin Potions , and 2 Damage Potio"
-  },
-  {
-   "code": "update17",
-   "reward": "2 Of Each Potion"
-  },
-  {
-   "code": "update16",
-   "reward": "2 Speed Potions , 2 Luck Potions , 2 Coin Potions , and 2 Damage Potio"
-  },
-  {
-   "code": "update15",
-   "reward": "2 of Each Potion"
-  },
-  {
-   "code": "update14",
-   "reward": "Potions"
-  },
-  {
-   "code": "update7",
-   "reward": "Two Speed Potions, Two Luck Potions, Two Coin Potions, And Two Damage "
-  },
-  {
-   "code": "evenmoredices",
-   "reward": "1 Golden Dice , 2 Speed Dice and 3 Dice"
-  },
-  {
-   "code": "part2",
-   "reward": "Two Snowballs And Two Snowflake Potions"
-  }
- ],
- "updated": "2026-12-30T23:51:37.785Z",
+ "codes": [],
+ "updated": "2027-01-01T06:13:04.504Z",
  "source": "https://robloxden.com/game-codes/pickaxe-simulator"
 }

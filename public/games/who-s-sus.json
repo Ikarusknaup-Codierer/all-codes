@@ -1,7 +1,72 @@
 {
  "slug": "who-s-sus",
  "name": "Who's SUS?",
- "codes": [],
- "updated": "2026-12-30T23:53:49.093Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "UPDATE",
+   "reward": "250 Coins"
+  },
+  {
+   "code": "CHRISTMAS",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "WHOISLYING",
+   "reward": "150 Coins"
+  },
+  {
+   "code": "LIARS",
+   "reward": "250 Coins"
+  },
+  {
+   "code": "EASTER",
+   "reward": "250 Coins"
+  },
+  {
+   "code": "REVAMP",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "LIAR",
+   "reward": "2x Coins Boost"
+  },
+  {
+   "code": "LYING",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "NEWUPDATE",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "GUESS",
+   "reward": "100 Coins"
+  },
+  {
+   "code": "SECRET28",
+   "reward": "120 Coins"
+  },
+  {
+   "code": "SECRET",
+   "reward": "125 Coins"
+  },
+  {
+   "code": "IMPOSTOR",
+   "reward": "100 Coins"
+  },
+  {
+   "code": "SUS",
+   "reward": "130 Coins"
+  },
+  {
+   "code": "FEBRUARY",
+   "reward": "Free Rewards"
+  }
+ ],
+ "updated": "2027-01-01T06:15:03.698Z",
  "source": "https://robloxden.com/game-codes/who-s-sus"
 }

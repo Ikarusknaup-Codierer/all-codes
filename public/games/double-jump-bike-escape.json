@@ -1,7 +1,16 @@
 {
  "slug": "double-jump-bike-escape",
  "name": "Double Jump Bike Escape",
- "codes": [],
- "updated": "2026-12-30T23:53:15.083Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "UPDATE4OUT",
+   "reward": "2x Speed Boost (2 mins)"
+  }
+ ],
+ "updated": "2027-01-01T06:14:32.417Z",
  "source": "https://robloxden.com/game-codes/double-jump-bike-escape"
 }

@@ -23,14 +23,14 @@
    "reward": "5 Stellarites"
   },
   {
-   "code": "DELAY",
-   "reward": "5 Stellarites"
+   "code": "SORRYCODE",
+   "reward": "10 Stellarites"
   },
   {
-   "code": "SORRYCODE",
+   "code": "MOBILEUI",
    "reward": "10 Stellarites"
   }
  ],
- "updated": "2026-12-31T14:17:45.982Z",
+ "updated": "2027-01-01T23:37:37.322Z",
  "source": "https://robloxden.com/game-codes/multiversal-piece"
 }

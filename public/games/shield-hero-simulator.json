@@ -1,7 +1,32 @@
 {
  "slug": "shield-hero-simulator",
  "name": "Shield Hero Simulator",
- "codes": [],
- "updated": "2026-12-31T14:21:49.186Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "5000LIKES",
+   "reward": "500,000 Power"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "500 Gems"
+  },
+  {
+   "code": "MERCENARY",
+   "reward": "the 2K Gem Pet"
+  },
+  {
+   "code": "2000LIKES",
+   "reward": "the 2K Gem Pet"
+  },
+  {
+   "code": "1000LIKES",
+   "reward": "the Companion Kid Boy Pet"
+  }
+ ],
+ "updated": "2027-01-01T23:44:02.115Z",
  "source": "https://robloxden.com/game-codes/shield-hero-simulator"
 }

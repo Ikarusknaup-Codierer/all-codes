@@ -1,7 +1,32 @@
 {
  "slug": "open-sea-for-animals",
  "name": "Open Sea For Animals",
- "codes": [],
- "updated": "2026-12-31T05:56:31.510Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "PASS",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "halloween",
+   "reward": "1x Cash Potion"
+  },
+  {
+   "code": "UPD3",
+   "reward": "1 Cash Potion"
+  },
+  {
+   "code": "UPD2",
+   "reward": "1 Cash Potion"
+  },
+  {
+   "code": "Release",
+   "reward": "a Rare Bat"
+  }
+ ],
+ "updated": "2027-01-01T23:26:53.009Z",
  "source": "https://robloxden.com/game-codes/open-sea-for-animals"
 }

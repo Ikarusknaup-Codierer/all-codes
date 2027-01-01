@@ -1,7 +1,24 @@
 {
  "slug": "shadow-run",
  "name": "Shadow Run",
- "codes": [],
- "updated": "2026-12-31T05:56:27.839Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "DISCGOODNESS",
+   "reward": "3 Skips"
+  },
+  {
+   "code": "F2TMFTW",
+   "reward": "4 Skips"
+  },
+  {
+   "code": "FEATURED",
+   "reward": "2 Skips"
+  }
+ ],
+ "updated": "2027-01-01T23:26:48.574Z",
  "source": "https://robloxden.com/game-codes/shadow-run"
 }

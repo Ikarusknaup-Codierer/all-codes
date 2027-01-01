@@ -7,15 +7,15 @@
    "reward": "Description"
   },
   {
+   "code": "LightAwake",
+   "reward": "100 Gems"
+  },
+  {
    "code": "2MVisits",
    "reward": "60 Gems"
   },
   {
    "code": "1KPlayers",
-   "reward": "50 Gems"
-  },
-  {
-   "code": "SorryForDataReset",
    "reward": "50 Gems"
   },
   {
@@ -27,6 +27,6 @@
    "reward": "100 Gems"
   }
  ],
- "updated": "2026-12-31T14:20:29.384Z",
+ "updated": "2027-01-01T23:42:17.857Z",
  "source": "https://robloxden.com/game-codes/myth-piece"
 }

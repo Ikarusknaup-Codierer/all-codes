@@ -1,7 +1,36 @@
 {
  "slug": "tax-fraud-tycoon",
  "name": "Tax Fraud Tycoon",
- "codes": [],
- "updated": "2026-12-31T05:56:09.646Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "MILLIONS",
+   "reward": "2,000,000 Before Tax"
+  },
+  {
+   "code": "TAXFRAUD",
+   "reward": "5 Cash After Tax"
+  },
+  {
+   "code": "IRS",
+   "reward": "9 Cash After Tax"
+  },
+  {
+   "code": "LIKED",
+   "reward": "5 Cash After Tax"
+  },
+  {
+   "code": "TAXFREE",
+   "reward": "5 Cash After Tax"
+  },
+  {
+   "code": "FORM1040",
+   "reward": "50,000 Cash"
+  }
+ ],
+ "updated": "2027-01-01T23:26:26.211Z",
  "source": "https://robloxden.com/game-codes/tax-fraud-tycoon"
 }

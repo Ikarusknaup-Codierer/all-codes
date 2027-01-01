@@ -1,7 +1,12 @@
 {
  "slug": "ro-fruits-2",
  "name": "Ro Fruits 2",
- "codes": [],
- "updated": "2026-12-31T05:56:21.947Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  }
+ ],
+ "updated": "2027-01-01T23:26:41.474Z",
  "source": "https://robloxden.com/game-codes/ro-fruits-2"
 }

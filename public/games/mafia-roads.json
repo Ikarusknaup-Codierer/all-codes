@@ -1,7 +1,28 @@
 {
  "slug": "mafia-roads",
  "name": "Mafia Roads",
- "codes": [],
- "updated": "2026-12-31T05:56:18.739Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "USA2026",
+   "reward": "Freebies"
+  },
+  {
+   "code": "8KLIKES",
+   "reward": "20 Gold Coins"
+  },
+  {
+   "code": "JOINGROUP",
+   "reward": "100 Gold Coins"
+  },
+  {
+   "code": "WINNER",
+   "reward": "70 Gold Coins"
+  }
+ ],
+ "updated": "2027-01-01T23:26:37.578Z",
  "source": "https://robloxden.com/game-codes/mafia-roads"
 }

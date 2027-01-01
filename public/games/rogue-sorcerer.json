@@ -1,7 +1,32 @@
 {
  "slug": "rogue-sorcerer",
  "name": "Rogue Sorcerer",
- "codes": [],
- "updated": "2026-12-31T05:56:25.746Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "getobroken123",
+   "reward": "500 Yen"
+  },
+  {
+   "code": "sorry4spins",
+   "reward": "700 Yen"
+  },
+  {
+   "code": "500active!",
+   "reward": "400 Yen"
+  },
+  {
+   "code": "Kingofthestorm",
+   "reward": "3,500 Yens"
+  },
+  {
+   "code": "1Kactive",
+   "reward": "an unspecified reward"
+  }
+ ],
+ "updated": "2027-01-01T23:26:45.952Z",
  "source": "https://robloxden.com/game-codes/rogue-sorcerer"
 }

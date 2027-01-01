@@ -1,7 +1,32 @@
 {
  "slug": "fishing-simulator",
  "name": "Fishing Simulator",
- "codes": [],
- "updated": "2026-12-31T14:21:04.545Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Angelfish",
+   "reward": "30"
+  },
+  {
+   "code": "Weakfish",
+   "reward": "30"
+  },
+  {
+   "code": "Bream",
+   "reward": ""
+  },
+  {
+   "code": "CarBait",
+   "reward": ""
+  },
+  {
+   "code": "HEARTS",
+   "reward": "250 Gems"
+  }
+ ],
+ "updated": "2027-01-01T23:43:03.953Z",
  "source": "https://robloxden.com/game-codes/fishing-simulator"
 }

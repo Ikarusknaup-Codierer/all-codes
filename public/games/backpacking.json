@@ -1,7 +1,20 @@
 {
  "slug": "backpacking",
  "name": "Backpacking",
- "codes": [],
- "updated": "2026-12-31T05:56:36.314Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FREE",
+   "reward": "10 Marshmallows"
+  },
+  {
+   "code": "20KDISCORD",
+   "reward": "300 Marshmallows"
+  }
+ ],
+ "updated": "2027-01-01T23:26:59.228Z",
  "source": "https://robloxden.com/game-codes/backpacking"
 }

@@ -1,7 +1,32 @@
 {
  "slug": "npc-tower-defense",
  "name": "NPC Tower Defense",
- "codes": [],
- "updated": "2026-12-31T14:20:45.188Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "MOONQUAKES",
+   "reward": "100 Tickets"
+  },
+  {
+   "code": "20KLIKES",
+   "reward": "Free Rewards"
+  },
+  {
+   "code": "NPCBESTFORLIFE",
+   "reward": "100 Coins And 50 Tickets"
+  },
+  {
+   "code": "SKINUPDATE",
+   "reward": "A Free Reward"
+  },
+  {
+   "code": "15KLIKES",
+   "reward": "100 Tickets"
+  }
+ ],
+ "updated": "2027-01-01T23:42:37.849Z",
  "source": "https://robloxden.com/game-codes/npc-tower-defense"
 }

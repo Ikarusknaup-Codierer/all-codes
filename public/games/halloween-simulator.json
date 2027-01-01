@@ -1,7 +1,32 @@
 {
  "slug": "halloween-simulator",
  "name": "Halloween Simulator",
- "codes": [],
- "updated": "2026-12-31T05:56:32.009Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "CASHME",
+   "reward": "Coins"
+  },
+  {
+   "code": "RUSSO",
+   "reward": "Coins"
+  },
+  {
+   "code": "TWOMILLION",
+   "reward": "Coins"
+  },
+  {
+   "code": "jandelinsta",
+   "reward": "Coins"
+  },
+  {
+   "code": "RAZORFISHGAMING",
+   "reward": "Coins"
+  }
+ ],
+ "updated": "2027-01-01T23:26:53.753Z",
  "source": "https://robloxden.com/game-codes/halloween-simulator"
 }

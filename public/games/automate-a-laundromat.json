@@ -1,7 +1,20 @@
 {
  "slug": "automate-a-laundromat",
  "name": "Automate a Laundromat",
- "codes": [],
- "updated": "2026-12-31T14:21:42.832Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BugFixes1",
+   "reward": "10,000 Money"
+  },
+  {
+   "code": "Release",
+   "reward": "2,500 Money"
+  }
+ ],
+ "updated": "2027-01-01T23:43:53.797Z",
  "source": "https://robloxden.com/game-codes/automate-a-laundromat"
 }

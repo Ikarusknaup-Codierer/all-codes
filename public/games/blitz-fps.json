@@ -1,7 +1,76 @@
 {
  "slug": "blitz-fps",
  "name": "BLITZ FPS",
- "codes": [],
- "updated": "2026-12-31T05:56:41.581Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FRIENDSGIVING",
+   "reward": "2 Oni Crates"
+  },
+  {
+   "code": "BLACKHOLE",
+   "reward": "40 Gems"
+  },
+  {
+   "code": "SPOOKYCRATE",
+   "reward": "a Halloween Crate"
+  },
+  {
+   "code": "XSHOT",
+   "reward": "40 Gems"
+  },
+  {
+   "code": "HAPPYHALLOWEEN",
+   "reward": "1 Free Halloween Crate"
+  },
+  {
+   "code": "TRICKORTREAT",
+   "reward": "25 Gems"
+  },
+  {
+   "code": "BUG",
+   "reward": "25 Gems"
+  },
+  {
+   "code": "ATTACHED",
+   "reward": "1 Crate"
+  },
+  {
+   "code": "UFO",
+   "reward": "1 Crate"
+  },
+  {
+   "code": "BOUNTY",
+   "reward": "20 Gems"
+  },
+  {
+   "code": "DUELS",
+   "reward": "a Crate"
+  },
+  {
+   "code": "FIRSTUPDATE",
+   "reward": "a Crate"
+  },
+  {
+   "code": "HUNT",
+   "reward": "a Crate"
+  },
+  {
+   "code": "SWORDS",
+   "reward": "12 Gems"
+  },
+  {
+   "code": "RDC",
+   "reward": "30 Gems"
+  },
+  {
+   "code": "ONI",
+   "reward": "rewards"
+  }
+ ],
+ "updated": "2027-01-01T23:27:05.705Z",
  "source": "https://robloxden.com/game-codes/blitz-fps"
 }

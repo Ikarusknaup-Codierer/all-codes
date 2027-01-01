@@ -1,7 +1,28 @@
 {
  "slug": "brawl-stars-pet-simulator",
  "name": "Brawl Stars Pet Simulator",
- "codes": [],
- "updated": "2026-12-31T05:56:24.648Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "HUGE",
+   "reward": "100 Gems"
+  },
+  {
+   "code": "BETA",
+   "reward": "Gale Pet"
+  },
+  {
+   "code": "SPAWN",
+   "reward": "500 Coins"
+  },
+  {
+   "code": "GOOD",
+   "reward": "Eve Pet"
+  }
+ ],
+ "updated": "2027-01-01T23:26:44.578Z",
  "source": "https://robloxden.com/game-codes/brawl-stars-pet-simulator"
 }

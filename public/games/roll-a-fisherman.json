@@ -1,7 +1,76 @@
 {
  "slug": "roll-a-fisherman",
  "name": "Roll a Fisherman",
- "codes": [],
- "updated": "2026-12-31T05:56:21.451Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "AHOY",
+   "reward": "3 Spins"
+  },
+  {
+   "code": "MARKET",
+   "reward": "4 Spins"
+  },
+  {
+   "code": "INFERNO",
+   "reward": "2 Spins"
+  },
+  {
+   "code": "FANCY",
+   "reward": "the 500 Gold and 3 Spins"
+  },
+  {
+   "code": "PUMPKIN",
+   "reward": "1,000 Candy Corn and a Pumpkin Patch Rug"
+  },
+  {
+   "code": "BOB",
+   "reward": "the 1x Uncle Bob"
+  },
+  {
+   "code": "BABYBOO",
+   "reward": "the 3x Spins"
+  },
+  {
+   "code": "ASCENDANT",
+   "reward": "a Frozen Crate"
+  },
+  {
+   "code": "DEVS_SUCK",
+   "reward": "5 Spins"
+  },
+  {
+   "code": "SEAL",
+   "reward": "3 Wheel Spins"
+  },
+  {
+   "code": "FISHING",
+   "reward": "2 Wheel Spins"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "5,000 Cash"
+  },
+  {
+   "code": "UPDATE1",
+   "reward": "3 Wheel Spins"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "2 Wheel Spins"
+  },
+  {
+   "code": "GOLD",
+   "reward": "300 Gold"
+  },
+  {
+   "code": "UPGRADES",
+   "reward": "500 Gold"
+  }
+ ],
+ "updated": "2027-01-01T23:26:40.896Z",
  "source": "https://robloxden.com/game-codes/roll-a-fisherman"
 }

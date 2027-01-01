@@ -1,7 +1,32 @@
 {
  "slug": "robloxian-high-school",
  "name": "Robloxian High School",
- "codes": [],
- "updated": "2026-12-31T14:21:32.951Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "winter",
+   "reward": "50 Gems"
+  },
+  {
+   "code": "OLDSCHOOL",
+   "reward": "500 Coins"
+  },
+  {
+   "code": "PEWDIEPIE",
+   "reward": "100M Coins"
+  },
+  {
+   "code": "3YEARS",
+   "reward": "333 Coins"
+  },
+  {
+   "code": "nottoosad",
+   "reward": "100 Coins"
+  }
+ ],
+ "updated": "2027-01-01T23:43:41.400Z",
  "source": "https://robloxden.com/game-codes/robloxian-high-school"
 }

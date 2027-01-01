@@ -1,7 +1,36 @@
 {
  "slug": "military-army-tycoon",
  "name": "Military Army Tycoon",
- "codes": [],
- "updated": "2026-12-31T14:21:38.146Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "CentreWaves",
+   "reward": "Plutonium"
+  },
+  {
+   "code": "Joined",
+   "reward": "100,000 Cash"
+  },
+  {
+   "code": "Bonus",
+   "reward": "50,000 Cash"
+  },
+  {
+   "code": "EvilCrates",
+   "reward": "2 Demon Crates"
+  },
+  {
+   "code": "mortar",
+   "reward": "3,000 Plutonium"
+  },
+  {
+   "code": "BTRHelp",
+   "reward": "50% of the BTR-80A mission"
+  }
+ ],
+ "updated": "2027-01-01T23:43:47.738Z",
  "source": "https://robloxden.com/game-codes/military-army-tycoon"
 }

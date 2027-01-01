@@ -1,7 +1,40 @@
 {
  "slug": "lowball",
  "name": "Lowball",
- "codes": [],
- "updated": "2026-12-31T05:56:29.893Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "GOTOTHEMALL",
+   "reward": "150 Diamonds , 2 Lucky Potions II , and 2,500 Cash"
+  },
+  {
+   "code": "NEW1MVISITS",
+   "reward": "1 Lucky Potion I , 1 Lucky Potion II , and 1 Godly Potion"
+  },
+  {
+   "code": "MOREUPGRADES",
+   "reward": "Freebies"
+  },
+  {
+   "code": "REPORTBUGSPLS",
+   "reward": "150 Gems and 10 Tip Jar"
+  },
+  {
+   "code": "SPARKLES",
+   "reward": "2 Godly Potion , 250 Diamonds , and 2 Tip Jar"
+  },
+  {
+   "code": "NEWWEEK",
+   "reward": "1 Jukebox and 200 Diamonds"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "1 Lucky Potion II and 50 Diamonds"
+  }
+ ],
+ "updated": "2027-01-01T23:26:51.287Z",
  "source": "https://robloxden.com/game-codes/lowball"
 }

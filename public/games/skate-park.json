@@ -7,11 +7,7 @@
    "reward": "Description"
   },
   {
-   "code": "HOLIDAY",
-   "reward": "A Candy Cane Board And Snowflake Wheels"
-  },
-  {
-   "code": "razor",
+   "code": "TisTheSeason",
    "reward": "Free Credits"
   },
   {
@@ -19,14 +15,18 @@
    "reward": "Free Credits"
   },
   {
-   "code": "REVAMP",
-   "reward": "1,500 Credits"
+   "code": "250K",
+   "reward": "900 Credits"
   },
   {
    "code": "100K",
    "reward": "3,000 Credits"
+  },
+  {
+   "code": "8K",
+   "reward": "2,000 Credits"
   }
  ],
- "updated": "2026-12-31T14:15:21.643Z",
+ "updated": "2027-01-01T23:34:44.752Z",
  "source": "https://robloxden.com/game-codes/skate-park"
 }

@@ -1,7 +1,16 @@
 {
  "slug": "1-tnt-every-second",
  "name": "+1 TNT Every Second",
- "codes": [],
- "updated": "2026-12-31T05:56:33.623Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "NETHER",
+   "reward": "1,000 Wins"
+  }
+ ],
+ "updated": "2027-01-01T23:26:55.641Z",
  "source": "https://robloxden.com/game-codes/1-tnt-every-second"
 }

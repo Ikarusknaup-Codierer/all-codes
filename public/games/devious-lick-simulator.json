@@ -1,7 +1,56 @@
 {
  "slug": "devious-lick-simulator",
  "name": "Devious Lick Simulator",
- "codes": [],
- "updated": "2026-12-31T14:21:21.157Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "100 Coins"
+  },
+  {
+   "code": "SYLENTLY",
+   "reward": "a 30 Minute Double Luck Boost"
+  },
+  {
+   "code": "ILLUMINATI",
+   "reward": "a 30 Minute Double Sell Boost"
+  },
+  {
+   "code": "VERYSHINY",
+   "reward": "a 60 Minute Double Shiny Boost"
+  },
+  {
+   "code": "VERYLUCKY",
+   "reward": "a 60 Minute Super Luck Boost"
+  },
+  {
+   "code": "LUCKYHEART",
+   "reward": "a 30 Minute Double Luck Boost"
+  },
+  {
+   "code": "SUPERLUCKYHEART",
+   "reward": "a 30 Minute Super Luck Boost"
+  },
+  {
+   "code": "SHINYHEART",
+   "reward": "a 30 Minute Double Shiny Boost"
+  },
+  {
+   "code": "ANOTHERL8UPD8",
+   "reward": "a 3 Hour Super Luck Boost"
+  },
+  {
+   "code": "DONTCOMMITDEVIOUSLICKSIRL",
+   "reward": "a 20 Minute Double Luck Boost"
+  },
+  {
+   "code": "L8FIRSTUPD8",
+   "reward": "a 2 Hour Double Luck Boost"
+  }
+ ],
+ "updated": "2027-01-01T23:43:26.394Z",
  "source": "https://robloxden.com/game-codes/devious-lick-simulator"
 }

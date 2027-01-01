@@ -1,7 +1,28 @@
 {
  "slug": "wings-of-glory",
  "name": "Wings of Glory",
- "codes": [],
- "updated": "2026-12-31T14:21:49.656Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BEYONDVISUAL",
+   "reward": "150 Tactical Medals"
+  },
+  {
+   "code": "FIREBIRD",
+   "reward": "200 Tactical Medals"
+  },
+  {
+   "code": "WHYTHEBEEPS",
+   "reward": "200 Tactical Medals"
+  },
+  {
+   "code": "FREEPLANE",
+   "reward": "the Spitfire MKIIb Plane"
+  }
+ ],
+ "updated": "2027-01-01T23:44:02.868Z",
  "source": "https://robloxden.com/game-codes/wings-of-glory"
 }

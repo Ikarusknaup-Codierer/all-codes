@@ -1,7 +1,40 @@
 {
  "slug": "epic-s-murder-mystery-2",
  "name": "Epic's Murder Mystery 2",
- "codes": [],
- "updated": "2026-12-31T05:56:34.128Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "UPDZ",
+   "reward": "525 Credits"
+  },
+  {
+   "code": "D4RTBR1NG3R",
+   "reward": "Dartbringer"
+  },
+  {
+   "code": "C0RRUPT",
+   "reward": "Corrupt"
+  },
+  {
+   "code": "500LIKES",
+   "reward": "Linked Sword"
+  },
+  {
+   "code": "10KLIKES",
+   "reward": "Peppermint"
+  },
+  {
+   "code": "15KLIKES",
+   "reward": "Unknown Reward"
+  },
+  {
+   "code": "4000LIKES",
+   "reward": "Free Chroma"
+  }
+ ],
+ "updated": "2027-01-01T23:26:56.401Z",
  "source": "https://robloxden.com/game-codes/epic-s-murder-mystery-2"
 }

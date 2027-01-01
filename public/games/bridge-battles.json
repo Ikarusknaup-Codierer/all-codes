@@ -1,7 +1,32 @@
 {
  "slug": "bridge-battles",
  "name": "Bridge Battles",
- "codes": [],
- "updated": "2026-12-31T14:21:05.597Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "1M",
+   "reward": "Fast Speed Boost"
+  },
+  {
+   "code": "MEMBERS",
+   "reward": "200 Cash"
+  },
+  {
+   "code": "HOORAY",
+   "reward": "God Mode Boost"
+  },
+  {
+   "code": "900K",
+   "reward": "a Fast Speed Boost"
+  },
+  {
+   "code": "150MVISITS",
+   "reward": "Fast Speed Boost , Fling Others , and 3 Spins"
+  }
+ ],
+ "updated": "2027-01-01T23:43:05.425Z",
  "source": "https://robloxden.com/game-codes/bridge-battles"
 }

@@ -1,7 +1,20 @@
 {
  "slug": "murder-party",
  "name": "Murder Party",
- "codes": [],
- "updated": "2026-12-31T05:56:39.932Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "HALLOWEEN2021",
+   "reward": "the Hockey Mask"
+  },
+  {
+   "code": "BURRITO",
+   "reward": "100 Gems"
+  }
+ ],
+ "updated": "2027-01-01T23:27:03.651Z",
  "source": "https://robloxden.com/game-codes/murder-party"
 }

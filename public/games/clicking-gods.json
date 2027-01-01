@@ -1,7 +1,24 @@
 {
  "slug": "clicking-gods",
  "name": "Clicking Gods",
- "codes": [],
- "updated": "2026-12-31T05:56:02.611Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "500Likes",
+   "reward": "10,000 Clicks"
+  },
+  {
+   "code": "Alien",
+   "reward": "100,000 Clicks"
+  },
+  {
+   "code": "Release",
+   "reward": "1,500 Clicks"
+  }
+ ],
+ "updated": "2027-01-01T23:26:17.135Z",
  "source": "https://robloxden.com/game-codes/clicking-gods"
 }

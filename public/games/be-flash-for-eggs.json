@@ -1,7 +1,24 @@
 {
  "slug": "be-flash-for-eggs",
  "name": "Be Flash For Eggs",
- "codes": [],
- "updated": "2026-12-31T14:20:45.692Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "100,000 Cash"
+  },
+  {
+   "code": "SOON",
+   "reward": "1.2x Cash Potion"
+  },
+  {
+   "code": "1MVISITS",
+   "reward": "5 Spins"
+  }
+ ],
+ "updated": "2027-01-01T23:42:38.577Z",
  "source": "https://robloxden.com/game-codes/be-flash-for-eggs"
 }

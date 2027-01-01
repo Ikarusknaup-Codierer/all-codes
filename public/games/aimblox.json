@@ -1,7 +1,44 @@
 {
  "slug": "aimblox",
  "name": "Aimblox",
- "codes": [],
- "updated": "2026-12-31T14:21:48.675Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "THANKSGIVING2026",
+   "reward": "Rewards"
+  },
+  {
+   "code": "AIMSQUAD",
+   "reward": "Aim Squad Camo and 1,000 Aimbux"
+  },
+  {
+   "code": "TEAMUSA",
+   "reward": "5K Cash"
+  },
+  {
+   "code": "LIKES375K",
+   "reward": "1,000 Aimbux"
+  },
+  {
+   "code": "100MIL",
+   "reward": "1,000 Aimbux"
+  },
+  {
+   "code": "NEWPLAYER",
+   "reward": "500 Aimbux, Peacemaker, and PKA-S Sight"
+  },
+  {
+   "code": "PLAYBETA",
+   "reward": "50 Cash"
+  },
+  {
+   "code": "LIKES40K",
+   "reward": "100 Cash"
+  }
+ ],
+ "updated": "2027-01-01T23:44:01.350Z",
  "source": "https://robloxden.com/game-codes/aimblox"
 }

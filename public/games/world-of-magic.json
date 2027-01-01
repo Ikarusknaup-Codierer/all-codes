@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
+   "code": "ThanksGiving",
+   "reward": "Free Rewards"
+  },
+  {
    "code": "Fireball",
    "reward": "Free Rewards"
   },
   {
-   "code": "WEKNOW10",
-   "reward": "a 10 Hour 1.5x XP Boost"
+   "code": "FISHINGMASTER",
+   "reward": "a 5 Hour 2x Crown Boost"
+  },
+  {
+   "code": "NEW2021YEAR",
+   "reward": "a 24 Hour 1.5x Crown Boost and a 24 Hour 1.5x XP Boost"
   },
   {
    "code": "SELECTORCH200",
    "reward": "200 Crowns"
-  },
-  {
-   "code": "CURSE300",
-   "reward": "300 Crowns"
-  },
-  {
-   "code": "PROMETHEUS400",
-   "reward": "400 Crowns"
   }
  ],
- "updated": "2026-12-31T14:19:39.253Z",
+ "updated": "2027-01-01T23:40:32.169Z",
  "source": "https://robloxden.com/game-codes/world-of-magic"
 }

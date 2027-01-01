@@ -1,7 +1,84 @@
 {
  "slug": "pets-world",
  "name": "Pets World",
- "codes": [],
- "updated": "2026-12-31T05:56:28.342Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Heart",
+   "reward": "Valentine Pet"
+  },
+  {
+   "code": "Snowman",
+   "reward": "Snowman"
+  },
+  {
+   "code": "Gobble",
+   "reward": "Gobble"
+  },
+  {
+   "code": "Owl",
+   "reward": "Snowy Owl"
+  },
+  {
+   "code": "Rex",
+   "reward": "T-Rex"
+  },
+  {
+   "code": "Miku",
+   "reward": "Project Dragon"
+  },
+  {
+   "code": "TBH",
+   "reward": "TBH Creature"
+  },
+  {
+   "code": "Bugs",
+   "reward": "Green Lacewing"
+  },
+  {
+   "code": "CoolBug",
+   "reward": "Green Lacewing Pet"
+  },
+  {
+   "code": "casso",
+   "reward": "Cassowary"
+  },
+  {
+   "code": "Axo",
+   "reward": "Axolotl"
+  },
+  {
+   "code": "DolphinDash",
+   "reward": "Dolphin"
+  },
+  {
+   "code": "OtterlyAdorable",
+   "reward": "OtterlyAdorable"
+  },
+  {
+   "code": "Wolf",
+   "reward": "Wolf"
+  },
+  {
+   "code": "Kapro",
+   "reward": "Kaprosuchus Pet"
+  },
+  {
+   "code": "YummyDetritus",
+   "reward": "Giant Isopod"
+  },
+  {
+   "code": "SillySeal",
+   "reward": "Seal Pet"
+  },
+  {
+   "code": "Snow",
+   "reward": "Snow Leopard"
+  }
+ ],
+ "updated": "2027-01-01T23:26:49.337Z",
  "source": "https://robloxden.com/game-codes/pets-world"
 }

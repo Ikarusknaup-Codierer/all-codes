@@ -1,7 +1,16 @@
 {
  "slug": "mochi-tycoon-2",
  "name": "Mochi Tycoon 2",
- "codes": [],
- "updated": "2026-12-31T05:56:16.204Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "JOINED",
+   "reward": "150 Cash"
+  }
+ ],
+ "updated": "2027-01-01T23:26:34.219Z",
  "source": "https://robloxden.com/game-codes/mochi-tycoon-2"
 }

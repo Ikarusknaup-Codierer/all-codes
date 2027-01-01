@@ -1,7 +1,24 @@
 {
  "slug": "race-a-car",
  "name": "Race a Car",
- "codes": [],
- "updated": "2026-12-31T14:20:54.573Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "ThanksPlain",
+   "reward": "3 Enchanted Crates"
+  },
+  {
+   "code": "1KLIKES",
+   "reward": "200 Cash"
+  },
+  {
+   "code": "welcome",
+   "reward": "200 Cash , and a Cash Potion II"
+  }
+ ],
+ "updated": "2027-01-01T23:42:50.785Z",
  "source": "https://robloxden.com/game-codes/race-a-car"
 }

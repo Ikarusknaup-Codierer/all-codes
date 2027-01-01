@@ -1,7 +1,28 @@
 {
  "slug": "bloodlines-qjt9",
  "name": "Bloodlines",
- "codes": [],
- "updated": "2026-12-31T05:56:37.827Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "monkeyEra",
+   "reward": "5 Bloodline Tokens"
+  },
+  {
+   "code": "bigNovember",
+   "reward": "6 Bloodline Tokens"
+  },
+  {
+   "code": "Jus",
+   "reward": "5 Bloodline Tokens"
+  },
+  {
+   "code": "15k!",
+   "reward": "3 Customization Tokens"
+  }
+ ],
+ "updated": "2027-01-01T23:27:01.127Z",
  "source": "https://robloxden.com/game-codes/bloodlines-qjt9"
 }

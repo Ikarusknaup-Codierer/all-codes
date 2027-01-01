@@ -1,7 +1,32 @@
 {
  "slug": "itadori-jumping-simulator",
  "name": "Itadori Jumping Simulator",
- "codes": [],
- "updated": "2026-12-31T14:21:16.760Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "14KLIKEZ",
+   "reward": "4 Tickets and 4 Lucky Tickets"
+  },
+  {
+   "code": "10KLIKES",
+   "reward": "4 Tickets and 5 Lucky Tickets"
+  },
+  {
+   "code": "REWARDSARETUFF",
+   "reward": "10 Tickets"
+  },
+  {
+   "code": "LEADERBOARD",
+   "reward": "10 Tickets"
+  },
+  {
+   "code": "1KLIKES",
+   "reward": "12 Tickets"
+  }
+ ],
+ "updated": "2027-01-01T23:43:20.466Z",
  "source": "https://robloxden.com/game-codes/itadori-jumping-simulator"
 }

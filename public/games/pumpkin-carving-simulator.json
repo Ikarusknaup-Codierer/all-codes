@@ -1,7 +1,28 @@
 {
  "slug": "pumpkin-carving-simulator",
  "name": "Pumpkin Carving Simulator",
- "codes": [],
- "updated": "2026-12-31T14:20:58.109Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Spooky",
+   "reward": "100 Candies"
+  },
+  {
+   "code": "Monsters",
+   "reward": "100 Candy"
+  },
+  {
+   "code": "Ghosts",
+   "reward": "100 Candy"
+  },
+  {
+   "code": "PumpkinPatch",
+   "reward": "100 Candy"
+  }
+ ],
+ "updated": "2027-01-01T23:42:55.647Z",
  "source": "https://robloxden.com/game-codes/pumpkin-carving-simulator"
 }

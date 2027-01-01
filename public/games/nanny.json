@@ -1,7 +1,32 @@
 {
  "slug": "nanny",
  "name": "Nanny",
- "codes": [],
- "updated": "2026-12-31T14:21:22.194Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "IwantCASH!",
+   "reward": "600 Cash"
+  },
+  {
+   "code": "NewUpdate!",
+   "reward": "500 Cash"
+  },
+  {
+   "code": "GetMeCashPLS!",
+   "reward": "750 Cash"
+  },
+  {
+   "code": "IwantCASH",
+   "reward": ""
+  },
+  {
+   "code": "50klikes",
+   "reward": "250 Cash"
+  }
+ ],
+ "updated": "2027-01-01T23:43:27.862Z",
  "source": "https://robloxden.com/game-codes/nanny"
 }

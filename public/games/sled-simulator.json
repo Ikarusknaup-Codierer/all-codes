@@ -55,14 +55,14 @@
    "reward": "a 2 Hour 2x Health Boost, 10,000 Money and a 2 Hour 2x Money Boost"
   },
   {
-   "code": "RELEASE",
-   "reward": "700 Money"
+   "code": "shutdown",
+   "reward": "Health And Coin Boost"
   },
   {
    "code": "FOURLEAFCLOVER",
    "reward": "1 Clover"
   }
  ],
- "updated": "2026-12-31T14:20:44.694Z",
+ "updated": "2027-01-01T23:42:37.078Z",
  "source": "https://robloxden.com/game-codes/sled-simulator"
 }

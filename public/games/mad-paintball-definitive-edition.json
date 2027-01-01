@@ -1,7 +1,16 @@
 {
  "slug": "mad-paintball-definitive-edition",
  "name": "Mad Paintball: Definitive Edition",
- "codes": [],
- "updated": "2026-12-31T05:55:53.037Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "WoahMoreXP",
+   "reward": "3x EXP Multiplier (2 Hours)"
+  }
+ ],
+ "updated": "2027-01-01T15:07:29.885Z",
  "source": "https://robloxden.com/game-codes/mad-paintball-definitive-edition"
 }

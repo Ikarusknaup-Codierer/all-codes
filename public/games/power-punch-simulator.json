@@ -1,7 +1,48 @@
 {
  "slug": "power-punch-simulator",
  "name": "Power Punch Simulator",
- "codes": [],
- "updated": "2026-12-31T05:55:40.712Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "5KLikes",
+   "reward": "60,000 Gems , 2x Strength Potion and Lucky Potion"
+  },
+  {
+   "code": "4KLikes",
+   "reward": "50,000 Gems , 2x Strength Potion and Lucky Potion"
+  },
+  {
+   "code": "OVERPOWERED",
+   "reward": "Toxic Hydra Pet"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "500 Strength"
+  },
+  {
+   "code": "3KLikes",
+   "reward": "40,000 Gems , 2x Strength Potion and Lucky Potion"
+  },
+  {
+   "code": "2KLikes",
+   "reward": "30,000 Gems and 3 2x Strength Potions"
+  },
+  {
+   "code": "1M",
+   "reward": "8,000 Gems , 2x Damage Potion , Protection Potion , 2 2x Strength Poti"
+  },
+  {
+   "code": "10KLikes",
+   "reward": "50 Gems And 1 Lucky Gem"
+  },
+  {
+   "code": "6KLikes",
+   "reward": "Gems And Clover"
+  }
+ ],
+ "updated": "2027-01-01T15:07:15.850Z",
  "source": "https://robloxden.com/game-codes/power-punch-simulator"
 }

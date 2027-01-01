@@ -7,15 +7,15 @@
    "reward": "Description"
   },
   {
-   "code": "REIGNITED",
-   "reward": "50 Cosmite and 5 Solar Box"
+   "code": "EndOfStPattys",
+   "reward": "Freebies"
+  },
+  {
+   "code": "StPattys",
+   "reward": "2,500 Lucky Clovers and 3 Solar Boxes"
   },
   {
    "code": "Pointer",
-   "reward": "Reward"
-  },
-  {
-   "code": "Crafting",
    "reward": "Reward"
   },
   {
@@ -23,10 +23,10 @@
    "reward": "Reward"
   },
   {
-   "code": "ChristmasEve",
+   "code": "Fixes",
    "reward": "Reward"
   }
  ],
- "updated": "2026-12-31T05:43:20.808Z",
+ "updated": "2027-01-01T14:53:39.291Z",
  "source": "https://robloxden.com/game-codes/reincarnated"
 }

@@ -11,10 +11,6 @@
    "reward": "5 Curepacks"
   },
   {
-   "code": "Rainbow",
-   "reward": "1 Rainbow Potion"
-  },
-  {
    "code": "CrazyWeekend",
    "reward": "1 Win Potion"
   },
@@ -23,10 +19,14 @@
    "reward": "Free Rewards"
   },
   {
+   "code": "Shinyone",
+   "reward": "Shiny Potion"
+  },
+  {
    "code": "Luckyone",
    "reward": "Luck Potion"
   }
  ],
- "updated": "2026-12-31T05:50:26.874Z",
+ "updated": "2027-01-01T15:01:23.565Z",
  "source": "https://robloxden.com/game-codes/anime-energy-clash-simulator"
 }

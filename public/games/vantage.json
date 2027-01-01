@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "NOV24",
-   "reward": "6,000 Credits"
-  },
-  {
    "code": "SCUBA",
    "reward": "750 Credits"
   },
@@ -23,10 +19,14 @@
    "reward": "2,000 Credits"
   },
   {
+   "code": "WINNER",
+   "reward": "2,500 Credits"
+  },
+  {
    "code": "2KMEMBERS",
    "reward": "500 Credits"
   }
  ],
- "updated": "2026-12-31T05:49:26.518Z",
+ "updated": "2027-01-01T15:00:19.297Z",
  "source": "https://robloxden.com/game-codes/vantage"
 }

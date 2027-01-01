@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
+   "code": "GROUP500K",
+   "reward": "3 Power Rolls"
+  },
+  {
    "code": "SERVER10K",
    "reward": "500M Yen"
   },
   {
    "code": "UPDATEDAY",
    "reward": "Revive"
-  },
-  {
-   "code": "GIMMEYEN",
-   "reward": "Misc. Rewards"
   },
   {
    "code": "RANKED",
@@ -27,6 +27,6 @@
    "reward": "3 Power Rolls"
   }
  ],
- "updated": "2026-12-31T05:43:32.575Z",
+ "updated": "2027-01-01T14:53:51.467Z",
  "source": "https://robloxden.com/game-codes/sky-fighters"
 }

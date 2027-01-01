@@ -1,7 +1,16 @@
 {
  "slug": "shark-dash-racing",
  "name": "Shark Dash Racing",
- "codes": [],
- "updated": "2026-12-31T05:55:55.772Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "LIKEGAME",
+   "reward": "200 Wins"
+  }
+ ],
+ "updated": "2027-01-01T15:07:33.404Z",
  "source": "https://robloxden.com/game-codes/shark-dash-racing"
 }

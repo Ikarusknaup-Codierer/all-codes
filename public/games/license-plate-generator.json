@@ -11,10 +11,6 @@
    "reward": "Luck , Speed , and Money Potions . This code requires you to join the "
   },
   {
-   "code": "BURMALDA",
-   "reward": "Lucky Roll 300x"
-  },
-  {
    "code": "UPDATE3",
    "reward": "Luck Potion II (15 Minutes)"
   },
@@ -25,8 +21,12 @@
   {
    "code": "RELEASE",
    "reward": "a Wheel Spin"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "a Wheel Spin and an Epic Plate Coupon"
   }
  ],
- "updated": "2026-12-31T05:45:12.258Z",
+ "updated": "2027-01-01T14:55:40.045Z",
  "source": "https://robloxden.com/game-codes/license-plate-generator"
 }

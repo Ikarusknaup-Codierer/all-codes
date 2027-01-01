@@ -11,15 +11,15 @@
    "reward": "Free Rewards"
   },
   {
+   "code": "Likes15000Reached",
+   "reward": "Reward"
+  },
+  {
    "code": "Likes4500Reached",
    "reward": "Reward"
   },
   {
-   "code": "Likes1500Reached",
-   "reward": "Reward"
-  },
-  {
-   "code": "OGPlayers",
+   "code": "Likes100Reached",
    "reward": "Reward"
   },
   {
@@ -27,6 +27,6 @@
    "reward": "Reward"
   }
  ],
- "updated": "2026-12-31T05:43:18.271Z",
+ "updated": "2027-01-01T14:53:36.837Z",
  "source": "https://robloxden.com/game-codes/obscure"
 }

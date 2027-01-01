@@ -11,10 +11,6 @@
    "reward": "3 Lucky Drop"
   },
   {
-   "code": "FROZENPEAKARENA",
-   "reward": "100 Gems"
-  },
-  {
    "code": "LUCKYDROP",
    "reward": "3 Lucky Drops"
   },
@@ -25,8 +21,12 @@
   {
    "code": "okki3",
    "reward": "200 Gems"
+  },
+  {
+   "code": "1MVISITS",
+   "reward": "500 Gems"
   }
  ],
- "updated": "2026-12-30T23:54:30.246Z",
+ "updated": "2027-01-01T14:52:43.640Z",
  "source": "https://robloxden.com/game-codes/clashers-royale"
 }

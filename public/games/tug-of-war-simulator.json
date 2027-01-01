@@ -15,7 +15,7 @@
    "reward": "the Training Potion"
   },
   {
-   "code": "Void",
+   "code": "777",
    "reward": "7 Spins"
   },
   {
@@ -23,10 +23,10 @@
    "reward": "1 Lantern Egg"
   },
   {
-   "code": "cosmoblox",
-   "reward": "2 Spins"
+   "code": "delayed",
+   "reward": "4 Spins"
   }
  ],
- "updated": "2026-12-31T05:54:07.189Z",
+ "updated": "2027-01-01T15:05:24.084Z",
  "source": "https://robloxden.com/game-codes/tug-of-war-simulator"
 }

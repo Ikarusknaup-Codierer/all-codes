@@ -43,14 +43,14 @@
    "reward": "3x Tier 4 Luck Potions"
   },
   {
-   "code": "SORRYFORSHUTDOWN",
-   "reward": "1x Tier 2 Star Potion"
-  },
-  {
    "code": "UPDATE3",
    "reward": "2x Tier 4 Star Potions"
+  },
+  {
+   "code": "LIGHTVDARK",
+   "reward": "3 Team Spirits"
   }
  ],
- "updated": "2026-12-31T05:54:17.159Z",
+ "updated": "2027-01-01T15:05:39.146Z",
  "source": "https://robloxden.com/game-codes/pet-star-simulator"
 }

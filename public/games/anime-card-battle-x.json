@@ -71,6 +71,54 @@
    "reward": "Potions , Tokens , and Rerolls . You need at least 300,000 rolls to us"
   },
   {
+   "code": "MODINF",
+   "reward": "20 Climate Rerolls and 50 Weather Rerolls"
+  },
+  {
+   "code": "NEWBOSS",
+   "reward": "10 Climate Rerolls , 100 Weather Rerolls , 10 Luck Potions , and 10 Ro"
+  },
+  {
+   "code": "NEWLOBBY",
+   "reward": "Free Rewards . You need at least 50,000 rolls to use this code"
+  },
+  {
+   "code": "DEMONSLAYER",
+   "reward": "Free Rewards . You need at least 100,000 rolls to use this code"
+  },
+  {
+   "code": "UPD7",
+   "reward": "Free Rewards . You need at least 150,000 rolls to use this code"
+  },
+  {
+   "code": "StageQNA0b5",
+   "reward": "25 Weather Rerolls , a Fountain Token , and a Weather Token"
+  },
+  {
+   "code": "CLIMATES",
+   "reward": "25 Climate Rerolls . You need at least 100,000 rolls to use this code"
+  },
+  {
+   "code": "SummerPotNerf",
+   "reward": "Potions and Rolls . You need at least 200,000 rolls to use this code"
+  },
+  {
+   "code": "SummerPass",
+   "reward": "Potions and Rolls . You need at least 125,000 rolls to use this code"
+  },
+  {
+   "code": "SummerDungeon",
+   "reward": "Potions and Rolls . You need at least 50,000 rolls to use this code"
+  },
+  {
+   "code": "Summer2",
+   "reward": "50 Weather Rerolls, 1 Weather Token, 1 Fountain Token and 5 Summer Pot"
+  },
+  {
+   "code": "SECRET1192",
+   "reward": "Potions and Rolls"
+  },
+  {
    "code": "DELAYFATE",
    "reward": "100 Climate Rerolls , 10 Pleiades Four , 250 Battle Speed Potions , 50"
   },
@@ -119,30 +167,6 @@
    "reward": "100 Climate Rerolls and 50 Battle Speed Potions"
   },
   {
-   "code": "MODINF",
-   "reward": "20 Climate Rerolls and 50 Weather Rerolls"
-  },
-  {
-   "code": "NEWBOSS",
-   "reward": "10 Climate Rerolls , 100 Weather Rerolls , 10 Luck Potions , and 10 Ro"
-  },
-  {
-   "code": "NEWLOBBY",
-   "reward": "Free Rewards . You need at least 50,000 rolls to use this code"
-  },
-  {
-   "code": "DEMONSLAYER",
-   "reward": "Free Rewards . You need at least 100,000 rolls to use this code"
-  },
-  {
-   "code": "UPD7",
-   "reward": "Free Rewards . You need at least 150,000 rolls to use this code"
-  },
-  {
-   "code": "StageQNA0b5",
-   "reward": "25 Weather Rerolls , a Fountain Token , and a Weather Token"
-  },
-  {
    "code": "PLEIADESWATCHTOWER",
    "reward": "5 Climate Rerolls , 20 4 Luck Potions , 20 Rolls Speed 4 , 25 Boss Pot"
   },
@@ -167,26 +191,6 @@
    "reward": "the AUTO NPC Gamepass , 10 Fountain Tokens , 10 Weather Tokens , 1 Gol"
   },
   {
-   "code": "CLIMATES",
-   "reward": "25 Climate Rerolls . You need at least 100,000 rolls to use this code"
-  },
-  {
-   "code": "SummerPotNerf",
-   "reward": "Potions and Rolls . You need at least 200,000 rolls to use this code"
-  },
-  {
-   "code": "SummerPass",
-   "reward": "Potions and Rolls . You need at least 125,000 rolls to use this code"
-  },
-  {
-   "code": "SummerDungeon",
-   "reward": "Potions and Rolls . You need at least 50,000 rolls to use this code"
-  },
-  {
-   "code": "Summer2",
-   "reward": "50 Weather Rerolls, 1 Weather Token, 1 Fountain Token and 5 Summer Pot"
-  },
-  {
    "code": "QNASTAGEX2M",
    "reward": "10 Weather Rerolls, 5 4x Luck Potions and 5 Roll Speed IV"
   },
@@ -201,20 +205,8 @@
   {
    "code": "ADMINWEATHER",
    "reward": "Free Rewards . You need at least 100,000 rolls to use this code"
-  },
-  {
-   "code": "SECRET1192",
-   "reward": "Potions and Rolls"
-  },
-  {
-   "code": "TOKYOGHOUL",
-   "reward": "Potions and Rolls . You must have 50,000 rolls or above to claim this "
-  },
-  {
-   "code": "QOL",
-   "reward": "Free Rewards . This code requires you to have the 100,000+ Rolls"
   }
  ],
- "updated": "2026-12-31T05:45:20.365Z",
+ "updated": "2027-01-01T14:55:49.453Z",
  "source": "https://robloxden.com/game-codes/anime-card-battle-x"
 }

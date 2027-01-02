@@ -1,7 +1,20 @@
 {
  "slug": "pls-brainrot",
  "name": "PLS BRAINROT",
- "codes": [],
- "updated": "2027-01-01T06:14:29.810Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "HACKER",
+   "reward": "1 SSR Lucky Block"
+  },
+  {
+   "code": "1MVISITS",
+   "reward": "250K Cash and 1 Six Seven"
+  }
+ ],
+ "updated": "2027-01-02T13:35:09.124Z",
  "source": "https://robloxden.com/game-codes/pls-brainrot"
 }

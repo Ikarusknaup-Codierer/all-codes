@@ -1,7 +1,68 @@
 {
  "slug": "hatch-a-cow",
  "name": "Hatch A Cow",
- "codes": [],
- "updated": "2027-01-01T06:14:13.953Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "MONSTOBER",
+   "reward": "1 Cursed Egg and the Monster 2026 Title"
+  },
+  {
+   "code": "FANCY",
+   "reward": "1 Cursed Egg"
+  },
+  {
+   "code": "CURSED",
+   "reward": "1 Cursed Artifact"
+  },
+  {
+   "code": "VOODOOMAN",
+   "reward": "10 Spirit Bottles"
+  },
+  {
+   "code": "ROBOT",
+   "reward": "2.5K Gems"
+  },
+  {
+   "code": "FOODIE",
+   "reward": "3 Mutation Eggs"
+  },
+  {
+   "code": "UPDATE2",
+   "reward": "7 Spins"
+  },
+  {
+   "code": "WELCOME",
+   "reward": "50K Cash and 1 Rebirth"
+  },
+  {
+   "code": "MOO",
+   "reward": "1,000 Gems"
+  },
+  {
+   "code": "100KVISITS",
+   "reward": "5 Spins"
+  },
+  {
+   "code": "1KFAVORITES",
+   "reward": "7 Mutation Eggs"
+  },
+  {
+   "code": "UPDATE",
+   "reward": "1,000 Gems"
+  },
+  {
+   "code": "CAPYBARA",
+   "reward": "3 Astral Eggs"
+  },
+  {
+   "code": "10KFAVORITES",
+   "reward": "10 Spins"
+  }
+ ],
+ "updated": "2027-01-02T13:34:49.011Z",
  "source": "https://robloxden.com/game-codes/hatch-a-cow"
 }

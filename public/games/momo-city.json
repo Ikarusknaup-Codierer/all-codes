@@ -1,7 +1,32 @@
 {
  "slug": "momo-city",
  "name": "Momo City",
- "codes": [],
- "updated": "2027-01-01T06:14:34.000Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "20ROBUXTICKETS",
+   "reward": "20 Gacha Tickets"
+  },
+  {
+   "code": "ALPHAPHASEMC",
+   "reward": "5 Gacha Tickets"
+  },
+  {
+   "code": "SORRY4DELAYCHA",
+   "reward": "Rewards"
+  },
+  {
+   "code": "UNAYAHAUNA!",
+   "reward": "the Silly Bunny PJ Set (Male and Female)"
+  },
+  {
+   "code": "TAPUSTAYAY!",
+   "reward": "the Brave Cat PJ Set (Male and Female)"
+  }
+ ],
+ "updated": "2027-01-02T13:35:15.019Z",
  "source": "https://robloxden.com/game-codes/momo-city"
 }

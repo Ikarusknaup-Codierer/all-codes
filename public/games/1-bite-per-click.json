@@ -11,12 +11,12 @@
    "reward": "a Mythic Block and a 2x Bite Boost (5 Minutes)"
   },
   {
-   "code": "WORLD6",
-   "reward": "a 2x Cash Boost (5 Minutes) and a Mythic Lucky Block"
-  },
-  {
    "code": "ADMINABUSE",
    "reward": "the Admin Hat Charm"
+  },
+  {
+   "code": "SORRYFORBUG",
+   "reward": "2x Cash Boost (30 Minutes)"
   },
   {
    "code": "SECRET",
@@ -27,6 +27,6 @@
    "reward": "1 Divine Lucky Block"
   }
  ],
- "updated": "2027-01-01T06:13:56.572Z",
+ "updated": "2027-01-02T13:34:26.741Z",
  "source": "https://robloxden.com/game-codes/1-bite-per-click"
 }

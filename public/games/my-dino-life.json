@@ -1,7 +1,44 @@
 {
  "slug": "my-dino-life",
  "name": "My Dino Life",
- "codes": [],
- "updated": "2027-01-01T06:13:57.091Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SORRY4DELAY",
+   "reward": "7 Skills Rolls"
+  },
+  {
+   "code": "ICEAGE",
+   "reward": "3 Skills Rolls"
+  },
+  {
+   "code": "FREEROLL",
+   "reward": "5 Skills Rolls"
+  },
+  {
+   "code": "SPOOKY",
+   "reward": "25x Candy"
+  },
+  {
+   "code": "JustDance",
+   "reward": "350 cash"
+  },
+  {
+   "code": "Iluvdinos",
+   "reward": "500 Cash"
+  },
+  {
+   "code": "SORRYFORBUGS",
+   "reward": "a Revive"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "100 Cash"
+  }
+ ],
+ "updated": "2027-01-02T13:34:27.460Z",
  "source": "https://robloxden.com/game-codes/my-dino-life"
 }

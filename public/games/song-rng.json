@@ -11,6 +11,10 @@
    "reward": "2,000 Coins and an Artist Pack . You must like and add the game to you"
   },
   {
+   "code": "HALLOWEEN",
+   "reward": "6,000 Coins and 10 Halloween Candies"
+  },
+  {
    "code": "NEWPOWERUPS",
    "reward": "5 Collection Slots and 60 Minutes of Genre Lock"
   },
@@ -21,12 +25,8 @@
   {
    "code": "1KMEMBERS",
    "reward": "3 Artist Packs and 3 Golden Artist Packs"
-  },
-  {
-   "code": "800MEMBERS",
-   "reward": "5,000 Coins and 3 Artist Packs"
   }
  ],
- "updated": "2027-01-01T06:10:32.901Z",
+ "updated": "2027-01-02T13:30:22.892Z",
  "source": "https://robloxden.com/game-codes/song-rng"
 }

@@ -1,7 +1,20 @@
 {
  "slug": "toilet-evolution-simulator",
  "name": "Toilet Evolution Simulator",
- "codes": [],
- "updated": "2027-01-01T06:12:00.512Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "10x Train Boost (3 minutes)"
+  },
+  {
+   "code": "NEW",
+   "reward": "300 Gems"
+  }
+ ],
+ "updated": "2027-01-02T13:32:03.234Z",
  "source": "https://robloxden.com/game-codes/toilet-evolution-simulator"
 }

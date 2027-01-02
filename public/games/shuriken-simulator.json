@@ -15,8 +15,8 @@
    "reward": "the Wumpus Pet"
   },
   {
-   "code": "UPDATE1",
-   "reward": "Free Yen"
+   "code": "DivineBeacon",
+   "reward": "Divine Beacon Pet"
   },
   {
    "code": "Release",
@@ -27,6 +27,6 @@
    "reward": "Free Yen"
   }
  ],
- "updated": "2027-01-01T06:14:42.548Z",
+ "updated": "2027-01-02T13:35:25.582Z",
  "source": "https://robloxden.com/game-codes/shuriken-simulator"
 }

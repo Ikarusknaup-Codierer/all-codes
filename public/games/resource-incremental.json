@@ -209,8 +209,12 @@
   {
    "code": "1000ccu",
    "reward": "75 Tickets"
+  },
+  {
+   "code": "MiniPatch",
+   "reward": "+2 All Potions"
   }
  ],
- "updated": "2027-01-01T06:09:36.924Z",
+ "updated": "2027-01-02T13:29:18.937Z",
  "source": "https://robloxden.com/game-codes/resource-incremental"
 }

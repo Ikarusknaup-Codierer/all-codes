@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "BalancePatch",
+   "reward": "4 Rolls"
+  },
+  {
    "code": "ABSOLUTE",
    "reward": "7 Rolls"
   },
@@ -15,14 +19,10 @@
    "reward": "8 Rolls"
   },
   {
-   "code": "UPDATE1",
-   "reward": "1 Roll"
-  },
-  {
    "code": "CHRISTMAS2025",
    "reward": "8 Rolls"
   }
  ],
- "updated": "2027-01-01T06:12:07.338Z",
+ "updated": "2027-01-02T13:32:11.220Z",
  "source": "https://robloxden.com/game-codes/chasing"
 }

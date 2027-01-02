@@ -11,10 +11,6 @@
    "reward": "Rewards"
   },
   {
-   "code": "Zooble",
-   "reward": "2,500 cash , 5x Lucky Spins , 7x Normal Trinket Spins , 5x Lucky Trink"
-  },
-  {
    "code": "RELEASE",
    "reward": "5 Lucky Spins , 5 Normal Spins , 5 Trinket Lucky Spins , 5 Trinket Spi"
   },
@@ -27,10 +23,10 @@
    "reward": "5,000 Cash"
   },
   {
-   "code": "67BLACK67",
-   "reward": "Free rewards"
+   "code": "Zooble",
+   "reward": "2,500 cash , 5x Lucky Spins , 7x Normal Trinket Spins , 5x Lucky Trink"
   }
  ],
- "updated": "2027-01-01T06:05:05.431Z",
+ "updated": "2027-01-02T13:24:21.376Z",
  "source": "https://robloxden.com/game-codes/digital-doom"
 }

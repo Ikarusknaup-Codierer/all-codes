@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "TECH",
-   "reward": "Freebies"
-  },
-  {
    "code": "2MPLS",
    "reward": "Freebies"
   },
@@ -19,14 +15,18 @@
    "reward": "Freebies"
   },
   {
+   "code": "BLUEMOON",
+   "reward": "Freebies"
+  },
+  {
    "code": "500LIKES",
    "reward": "Freebies"
   },
   {
-   "code": "EVIL",
-   "reward": "3 Galaxy Packs"
+   "code": "2MWHEN",
+   "reward": "Freebies"
   }
  ],
- "updated": "2027-01-01T06:04:41.855Z",
+ "updated": "2027-01-02T13:23:53.776Z",
  "source": "https://robloxden.com/game-codes/unbox-it"
 }

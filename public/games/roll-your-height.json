@@ -1,7 +1,44 @@
 {
  "slug": "roll-your-height",
  "name": "Roll Your Height",
- "codes": [],
- "updated": "2027-01-01T06:12:30.559Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "FifthCode",
+   "reward": "100,000 Cash and 1 Ultra Luck Boost"
+  },
+  {
+   "code": "FourthCode",
+   "reward": "50,000 Cash , 1 Luck Boost , and 1 Train Speed Boost"
+  },
+  {
+   "code": "Halloween",
+   "reward": "200 Candy"
+  },
+  {
+   "code": "Mini",
+   "reward": "7,500 Cash , 1 Luck Boost , and 1 Train Speed Boost"
+  },
+  {
+   "code": "1klikes",
+   "reward": "15,000 Cash , 2 Luck Boosts , 1 Strength Boost , and 1 Train Speed Boo"
+  },
+  {
+   "code": "ThirdCode",
+   "reward": "25,000 Cash , 1 Super Luck Boost , 1 Strength , and 1 Train Speed Boos"
+  },
+  {
+   "code": "Release",
+   "reward": "2,500 Cash"
+  },
+  {
+   "code": "Welcome",
+   "reward": "1 of every Luck Potion , 1 Strength Potion , and 1 Train Speed Potion"
+  }
+ ],
+ "updated": "2027-01-02T13:32:39.983Z",
  "source": "https://robloxden.com/game-codes/roll-your-height"
 }

@@ -1,7 +1,28 @@
 {
  "slug": "crocs-quest",
  "name": "Crocs Quest",
- "codes": [],
- "updated": "2027-01-01T06:14:15.599Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "WOWCROCS",
+   "reward": "Exclusive In-Game Items"
+  },
+  {
+   "code": "BOOMCROCS",
+   "reward": "250 Coins"
+  },
+  {
+   "code": "WILDCROCS",
+   "reward": "300 Coins"
+  },
+  {
+   "code": "YEAHCROCS",
+   "reward": "100 Coins"
+  }
+ ],
+ "updated": "2027-01-02T13:34:51.242Z",
  "source": "https://robloxden.com/game-codes/crocs-quest"
 }

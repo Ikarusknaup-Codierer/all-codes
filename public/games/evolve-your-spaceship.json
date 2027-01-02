@@ -1,7 +1,24 @@
 {
  "slug": "evolve-your-spaceship",
  "name": "Evolve Your Spaceship",
- "codes": [],
- "updated": "2027-01-01T06:13:16.736Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "3KLikes",
+   "reward": "1 2x Exp Potion"
+  },
+  {
+   "code": "1KLikes",
+   "reward": "a Double XP Potion"
+  },
+  {
+   "code": "100Likes!",
+   "reward": "a Double XP Potion"
+  }
+ ],
+ "updated": "2027-01-02T13:33:36.951Z",
  "source": "https://robloxden.com/game-codes/evolve-your-spaceship"
 }

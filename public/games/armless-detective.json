@@ -47,14 +47,14 @@
    "reward": "20 Credits"
   },
   {
-   "code": "1stanniversary",
-   "reward": "100 Coins , 100 Seashells , 2 Random Crates , and 1 Summer 2026 Crate"
-  },
-  {
    "code": "snowcone",
    "reward": "20 Seashells and a Summer Crate"
+  },
+  {
+   "code": "snowconedelayed",
+   "reward": "a Summer Crate"
   }
  ],
- "updated": "2027-01-01T06:14:26.908Z",
+ "updated": "2027-01-02T13:35:05.471Z",
  "source": "https://robloxden.com/game-codes/armless-detective"
 }

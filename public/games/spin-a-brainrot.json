@@ -1,7 +1,36 @@
 {
  "slug": "spin-a-brainrot",
  "name": "Spin a Brainrot",
- "codes": [],
- "updated": "2027-01-01T06:14:04.373Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "RebirthStorage",
+   "reward": "2 Fortune Dice"
+  },
+  {
+   "code": "700kMembers",
+   "reward": "3 Prismatic Potions"
+  },
+  {
+   "code": "Easter2026",
+   "reward": "7 Fortune Dice"
+  },
+  {
+   "code": "600kMembers",
+   "reward": "2,000 Diamonds"
+  },
+  {
+   "code": "AdminAbuse",
+   "reward": "2 Divine Luck Potions"
+  },
+  {
+   "code": "Biomes",
+   "reward": "1 Divine Coin Potion"
+  }
+ ],
+ "updated": "2027-01-02T13:34:36.785Z",
  "source": "https://robloxden.com/game-codes/spin-a-brainrot"
 }

@@ -1,7 +1,236 @@
 {
  "slug": "anime-avatar-fighting",
  "name": "Anime Avatar Fighting",
- "codes": [],
- "updated": "2027-01-01T06:13:44.518Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "ESCANUR",
+   "reward": "500 Sin Framents, 500 Sin Shards, 1 World 2 Power Potion and 1 of Each"
+  },
+  {
+   "code": "DEADLYSINS",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "SUNSHINE",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "PRIDE",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "EGGHEIST",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "PRISONREALM",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "STEAL",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "SORRYRESTARTS",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "WORLD2",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "JUJUTSU",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "DOMAIN",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "HALLOWEEN2",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "HORSEMAN",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "CAULDRON",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "HALLOWEEN",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "PUMPKIN",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "AWAKENING",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "RELICS",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "DUNGEON",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "UPDATE6",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "BLACKCLOVER",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "GRIMOIRE",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "ARTIFACTS",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "SHADOWMONARCH",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "3MVISITS",
+   "reward": "rewards"
+  },
+  {
+   "code": "SOLOLEVELING",
+   "reward": "Gems , Spins , and Potions"
+  },
+  {
+   "code": "UPDATE5",
+   "reward": "Gems , Spins , and Potions"
+  },
+  {
+   "code": "DELAYEDUPDATE",
+   "reward": "Gems , Spins , and Potions"
+  },
+  {
+   "code": "6KLIKES",
+   "reward": "Gems , Spins , and Potions"
+  },
+  {
+   "code": "ADMINABUSE2",
+   "reward": "200 F2P Tokens"
+  },
+  {
+   "code": "FREEF2P",
+   "reward": "50 F2P Tokens"
+  },
+  {
+   "code": "ADMINABUSE3",
+   "reward": "200 F2P Tokens"
+  },
+  {
+   "code": "ALMIGHTY",
+   "reward": "Gems , Spins , and Potions"
+  },
+  {
+   "code": "UPDATE4",
+   "reward": "a Spin, 10,000 Gems , a Damage Potion II , a Luck Potion III , a Drop "
+  },
+  {
+   "code": "TITAN",
+   "reward": "5,000 Gems , a Damage Potion III , a Gem Potion III , and an XP Potion"
+  },
+  {
+   "code": "2mvisits",
+   "reward": "5 Mythical Enchant Shards , a Damage Potion III , a Drop Chance Potion"
+  },
+  {
+   "code": "ADMINABUSE1",
+   "reward": "the F2P Tokens"
+  },
+  {
+   "code": "5KLIKES",
+   "reward": "15,000 Gems , a Damage Potion III , a Luck Potion III , and an XP Poti"
+  },
+  {
+   "code": "UPDATE3",
+   "reward": "15,000 Gems , a Damage Potion III , a Luck Potion III , an XP Potion I"
+  },
+  {
+   "code": "BONUS",
+   "reward": "100 Gems , a Spin , a Damage Potion II , a Luck Potion I , and a Coin "
+  },
+  {
+   "code": "THANKSFORPLAYING",
+   "reward": "30 Gems , a Coin Potion I , an XP Potion I , and a Spin"
+  },
+  {
+   "code": "1KLIKES",
+   "reward": "150 Gems , 2 Spins , a Damage Potion II , a Luck Potion II , a Drop Ch"
+  },
+  {
+   "code": "HAPPYBIRTHDAYOSAMA",
+   "reward": "2 Damage Potions II"
+  },
+  {
+   "code": "TRADE",
+   "reward": "50 Gems , a Damange Potion II , a Drop Chance Potion II , and a Spin"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "50 Gems , a Luck Potion I , and a Spin"
+  },
+  {
+   "code": "3KLIKES",
+   "reward": "Gems , Spins , and Potions"
+  },
+  {
+   "code": "SORRYFORRESTART",
+   "reward": "Gems , Spins , and Potions"
+  },
+  {
+   "code": "300VOTESF2P",
+   "reward": "Free Potions"
+  },
+  {
+   "code": "SORRYFORDELAY",
+   "reward": "120 Gems"
+  },
+  {
+   "code": "UPDATE1",
+   "reward": "100 Gems"
+  },
+  {
+   "code": "500KVISITS",
+   "reward": "80 Gems"
+  },
+  {
+   "code": "300KVISITS",
+   "reward": "65 Gems"
+  },
+  {
+   "code": "2KLIKES",
+   "reward": "50 Gems"
+  },
+  {
+   "code": "1KDISMEMBERS",
+   "reward": "200 Gems , a Spin , a Damage Potion II , a Luck Potion II , a Drop Cha"
+  },
+  {
+   "code": "100KVISITS",
+   "reward": "a Coin Potion II , a Damage Potion II , a Drop Chance Potion II , a Ge"
+  },
+  {
+   "code": "WELCOME",
+   "reward": "25 Gems and a Spin"
+  }
+ ],
+ "updated": "2027-01-02T13:34:11.792Z",
  "source": "https://robloxden.com/game-codes/anime-avatar-fighting"
 }

@@ -15,18 +15,18 @@
    "reward": "the Gubby Cosmetic"
   },
   {
-   "code": "PARTY",
-   "reward": "350 Cash"
-  },
-  {
    "code": "WEARESUPEERSORRY",
    "reward": "3 Wheel Spins"
   },
   {
-   "code": "SUPERSORRYFORDELAY",
-   "reward": "750 Cash"
+   "code": "CHAIRS",
+   "reward": "Credits"
+  },
+  {
+   "code": "KABOOM",
+   "reward": "500 Cash"
   }
  ],
- "updated": "2027-01-01T06:02:35.083Z",
+ "updated": "2027-01-02T13:21:26.549Z",
  "source": "https://robloxden.com/game-codes/betrayed"
 }

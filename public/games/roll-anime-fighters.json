@@ -1,7 +1,40 @@
 {
  "slug": "roll-anime-fighters",
  "name": "Roll Anime Fighters",
- "codes": [],
- "updated": "2026-12-31T23:33:00.729Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Expeditions",
+   "reward": "1 Crafting Material, 3 Luck Potions, 5 Coin Potions, 15 Aura Tokens, 1"
+  },
+  {
+   "code": "TowerRework",
+   "reward": "100K Infinity Tokens"
+  },
+  {
+   "code": "Crafting",
+   "reward": "65 Crafting Materials , 20 Trait Tokens and 35 Aura Tokens"
+  },
+  {
+   "code": "500CCU",
+   "reward": "5 Luck Potions , 5 Coins Potions , 5 Ultra Luck Potions , 2 Shiny Roll"
+  },
+  {
+   "code": "ShopTokens",
+   "reward": "Rewards"
+  },
+  {
+   "code": "UPD4",
+   "reward": "5 Of Each Potion, 25 Pizzas, 2 Shiny Rolls, 1 Blazing Dice, 25 Aura To"
+  },
+  {
+   "code": "Traits",
+   "reward": "25 Trait Tokens, 25 Burgers, 5 Coin Potions and 1 Shiny Dice"
+  }
+ ],
+ "updated": "2027-01-02T13:19:20.606Z",
  "source": "https://robloxden.com/game-codes/roll-anime-fighters"
 }

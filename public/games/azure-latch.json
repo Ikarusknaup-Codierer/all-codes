@@ -39,10 +39,6 @@
    "reward": "100 Candies"
   },
   {
-   "code": "YOENJOYTHISCODE",
-   "reward": "a Random MVP"
-  },
-  {
    "code": "SORRYFORRESTART",
    "reward": "Rewards"
   },
@@ -69,6 +65,10 @@
   {
    "code": "BRAZILFORDELAY",
    "reward": "Brazil Emote"
+  },
+  {
+   "code": "YOENJOYTHISCODE",
+   "reward": "a Random MVP"
   },
   {
    "code": "HITBOXESFIXED",
@@ -231,6 +231,6 @@
    "reward": "X Emote"
   }
  ],
- "updated": "2027-01-01T06:02:17.596Z",
+ "updated": "2027-01-02T13:21:06.168Z",
  "source": "https://robloxden.com/game-codes/azure-latch"
 }

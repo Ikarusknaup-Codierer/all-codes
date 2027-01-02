@@ -1,7 +1,28 @@
 {
  "slug": "anime-giant-evolution",
  "name": "Anime Giant Evolution",
- "codes": [],
- "updated": "2027-01-01T06:14:17.161Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "NEWUPDATE",
+   "reward": "a 1 Green Potion"
+  },
+  {
+   "code": "WHITEBEARD",
+   "reward": "a 1 Orange Potion"
+  },
+  {
+   "code": "THREENEWSKINS",
+   "reward": "a 1 Blue Potion"
+  },
+  {
+   "code": "Update5",
+   "reward": "a 1 Green Potion"
+  }
+ ],
+ "updated": "2027-01-02T13:34:53.644Z",
  "source": "https://robloxden.com/game-codes/anime-giant-evolution"
 }

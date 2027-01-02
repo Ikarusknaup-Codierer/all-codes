@@ -11,14 +11,22 @@
    "reward": "10 Talent Spins and 10 Bloodline Spins"
   },
   {
-   "code": "100Likes",
-   "reward": "100 Talent Spins"
+   "code": "Holy1000Players",
+   "reward": "100 Talent Spins and 50 Bloodline Spins"
+  },
+  {
+   "code": "700Likes",
+   "reward": "70 Talent Spins"
+  },
+  {
+   "code": "EngagedPlayersReached",
+   "reward": "50 Bloodline Spins and 80 Talent Spins"
   },
   {
    "code": "100ccu",
    "reward": "20 Bloodline Spins and 50 Talent Spins"
   }
  ],
- "updated": "2026-12-31T23:33:25.860Z",
+ "updated": "2027-01-02T13:19:49.295Z",
  "source": "https://robloxden.com/game-codes/idle-cultivation"
 }

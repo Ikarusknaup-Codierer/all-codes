@@ -1,7 +1,16 @@
 {
  "slug": "restaurant-together",
  "name": "Restaurant Together",
- "codes": [],
- "updated": "2027-01-01T06:13:28.486Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "5KFEAST",
+   "reward": "20 Diamonds"
+  }
+ ],
+ "updated": "2027-01-02T13:33:51.518Z",
  "source": "https://robloxden.com/game-codes/restaurant-together"
 }

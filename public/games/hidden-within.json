@@ -1,7 +1,16 @@
 {
  "slug": "hidden-within",
  "name": "Hidden Within",
- "codes": [],
- "updated": "2027-01-01T06:14:48.136Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BADNEIGHBOR",
+   "reward": "2 Class Rolls and 350 Cash"
+  }
+ ],
+ "updated": "2027-01-02T13:35:32.742Z",
  "source": "https://robloxden.com/game-codes/hidden-within"
 }

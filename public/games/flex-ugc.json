@@ -67,10 +67,6 @@
    "reward": "Halloween Divine Valk"
   },
   {
-   "code": "GINGERBREADHAMMERCODES",
-   "reward": "Free UGC Drop"
-  },
-  {
    "code": "IAG",
    "reward": "Inferno Aura Guitar"
   },
@@ -455,6 +451,10 @@
    "reward": "Cute Strawberry Hair"
   },
   {
+   "code": "GINGERBREADHAMMERCODES",
+   "reward": "Free UGC Drop"
+  },
+  {
    "code": "Watermelonslide",
    "reward": "Rewards"
   },
@@ -539,6 +539,6 @@
    "reward": "the Ultimate Fedora"
   }
  ],
- "updated": "2027-01-01T06:09:31.639Z",
+ "updated": "2027-01-02T13:29:12.652Z",
  "source": "https://robloxden.com/game-codes/flex-ugc"
 }

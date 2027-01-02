@@ -1,7 +1,20 @@
 {
  "slug": "recycling-tycoon",
  "name": "Recycling TYCOON",
- "codes": [],
- "updated": "2027-01-01T06:12:25.670Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "1500LIKES",
+   "reward": "100 Credits and 5,000 Cash"
+  },
+  {
+   "code": "COMMUNITY1",
+   "reward": "200 Credits and 10,000 Cash"
+  }
+ ],
+ "updated": "2027-01-02T13:32:32.408Z",
  "source": "https://robloxden.com/game-codes/recycling-tycoon"
 }

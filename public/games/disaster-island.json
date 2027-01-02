@@ -11,6 +11,10 @@
    "reward": "1 Mini Potion , 1 Giant Potion and 500 Credits"
   },
   {
+   "code": "500LIKES",
+   "reward": "1 Double Credits Boost"
+  },
+  {
    "code": "RELEASE",
    "reward": "450 Credits"
   },
@@ -21,12 +25,8 @@
   {
    "code": "Disaster123",
    "reward": "A Reward"
-  },
-  {
-   "code": "2500LIKES",
-   "reward": "2x Snowballs"
   }
  ],
- "updated": "2027-01-01T06:03:09.312Z",
+ "updated": "2027-01-02T13:22:06.108Z",
  "source": "https://robloxden.com/game-codes/disaster-island"
 }

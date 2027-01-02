@@ -1,7 +1,16 @@
 {
  "slug": "enter-brainrot",
  "name": "Enter Brainrot",
- "codes": [],
- "updated": "2027-01-01T06:14:26.076Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Steak",
+   "reward": "1 Mystery Box"
+  }
+ ],
+ "updated": "2027-01-02T13:35:04.672Z",
  "source": "https://robloxden.com/game-codes/enter-brainrot"
 }

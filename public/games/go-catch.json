@@ -11,22 +11,22 @@
    "reward": "Rewards"
   },
   {
-   "code": "UPDATE4",
+   "code": "UPDATE6",
    "reward": "20,000 Coins"
+  },
+  {
+   "code": "SORRYDELAY",
+   "reward": "10,000 Coins"
   },
   {
    "code": "UPDATE5",
    "reward": "5,000 Coins"
   },
   {
-   "code": "RELEASES",
-   "reward": "2,000 Coins"
-  },
-  {
-   "code": "HACKER404",
-   "reward": "5,000 Coins"
+   "code": "COOLCODEE",
+   "reward": "7,000 Coins"
   }
  ],
- "updated": "2027-01-01T06:02:24.558Z",
+ "updated": "2027-01-02T13:21:14.162Z",
  "source": "https://robloxden.com/game-codes/go-catch"
 }

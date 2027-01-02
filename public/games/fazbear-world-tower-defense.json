@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "80THOUSAND",
-   "reward": "Extra Currency"
-  },
-  {
    "code": "85THOUSAND",
    "reward": "Fazbucks"
   },
@@ -31,10 +27,14 @@
    "reward": "Fazbucks"
   },
   {
+   "code": "80THOUSAND",
+   "reward": "Extra Currency"
+  },
+  {
    "code": "2024_Joy",
    "reward": "500 Fazbucks"
   }
  ],
- "updated": "2027-01-01T06:09:48.121Z",
+ "updated": "2027-01-02T13:29:31.984Z",
  "source": "https://robloxden.com/game-codes/fazbear-world-tower-defense"
 }

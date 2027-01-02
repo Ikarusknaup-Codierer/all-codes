@@ -1,7 +1,20 @@
 {
  "slug": "guess-the-maths",
  "name": "Guess The Maths",
- "codes": [],
- "updated": "2026-12-31T14:22:27.806Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "XOLBOR",
+   "reward": "Free Hint"
+  },
+  {
+   "code": "Cool",
+   "reward": "Free Hint"
+  }
+ ],
+ "updated": "2027-01-02T05:33:34.449Z",
  "source": "https://robloxden.com/game-codes/guess-the-maths"
 }

@@ -1,7 +1,16 @@
 {
  "slug": "bullet-hell",
  "name": "Bullet Hell",
- "codes": [],
- "updated": "2026-12-31T14:22:18.705Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BOOLET_HYP3",
+   "reward": "1,500 Cash"
+  }
+ ],
+ "updated": "2027-01-02T05:33:23.775Z",
  "source": "https://robloxden.com/game-codes/bullet-hell"
 }

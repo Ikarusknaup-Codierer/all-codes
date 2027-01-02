@@ -1,7 +1,32 @@
 {
  "slug": "fishing-master",
  "name": "Fishing Master",
- "codes": [],
- "updated": "2026-12-31T23:32:26.662Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "UPDDELAY",
+   "reward": "75 Gems"
+  },
+  {
+   "code": "RAIDANDBOSS",
+   "reward": "1 Raid Ticket and 1 Rainbow Fish Bait"
+  },
+  {
+   "code": "UPD1FM",
+   "reward": "the Celestial Bow"
+  },
+  {
+   "code": "BUMROBLOX",
+   "reward": "50 Gems"
+  },
+  {
+   "code": "LOVE10KCCU",
+   "reward": "the Blossom Guitar Skin"
+  }
+ ],
+ "updated": "2027-01-02T05:48:15.554Z",
  "source": "https://robloxden.com/game-codes/fishing-master"
 }

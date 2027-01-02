@@ -1,7 +1,16 @@
 {
  "slug": "jigsaws-revenge",
  "name": "Jigsaw's Revenge",
- "codes": [],
- "updated": "2026-12-31T14:22:20.439Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "2020",
+   "reward": "3 Coins"
+  }
+ ],
+ "updated": "2027-01-02T05:33:25.271Z",
  "source": "https://robloxden.com/game-codes/jigsaws-revenge"
 }

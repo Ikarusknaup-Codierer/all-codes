@@ -43,10 +43,6 @@
    "reward": "Super Luck Potion"
   },
   {
-   "code": "HALFDECADE",
-   "reward": "Limited Time Cosmetic"
-  },
-  {
    "code": "SORRY4THEBUGS",
    "reward": "Chest"
   },
@@ -183,10 +179,10 @@
    "reward": "a Speed Potion"
   },
   {
-   "code": "SEASON9",
-   "reward": "Speed Potion"
+   "code": "DANGERDEPTHS",
+   "reward": "XP Potion"
   }
  ],
- "updated": "2026-12-31T23:19:31.772Z",
+ "updated": "2027-01-02T05:34:00.251Z",
  "source": "https://robloxden.com/game-codes/treasure-quest"
 }

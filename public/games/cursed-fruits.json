@@ -1,7 +1,28 @@
 {
  "slug": "cursed-fruits",
  "name": "Cursed Fruits",
- "codes": [],
- "updated": "2026-12-31T23:32:05.305Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Teacher_Waffer",
+   "reward": "Dragon (West) Skins"
+  },
+  {
+   "code": "YooY",
+   "reward": "Kitsune Frozen Skins"
+  },
+  {
+   "code": "Kaka",
+   "reward": "Free Skins"
+  },
+  {
+   "code": "TheMaster",
+   "reward": "Kitsune Inc Skins"
+  }
+ ],
+ "updated": "2027-01-02T05:47:50.682Z",
  "source": "https://robloxden.com/game-codes/cursed-fruits"
 }

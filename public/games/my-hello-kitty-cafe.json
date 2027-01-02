@@ -1,7 +1,32 @@
 {
  "slug": "my-hello-kitty-cafe",
  "name": "My Hello Kitty Cafe",
- "codes": [],
- "updated": "2026-12-31T23:31:45.227Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "4ththankgift",
+   "reward": "the 4th Anniversary Photo"
+  },
+  {
+   "code": "STRDAWBEERRCY",
+   "reward": "a Gacha Tix"
+  },
+  {
+   "code": "BN8ET1UN1YCU",
+   "reward": "1 Gacha Tix"
+  },
+  {
+   "code": "F3ER2YSLA",
+   "reward": "1 Gacha Tix"
+  },
+  {
+   "code": "LIKEKITTYXR2",
+   "reward": "3 Gacha Tix"
+  }
+ ],
+ "updated": "2027-01-02T05:47:27.956Z",
  "source": "https://robloxden.com/game-codes/my-hello-kitty-cafe"
 }

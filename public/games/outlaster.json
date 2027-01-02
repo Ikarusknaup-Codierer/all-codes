@@ -7,16 +7,16 @@
    "reward": "Description"
   },
   {
-   "code": "RELEASE!",
-   "reward": "2,500 Cash (when making an in-game Robux purchase for the next 24 hour"
+   "code": "STARTER",
+   "reward": "Starter"
+  },
+  {
+   "code": "HORNS",
+   "reward": "1 Darkhorn Torch (VIP ONLY)"
   },
   {
    "code": "HOLIDAY",
    "reward": "2,000 Cash"
-  },
-  {
-   "code": "SPRING",
-   "reward": "1 Flower Necklace"
   },
   {
    "code": "GIFT",
@@ -31,6 +31,6 @@
    "reward": "New"
   }
  ],
- "updated": "2026-12-31T23:21:32.318Z",
+ "updated": "2027-01-02T05:36:13.879Z",
  "source": "https://robloxden.com/game-codes/outlaster"
 }

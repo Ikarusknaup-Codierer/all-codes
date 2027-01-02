@@ -43,14 +43,18 @@
    "reward": "250 Coins"
   },
   {
-   "code": "NEW",
-   "reward": "1,000 Coins"
+   "code": "RELEASE",
+   "reward": "500 Coins"
   },
   {
-   "code": "OCTOBER",
-   "reward": "500 Coins"
+   "code": "GRAVYCAT",
+   "reward": "900 Coins"
+  },
+  {
+   "code": "NEW",
+   "reward": "1,000 Coins"
   }
  ],
- "updated": "2026-12-31T23:25:05.315Z",
+ "updated": "2027-01-02T05:40:09.478Z",
  "source": "https://robloxden.com/game-codes/ufo-simulator"
 }

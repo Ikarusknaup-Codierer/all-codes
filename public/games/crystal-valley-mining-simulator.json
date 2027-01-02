@@ -1,7 +1,32 @@
 {
  "slug": "crystal-valley-mining-simulator",
  "name": "Crystal Valley Mining Simulator",
- "codes": [],
- "updated": "2026-12-31T14:22:27.340Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "WHEEL",
+   "reward": "3 Wheel Tickets"
+  },
+  {
+   "code": "WELCOME",
+   "reward": "90 Gems and 1 Epic Morph Cookie"
+  },
+  {
+   "code": "GotHacked",
+   "reward": "2 Legendary Morph Cookies"
+  },
+  {
+   "code": "QUARTERMARK",
+   "reward": "3 Watermelons, 5 Wheel Tickets, 100 Gems and 5 Pineapples"
+  },
+  {
+   "code": "DVPLAYS",
+   "reward": "10 Rare Cookies"
+  }
+ ],
+ "updated": "2027-01-02T05:33:33.848Z",
  "source": "https://robloxden.com/game-codes/crystal-valley-mining-simulator"
 }

@@ -1,7 +1,32 @@
 {
  "slug": "rally-panic",
  "name": "Rally Panic!",
- "codes": [],
- "updated": "2026-12-31T23:32:17.166Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "10k",
+   "reward": "1,000 Coins"
+  },
+  {
+   "code": "CONTINENTAL",
+   "reward": "500 Coins"
+  },
+  {
+   "code": "1M",
+   "reward": "1,000 Coins"
+  },
+  {
+   "code": "250k",
+   "reward": "1,000 Coins"
+  },
+  {
+   "code": "100k",
+   "reward": "Free Rewards"
+  }
+ ],
+ "updated": "2027-01-02T05:48:04.775Z",
  "source": "https://robloxden.com/game-codes/rally-panic"
 }

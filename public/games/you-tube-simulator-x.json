@@ -1,7 +1,40 @@
 {
  "slug": "you-tube-simulator-x",
  "name": "YouTube Simulator X",
- "codes": [],
- "updated": "2026-12-31T14:22:16.554Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "tall",
+   "reward": "the Tall Character Appearance"
+  },
+  {
+   "code": "flat",
+   "reward": "the Thin Character Appearance"
+  },
+  {
+   "code": "fat",
+   "reward": "the Wide Character Appearance"
+  },
+  {
+   "code": "PUMPKIN",
+   "reward": "the Jack O’ Lantern Decoration"
+  },
+  {
+   "code": "GHOST",
+   "reward": "the Ghost Decoration"
+  },
+  {
+   "code": "DOUBLEJUMP",
+   "reward": "This code previously enabled Double Jump"
+  },
+  {
+   "code": "10",
+   "reward": "a Diamond"
+  }
+ ],
+ "updated": "2027-01-02T05:33:20.827Z",
  "source": "https://robloxden.com/game-codes/you-tube-simulator-x"
 }

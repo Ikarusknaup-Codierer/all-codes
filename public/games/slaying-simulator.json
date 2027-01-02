@@ -11,10 +11,6 @@
    "reward": "5 Levels"
   },
   {
-   "code": "ROBOT",
-   "reward": "3 Levels"
-  },
-  {
    "code": "6MIL",
    "reward": "5 Levels"
   },
@@ -23,10 +19,14 @@
    "reward": "1,333 Gems"
   },
   {
+   "code": "1M",
+   "reward": "5 Levels"
+  },
+  {
    "code": "300K",
    "reward": "5 Levels"
   }
  ],
- "updated": "2026-12-31T23:26:35.407Z",
+ "updated": "2027-01-02T05:41:48.955Z",
  "source": "https://robloxden.com/game-codes/slaying-simulator"
 }

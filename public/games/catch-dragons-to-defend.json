@@ -1,7 +1,64 @@
 {
  "slug": "catch-dragons-to-defend",
  "name": "Catch Dragons To Defend",
- "codes": [],
- "updated": "2026-12-31T14:22:22.385Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "Racing",
+   "reward": "a Charm Capsule"
+  },
+  {
+   "code": "Trade",
+   "reward": "a Charm Capsule"
+  },
+  {
+   "code": "Tower",
+   "reward": "a Charm Capsule"
+  },
+  {
+   "code": "Dracula",
+   "reward": "1 Charm Capsule"
+  },
+  {
+   "code": "GrimReaper",
+   "reward": "1 Charm Capsule"
+  },
+  {
+   "code": "EpicBoss",
+   "reward": "1 Charm Capsule"
+  },
+  {
+   "code": "Charming",
+   "reward": "1 Epic Lucky Clover Charm"
+  },
+  {
+   "code": "SpookyTime",
+   "reward": "1,000 Candy"
+  },
+  {
+   "code": "SorryForShutdown",
+   "reward": "1 Legendary Egg"
+  },
+  {
+   "code": "SuperEggTime",
+   "reward": "1 Legendary Egg"
+  },
+  {
+   "code": "Release",
+   "reward": "3 Elite Capture Balls"
+  },
+  {
+   "code": "FirstUpdate",
+   "reward": "5 Elite Capture Balls"
+  },
+  {
+   "code": "EggTime",
+   "reward": "1 Epic Egg"
+  }
+ ],
+ "updated": "2027-01-02T05:33:27.447Z",
  "source": "https://robloxden.com/game-codes/catch-dragons-to-defend"
 }

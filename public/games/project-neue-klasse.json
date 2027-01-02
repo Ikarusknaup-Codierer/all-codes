@@ -7,6 +7,10 @@
    "reward": "Description"
   },
   {
+   "code": "AusPost",
+   "reward": "5K Cash"
+  },
+  {
    "code": "NEUEKLASSE",
    "reward": "5K Cash"
   },
@@ -27,14 +31,6 @@
    "reward": "3K Cash"
   },
   {
-   "code": "CommBank",
-   "reward": "5K Cash"
-  },
-  {
-   "code": "AusPost",
-   "reward": "5K Cash"
-  },
-  {
    "code": "Bunnings",
    "reward": "8K Cash"
   },
@@ -43,6 +39,6 @@
    "reward": "8K Cash"
   }
  ],
- "updated": "2026-12-31T23:23:02.676Z",
+ "updated": "2027-01-02T05:37:55.272Z",
  "source": "https://robloxden.com/game-codes/project-neue-klasse"
 }

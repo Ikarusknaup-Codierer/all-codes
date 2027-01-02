@@ -1,7 +1,24 @@
 {
  "slug": "fishbait-escape",
  "name": "Fishbait Escape",
- "codes": [],
- "updated": "2026-12-31T23:32:47.435Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "YAY5K",
+   "reward": "100 Coins"
+  },
+  {
+   "code": "FREESPIN",
+   "reward": "1 Spin"
+  },
+  {
+   "code": "WOW1K",
+   "reward": "200 Coins"
+  }
+ ],
+ "updated": "2027-01-02T05:48:39.675Z",
  "source": "https://robloxden.com/game-codes/fishbait-escape"
 }

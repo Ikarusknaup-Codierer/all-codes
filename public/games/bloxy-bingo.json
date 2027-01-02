@@ -1,7 +1,32 @@
 {
  "slug": "bloxy-bingo",
  "name": "Bloxy Bingo",
- "codes": [],
- "updated": "2026-12-31T23:32:19.577Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "EASTER2026",
+   "reward": "Easter Cat"
+  },
+  {
+   "code": "LOVE2024",
+   "reward": "Valentine's Bakery Bear Mascot"
+  },
+  {
+   "code": "25BINGO",
+   "reward": "Special Deluxe Marker"
+  },
+  {
+   "code": "CROWNHIM",
+   "reward": "Candy Cane Marker"
+  },
+  {
+   "code": "TREE24",
+   "reward": "Neon Christmas Tree Light"
+  }
+ ],
+ "updated": "2027-01-02T05:48:07.464Z",
  "source": "https://robloxden.com/game-codes/bloxy-bingo"
 }

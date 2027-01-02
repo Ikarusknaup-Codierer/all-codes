@@ -1,7 +1,32 @@
 {
  "slug": "monsters-of-etheria",
  "name": "Monsters of Etheria",
- "codes": [],
- "updated": "2026-12-31T14:22:12.881Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "AAAAAAAAAA",
+   "reward": "Title 36"
+  },
+  {
+   "code": "ABRLRLDDUU",
+   "reward": "Title 35"
+  },
+  {
+   "code": "sub2TheConfidentDiamond",
+   "reward": "the Tarabi (Confident Skin)"
+  },
+  {
+   "code": "YearOfTheRat20",
+   "reward": "Special YOTRat Skin For Kungafoo"
+  },
+  {
+   "code": "HNY2020",
+   "reward": "5 Self Crates"
+  }
+ ],
+ "updated": "2027-01-02T05:33:15.637Z",
  "source": "https://robloxden.com/game-codes/monsters-of-etheria"
 }

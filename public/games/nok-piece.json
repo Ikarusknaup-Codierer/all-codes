@@ -1,7 +1,36 @@
 {
  "slug": "nok-piece",
  "name": "Nok Piece",
- "codes": [],
- "updated": "2026-12-31T14:22:09.112Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "!5KLike",
+   "reward": "250,000 Beli . In order to redeem this code, your account must be Leve"
+  },
+  {
+   "code": "!PBack",
+   "reward": "50,000 Beli"
+  },
+  {
+   "code": "!Mocco",
+   "reward": "1 Stat Reset"
+  },
+  {
+   "code": "!UPDATE1",
+   "reward": "1 Stat Reset"
+  },
+  {
+   "code": "!200k",
+   "reward": "Stat Reset"
+  },
+  {
+   "code": "!ShutdownPiece",
+   "reward": "1 Stat Reset"
+  }
+ ],
+ "updated": "2027-01-02T05:33:10.406Z",
  "source": "https://robloxden.com/game-codes/nok-piece"
 }

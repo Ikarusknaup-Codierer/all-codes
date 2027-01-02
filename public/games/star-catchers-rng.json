@@ -27,18 +27,14 @@
    "reward": "Spoonful Trophy Decor"
   },
   {
-   "code": "RELEASE",
-   "reward": "100 Stardusts"
+   "code": "LUCKIER",
+   "reward": "a Guaranteed Chance To Catch Shiny"
   },
   {
-   "code": "PERSEID2026",
-   "reward": "Perseid Fragments and 50 Meteor Debris"
-  },
-  {
-   "code": "CLEANUP",
-   "reward": "30 Meteor Debris"
+   "code": "SUNKISSED",
+   "reward": "Boosted Summer Star Odds On Your Next 10 Rolls"
   }
  ],
- "updated": "2026-12-31T23:28:52.353Z",
+ "updated": "2027-01-02T05:44:18.144Z",
  "source": "https://robloxden.com/game-codes/star-catchers-rng"
 }

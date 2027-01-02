@@ -1,7 +1,32 @@
 {
  "slug": "roll-a-sorcerer",
  "name": "Roll a Sorcerer",
- "codes": [],
- "updated": "2026-12-31T14:22:13.392Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "10KLIKES",
+   "reward": "Cursed Child and 2x Cash for 10 minutes"
+  },
+  {
+   "code": "500LIKES",
+   "reward": "50,000 Cash"
+  },
+  {
+   "code": "1KLIKES",
+   "reward": "100,000 Cash"
+  },
+  {
+   "code": "5KLIKES",
+   "reward": "70,000 Cash"
+  },
+  {
+   "code": "2KLIKES",
+   "reward": "200,000 Cash"
+  }
+ ],
+ "updated": "2027-01-02T05:33:16.373Z",
  "source": "https://robloxden.com/game-codes/roll-a-sorcerer"
 }

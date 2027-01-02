@@ -11,22 +11,22 @@
    "reward": "15,000 Cash"
   },
   {
+   "code": "0star",
+   "reward": "Stops Police Pursuit"
+  },
+  {
    "code": "nighttime",
    "reward": "Changes the Time of Day to 0:00 AM"
   },
   {
-   "code": "iknowall",
-   "reward": "Learns All of the Tenant Routines from Every Lot in Each Neighborhood"
+   "code": "release",
+   "reward": "2K Cash"
   },
   {
-   "code": "thieftools",
-   "reward": "A Full Set of Tools"
-  },
-  {
-   "code": "newworld",
-   "reward": "5K Cash"
+   "code": "FUNWISEFUN",
+   "reward": "7,500 Cash"
   }
  ],
- "updated": "2026-12-31T23:25:06.515Z",
+ "updated": "2027-01-02T05:40:10.807Z",
  "source": "https://robloxden.com/game-codes/thief-simulator"
 }

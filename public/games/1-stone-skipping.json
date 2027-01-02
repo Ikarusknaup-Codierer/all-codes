@@ -23,16 +23,8 @@
    "reward": "1 Skill Potion , 1,310 Skill , and 1 Common Egg"
   },
   {
-   "code": "WORLD10",
-   "reward": "a Skill Potion , 1,310 Skill Points , and a Common Egg"
-  },
-  {
    "code": "DISCO",
    "reward": "a Skill Potion , a Wins Potion , a Luck Potion , 4 Wins , 3,940 Skill "
-  },
-  {
-   "code": "WORLD9",
-   "reward": "1 Skill Potion , 1.31k Skill , and 1 Common Egg"
   },
   {
    "code": "70MVISITS",
@@ -65,6 +57,14 @@
   {
    "code": "HALLOWEEN",
    "reward": "the 1x Skill Potion , 1x Win Potion , 3x Wins , 3.94k Skill , and 1x C"
+  },
+  {
+   "code": "WORLD10",
+   "reward": "a Skill Potion , 1,310 Skill Points , and a Common Egg"
+  },
+  {
+   "code": "WORLD9",
+   "reward": "1 Skill Potion , 1.31k Skill , and 1 Common Egg"
   },
   {
    "code": "WORLD7",
@@ -103,6 +103,6 @@
    "reward": "1 Skill Potion , 1 Win Potion , 1 Luck Potion , and 1 Common Egg"
   }
  ],
- "updated": "2026-12-31T23:20:12.122Z",
+ "updated": "2027-01-02T05:34:44.797Z",
  "source": "https://robloxden.com/game-codes/1-stone-skipping"
 }

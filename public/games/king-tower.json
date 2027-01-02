@@ -1,7 +1,32 @@
 {
  "slug": "king-tower",
  "name": "King Tower",
- "codes": [],
- "updated": "2026-12-31T23:32:36.395Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "BALANCE",
+   "reward": "1,000 Coins"
+  },
+  {
+   "code": "SORRYBUGISACCIDENT",
+   "reward": "200 Shards"
+  },
+  {
+   "code": "INCANTATIONYAY",
+   "reward": "1,000 Coins"
+  },
+  {
+   "code": "NOOOSECRET",
+   "reward": "1,000 Shards"
+  },
+  {
+   "code": "ENOUGHTIMEHASPASSED",
+   "reward": "1,000 Coins and 200 Shards"
+  }
+ ],
+ "updated": "2027-01-02T05:48:26.717Z",
  "source": "https://robloxden.com/game-codes/king-tower"
 }

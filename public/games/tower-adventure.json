@@ -7,26 +7,26 @@
    "reward": "Description"
   },
   {
-   "code": "NOMORE",
-   "reward": "7,000 Coins"
+   "code": "DELAY",
+   "reward": "2,067 Stardusts"
+  },
+  {
+   "code": "ikun",
+   "reward": "the Rainer Skin"
   },
   {
    "code": "Sorry",
    "reward": "500 Coins"
   },
   {
-   "code": "CASH",
-   "reward": "777"
-  },
-  {
-   "code": "SWORD",
-   "reward": "500 Stardusts"
+   "code": "SHROOM",
+   "reward": "300 Tickets"
   },
   {
    "code": "RELEASE",
    "reward": "1K Coins"
   }
  ],
- "updated": "2026-12-31T23:29:54.520Z",
+ "updated": "2027-01-02T05:45:24.375Z",
  "source": "https://robloxden.com/game-codes/tower-adventure"
 }

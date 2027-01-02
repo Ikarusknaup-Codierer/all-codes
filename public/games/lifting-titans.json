@@ -1,7 +1,60 @@
 {
  "slug": "lifting-titans",
  "name": "Lifting Titans",
- "codes": [],
- "updated": "2026-12-31T14:22:28.828Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "DNADNADNA",
+   "reward": "1 Free Boost"
+  },
+  {
+   "code": "GRIND",
+   "reward": "1 Player Boost"
+  },
+  {
+   "code": "LUCKGOD",
+   "reward": "1 Player Boost"
+  },
+  {
+   "code": "10M",
+   "reward": "1 Guardian Alien Pet"
+  },
+  {
+   "code": "MONKE",
+   "reward": "1 Monke Pet"
+  },
+  {
+   "code": "GYMS",
+   "reward": "1 Guardian Pet"
+  },
+  {
+   "code": "100KSTAR",
+   "reward": "1 Player Boost"
+  },
+  {
+   "code": "GLORY",
+   "reward": "1 Player Boost"
+  },
+  {
+   "code": "EPICLUCK",
+   "reward": "1 Player Boost"
+  },
+  {
+   "code": "BETHERE",
+   "reward": "1 Player Boost"
+  },
+  {
+   "code": "MONDAYBOOSTS",
+   "reward": "1 Player Boost"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "250 Coins"
+  }
+ ],
+ "updated": "2027-01-02T05:33:35.957Z",
  "source": "https://robloxden.com/game-codes/lifting-titans"
 }

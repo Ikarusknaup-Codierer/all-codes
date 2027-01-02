@@ -7,10 +7,6 @@
    "reward": "Description"
   },
   {
-   "code": "EXTENTION",
-   "reward": "Free Rewards"
-  },
-  {
    "code": "THEMOONWILLRISE",
    "reward": "1 Rare Egg"
   },
@@ -25,8 +21,12 @@
   {
    "code": "halloween",
    "reward": "1 Jack O Fertilizer"
+  },
+  {
+   "code": "first",
+   "reward": "1 Void Sprinkler"
   }
  ],
- "updated": "2026-12-31T23:32:46.250Z",
+ "updated": "2027-01-02T05:48:38.389Z",
  "source": "https://robloxden.com/game-codes/grow-anything"
 }

@@ -1,7 +1,20 @@
 {
  "slug": "mic-race",
  "name": "Mic Race",
- "codes": [],
- "updated": "2026-12-31T23:32:00.791Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SUPERSECRETCODE",
+   "reward": "670 Gems"
+  },
+  {
+   "code": "RELEASE",
+   "reward": "600 Gems"
+  }
+ ],
+ "updated": "2027-01-02T05:47:45.361Z",
  "source": "https://robloxden.com/game-codes/mic-race"
 }

@@ -1,7 +1,24 @@
 {
  "slug": "the-noob-experiment-td",
  "name": "The Noob Experiment TD",
- "codes": [],
- "updated": "2026-12-31T14:22:01.404Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "NETD",
+   "reward": "300 Cash"
+  },
+  {
+   "code": "12K_LIKES",
+   "reward": "5K Cash"
+  },
+  {
+   "code": "115K_MEMBERS",
+   "reward": "4.5K Cash"
+  }
+ ],
+ "updated": "2027-01-02T05:32:59.730Z",
  "source": "https://robloxden.com/game-codes/the-noob-experiment-td"
 }

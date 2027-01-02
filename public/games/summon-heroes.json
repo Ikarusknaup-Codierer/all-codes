@@ -1,7 +1,92 @@
 {
  "slug": "summon-heroes",
  "name": "Summon Heroes",
- "codes": [],
- "updated": "2026-12-31T23:32:02.406Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "SOULVSMASK",
+   "reward": "10 Trait Rerolls"
+  },
+  {
+   "code": "FREELUCKYTICKETS",
+   "reward": "2 Lucky Tickets"
+  },
+  {
+   "code": "SUMMONANIME",
+   "reward": "500 Gems"
+  },
+  {
+   "code": "RIA2026",
+   "reward": "500 Gems"
+  },
+  {
+   "code": "GEAROUTNOW",
+   "reward": "250 Gems and 5 Rare Fusion Crystals"
+  },
+  {
+   "code": "BYEBYETIDES",
+   "reward": "5 Trait Rerolls"
+  },
+  {
+   "code": "TRIDENT",
+   "reward": "10 Trait Rerolls"
+  },
+  {
+   "code": "SUMMERHYPE",
+   "reward": "5 Summon Tickets"
+  },
+  {
+   "code": "PACTBREAKER",
+   "reward": "5 Rare Fusion Crystals"
+  },
+  {
+   "code": "HURRYUP",
+   "reward": "15 Trait Rerolls"
+  },
+  {
+   "code": "ULTIMATE",
+   "reward": "5 Trait Rerolls"
+  },
+  {
+   "code": "SUNSET",
+   "reward": "5 Legendary Fusion Crystals"
+  },
+  {
+   "code": "OOF",
+   "reward": "250 Gems"
+  },
+  {
+   "code": "MOARSHARD",
+   "reward": "3 Mythic Shards"
+  },
+  {
+   "code": "DUNGEONZ",
+   "reward": "3 Mythic Shards"
+  },
+  {
+   "code": "DELAYHEROES",
+   "reward": "5 Summon Tickets"
+  },
+  {
+   "code": "500GEMS",
+   "reward": "500 Gems"
+  },
+  {
+   "code": "SORRY4DELAY",
+   "reward": "12 Trait Rerolls"
+  },
+  {
+   "code": "TIDESWEEKTWO",
+   "reward": "800 Gems and 5 Fusion Crystals"
+  },
+  {
+   "code": "TIDESEASON",
+   "reward": "10 Trait Rerolls"
+  }
+ ],
+ "updated": "2027-01-02T05:47:47.293Z",
  "source": "https://robloxden.com/game-codes/summon-heroes"
 }

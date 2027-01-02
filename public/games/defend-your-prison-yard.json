@@ -1,7 +1,16 @@
 {
  "slug": "defend-your-prison-yard",
  "name": "Defend Your Prison Yard",
- "codes": [],
- "updated": "2026-12-31T23:32:33.250Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "betheprisonboss",
+   "reward": "rewards"
+  }
+ ],
+ "updated": "2027-01-02T05:48:23.203Z",
  "source": "https://robloxden.com/game-codes/defend-your-prison-yard"
 }

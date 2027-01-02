@@ -59,14 +59,14 @@
    "reward": "125.02 Gems , 1 Stats Potion , 1 Rune Luck Potion , 1 Rune Bulk Potion"
   },
   {
-   "code": "WEEKENDBOOST",
-   "reward": "60 Minutes of Gems and 50 Fire"
-  },
-  {
    "code": "DELAYEDGGS",
    "reward": "3 of every Potion and 25 Robux Tokens"
+  },
+  {
+   "code": "SMALLDELAY",
+   "reward": "1 of every Potion and 25 Robux Tokens"
   }
  ],
- "updated": "2026-12-31T23:31:14.967Z",
+ "updated": "2027-01-02T05:46:52.731Z",
  "source": "https://robloxden.com/game-codes/magnet-incremental"
 }

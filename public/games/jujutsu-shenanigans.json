@@ -1,7 +1,32 @@
 {
  "slug": "jujutsu-shenanigans",
  "name": "Jujutsu Shenanigans",
- "codes": [],
- "updated": "2026-12-31T23:32:13.725Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "A7D2L26RNEPG74A3Q",
+   "reward": "Nep Achievement And \"Woven Insight\" Emote"
+  },
+  {
+   "code": "RIPBOWE",
+   "reward": "Free Emote"
+  },
+  {
+   "code": "67",
+   "reward": "67 Emote"
+  },
+  {
+   "code": "VDAY",
+   "reward": "Valentine's Day Reward"
+  },
+  {
+   "code": "SHUTDOWN",
+   "reward": "Shutdown Reward"
+  }
+ ],
+ "updated": "2027-01-02T05:48:00.869Z",
  "source": "https://robloxden.com/game-codes/jujutsu-shenanigans"
 }

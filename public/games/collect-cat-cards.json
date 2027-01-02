@@ -15,18 +15,18 @@
    "reward": "750 Kibbles"
   },
   {
-   "code": "CROP",
-   "reward": "30 Acorns"
+   "code": "GOBBLE",
+   "reward": "a 30 Acorns"
   },
   {
    "code": "HARVEST",
    "reward": "a 100 Acorns"
   },
   {
-   "code": "GOBBLE",
-   "reward": "a 30 Acorns"
+   "code": "MAPLESYRUP",
+   "reward": "10,000 Kibbles"
   }
  ],
- "updated": "2026-12-31T23:26:54.809Z",
+ "updated": "2027-01-02T05:42:11.064Z",
  "source": "https://robloxden.com/game-codes/collect-cat-cards"
 }

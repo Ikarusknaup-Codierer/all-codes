@@ -1,7 +1,48 @@
 {
  "slug": "inside-brainrot-head",
  "name": "INSIDE BRAINROT HEAD",
- "codes": [],
- "updated": "2026-12-31T23:32:38.078Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "NOTDEAD",
+   "reward": "the 30K Trade Tokens"
+  },
+  {
+   "code": "EXTENDED",
+   "reward": "30,000 Trade Tokens"
+  },
+  {
+   "code": "HALLOWEENDAY",
+   "reward": "30,000 Tokens"
+  },
+  {
+   "code": "HALLOWEEN2",
+   "reward": "a 30K Tokens"
+  },
+  {
+   "code": "HALLOWEEN",
+   "reward": "the 30,000 Tokens"
+  },
+  {
+   "code": "SCIFI",
+   "reward": "the 30,000 Tokens"
+  },
+  {
+   "code": "EVENTPASS",
+   "reward": "30,000 Trade Tokens"
+  },
+  {
+   "code": "ROBOT",
+   "reward": "the 30,000 Tokens"
+  },
+  {
+   "code": "FAVORITE",
+   "reward": "30K Trade Tokens"
+  }
+ ],
+ "updated": "2027-01-02T05:48:28.776Z",
  "source": "https://robloxden.com/game-codes/inside-brainrot-head"
 }

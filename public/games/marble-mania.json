@@ -1,7 +1,36 @@
 {
  "slug": "marble-mania",
  "name": "Marble Mania",
- "codes": [],
- "updated": "2026-12-31T14:22:16.043Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "MARBLEUNIVERSE",
+   "reward": "1,000 Tokens and 1,000 XP"
+  },
+  {
+   "code": "MOONBEAM",
+   "reward": "500 Tokens and 500 XP"
+  },
+  {
+   "code": "DISLIKETHEVID",
+   "reward": "800 Tokens"
+  },
+  {
+   "code": "LIKETHEGAME",
+   "reward": "400 Tokens"
+  },
+  {
+   "code": "PUMPKIN",
+   "reward": "1,000 Tokens"
+  },
+  {
+   "code": "newshop",
+   "reward": "1,000 Tokens And 1,000 XP"
+  }
+ ],
+ "updated": "2027-01-02T05:33:20.074Z",
  "source": "https://robloxden.com/game-codes/marble-mania"
 }

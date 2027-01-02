@@ -1,7 +1,20 @@
 {
  "slug": "pinkie-promise",
  "name": "PINKIE PROMISE",
- "codes": [],
- "updated": "2026-12-31T14:21:55.316Z",
+ "codes": [
+  {
+   "code": "Code",
+   "reward": "Description"
+  },
+  {
+   "code": "CHAPTER2",
+   "reward": "1 Revive"
+  },
+  {
+   "code": "PINKIEPROMISE",
+   "reward": "1 Revive"
+  }
+ ],
+ "updated": "2027-01-02T05:32:51.381Z",
  "source": "https://robloxden.com/game-codes/pinkie-promise"
 }
